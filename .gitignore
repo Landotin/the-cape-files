@@ -20,3 +20,10 @@ scratch/
 # Large episode media (stored in shared Google Drive: "The Cape Files Media")
 episodes/**/*.mp4
 episodes/**/*.wav
+
+# Archived local-only episodes (kept on disk, excluded from cloud repo)
+episodes/doctor-doom/
+episodes/doomsday-background-scenes/
+episodes/old-steve-bench-plot-hole/
+episodes/reed-richards-fraud/
+episodes/tobey-nanotech-plot-hole/

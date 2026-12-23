@@ -3,7 +3,7 @@
 This repo is configured to work seamlessly across **3 accounts** with zero local-path lock-in.
 
 ## Architecture
-- **GitHub (`Landotin/the-cape-files`, private):** `engine/`, `scripts/`, `sfx/`, episode sources/HTML/JS/JSON/images, `.agents/skills/` (auto-discovered in Antigravity Cloud!), and `colab/render_episode.ipynb`.
+- **GitHub (`Landotin/the-cape-files`, private):** reusable kit only (`engine/`, `scripts/`, `sfx/`, `.agents/skills/`, `colab/render_episode.ipynb`) plus active cloud episodes (currently `episodes/magneto-carried-doomsday/`). Old local episodes are listed in `.gitignore` and kept on local disk only.
 - **Google Drive (`The Cape Files Media`):** large `.wav` audio and rendered `.mp4` outputs (gitignored). Root folder ID is saved in `colab/drive_config.json`.
 - **Google Colab (`colab/render_episode.ipynb`):** GPU-accelerated WhisperX alignment and `hyperframes render` for short-form videos.
 
