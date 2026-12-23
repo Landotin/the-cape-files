@@ -1,0 +1,76 @@
+{
+  "vocalReactions": [
+    {
+      "id": "johnny",
+      "voice": "Puck",
+      "text": "Please.",
+      "style": "Anxious brother pleading softly. One short reaction under one second. No other words."
+    },
+    {
+      "id": "sue",
+      "voice": "Kore",
+      "text": "Oh...",
+      "style": "Mother letting out a breath of relief. One short reaction under one second. No other words."
+    },
+    {
+      "id": "reed",
+      "voice": "Orus",
+      "text": "Hmm...",
+      "style": "Baffled scientist thinking hard. One short reaction under one second. No other words."
+    },
+    {
+      "id": "valeria",
+      "voice": "Aoede",
+      "text": "Victor?",
+      "style": "Adult woman gently recognizing her first love. One short reaction under one second. No other words."
+    },
+    {
+      "id": "pact",
+      "voice": "Fenrir",
+      "text": "Ha ha!",
+      "style": "Low dry sinister laugh. One short reaction under one second. No other words."
+    },
+    {
+      "id": "shock",
+      "voice": "Aoede",
+      "text": "Ah!",
+      "style": "Adult woman gasping in shock. One short reaction under one second. No other words."
+    },
+    {
+      "id": "franklin",
+      "voice": "Puck",
+      "text": "Dad!",
+      "style": "Terrified young boy calling out. One short reaction under one second. No other words."
+    },
+    {
+      "id": "reed_hurt",
+      "voice": "Orus",
+      "text": "Ah!",
+      "style": "Sharp startled male cry. One short reaction under one second. No other words."
+    },
+    {
+      "id": "doom",
+      "voice": "Charon",
+      "text": "Hmph.",
+      "style": "A weary man offended by his own failure. One short reaction under one second. No other words."
+    },
+    {
+      "id": "child",
+      "voice": "Leda",
+      "text": "Ahem.",
+      "style": "Small girl politely announcing herself. One short reaction under one second. No other words."
+    },
+    {
+      "id": "wanda",
+      "voice": "Kore",
+      "text": "Oh!",
+      "style": "A sudden unexpected memory coming back. One short reaction under one second. No other words."
+    },
+    {
+      "id": "billy",
+      "voice": "Puck",
+      "text": "Now!",
+      "style": "Young man giving a quick determined signal. One short reaction under one second. No other words."
+    }
+  ]
+}

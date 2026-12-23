@@ -1,0 +1,37 @@
+{
+  "duration": 62.708333,
+  "musicOut": "music.wav",
+  "sfxOut": "sfx.wav",
+  "musicTargetDb": -22.0,
+  "musicReverb": 0.34,
+  "sfxReverb": 0.16,
+  "movements": [
+    { "at": 0.00,  "dur": 3.60, "mood": "festival_lute",      "amp": 0.155, "cutoff": 1720 },
+    { "at": 3.12,  "dur": 5.55, "mood": "deadpan_comedy",     "amp": 0.150, "cutoff": 1680 },
+    { "at": 8.26,  "dur": 5.80, "mood": "campus_bustle",      "amp": 0.155, "cutoff": 1740 },
+    { "at": 13.66, "dur": 5.15, "mood": "factory_clockwork",  "amp": 0.155, "cutoff": 1720 },
+    { "at": 18.38, "dur": 4.20, "mood": "deadpan_comedy",     "amp": 0.155, "cutoff": 1700 },
+    { "at": 22.16, "dur": 9.20, "mood": "warm_village",       "amp": 0.150, "cutoff": 1680 },
+    { "at": 30.98, "dur": 4.70, "mood": "sneaky_tiptoe",      "amp": 0.145, "cutoff": 1640 },
+    { "at": 35.26, "dur": 10.45,"mood": "decoy_cheeky",       "amp": 0.155, "cutoff": 1720 },
+    { "at": 45.30, "dur": 5.10, "mood": "festival_lute",      "amp": 0.160, "cutoff": 1780 },
+    { "at": 50.02, "dur": 4.40, "mood": "campus_bustle",      "amp": 0.160, "cutoff": 1780 },
+    { "at": 54.00, "dur": 5.60, "mood": "factory_clockwork",  "amp": 0.168, "cutoff": 1860 },
+    { "at": 59.22, "dur": 3.49, "mood": "coronation_triumph", "amp": 0.172, "cutoff": 1960 }
+  ],
+  "arps": [
+    { "start": 0.04,  "end": 3.10,  "preset": "festive_lute",    "step": 0.28, "amp": 0.052 },
+    { "start": 3.16,  "end": 8.20,  "preset": "suspense_tick",   "step": 0.24, "amp": 0.044 },
+    { "start": 8.30,  "end": 13.60, "preset": "festive_lute",    "step": 0.28, "amp": 0.052 },
+    { "start": 13.70, "end": 18.30, "preset": "clockwork_robot", "step": 0.24, "amp": 0.054 },
+    { "start": 18.42, "end": 22.10, "preset": "suspense_tick",   "step": 0.26, "amp": 0.046 },
+    { "start": 22.20, "end": 30.92, "preset": "mystic_harp",     "step": 0.30, "amp": 0.050 },
+    { "start": 31.02, "end": 35.20, "preset": "suspense_tick",   "step": 0.24, "amp": 0.048 },
+    { "start": 35.30, "end": 45.24, "preset": "clockwork_robot", "step": 0.28, "amp": 0.050 },
+    { "start": 45.34, "end": 49.96, "preset": "festive_lute",    "step": 0.28, "amp": 0.054 },
+    { "start": 50.06, "end": 53.94, "preset": "festive_lute",    "step": 0.25, "amp": 0.058 },
+    { "start": 54.04, "end": 59.16, "preset": "clockwork_robot", "step": 0.24, "amp": 0.060 },
+    { "start": 59.26, "end": 62.58, "preset": "mystic_harp",     "step": 0.28, "amp": 0.060 }
+  ],
+  "sfx": []
+}

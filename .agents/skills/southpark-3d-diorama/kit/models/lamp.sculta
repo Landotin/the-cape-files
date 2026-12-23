@@ -1,0 +1,44 @@
+units("m")
+# High-Detail Sculta Victorian Cast-Iron Harbor Streetlamp:
+# - Stepped beveled octagonal pedestal w/ ornamental molding rings
+# - Fluted tapered iron column + ladder rest bar w/ spherical end finials
+# - Ornate iron scroll brackets beneath lantern collar
+# - Hexagonal lantern cage w/ horizontal muntin ring, pagoda cap, spire finial & inner glowing gas mantle!
+
+def oct(z, r) = (z, [(r*cos(i*2*pi/8), r*sin(i*2*pi/8)) for i in range(8)])
+def hex(z, r) = (z, [(r*cos(i*2*pi/6), r*sin(i*2*pi/6)) for i in range(6)])
+
+_plinth = loft([
+  oct(0.00, 0.26), oct(0.07, 0.26), oct(0.10, 0.22), oct(0.26, 0.19),
+  oct(0.31, 0.21), oct(0.35, 0.16), oct(0.48, 0.12)
+])
+_pole = loft([
+  oct(0.46, 0.105), oct(1.45, 0.085), oct(2.55, 0.068), oct(2.68, 0.095), oct(2.74, 0.068), oct(2.88, 0.080)
+])
+# Decorative ladder rest bar + rounded end balls
+_bar = cylinder(0.028, 0.48, 8) | rot(0, 90, 0) | move(0, 0, 2.70)
+_bL = sphere(0.044) | move(-0.25, 0, 2.70)
+_bR = sphere(0.044) | move( 0.25, 0, 2.70)
+# Scrolled iron support brackets under lantern base
+_brL = box(0.18, 0.032, 0.032) | rot(0, -40, 0) | move(-0.11, 0, 2.86)
+_brR = box(0.18, 0.032, 0.032) | rot(0,  40, 0) | move( 0.11, 0, 2.86)
+
+_collar = loft([hex(2.86, 0.11), hex(2.94, 0.19), hex(2.99, 0.17)])
+_mid_ring = (cylinder(0.20, 0.028, 6) | cut(cylinder(0.16, 0.06, 6))) | move(0, 0, 3.20)
+_cap = loft([hex(3.40, 0.30), hex(3.44, 0.29), hex(3.56, 0.16), hex(3.66, 0.11), hex(3.76, 0.03)])
+_finial = sphere(0.055) | move(0, 0, 3.81)
+
+# 6 crisp angled hexagonal lantern corner struts
+_s0 = box(0.028, 0.028, 0.45) | rot(0,  8, 0) | move( 0.180,  0.000, 3.20)
+_s1 = box(0.028, 0.028, 0.45) | move( 0.090,  0.156, 3.20)
+_s2 = box(0.028, 0.028, 0.45) | move(-0.090,  0.156, 3.20)
+_s3 = box(0.028, 0.028, 0.45) | rot(0, -8, 0) | move(-0.180,  0.000, 3.20)
+_s4 = box(0.028, 0.028, 0.45) | move(-0.090, -0.156, 3.20)
+_s5 = box(0.028, 0.028, 0.45) | move( 0.090, -0.156, 3.20)
+
+iron_frame = (_plinth | add(_pole) | add(_bar) | add(_bL) | add(_bR) | add(_brL) | add(_brR)
+  | add(_collar) | add(_mid_ring) | add(_cap) | add(_finial)
+  | add(_s0) | add(_s1) | add(_s2) | add(_s3) | add(_s4) | add(_s5)
+  | mat("cast_iron", color=(0.17, 0.20, 0.25), metallic=0.75, roughness=0.34))
+
+lantern_glass = loft([hex(2.99, 0.14), hex(3.40, 0.20)]) | mat("lantern_glow", color=(1.0, 0.90, 0.54), metallic=0.0, roughness=0.20)

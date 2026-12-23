@@ -1,0 +1,1770 @@
+{
+  "meta": {
+    "title": "All the Important Scenes in Goonsday Happened in the Background",
+    "slug": "doomsday-background-scenes",
+    "format": "vertical_slice",
+    "aspect_ratio": "9:16",
+    "target_duration_sec": 85.07,
+    "target_wpm": 172,
+    "central_paradox": "Marvel spent five years building a multiversal war around Kang, God-of-Stories Loki, Spider-Man, Doctor Strange, and thousands of Iron Men\u2014then shoved every major payoff into blurry background props, frozen stasis boxes, and off-screen footnotes inside Avengers: Doomsday.",
+    "renderer_target": "southpark-3d-diorama"
+  },
+  "cast": [
+    {
+      "id": "doctor_doom",
+      "display_name": "Doctor Doom",
+      "callout_label": "doctor goon",
+      "role": "antagonist",
+      "visual_design": {
+        "height": 1.88,
+        "skinColor": "#C99B7B",
+        "eyeColor": "#39FF7A",
+        "hair": {
+          "style": "short",
+          "color": "#261E1A"
+        },
+        "palette_notes": "Emerald hooded cloak with twin brass clasps, riveted iron mask with narrow glowing green eye slits, dark armored gauntlets."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "reed_richards",
+      "display_name": "Reed Richards",
+      "callout_label": "reed fraudchards",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.84,
+        "skinColor": "#DFA886",
+        "eyeColor": "#4D3729",
+        "hair": {
+          "style": "parted_short",
+          "color": "#382820"
+        },
+        "palette_notes": "Retro-futuristic blue-and-white Fantastic Four suit with '4' chest badge, graying temples, trimmed mustache."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "kang",
+      "display_name": "Kang the Conqueror",
+      "callout_label": "kang",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.89,
+        "skinColor": "#6B4E3B",
+        "eyeColor": "#67E8F9",
+        "hair": {
+          "style": "short",
+          "color": "#1E1815"
+        },
+        "palette_notes": "Purple-and-emerald armor silhouette with blue cheek-lined helmet and glowing cyan visor (also split/cracked trophy helmet prop)."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "rama_tut",
+      "display_name": "Rama-Tut",
+      "callout_label": "rama-tut",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.86,
+        "skinColor": "#755540",
+        "eyeColor": "#EAB308",
+        "hair": {
+          "style": "short",
+          "color": "#1A1412"
+        },
+        "palette_notes": "Ancient gold-and-cobalt striped pharaoh nemes headdress, gilded collar, curved pharaoh staff."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "loki",
+      "display_name": "Loki",
+      "callout_label": "loki",
+      "role": "mentor",
+      "visual_design": {
+        "height": 1.84,
+        "skinColor": "#E4B89B",
+        "eyeColor": "#2ED47A",
+        "hair": {
+          "style": "shoulder",
+          "color": "#1F1D24"
+        },
+        "palette_notes": "Two variants: radiant forest-green God-of-Stories robes with brass horned crown, and drained grey-brown petrified wooden corpse bound in dry vines."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "thor",
+      "display_name": "Thor",
+      "callout_label": "thor",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.94,
+        "skinColor": "#E5B496",
+        "eyeColor": "#5EC8FF",
+        "hair": {
+          "style": "long",
+          "color": "#B8934A"
+        },
+        "palette_notes": "Dark armored Asgardian tunic, crimson flowing cape, bearded warrior silhouette, Stormbreaker axe and golden Odinforce lightning sparks."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "tom_spidey",
+      "display_name": "Tom's Spider-Man",
+      "callout_label": "spider-man",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.72,
+        "skinColor": "#C8232C",
+        "eyeColor": "#F4F6FA",
+        "hair": {
+          "style": "short",
+          "color": "#C8232C"
+        },
+        "palette_notes": "Bright red-and-blue webbed Spider-Man suit with expressive white mask lenses frozen rigidly inside icy stasis tube."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "hulk",
+      "display_name": "Hulk",
+      "callout_label": "hulk",
+      "role": "crowd",
+      "visual_design": {
+        "height": 2.34,
+        "skinColor": "#4D8E3F",
+        "eyeColor": "#A3E635",
+        "hair": {
+          "style": "short",
+          "color": "#1D2419"
+        },
+        "palette_notes": "Towering broad emerald silhouette in torn purple shorts frozen mid-roar inside stasis tube."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "doctor_strange",
+      "display_name": "Doctor Strange",
+      "callout_label": "doctor strange",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.84,
+        "skinColor": "#E2B295",
+        "eyeColor": "#5F788C",
+        "hair": {
+          "style": "parted_short",
+          "color": "#262226"
+        },
+        "palette_notes": "Navy mystic tunic, silver temple streaks, goatee, high-collared crimson Cloak of Levitation frozen cross-armed in stasis."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "captain_marvel",
+      "display_name": "Captain Marvel",
+      "callout_label": "captain marvel",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.74,
+        "skinColor": "#E7B79A",
+        "eyeColor": "#5E86B0",
+        "hair": {
+          "style": "short",
+          "color": "#DFC062"
+        },
+        "palette_notes": "Crimson, royal-blue, and gold eight-point star flight suit frozen with faint glowing fists inside stasis pod."
+      },
+      "reaction_voice": "Aoede"
+    },
+    {
+      "id": "wong",
+      "display_name": "Wong",
+      "callout_label": "wong",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.78,
+        "skinColor": "#D9A47F",
+        "eyeColor": "#3B281E",
+        "hair": {
+          "style": "bald",
+          "color": "#D9A47F"
+        },
+        "palette_notes": "Saffron-and-burgundy layered Kamar-Taj mystic robes frozen wide-eyed inside stasis tube."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "comment_glazer",
+      "display_name": "Comment Section",
+      "callout_label": "comment section",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.72,
+        "skinColor": "#E0B295",
+        "eyeColor": "#3A2D25",
+        "hair": {
+          "style": "short",
+          "color": "#29201B"
+        },
+        "palette_notes": "Round glasses, oversized dark Avengers graphic hoodie, typing furiously in blue monitor glow."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "thanos",
+      "display_name": "Thanos",
+      "callout_label": "thanos",
+      "role": "antagonist",
+      "visual_design": {
+        "height": 2.42,
+        "skinColor": "#8C639E",
+        "eyeColor": "#D9F0FF",
+        "hair": {
+          "style": "bald",
+          "color": "#8C639E"
+        },
+        "palette_notes": "Massive purple-skinned titan in dark navy-and-gold chest armor with golden Infinity Gauntlet and glowing purple Power Stone."
+      },
+      "reaction_voice": "Fenrir"
+    }
+  ],
+  "sets": [
+    {
+      "id": "doom_trophy_quarters",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "warm_fireplace",
+        "spotlight_table"
+      ],
+      "architectural_notes": "Option-A multiplane Latverian trophy quarters: muted slate-and-walnut walls w/ baked AO, hanging velvet banner fringe & stacked occult tomes micro-clutter, foreground chair rail parallax, 3D carved side table displaying cracked Kang helmet & Rama-Tut staff beside coffee mug, hearth firelight cone, 'OFF-SCREENED' rubber stamp & '$2.99 THRIFT' sticker inserts."
+    },
+    {
+      "id": "quantumania_arena",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "neon_quantum_flash"
+      ],
+      "architectural_notes": "Option-A multiplane Quantumania Council amphitheater: curved concentric purple-indigo tiers packed w/ cheering variant silhouettes, overhead neon hologram beams & mist motes, glowing raised stone dais, '5 YEARS OF SETUP' banner graphic."
+    },
+    {
+      "id": "yggdrasil_corpse_tree",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "emerald_void_cool",
+        "drained_grey"
+      ],
+      "architectural_notes": "Option-A native 9:16 vertical End-of-Time canopy: braided emerald-gold timeline branches sweeping edge-to-edge top to bottom, foreground hanging vine parallax, cosmic dust haze, glowing World Heart cavity & wooden petrified Loki centerpiece; desaturated grey relight for post-kill scene."
+    },
+    {
+      "id": "doomstadt_stasis_vault",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "vault_ice_blue",
+        "vault_dim_red"
+      ],
+      "architectural_notes": "Option-A subterranean Doomstadt stasis vault: brutalist concrete walls w/ baked AO, overhead frost coolant pipes & dripping icicles micro-clutter, glowing rows of frosted cyan stasis tubes framing heroes like blister-pack action figures w/ '$19.99' tags, steam mist pools."
+    },
+    {
+      "id": "latveria_bridge_talk",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "overcast_slate"
+      ],
+      "architectural_notes": "Option-A vertical cutaway set: overcast misty Latverian terrace upstairs w/ stone balustrade, Distant spires & 3D steaming tea mug where Reed chats blindly, directly stacked above glowing cyan cellar hatch showing frozen vault underneath his boots!"
+    },
+    {
+      "id": "doomstadt_tower_summit",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "incursion_crimson_gold"
+      ],
+      "architectural_notes": "Option-A storm-lashed rooftop under colliding crimson-indigo Earth skies: crumbled stone parapet foreground framing, jagged lightning cones, drifting embers, floating 'TONY STARKS KILLED: 1,000+ / SHOWN: 0' scoreboard insert."
+    },
+    {
+      "id": "infinity_war_ship",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "statesman_fire_glow"
+      ],
+      "architectural_notes": "Option-A burning Statesman ship hull (Infinity War opening): dark ribbed steel bulkhead w/ baked AO, orange ember fire pools & drifting smoke haze, floating '2H 29M vs 2H 31M' runtime badge & green 'ACTUALLY FILMED' stamp insert."
+    },
+    {
+      "id": "comment_section_desk",
+      "reuse_builtin": false,
+      "lighting_variants": [
+        "monitor_blue_glow"
+      ],
+      "architectural_notes": "Option-A late-night bedroom desk: muted indigo walls w/ superhero posters & string lights micro-clutter, comic stacks, 3D mug & glowing mechanical keyboard, translucent cyan comment card insert."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "Cold Open",
+      "est_start": 0.0,
+      "est_end": 1.47,
+      "clause": "Goonsday buried the movie",
+      "archetype": "establishing_diorama",
+      "set": "doom_trophy_quarters",
+      "lighting": "warm_fireplace",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Reed Richards gestures seriously in foreground while tiny blurred flashes of epic fights and explosions flicker unnoticed across the far background wall behind his shoulder.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "reed_richards",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "stern",
+              "mouth": "neutral",
+              "hand": "point",
+              "action": "Explains calmly oblivious to background chaos"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "curious",
+              "mouth": "o_small",
+              "hand": "open",
+              "action": "Raises eyebrow nodding earnestly"
+            }
+          ]
+        },
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "smug",
+              "hand": "open",
+              "action": "Stands casually blocking background trophy shelf"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "bored",
+              "mouth": "neutral",
+              "hand": "hip",
+              "action": "Glances lazily sideways toward cluttered shelf"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh opener + faint muffled explosion rumble"
+    },
+    {
+      "id": "S02",
+      "chapter": "Cold Open",
+      "est_start": 1.47,
+      "est_end": 3.18,
+      "clause": "IN THE BACKGROUND!",
+      "archetype": "contrast_cut",
+      "set": "doom_trophy_quarters",
+      "lighting": "spotlight_table",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "RAGE rack-zoom straight past blurred Reed onto the shadowy background shelf where a giant blinking arrow stamps 'REAL MOVIE: HERE ->' over dusty trophies!",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Glowing neon arrow 'REAL MOVIE: HERE' slams down onto background trophy shelf with dust puff"
+      },
+      "actors": [
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "point",
+              "action": "Smirks gesturing thumb back at shelf"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "cold",
+              "mouth": "smug",
+              "hand": "open",
+              "action": "Holds glowing green eye-glare"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "low_boom impact + Fenrir brief dry chuckle"
+    },
+    {
+      "id": "S03",
+      "chapter": "Cold Open",
+      "est_start": 3.18,
+      "est_end": 5.51,
+      "clause": "No bullshit\u2014every badass scene Marvel hyped",
+      "archetype": "establishing_diorama",
+      "set": "quantumania_arena",
+      "lighting": "neon_quantum_flash",
+      "framing": "wide_establishing",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Neon purple hype posters of Kang, Loki, and Spider-Man glow brightly across arena rafters, then visibly shrink and fade gray toward the background haze.",
+      "interactive_prop": null,
+      "actors": [],
+      "callout": null,
+      "audio_cue": "shimmer hyped swell fading flat + whoosh pan"
+    },
+    {
+      "id": "S04",
+      "chapter": "Cold Open",
+      "est_start": 5.51,
+      "est_end": 8.17,
+      "clause": "for five fucking years happened completely off-screen!",
+      "archetype": "prop_slam",
+      "set": "doom_trophy_quarters",
+      "lighting": "spotlight_table",
+      "framing": "insert_prop",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dedicated 2D-in-3D insert: a timeline banner reading '2021 -> 2026: MULTIVERSE SAGA' gets smashed sideways by a giant crimson rubber stamp reading 'OFF-SCREENED!'",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Red rubber stamp slams 'OFF-SCREENED!' over 5-year MCU timeline card with ink splatter"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "door_slam stamp thud + low_boom decay"
+    },
+    {
+      "id": "S05",
+      "chapter": "Kang Shelf Prop",
+      "est_start": 8.17,
+      "est_end": 9.84,
+      "clause": "First of all, remember Kang?",
+      "archetype": "character_callout",
+      "set": "quantumania_arena",
+      "lighting": "neon_quantum_flash",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Low-angle heroic callback: glowing-visored Kang raises armored fists atop neon arena dais as purple spotlights beam skyward; callout 'kang'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "kang",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "open",
+              "action": "Spreads arms dramatically basking in spotlight"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "angry",
+              "mouth": "shout",
+              "hand": "fist",
+              "action": "Clenches fists summoning cyan energy crackle"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "kang",
+        "trigger_word": "Kang",
+        "placement": "upper_right",
+        "arrow_target": "kang"
+      },
+      "audio_cue": "low_boom entrance + Fenrir smug scoff"
+    },
+    {
+      "id": "S06",
+      "chapter": "Kang Shelf Prop",
+      "est_start": 9.84,
+      "est_end": 14.5,
+      "clause": "They set up a whole goddamn army of Kangs to be the next Thanos.",
+      "archetype": "character_callout",
+      "set": "quantumania_arena",
+      "lighting": "neon_quantum_flash",
+      "framing": "high_angle_dread",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Staggered arena pull-out: armored Kang and golden pharaoh Kang wave staffs across cheering tiers beneath a glowing 'NEXT THANOS?' banner.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "kang",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "happy",
+              "mouth": "open_happy",
+              "hand": "wave",
+              "action": "Waves triumphantly at cheering amphitheater"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "fist",
+              "action": "Bumps chest beside Rama-Tut"
+            }
+          ]
+        },
+        {
+          "id": "rama_tut",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "smile",
+              "hand": "grip",
+              "action": "Raises gilded pharaoh staff (propHand: right)"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "happy",
+              "mouth": "open_happy",
+              "hand": "grip",
+              "action": "Pumps staff hyping variant crowd"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "army of kangs",
+        "trigger_word": "army",
+        "placement": "upper_right",
+        "arrow_target": "rama_tut"
+      },
+      "audio_cue": "shimmer crowd swell + Orus triumphant grunt"
+    },
+    {
+      "id": "S07",
+      "chapter": "Kang Shelf Prop",
+      "est_start": 14.5,
+      "est_end": 16.83,
+      "clause": "And how does Goonsday end that shit?",
+      "archetype": "ots_reverse",
+      "set": "doom_trophy_quarters",
+      "lighting": "warm_fireplace",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hard cut back to quiet Latverian study: OTS reverse past Reed Richards sitting politely across from Doctor Goon standing smugly beside a shadowy carved side table; callout 'doctor goon'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "reed_richards",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "worried",
+              "mouth": "o_small",
+              "hand": "open",
+              "action": "Pauses mid-gesture squinting at side table"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "curious",
+              "mouth": "neutral",
+              "hand": "point",
+              "action": "Leans forward squinting slightly"
+            }
+          ]
+        },
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "cold",
+              "mouth": "neutral",
+              "hand": "open",
+              "action": "Reaches casually toward tabletop prop"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "smug",
+              "mouth": "smug",
+              "hand": "beard_pinch",
+              "action": "Pats broken helmet casually like a paperweight"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "doctor goon",
+        "trigger_word": "Goonsday",
+        "placement": "upper_right",
+        "arrow_target": "doctor_doom"
+      },
+      "audio_cue": "whoosh hard cut silence + campfire_wind subtle bed"
+    },
+    {
+      "id": "S08",
+      "chapter": "Kang Shelf Prop",
+      "est_start": 16.83,
+      "est_end": 20.83,
+      "clause": "With Kang's cracked helmet and busted gold stick sitting on Doctor Goon's",
+      "archetype": "diegetic_explainer",
+      "set": "doom_trophy_quarters",
+      "lighting": "spotlight_table",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight tabletop spotlight insert: Kang's cracked blue helmet and busted gold staff lie dusty beside a coffee coaster!",
+      "interactive_prop": {
+        "type": "formula_sheet",
+        "detail": "Tags point to 'KANG'S HELMET (CRACKED)' and 'GOLD STICK' collecting dust"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "pop label ticks + lever_clunk dry tap"
+    },
+    {
+      "id": "S09",
+      "chapter": "Kang Shelf Prop",
+      "est_start": 20.83,
+      "est_end": 22.54,
+      "clause": "FUCKING COFFEE TABLE!",
+      "archetype": "prop_slam",
+      "set": "doom_trophy_quarters",
+      "lighting": "spotlight_table",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "RAGE slam: Doctor Goon casually clunks a steaming coffee mug straight next to the cracked Kang helmet with cartoon ring splash and screen shake!",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doctor_doom",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "hold",
+              "action": "Slams steaming mug onto table (propHand: right)"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "bored",
+              "mouth": "smug",
+              "hand": "open",
+              "action": "Shrugs effortlessly over Kang's ruined legacy"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "door_slam ceramic clunk + low_boom hit"
+    },
+    {
+      "id": "S10",
+      "chapter": "Kang Shelf Prop",
+      "est_start": 22.54,
+      "est_end": 26.2,
+      "clause": "Five years of hype got turned into a fucking shelf prop.",
+      "archetype": "contrast_cut",
+      "set": "doom_trophy_quarters",
+      "lighting": "warm_fireplace",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "ASIDE deadpan pull-out (music dips!): bright yellow thrift-store sticker reading '$2.99 AS-IS' flutters gently off Kang's cracked helmet while fireplace crackles warmly.",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Yellow sticker '$2.99 AS-IS' pops neatly onto Kang's cracked forehead"
+      },
+      "actors": [
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "happy_closed",
+              "mouth": "smile",
+              "hand": "hip",
+              "action": "Admires his bargain shelf proudly"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "smug",
+              "mouth": "smug",
+              "hand": "open",
+              "action": "Sips imaginary tea unbothered"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "music brief dip + pop price tag + Fenrir quiet chuckle"
+    },
+    {
+      "id": "S11",
+      "chapter": "Loki Off-Screen",
+      "est_start": 26.2,
+      "est_end": 27.87,
+      "clause": "And it gets way worse.",
+      "archetype": "establishing_diorama",
+      "set": "yggdrasil_corpse_tree",
+      "lighting": "emerald_void_cool",
+      "framing": "wide_establishing",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Color snap from warm fireplace into towering emerald-gold End-of-Time canopy filling native 9:16 frame edge-to-edge with braided timeline strands sweeping upward.",
+      "interactive_prop": null,
+      "actors": [],
+      "callout": null,
+      "audio_cue": "shimmer cosmic swell + whoosh vertical rise"
+    },
+    {
+      "id": "S12",
+      "chapter": "Loki Off-Screen",
+      "est_start": 27.87,
+      "est_end": 31.53,
+      "clause": "Loki spent two whole seasons stuck holding the entire multiverse together.",
+      "archetype": "character_callout",
+      "set": "yggdrasil_corpse_tree",
+      "lighting": "emerald_void_cool",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Majestic low-angle reveal: horned God-of-Stories Loki sits glowing emerald-gold holding radiant multiverse branches flowing from both palms; callout 'loki'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "loki",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "stern",
+              "mouth": "neutral",
+              "hand": "open",
+              "action": "Steadies glowing green multiverse vines calmly"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "happy_closed",
+              "mouth": "smile",
+              "hand": "cup_palm",
+              "action": "Soft heroic exhale holding World Heart glow"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "loki",
+        "trigger_word": "Loki",
+        "placement": "upper_left",
+        "arrow_target": "loki"
+      },
+      "audio_cue": "shimmer noble chord + Puck gentle sigh"
+    },
+    {
+      "id": "S13",
+      "chapter": "Loki Off-Screen",
+      "est_start": 31.53,
+      "est_end": 33.86,
+      "clause": "So Doctor Goon walks up off-screen,",
+      "archetype": "ots_reverse",
+      "set": "yggdrasil_corpse_tree",
+      "lighting": "drained_grey",
+      "framing": "over_the_shoulder",
+      "camera_move": "gentle_pan",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder reverse past hooded Doom stalking toward Yggdrasil while a huge opaque black censor rectangle slaps over the action reading 'SCENE NOT FILMED \u2014 USE IMAGINATION'!",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Opaque black censor bar drops straight over confrontation: 'SCENE NOT FILMED'"
+      },
+      "actors": [
+        {
+          "id": "doctor_doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "cold",
+              "mouth": "neutral",
+              "hand": "fist",
+              "action": "Strides smoothly toward glowing tree"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "smug",
+              "mouth": "smug",
+              "hand": "point",
+              "action": "Disappears smoothly behind giant censor bar"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh ominous step + pop censor beep"
+    },
+    {
+      "id": "S14",
+      "chapter": "Loki Off-Screen",
+      "est_start": 33.86,
+      "est_end": 36.52,
+      "clause": "rips the magic power out of his chest,",
+      "archetype": "prop_slam",
+      "set": "yggdrasil_corpse_tree",
+      "lighting": "drained_grey",
+      "framing": "insert_prop",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight insert on Doom's armored right gauntlet clutching the pulsing cracked emerald-gold World Heart orb tearing away glowing timeline threads!",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doctor_doom",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "angry",
+              "mouth": "gritted",
+              "hand": "grip",
+              "action": "Yanks glowing World Heart core upward (propHand: right)"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "cup_palm",
+              "action": "Inspects pulsing orb triumphantly"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "explosion rip pulse + low_boom crack"
+    },
+    {
+      "id": "S15",
+      "chapter": "Loki Off-Screen",
+      "est_start": 36.52,
+      "est_end": 39.18,
+      "clause": "and Thor just finds his dead wooden ass.",
+      "archetype": "aligned_dissolve",
+      "set": "yggdrasil_corpse_tree",
+      "lighting": "drained_grey",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "aligned_dissolve",
+      "visual_concept": "Aligned in-place dissolve: living Loki drains color straight into hollow grey-brown wooden corpse bound inside dead branches as stunned Thor gasps below; callout 'thor'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "loki",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "cold",
+              "mouth": "neutral",
+              "hand": "open",
+              "action": "Freezes lifeless as wooden bark overtakes robes"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "sleep",
+              "mouth": "o_small",
+              "hand": "open",
+              "action": "Remains petrified hollow husk in dead vines"
+            }
+          ]
+        },
+        {
+          "id": "thor",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "shocked",
+              "mouth": "shock_o",
+              "hand": "panic",
+              "action": "Stops dead staring wide-eyed up at tree"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "sad",
+              "mouth": "sad_deep",
+              "hand": "open",
+              "action": "Drops shoulders in stunned disbelief"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "thor",
+        "trigger_word": "Thor",
+        "placement": "upper_left",
+        "arrow_target": "thor"
+      },
+      "audio_cue": "low_boom mournful drop + Fenrir devastated gasp"
+    },
+    {
+      "id": "S16",
+      "chapter": "Loki Off-Screen",
+      "est_start": 39.18,
+      "est_end": 41.84,
+      "clause": "No fucking fight. No hug with his brother.",
+      "archetype": "diegetic_explainer",
+      "set": "yggdrasil_corpse_tree",
+      "lighting": "drained_grey",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Slumped Thor leans on Stormbreaker beside lifeless wooden Loki while two crisp red X badges pop: 'X FIGHT' and 'X BROTHER HUG'.",
+      "interactive_prop": {
+        "type": "formula_sheet",
+        "detail": "Checklist stamps red X over 'FIGHT SCENE' and 'THOR REUNION' with flat buzzer buzz"
+      },
+      "actors": [
+        {
+          "id": "thor",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "sad",
+              "mouth": "frown",
+              "hand": "grip",
+              "action": "Lowers Stormbreaker handle limply (propHand: right)"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "bored",
+              "mouth": "neutral",
+              "hand": "hip",
+              "action": "Stares hopelessly straight into camera"
+            }
+          ]
+        },
+        {
+          "id": "loki",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "sleep",
+              "mouth": "o_small",
+              "hand": "open",
+              "action": "Still wooden prop hanging silently"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "sleep",
+              "mouth": "o_small",
+              "hand": "open",
+              "action": "Single dry leaf drifts past wooden crown"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "lever_clunk buzzer x2 + Fenrir weary sigh"
+    },
+    {
+      "id": "S17",
+      "chapter": "Loki Off-Screen",
+      "est_start": 41.84,
+      "est_end": 44.84,
+      "clause": "Loki got killed off-screen like a goddamn extra!",
+      "archetype": "contrast_cut",
+      "set": "yggdrasil_corpse_tree",
+      "lighting": "drained_grey",
+      "framing": "high_angle_dread",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Camera rises pulling wooden Loki far into the blurry grey canopy under a blinking tag reading 'EXTRA'!",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Yellow casting tag 'EXTRA' bobs above Loki's wooden silhouette"
+      },
+      "actors": [
+        {
+          "id": "loki",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "sleep",
+              "mouth": "o_small",
+              "hand": "open",
+              "action": "Shrinking into tiny distant background silhouette"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "sleep",
+              "mouth": "o_small",
+              "hand": "open",
+              "action": "Blurs softly under floating NPC icon"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "pop game blip + whoosh pull away"
+    },
+    {
+      "id": "S18",
+      "chapter": "Basement Vault",
+      "est_start": 44.84,
+      "est_end": 46.84,
+      "clause": "Then you look in Doom's basement",
+      "archetype": "establishing_diorama",
+      "set": "doomstadt_stasis_vault",
+      "lighting": "vault_ice_blue",
+      "framing": "wide_establishing",
+      "camera_move": "crane_drop",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Cold ice-blue lighting snap: heavy steel hatch grinds open downward revealing towering native 9:16 rows of frosted glass stasis tubes under humming coolant pipes and steam mist!",
+      "interactive_prop": null,
+      "actors": [],
+      "callout": null,
+      "audio_cue": "door_slam vault hiss + low_boom echo"
+    },
+    {
+      "id": "S19",
+      "chapter": "Basement Vault",
+      "est_start": 46.84,
+      "est_end": 50.5,
+      "clause": "and half the fucking Avengers are already frozen like cheap toys.",
+      "archetype": "prop_slam",
+      "set": "doomstadt_stasis_vault",
+      "lighting": "vault_ice_blue",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Pan across glowing blue capsules framed like cheap dollar-store toy packs reading 'AVENGERS \u2014 $19.99' while frost mist swirls!",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Cardboard blister-pack headers snap onto pods reading 'CHEAP TOY \u2014 AGES 4+'"
+      },
+      "actors": [
+        {
+          "id": "tom_spidey",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "shock",
+              "mouth": "neutral",
+              "hand": "open",
+              "action": "Frozen stiffly in plastic action-figure pose"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "shock",
+              "mouth": "neutral",
+              "hand": "open",
+              "action": "Tiny frost sparkle glints off white eye lens"
+            }
+          ]
+        },
+        {
+          "id": "hulk",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "angry",
+              "mouth": "shout",
+              "hand": "fist",
+              "action": "Frozen mid-roar inside giant frosted tube"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "angry",
+              "mouth": "shout",
+              "hand": "fist",
+              "action": "Motionless green statue behind glass glare"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "pop plastic snap + checkmark_ding toy jingle"
+    },
+    {
+      "id": "S20",
+      "chapter": "Basement Vault",
+      "est_start": 50.5,
+      "est_end": 51.97,
+      "clause": "Tom's Spider-Man,",
+      "archetype": "triptych",
+      "set": "doomstadt_stasis_vault",
+      "lighting": "vault_ice_blue",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Triptych 1/3: tight ice-tube close-up on wide-eyed Tom's Spider-Man frozen solid mid-reach behind frost cracks; callout 'spider-man'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "tom_spidey",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "shocked",
+              "mouth": "neutral",
+              "hand": "point",
+              "action": "Frozen mid-thwip behind thick ice glaze"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "worried",
+              "mouth": "neutral",
+              "hand": "point",
+              "action": "Frost creeps across red mask lenses"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "spider-man",
+        "trigger_word": "Spider-Man",
+        "placement": "upper_right",
+        "arrow_target": "tom_spidey"
+      },
+      "audio_cue": "pop frost ping + Puck muffled squeak"
+    },
+    {
+      "id": "S21",
+      "chapter": "Basement Vault",
+      "est_start": 51.97,
+      "est_end": 53.44,
+      "clause": "Hulk, Doctor Strange,",
+      "archetype": "triptych",
+      "set": "doomstadt_stasis_vault",
+      "lighting": "vault_ice_blue",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Triptych 2/3: rapid pan across towering frozen Hulk beside red-cloaked Doctor Strange sealed cross-armed in twin cyan tubes; callout 'doctor strange'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "hulk",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "angry",
+              "mouth": "grin_teeth",
+              "hand": "fist",
+              "action": "Locked solid mid-punch behind ice"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "angry",
+              "mouth": "grin_teeth",
+              "hand": "fist",
+              "action": "Red 'CAPTURED' bulb blinks above pod"
+            }
+          ]
+        },
+        {
+          "id": "doctor_strange",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "annoyed",
+              "mouth": "frown",
+              "hand": "open",
+              "action": "Frozen glaring sideways inside tube"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "bored",
+              "mouth": "neutral",
+              "hand": "open",
+              "action": "Red Cloak hangs limp against ice wall"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "doctor strange",
+        "trigger_word": "Strange",
+        "placement": "upper_right",
+        "arrow_target": "doctor_strange"
+      },
+      "audio_cue": "pop pod tick + Orus annoyed hum"
+    },
+    {
+      "id": "S22",
+      "chapter": "Basement Vault",
+      "est_start": 53.44,
+      "est_end": 54.91,
+      "clause": "Captain Marvel, Wong\u2014",
+      "archetype": "triptych",
+      "set": "doomstadt_stasis_vault",
+      "lighting": "vault_ice_blue",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Triptych 3/3: glowing Captain Marvel and wide-eyed Wong sealed rigidly inside tall glass tubes beneath giant flickering 'DOOM TOYBOX' sign; callout 'wong'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain_marvel",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "stern",
+              "mouth": "gritted",
+              "hand": "fist",
+              "action": "Dim golden fists frozen in blue frost"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "annoyed",
+              "mouth": "frown",
+              "hand": "fist",
+              "action": "Spark fizzles dead against pod rim"
+            }
+          ]
+        },
+        {
+          "id": "wong",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "shocked",
+              "mouth": "shock_o",
+              "hand": "panic",
+              "action": "Frozen eyes wide clutching nothing"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "worried",
+              "mouth": "o_small",
+              "hand": "panic",
+              "action": "Frost sparkles settle on bald head"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "wong",
+        "trigger_word": "Wong",
+        "placement": "upper_right",
+        "arrow_target": "wong"
+      },
+      "audio_cue": "pop pod tick + Aoede muffled breath"
+    },
+    {
+      "id": "S23",
+      "chapter": "Basement Vault",
+      "est_start": 54.91,
+      "est_end": 58.24,
+      "clause": "all jumped off-screen while Reed stood upstairs talking shit!",
+      "archetype": "contrast_cut",
+      "set": "latveria_bridge_talk",
+      "lighting": "overcast_slate",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Brilliant native 9:16 vertical cutaway: upstairs misty balcony shows clueless Reed gesturing happily over a teacup while below his floor slab the glowing cyan vault stacks frozen heroes right beneath his boots; callout 'reed fraudchards'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "reed_richards",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "happy",
+              "mouth": "open_happy",
+              "hand": "point",
+              "action": "Yaps enthusiastically holding mug (propHand: left)"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "smug",
+              "mouth": "smile",
+              "hand": "open",
+              "action": "Shrugs happily totally blind to cellar below"
+            }
+          ]
+        },
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "smug",
+              "hand": "open",
+              "action": "Nods politely standing squarely on trapdoor"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "happy_closed",
+              "mouth": "grin_teeth",
+              "hand": "hip",
+              "action": "Hides sneaky foot tapping lock shut"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "reed fraudchards",
+        "trigger_word": "Reed",
+        "placement": "upper_left",
+        "arrow_target": "reed_richards"
+      },
+      "audio_cue": "whoosh vertical reveal + Orus oblivious chuckle"
+    },
+    {
+      "id": "S24",
+      "chapter": "Buried Thousands",
+      "est_start": 58.24,
+      "est_end": 61.57,
+      "clause": "Even Doctor Goon tells dying Thor he already killed thousands",
+      "archetype": "ots_reverse",
+      "set": "doomstadt_tower_summit",
+      "lighting": "incursion_crimson_gold",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dramatic temperature shift to crimson-gold storm summit: OTS past battered kneeling Thor looking up at towering Doctor Goon delivering a chilling monologue under lightning bolts.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thor",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "shocked",
+              "mouth": "shock_o",
+              "hand": "panic",
+              "action": "Clutches wounded chest trembling on flagstones"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "sad",
+              "mouth": "gritted",
+              "hand": "open",
+              "action": "Gasps staring up into emerald glare"
+            }
+          ]
+        },
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "cold",
+              "mouth": "smug",
+              "hand": "point",
+              "action": "Leans down menacingly gesturing at sky"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "angry",
+              "mouth": "grin_teeth",
+              "hand": "fist",
+              "action": "Sparks green lightning behind cloaked shoulder"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "low_boom thunder + Fenrir dark ominous chuckle"
+    },
+    {
+      "id": "S25",
+      "chapter": "Buried Thousands",
+      "est_start": 61.57,
+      "est_end": 64.57,
+      "clause": "of Tony Stanks\u2014and shows zero of that shit!",
+      "archetype": "diegetic_explainer",
+      "set": "doomstadt_tower_summit",
+      "lighting": "incursion_crimson_gold",
+      "framing": "insert_prop",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dedicated 2D-in-3D counter card slams in: 'TONY STANKS KILLED: 1,000+' beside blinking red box 'SHOWN ON SCREEN: 0'!",
+      "interactive_prop": {
+        "type": "gauge",
+        "detail": "Top odometer hits '1,000+', bottom counter drops buzzer-red to giant bold '0'!"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "pop odometer tick + low_boom zero buzzer"
+    },
+    {
+      "id": "S26",
+      "chapter": "Comment Rebuttal",
+      "est_start": 64.57,
+      "est_end": 67.57,
+      "clause": "Now watch the dickriders run to my comments crying,",
+      "archetype": "establishing_diorama",
+      "set": "comment_section_desk",
+      "lighting": "monitor_blue_glow",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Cool blue bedroom glow: glasses-wearing fan hammers mechanical keyboard between stacked comics as red comment alerts pop rapidly above monitor.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "comment_glazer",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "angry",
+              "mouth": "gritted",
+              "hand": "hold",
+              "action": "Mash-types wildly with both hands"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "point",
+              "action": "Pushes glasses smugly hitting Enter"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "pop keyboard clacks + Puck smug scoff"
+    },
+    {
+      "id": "S27",
+      "chapter": "Comment Rebuttal",
+      "est_start": 67.57,
+      "est_end": 71.9,
+      "clause": "\"Bro, it's only two and a half hours, they had to cut shit!\"",
+      "archetype": "diegetic_explainer",
+      "set": "comment_section_desk",
+      "lighting": "monitor_blue_glow",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Translucent cyan comment bubble zooms forward quoting 'Bro, it's 2.5 hours, they had to cut stuff!' beside spinning red stopwatch reading '2:30:00'.",
+      "interactive_prop": {
+        "type": "formula_sheet",
+        "detail": "Comment card pops forward while red underline highlights '2.5 HOURS'"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "pop alert ping + whoosh bounce"
+    },
+    {
+      "id": "S28",
+      "chapter": "Infinity War Receipt",
+      "est_start": 71.9,
+      "est_end": 74.56,
+      "clause": "Bitch, Infinity War was the exact same length\u2014",
+      "archetype": "diegetic_explainer",
+      "set": "infinity_war_ship",
+      "lighting": "statesman_fire_glow",
+      "framing": "wide_establishing",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Fiery burning spaceship hull: huge crisp side-by-side comparison badge slams overhead reading 'INFINITY WAR: 2H 29M | GOONSDAY: 2H 31M' with emerald spark haze.",
+      "interactive_prop": {
+        "type": "formula_sheet",
+        "detail": "Side-by-side runtime clocks lock at 2:29 and 2:31 with flashing '= SAME TIME'"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "door_slam clock lock + burning ship ember roar"
+    },
+    {
+      "id": "S29",
+      "chapter": "Infinity War Receipt",
+      "est_start": 74.56,
+      "est_end": 78.56,
+      "clause": "and Thanos killed Loki and beat the dog shit out of Hulk",
+      "archetype": "character_callout",
+      "set": "infinity_war_ship",
+      "lighting": "statesman_fire_glow",
+      "framing": "medium_two_shot",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Purple-armored Thanos hammers towering Hulk sideways across the burning ship deck with a massive Power-Stone shockwave while stunned Loki drops behind them; callout 'thanos'!",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "angry",
+              "mouth": "grin_teeth",
+              "hand": "fist",
+              "action": "Drives golden Gauntlet uppercut into Hulk"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "smug",
+              "mouth": "smug",
+              "hand": "fist",
+              "action": "Stands towering over stumbling Hulk"
+            }
+          ]
+        },
+        {
+          "id": "hulk",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "shock",
+              "mouth": "shout",
+              "hand": "panic",
+              "action": "Snapped sideways by blazing punch"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "scared",
+              "mouth": "gritted",
+              "hand": "open",
+              "action": "Crashes onto smoking deck"
+            }
+          ]
+        },
+        {
+          "id": "loki",
+          "position_hint": "background_crowd",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "shocked",
+              "mouth": "shock_o",
+              "hand": "panic",
+              "action": "Drops dagger watching Hulk lose"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "worried",
+              "mouth": "wavy_nervous",
+              "hand": "open",
+              "action": "Steps back nervously toward steel wall"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "thanos",
+        "trigger_word": "Thanos",
+        "placement": "upper_left",
+        "arrow_target": "thanos"
+      },
+      "audio_cue": "explosion heavy punch + Fenrir roaring grunt"
+    },
+    {
+      "id": "S30",
+      "chapter": "Infinity War Receipt",
+      "est_start": 78.56,
+      "est_end": 80.27,
+      "clause": "RIGHT ON SCREEN!",
+      "archetype": "prop_slam",
+      "set": "infinity_war_ship",
+      "lighting": "statesman_fire_glow",
+      "framing": "tight_closeup_dof",
+      "camera_move": "impact_shake",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "RAGE stamp slam: bright glowing green badge crashes straight over Thanos standing tall in frame reading '\u2713 ACTUALLY FILMED' with gold spark burst!",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Huge bright green checkmark stamp slams 'ACTUALLY FILMED'"
+      },
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "fist",
+              "action": "Raises glowing Gauntlet triumphantly"
+            },
+            {
+              "at_pct": 0.6,
+              "expression": "cold",
+              "mouth": "smug",
+              "hand": "fist",
+              "action": "Nods coldly straight at camera"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "checkmark_ding slam + low_boom punch"
+    },
+    {
+      "id": "S31",
+      "chapter": "Kicker",
+      "est_start": 80.27,
+      "est_end": 81.74,
+      "clause": "Goonsday had the time.",
+      "archetype": "contrast_cut",
+      "set": "doom_trophy_quarters",
+      "lighting": "warm_fireplace",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "ASIDE deadpan callback (solo piano!): warm Latverian study \u2014 smug Doctor Goon casually taps a gleaming gold wristwatch reading '2:31:00' right beside Kang's dusty cracked helmet on the coffee table!",
+      "interactive_prop": {
+        "type": "gauge",
+        "detail": "Watch dial pops open reading '2H 31M \u2014 PLENTY OF TIME'"
+      },
+      "actors": [
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "smug",
+              "hand": "point",
+              "action": "Taps wristwatch calmly with gloved finger"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "happy_closed",
+              "mouth": "smile",
+              "hand": "hip",
+              "action": "Leans back relaxed beside cracked helmet"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "music drops to solo piano + pop watch tick"
+    },
+    {
+      "id": "S32",
+      "chapter": "Kicker",
+      "est_start": 81.74,
+      "est_end": 85.07,
+      "clause": "They just skipped every fucking fight you showed up for.",
+      "archetype": "contrast_cut",
+      "set": "doom_trophy_quarters",
+      "lighting": "warm_fireplace",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-circle pull-out: Doctor Goon slams a big red 'SKIPPED' folder shut over tiny icons of Kang, Loki, and Spider-Man on the coffee table while clueless Reed smiles waving beside him!",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Red folder cover slams shut stamped 'SKIPPED' over hype fight icons"
+      },
+      "actors": [
+        {
+          "id": "doctor_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "smug",
+              "mouth": "grin_teeth",
+              "hand": "hold",
+              "action": "Slams red SKIPPED folder onto table (propHand: right)"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "happy_closed",
+              "mouth": "smug",
+              "hand": "wave",
+              "action": "Gives tiny smug wave to camera"
+            }
+          ]
+        },
+        {
+          "id": "reed_richards",
+          "position_hint": "left_third",
+          "acting_arc": [
+            {
+              "at_pct": 0.0,
+              "expression": "happy",
+              "mouth": "open_happy",
+              "hand": "wave",
+              "action": "Smiles waving blindly beside skipped folder"
+            },
+            {
+              "at_pct": 0.65,
+              "expression": "curious",
+              "mouth": "smile",
+              "hand": "open",
+              "action": "Blinks politely into warm fireplace glow"
+            }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "door_slam soft folder thud + Fenrir dry chuckle"
+    }
+  ]
+}

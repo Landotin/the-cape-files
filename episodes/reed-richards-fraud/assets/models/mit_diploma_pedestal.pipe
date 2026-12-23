@@ -1,0 +1,100 @@
+# MIT Diploma Pedestal (~1.15m tall, facing -Y / Three.js +Z)
+# High-detail stepped octagonal marble & walnut podium, brass plaque with raised "MIT" text,
+# tilted stack of 3 hardcover textbooks with spines/pages, brass magnifying glass & tied scroll.
+
+# === Plinth & Column (marble + walnut + brass trims) ===
+_plinth_base = polygon(8, 0.44, 0.08, z0=0.0) | rot(0, 0, 22.5) | bevel(top_rim, 0.015, segs=2)
+_plinth_step = polygon(8, 0.37, 0.07, z0=0.075) | rot(0, 0, 22.5) | bevel(top_rim, 0.012, segs=2)
+_cap_lower = polygon(8, 0.35, 0.055, z0=0.925) | rot(0, 0, 22.5) | bevel(bottom_rim, 0.012, segs=2)
+_cap_top = polygon(8, 0.42, 0.065, z0=0.975) | rot(0, 0, 22.5) | bevel(top_rim, 0.01, segs=2)
+pedestal_marble_base = _plinth_base | add(_plinth_step)
+  | mat("marble", color=(0.86, 0.84, 0.80), color2=(0.66, 0.64, 0.60), roughness=0.28)
+pedestal_marble_cap = _cap_lower | add(_cap_top)
+  | mat("marble", color=(0.86, 0.84, 0.80), color2=(0.66, 0.64, 0.60), roughness=0.28)
+
+_core_shaft = polygon(8, 0.30, 0.79, z0=0.14) | rot(0, 0, 22.5)
+  | cut(box(0.14, 0.04, 0.56, at=(0, -0.275, 0.535)))
+  | cut(box(0.14, 0.04, 0.56, at=(0, 0.275, 0.535)))
+  | cut(box(0.04, 0.14, 0.56, at=(-0.275, 0, 0.535)))
+  | cut(box(0.04, 0.14, 0.56, at=(0.275, 0, 0.535)))
+_shaft_inlay_ring = polygon(8, 0.312, 0.04, z0=0.14) | rot(0, 0, 22.5)
+  | add(polygon(8, 0.312, 0.04, z0=0.89) | rot(0, 0, 22.5))
+pedestal_walnut = _core_shaft | add(_shaft_inlay_ring)
+  | mat("walnut", color=(0.30, 0.17, 0.10), color2=(0.18, 0.10, 0.05), roughness=0.45)
+
+# Brass collar trims, corner rivets, front plaque frame & raised bolts
+_b_ring_lo = pipe(0.325, 0.29, 0.022, segs=8) | rot(0, 0, 22.5) | move(0, 0, 0.155)
+_b_ring_mid = pipe(0.305, 0.26, 0.018, segs=8) | rot(0, 0, 22.5) | move(0, 0, 0.875)
+_b_ring_top = pipe(0.428, 0.37, 0.022, segs=8) | rot(0, 0, 22.5) | move(0, 0, 1.008)
+_plaque_frame = box(0.29, 0.032, 0.17, at=(0, -0.278, 0.68)) | bevel(vertical, 0.01, segs=2)
+  | cut(box(0.24, 0.022, 0.125, at=(0, -0.294, 0.68)))
+_plaque_plate = box(0.255, 0.018, 0.135, at=(0, -0.285, 0.68))
+_plaque_rivets = cyl(0.007, 0.022, segs=12, axis=y, at=[
+  (-0.122, -0.294, 0.742), (0.122, -0.294, 0.742),
+  (-0.122, -0.294, 0.618), (0.122, -0.294, 0.618)
+])
+_mit_letters = text3d("MIT", size=0.080, depth=0.020) | rot(90, 0, 0) | move(0, -0.292, 0.68)
+pedestal_brass_lo = _b_ring_lo | smooth()
+  | mat("brass", color=(0.85, 0.66, 0.26), metallic=0.92, roughness=0.25)
+pedestal_brass_mid = _b_ring_mid | smooth()
+  | mat("brass", color=(0.85, 0.66, 0.26), metallic=0.92, roughness=0.25)
+pedestal_brass_top = _b_ring_top | smooth()
+  | mat("brass", color=(0.85, 0.66, 0.26), metallic=0.92, roughness=0.25)
+plaque_frame = _plaque_frame | add(_plaque_rivets) | smooth()
+  | mat("brass", color=(0.88, 0.69, 0.26), metallic=0.92, roughness=0.24)
+
+plaque_back = _plaque_plate | mat("walnut", color=(0.045, 0.028, 0.020), roughness=0.88)
+plaque_text = _mit_letters | mat("glow_gold", color=(1.0, 0.85, 0.28), emissive=(1.0, 0.85, 0.28), emission=1.45)
+
+# Subtle recessed velvet pad on top of podium (top at z = 1.052)
+pedestal_pad = polygon(8, 0.33, 0.018, z0=1.034) | rot(0, 0, 22.5) | bevel(top_rim, 0.006, segs=2)
+  | mat("fabric", color=(0.50, 0.08, 0.10), roughness=0.92)
+
+# === Stack of 3 hardcover textbooks on top (base at z = 1.052) ===
+# Book helper: spine along -X rotated around Z (single-line def in Bob)
+def _make_book(w, d, h, zc, yaw) = box(w, d, h, at=(0, 0, 0)) | cut(box(w - 0.014, d - 0.018, h - 0.016, at=(0.012, 0, 0))) | rot(0, 0, yaw) | move(-0.06, 0.02, zc)
+def _make_pages(w, d, h, zc, yaw) = box(w - 0.016, d - 0.020, h - 0.015, at=(0.01, 0, 0)) | rot(0, 0, yaw) | move(-0.06, 0.02, zc)
+
+# Book 1 (bottom, navy, h=0.044, z0=1.052 -> zc=1.074)
+book_1_cover = _make_book(0.28, 0.21, 0.044, 1.074, -8)
+  | mat("fabric", color=(0.10, 0.18, 0.38), roughness=0.78)
+book_1_pages = _make_pages(0.28, 0.21, 0.044, 1.074, -8)
+  | mat("paper", color=(0.94, 0.90, 0.80), roughness=0.88)
+
+# Book 2 (middle, crimson, h=0.040, z0=1.095 -> zc=1.115)
+book_2_cover = _make_book(0.25, 0.19, 0.040, 1.115, 11)
+  | mat("fabric", color=(0.58, 0.12, 0.14), roughness=0.75)
+book_2_pages = _make_pages(0.25, 0.19, 0.040, 1.115, 11)
+  | mat("paper", color=(0.93, 0.88, 0.77), roughness=0.88)
+
+# Book 3 (top, emerald, h=0.036, z0=1.134 -> zc=1.152)
+book_3_cover = _make_book(0.22, 0.17, 0.036, 1.152, -16)
+  | mat("fabric", color=(0.12, 0.36, 0.24), roughness=0.76)
+book_3_pages = _make_pages(0.22, 0.17, 0.036, 1.152, -16)
+  | mat("paper", color=(0.95, 0.91, 0.81), roughness=0.88)
+
+# Rolled diploma scroll resting beside stack at front-right (resting on pad z=1.052)
+_scroll_body = cyl(0.026, 0.25, segs=24, axis=x)
+_scroll_cap_l = cyl(0.029, 0.012, segs=24, axis=x, at=(-0.122, 0, 0))
+_scroll_cap_r = cyl(0.029, 0.012, segs=24, axis=x, at=(0.122, 0, 0))
+diploma_scroll = _scroll_body | add(_scroll_cap_l) | add(_scroll_cap_r) | rot(0, 0, 26) | move(0.11, -0.13, 1.080) | smooth()
+  | mat("paper", color=(0.95, 0.90, 0.76), roughness=0.85)
+
+diploma_ribbon = pipe(0.031, 0.022, 0.028, segs=24) | rot(0, 90, 0) | rot(0, 0, 26) | move(0.11, -0.13, 1.080) | smooth()
+  | mat("fabric", color=(0.76, 0.10, 0.12), roughness=0.70)
+
+# Brass magnifying glass resting on top of Book 3 (z = 1.170)
+_mag_rim = pipe(0.044, 0.036, 0.012, segs=28)
+_mag_neck = cyl(0.008, 0.022, segs=16, axis=y, at=(0, -0.052, 0))
+_mag_handle = cyl(0.010, 0.088, segs=16, axis=y, at=(0, -0.098, 0))
+_mag_pommel = sphere(0.012, segs=16, at=(0, -0.142, 0))
+mag_brass = _mag_rim | add(_mag_neck) | rot(0, 0, 32) | move(-0.04, 0.02, 1.176) | smooth()
+  | mat("brass", color=(0.88, 0.68, 0.25), metallic=0.92, roughness=0.22)
+mag_pommel = _mag_pommel | rot(0, 0, 32) | move(-0.04, 0.02, 1.176) | smooth()
+  | mat("brass", color=(0.88, 0.68, 0.25), metallic=0.92, roughness=0.22)
+mag_handle = _mag_handle | rot(0, 0, 32) | move(-0.04, 0.02, 1.176) | smooth()
+  | mat("walnut", color=(0.24, 0.13, 0.07), roughness=0.40)
+mag_lens = cyl(0.037, 0.006, segs=28) | rot(0, 0, 32) | move(-0.04, 0.02, 1.176) | smooth()
+  | mat("glass", color=(0.78, 0.92, 0.98), roughness=0.06, transmission=0.8)
+
+camera((1.15, -1.65, 1.35), (0, 0, 0.68), fov=38)

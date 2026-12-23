@@ -1,0 +1,80 @@
+# Doctor Doom's Sovereign Throne (~2.6m tall, ~1.85m wide, facing -Y / Three.js +Z camera!)
+# Stepped stone & brass dais base, tall arched monolithic steel backrest with gold trim wings,
+# scrolled armrests, clean flat low seat deck facing forward unobstructed,
+# subtle glow_emerald crest medallion on headrest.
+
+# === Stepped Stone & Brass Dais Base (z = 0.0 .. 0.24) ===
+_dais_1 = box(1.86, 1.38, 0.12, z0=0.0) | bevel(vertical, 0.08, segs=2)
+_dais_2 = box(1.60, 1.14, 0.12, z0=0.115) | bevel(vertical, 0.07, segs=2)
+throne_stone = _dais_1 | add(_dais_2)
+  | mat("marble", color=(0.76, 0.74, 0.70), color2=(0.54, 0.52, 0.48), roughness=0.38)
+
+_dais_trim = box(1.63, 1.17, 0.025, z0=0.225) | cut(box(1.52, 1.06, 0.06, at=(0, 0, 0.225))) | bevel(vertical, 0.06, segs=2)
+
+# === Clean Low Seat Deck & Plinth (facing -Y unobstructed, seat top z = 0.54!) ===
+_seat_base = box(1.06, 0.76, 0.28, at=(0, -0.02, 0.375)) | bevel(vertical, 0.04, segs=2)
+_seat_deck = box(1.12, 0.80, 0.05, at=(0, -0.04, 0.515)) | bevel(top_rim, 0.015, segs=2)
+# Velvet cushion inset low & flat so seated cutout sits cleanly with zero blocking
+throne_cushion = box(0.92, 0.68, 0.045, at=(0, -0.03, 0.542)) | bevel(top_rim, 0.015, segs=3)
+  | mat("fabric", color=(0.06, 0.28, 0.15), roughness=0.88)
+
+# === Tall Arched Monolithic Steel Backrest (at y = +0.34, z = 0.24 .. 2.58) ===
+_back_profile = extrude2d([
+  (-0.56, 0.0), (0.56, 0.0), (0.64, 1.05), (0.56, 1.68),
+  (0.36, 2.04), (0.14, 2.26), (0.0, 2.34), (-0.14, 2.26),
+  (-0.36, 2.04), (-0.56, 1.68), (-0.64, 1.05)
+], -0.11, 0.11) | rot(90, 0, 0) | move(0, 0.34, 0.24)
+# Stepped inner panel recess
+_back_recess = extrude2d([
+  (-0.42, 0.34), (0.42, 0.34), (0.48, 1.05), (0.40, 1.60),
+  (0.24, 1.88), (0.0, 2.08), (-0.24, 1.88), (-0.40, 1.60), (-0.48, 1.05)
+], -0.06, 0.06) | rot(90, 0, 0) | move(0, 0.24, 0.24)
+_back_slab = _back_profile | cut(_back_recess)
+
+# Backrest wing pillars & side buttresses
+_wing_l = box(0.20, 0.32, 1.62, at=(-0.62, 0.30, 1.05)) | bevel(vertical, 0.03, segs=2)
+_wing_r = box(0.20, 0.32, 1.62, at=(0.62, 0.30, 1.05)) | bevel(vertical, 0.03, segs=2)
+_finial_l = cone(0.11, 0.01, 0.34, segs=8, at=(-0.62, 0.30, 2.02))
+_finial_r = cone(0.11, 0.01, 0.34, segs=8, at=(0.62, 0.30, 2.02))
+
+# === Scrolled Sovereign Armrests (positioned wide at x = ±0.60, leaving wide clear front seat!) ===
+_arm_post_l = box(0.18, 0.20, 0.56, at=(-0.60, -0.32, 0.52)) | bevel(vertical, 0.03, segs=2)
+_arm_post_r = box(0.18, 0.20, 0.56, at=(0.60, -0.32, 0.52)) | bevel(vertical, 0.03, segs=2)
+_arm_rail_l = box(0.22, 0.72, 0.11, at=(-0.60, -0.02, 0.80)) | bevel(top_rim, 0.022, segs=2)
+_arm_rail_r = box(0.22, 0.72, 0.11, at=(0.60, -0.02, 0.80)) | bevel(top_rim, 0.022, segs=2)
+_arm_scroll_l = cyl(0.085, 0.23, segs=20, axis=x, at=(-0.60, -0.38, 0.80))
+_arm_scroll_r = cyl(0.085, 0.23, segs=20, axis=x, at=(0.60, -0.38, 0.80))
+
+throne_steel = _seat_base | add(_seat_deck) | add(_back_slab)
+  | add(_wing_l) | add(_wing_r) | add(_finial_l) | add(_finial_r)
+  | add(_arm_post_l) | add(_arm_post_r) | add(_arm_rail_l) | add(_arm_rail_r)
+  | add(_arm_scroll_l) | add(_arm_scroll_r) | smooth()
+  | mat("dark_steel", color=(0.24, 0.27, 0.31), metallic=0.88, roughness=0.32)
+
+# === Gold Trim Wings, Arched Crest Frame & Sovereign Studs (individual clean parts) ===
+throne_dais_trim = _dais_trim | smooth() | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+_gold_arch_l = tube([(-0.56, 0.23, 0.26), (-0.64, 0.23, 1.29), (-0.56, 0.23, 1.92), (-0.36, 0.23, 2.28), (0.0, 0.23, 2.58)], r=0.044, segs=12)
+_gold_arch_r = tube([(0.56, 0.23, 0.26), (0.64, 0.23, 1.29), (0.56, 0.23, 1.92), (0.36, 0.23, 2.28), (0.0, 0.23, 2.58)], r=0.044, segs=12)
+throne_arch = _gold_arch_l | add(_gold_arch_r) | smooth() | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+throne_wing_l = extrude2d([(0.0, 0.0), (-0.32, 0.24), (-0.22, 0.32), (0.0, 0.20)], -0.028, 0.028) | rot(90, 0, 0) | move(-0.62, 0.24, 1.48) | smooth()
+  | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+throne_wing_r = extrude2d([(0.0, 0.0), (0.32, 0.24), (0.22, 0.32), (0.0, 0.20)], -0.028, 0.028) | rot(90, 0, 0) | move(0.62, 0.24, 1.48) | smooth()
+  | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+throne_arm_cap_l = cyl(0.055, 0.25, segs=16, axis=x, at=(-0.60, -0.38, 0.80)) | smooth()
+  | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+throne_arm_cap_r = cyl(0.055, 0.25, segs=16, axis=x, at=(0.60, -0.38, 0.80)) | smooth()
+  | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+throne_crest_bezel = pipe(0.185, 0.145, 0.06, segs=8) | rot(0, 0, 22.5) | rot(90, 0, 0) | move(0, 0.23, 2.04) | smooth()
+  | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+throne_seat_trim = box(1.14, 0.04, 0.04, at=(0, -0.43, 0.515)) | smooth()
+  | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22)
+inst(sphere(0.026, segs=12) | smooth() | mat("gold", color=(0.90, 0.72, 0.26), metallic=0.94, roughness=0.22), at=[
+  (-0.56, 0.21, 1.05), (-0.56, 0.21, 1.38), (-0.56, 0.21, 1.71),
+  (0.56, 0.21, 1.05), (0.56, 0.21, 1.38), (0.56, 0.21, 1.71)
+], name="throne_stud")
+
+# === Subtle glow_emerald Crest Medallion on Headrest ===
+throne_crest_glow = cyl(0.148, 0.048, segs=8) | rot(0, 0, 22.5) | rot(90, 0, 0) | move(0, 0.235, 2.04) | smooth()
+  | mat("glow_emerald", color=(0.14, 0.94, 0.42), emissive=(0.14, 0.94, 0.42), emission=2.2)
+
+camera((1.95, -3.95, 1.80), (0, 0, 1.26), fov=42)

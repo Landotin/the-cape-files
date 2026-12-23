@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "title": "Sample Cold Open — The Iron Promise",
+    "slug": "sample-cold-open",
+    "format": "vertical_slice",
+    "target_duration_sec": 38.0,
+    "target_wpm": 192,
+    "central_paradox": "Why would a man who fears no army still live like a prisoner?",
+    "renderer_target": "southpark-3d-diorama"
+  },
+  "cast": [
+    {
+      "id": "magneto",
+      "display_name": "Magneto",
+      "callout_label": "magneto",
+      "role": "lead",
+      "visual_design": {
+        "height": 1.78,
+        "skinColor": "#E6B290",
+        "eyeColor": "#4D6C8A",
+        "hair": { "style": "white_swept", "color": "#E4E6EB" },
+        "palette_notes": "Deep crimson armor & flowing cape, plum chest trim, sculpted metal helmet with open brow slit"
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "petty_thief",
+      "display_name": "Petty Thief",
+      "callout_label": null,
+      "role": "foil",
+      "visual_design": {
+        "height": 1.66,
+        "skinColor": "#DEB08E",
+        "eyeColor": "#5A3D28",
+        "hair": { "style": "messy", "color": "#382920" },
+        "palette_notes": "Dark beanie, striped burglar sweater, canvas coin sack"
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "young_max",
+      "display_name": "Young Max",
+      "callout_label": "max",
+      "role": "lead",
+      "visual_design": {
+        "height": 1.18,
+        "skinColor": "#E6B290",
+        "eyeColor": "#4D6C8A",
+        "hair": { "style": "short", "color": "#3A2C23" },
+        "palette_notes": "Wool coat, patched trousers, clutching a small metal coin"
+      },
+      "reaction_voice": "Leda"
+    }
+  ],
+  "sets": [
+    {
+      "id": "space_globe",
+      "reuse_builtin": true,
+      "lighting_variants": ["deep_space"],
+      "architectural_notes": "Universal built-in spinning 3D Earth with floating orbital metal fortress silhouette"
+    },
+    {
+      "id": "asteroid_m_hall",
+      "reuse_builtin": false,
+      "lighting_variants": ["asteroid_citadel"],
+      "architectural_notes": "Bespoke brushed-steel orbital sanctum with riveted iron columns, hovering metallic rings, panoramic star window, zero milky fog"
+    },
+    {
+      "id": "city_back_alley",
+      "reuse_builtin": false,
+      "lighting_variants": ["city_dusk"],
+      "architectural_notes": "Bespoke brick city street with fire escapes, dumpster, glowing streetlamp, and cobblestone sidewalk"
+    },
+    {
+      "id": "nature_montage",
+      "reuse_builtin": true,
+      "lighting_variants": ["ocean_day"],
+      "architectural_notes": "Universal layered ocean waves with rising steel ship hull"
+    },
+    {
+      "id": "snow_mountain",
+      "reuse_builtin": true,
+      "lighting_variants": ["snow_chase_night"],
+      "architectural_notes": "Universal cold snowy pine clearing at night for humble origin rewind"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "Cold Open",
+      "est_start": 0.0,
+      "est_end": 2.6,
+      "clause": "There is a fortress floating above the Earth.",
+      "archetype": "establishing_diorama",
+      "set": "space_globe",
+      "lighting": "deep_space",
+      "framing": "orbit_globe",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "3D faceted Earth slowly rotates while a low-poly orbital iron citadel drifts into upper frame.",
+      "interactive_prop": null,
+      "actors": [],
+      "callout": null,
+      "audio_cue": "low_boom on open + dark D-minor cosmic pad"
+    },
+    {
+      "id": "S02",
+      "chapter": "Cold Open",
+      "est_start": 2.6,
+      "est_end": 6.4,
+      "clause": "Inside stands a man in a crimson helmet who can bend every piece of metal on the planet.",
+      "archetype": "establishing_diorama",
+      "set": "asteroid_m_hall",
+      "lighting": "asteroid_citadel",
+      "framing": "low_angle_hero",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Camera rises from iron floor tiles up to Magneto levitating amidst spinning metal shards.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "magneto",
+          "position_hint": "levitating_center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "neutral", "mouth": "neutral", "hand": "open", "action": "Hovering motionless, arms poised outward" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Clenches fists as orbiting metal plates snap inward" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "shimmer magnetic hum"
+    },
+    {
+      "id": "S03",
+      "chapter": "Cold Open",
+      "est_start": 6.4,
+      "est_end": 8.4,
+      "clause": "His name is Magneto.",
+      "archetype": "character_callout",
+      "set": "asteroid_m_hall",
+      "lighting": "asteroid_citadel",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight DOF portrait of Magneto's helmet and intense eyes as lowercase callout pops.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "magneto",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "neutral", "mouth": "neutral", "hand": "open", "action": "Steady intimidating stare" },
+            { "at_pct": 0.5, "expression": "smug", "mouth": "smug", "hand": "open", "action": "Subtle confident brow tilt" }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "magneto",
+        "trigger_word": "Magneto",
+        "placement": "upper_left",
+        "arrow_target": "magneto"
+      },
+      "audio_cue": "pop on callout + Orus low scoff"
+    },
+    {
+      "id": "S04",
+      "chapter": "Cold Open",
+      "est_start": 8.4,
+      "est_end": 11.4,
+      "clause": "He is not a petty thief with a grudge, not today.",
+      "archetype": "contrast_cut",
+      "set": "city_back_alley",
+      "lighting": "city_dusk",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dry visual contrast gag: a cartoonish burglar tiptoes down a cobblestone street clutching a coin bag, then freezes in panic.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "petty_thief",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smug", "hand": "grip", "action": "Sly tiptoe with loot sack" },
+            { "at_pct": 0.6, "expression": "scared", "mouth": "shock_o", "hand": "panic", "action": "Drops grin and darts eyes left in alarm" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "Puck nervous chuckle turning into gasp"
+    },
+    {
+      "id": "S05",
+      "chapter": "Cold Open",
+      "est_start": 11.4,
+      "est_end": 13.8,
+      "clause": "Today he can pull ships from the sea,",
+      "archetype": "triptych",
+      "set": "nature_montage",
+      "lighting": "ocean_day",
+      "framing": "wide_establishing",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Triptych Beat 1: low-poly steel ship hull rises vertically out of layered turquoise ocean waves with foam spray.",
+      "interactive_prop": null,
+      "actors": [],
+      "callout": null,
+      "audio_cue": "ocean_splash + rising rumble"
+    },
+    {
+      "id": "S06",
+      "chapter": "Cold Open",
+      "est_start": 13.8,
+      "est_end": 15.8,
+      "clause": "tear satellites from the sky,",
+      "archetype": "triptych",
+      "set": "space_globe",
+      "lighting": "deep_space",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Triptych Beat 2: geometric gold-foil satellite crumples and streaks downward across the curved planet horizon.",
+      "interactive_prop": {
+        "type": "spinning_globe",
+        "detail": "Procedural metallic satellite folds inward on magnetic pulse"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "whoosh + metallic shimmer"
+    },
+    {
+      "id": "S07",
+      "chapter": "Cold Open",
+      "est_start": 15.8,
+      "est_end": 18.6,
+      "clause": "and stop a heart from across the room.",
+      "archetype": "triptych",
+      "set": "asteroid_m_hall",
+      "lighting": "asteroid_citadel",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Triptych Beat 3: over Magneto's crimson shoulder, outstretched gloved hand hovers toward a trembling distant silhouette.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "magneto",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "neutral", "mouth": "neutral", "hand": "open", "action": "Raises gloved hand slowly" },
+            { "at_pct": 0.65, "expression": "angry", "mouth": "frown", "hand": "grip", "action": "Fingers curl slowly inward" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "low_boom heartbeat pulse"
+    },
+    {
+      "id": "S08",
+      "chapter": "Cold Open",
+      "est_start": 18.6,
+      "est_end": 23.2,
+      "clause": "Yet every night he sits alone in an iron hall, guarding a promise he made as a child.",
+      "archetype": "establishing_diorama",
+      "set": "asteroid_m_hall",
+      "lighting": "asteroid_citadel",
+      "framing": "high_angle_dread",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "High wide pull-out shrinks Magneto inside a cavernous empty hall, emphasizing isolation.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "magneto",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Seated silently with helmet on lap" },
+            { "at_pct": 0.55, "expression": "sad", "mouth": "frown", "hand": "beard_pinch", "action": "Lowers gaze slowly toward floor" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "Orus quiet weary sigh"
+    },
+    {
+      "id": "S09",
+      "chapter": "Cold Open",
+      "est_start": 23.2,
+      "est_end": 27.6,
+      "clause": "Why would a man who fears no army still live like a prisoner?",
+      "archetype": "aligned_dissolve",
+      "set": "asteroid_m_hall",
+      "lighting": "asteroid_citadel",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "aligned_dissolve",
+      "visual_concept": "Aligned opacity dissolve lifts the crimson helmet alpha 1 -> 0 to reveal Magneto's haunted unmasked eyes behind faint prison-bar shadow stripes.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "magneto",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "neutral", "mouth": "neutral", "hand": "open", "action": "Helmet opaque, cold gaze" },
+            { "at_pct": 0.5, "expression": "sad", "mouth": "sad_deep", "hand": "open", "action": "Helmet fades, eyes soften with old grief" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "shimmer reveal tone"
+    },
+    {
+      "id": "S10",
+      "chapter": "Rewind Pivot",
+      "est_start": 27.6,
+      "est_end": 30.8,
+      "clause": "To answer that, we have to leave the fortress.",
+      "archetype": "establishing_diorama",
+      "set": "space_globe",
+      "lighting": "deep_space",
+      "framing": "orbit_globe",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Camera sweeps away from the orbital fortress and dives back down toward snowy European mountains on the 3D globe.",
+      "interactive_prop": null,
+      "actors": [],
+      "callout": null,
+      "audio_cue": "whoosh rewind transition"
+    },
+    {
+      "id": "S11",
+      "chapter": "Rewind Pivot",
+      "est_start": 30.8,
+      "est_end": 35.0,
+      "clause": "We have to go back a long way, to a quiet town and a boy named Max.",
+      "archetype": "character_callout",
+      "set": "snow_mountain",
+      "lighting": "snow_chase_night",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hard tonal snap to cold blue falling snow; Young Max stands beneath pines clutching a small silver coin as lowercase callout pops.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "young_max",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "neutral", "hand": "grip", "action": "Shivers slightly in cold snowfall" },
+            { "at_pct": 0.6, "expression": "neutral", "mouth": "smile", "hand": "open", "action": "Looks down in wonder as the metal coin hovers an inch above his palm" }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "max",
+        "trigger_word": "Max",
+        "placement": "upper_right",
+        "arrow_target": "young_max"
+      },
+      "audio_cue": "campfire_wind + pop on callout + Leda soft awe"
+    }
+  ]
+}

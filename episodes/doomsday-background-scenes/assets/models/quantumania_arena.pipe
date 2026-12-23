@@ -1,0 +1,110 @@
+# Grand Concentric Neon Quantum Amphitheater (9:16 Tall Diorama)
+# Bob Z-up metres -> Three.js Y-up:
+#   +X right, +Z up (arena floor y=0), -Y toward camera
+# Actor zone clear: x in [-1.8, 1.8], y in [-1.2, 0.6], z in [0, 2.5]
+# Curved amphitheater tiers rise behind at y = +2.6..+7.6, spanning z = 0..8.6m.
+
+# === Main Floor Deck ===
+arena_floor = cyl(10.5, 0.24, segs=48, at=(0, 1.5, -0.12))
+  | mat("steel", color=(0.08, 0.07, 0.14), color2=(0.05, 0.04, 0.09), shader="noise", scale=1.5, metallic=0.55, roughness=0.42, wear=0.30)
+
+# === Stepped Circular Center Dais (flat clear top z=0.18) ===
+_dais_low = cyl(2.90, 0.09, segs=48, z0=0.0) | bevel(top_rim, 0.015, segs=2)
+_dais_hi = cyl(2.38, 0.09, segs=48, z0=0.09) | bevel(top_rim, 0.015, segs=2)
+dais_stone = _dais_low | add(_dais_hi) | smooth()
+  | mat("steel", color=(0.12, 0.11, 0.18), metallic=0.68, roughness=0.34, wear=0.20)
+
+dais_glow_violet = pipe(2.89, 2.81, 0.028, segs=56, z0=0.072) | smooth()
+  | mat("glow_violet", color=(0.68, 0.32, 1.0), emissive=(0.68, 0.32, 1.0), emission=3.6)
+
+dais_glow_cyan_outer = pipe(2.37, 2.29, 0.028, segs=56, z0=0.160) | smooth()
+  | mat("glow_cyan", color=(0.22, 0.92, 1.0), emissive=(0.22, 0.92, 1.0), emission=3.8)
+dais_glow_cyan_inner = pipe(1.52, 1.46, 0.014, segs=48, z0=0.172) | smooth()
+  | mat("glow_cyan", color=(0.22, 0.92, 1.0), emissive=(0.22, 0.92, 1.0), emission=3.8)
+
+# === 3 Tall Rising Curved Amphitheater Balcony Tiers (cut open toward front -Y!) ===
+def make_tier_arc(ri, ro, z0, h) = pipe(ro, ri, h, segs=48, z0=z0)
+  | cut(box(ro * 2.5, ro * 1.15, h + 1.0, at=(0, -ro * 0.56, z0 + h * 0.5)))
+
+tiers_stone = make_tier_arc(3.60, 4.95, 0.0, 1.85)
+  | add(make_tier_arc(3.56, 3.74, 1.84, 0.34))
+  | add(make_tier_arc(4.80, 6.25, 1.65, 2.55))
+  | add(make_tier_arc(4.76, 4.94, 4.19, 0.36))
+  | add(make_tier_arc(6.10, 7.55, 3.85, 3.25))
+  | add(make_tier_arc(6.06, 6.26, 7.09, 0.42))
+  | add(make_tier_arc(7.35, 8.15, 6.80, 2.15))
+  | smooth()
+  | mat("concrete", color=(0.10, 0.085, 0.16), color2=(0.06, 0.05, 0.11), shader="noise", scale=1.2, roughness=0.72, dirt=0.22)
+
+tiers_glow_cyan_1 = make_tier_arc(3.55, 3.63, 2.14, 0.09) | smooth()
+  | mat("glow_cyan", color=(0.24, 0.90, 1.0), emissive=(0.24, 0.90, 1.0), emission=3.4)
+tiers_glow_magenta_2 = make_tier_arc(4.75, 4.83, 4.52, 0.10) | smooth()
+  | mat("glow_magenta", color=(0.96, 0.28, 0.78), emissive=(0.96, 0.28, 0.78), emission=3.4)
+tiers_glow_cyan_3 = make_tier_arc(6.05, 6.13, 7.48, 0.11) | smooth()
+  | mat("glow_cyan", color=(0.24, 0.90, 1.0), emissive=(0.24, 0.90, 1.0), emission=3.4)
+
+# === 6 Radial Monolith Pillars with Glowing Vertical Strips ===
+def make_monolith(deg, rad, h) = (box(0.92, 0.72, 0.65, z0=0.0) | bevel(vertical, 0.08, segs=2))
+  | add(loft([
+    (0.60, [(-0.42, -0.30), (0.42, -0.30), (0.42, 0.30), (-0.42, 0.30)]),
+    (h, [(-0.26, -0.22), (0.26, -0.22), (0.26, 0.22), (-0.26, 0.22)]),
+  ]))
+  | rot(0, 0, deg + 90)
+  | move(rad * cos(radians(deg)), rad * sin(radians(deg)), 0)
+  | smooth()
+  | mat("dark_steel", color=(0.11, 0.10, 0.18), metallic=0.82, roughness=0.30, wear=0.25)
+
+def make_strip(deg, rad, h, mname, col) = box(0.11, 0.08, h - 1.15, z0=0.85, at=(0, -0.26, 0))
+  | rot(0, 0, deg + 90)
+  | move(rad * cos(radians(deg)), rad * sin(radians(deg)), 0)
+  | mat(mname, color=col, emissive=col, emission=4.0)
+
+monolith_1 = make_monolith(22, 5.45, 7.6)
+monolith_2 = make_monolith(52, 5.75, 8.6)
+monolith_3 = make_monolith(78, 6.25, 9.2)
+monolith_4 = make_monolith(102, 6.25, 9.2)
+monolith_5 = make_monolith(128, 5.75, 8.6)
+monolith_6 = make_monolith(158, 5.45, 7.6)
+
+strip_1 = make_strip(22, 5.45, 7.6, "glow_magenta", (1.0, 0.28, 0.80))
+strip_2 = make_strip(52, 5.75, 8.6, "glow_cyan", (0.24, 0.94, 1.0))
+strip_3 = make_strip(78, 6.25, 9.2, "glow_magenta", (1.0, 0.28, 0.80))
+strip_4 = make_strip(102, 6.25, 9.2, "glow_cyan", (0.24, 0.94, 1.0))
+strip_5 = make_strip(128, 5.75, 8.6, "glow_magenta", (1.0, 0.28, 0.80))
+strip_6 = make_strip(158, 5.45, 7.6, "glow_cyan", (0.24, 0.94, 1.0))
+
+# === Colossal Arched Quantum Ring Monolith Framing High Above (z = 3.8..9.8m) ===
+_arch_ring_outer = torus(4.35, 0.28, segs=56, rings=14) | rot(90, 0, 0) | move(0, 3.65, 5.25)
+_arch_main = _arch_ring_outer | cut(box(10.5, 2.0, 5.0, at=(0, 3.65, 2.40)))
+_pylon_l = box(0.95, 0.85, 5.05, z0=0.0, at=(-4.35, 3.65, 0)) | bevel(vertical, 0.08, segs=2)
+_pylon_r = box(0.95, 0.85, 5.05, z0=0.0, at=(4.35, 3.65, 0)) | bevel(vertical, 0.08, segs=2)
+quantum_arch_frame = _arch_main | add(_pylon_l) | add(_pylon_r) | smooth()
+  | mat("dark_steel", color=(0.26, 0.26, 0.36), metallic=0.88, roughness=0.26)
+
+quantum_ring_glow_cyan = torus(3.96, 0.085, segs=56, rings=10) | rot(90, 0, 0) | move(0, 3.55, 5.25)
+  | cut(box(10.0, 1.5, 4.8, at=(0, 3.55, 2.40))) | smooth()
+  | mat("glow_cyan", color=(0.24, 0.94, 1.0), emissive=(0.24, 0.94, 1.0), emission=4.2)
+
+quantum_ring_glow_violet = torus(3.52, 0.068, segs=56, rings=10) | rot(90, 0, 0) | move(0, 3.80, 5.45)
+  | cut(box(10.0, 1.5, 4.6, at=(0, 3.80, 2.40))) | smooth()
+  | mat("glow_violet", color=(0.76, 0.30, 1.0), emissive=(0.76, 0.30, 1.0), emission=4.2)
+
+# Radial inlaid light bars leading into dais (individual clean spokes)
+def make_spoke(deg) = box(0.09, 2.2, 0.02, at=(0, 0, 0.008))
+  | rot(0, 0, deg)
+  | move(3.85 * cos(radians(deg + 90)), 3.85 * sin(radians(deg + 90)), 0)
+  | mat("glow_violet", color=(0.64, 0.30, 1.0), emissive=(0.64, 0.30, 1.0), emission=3.0)
+
+spoke_0 = make_spoke(0)
+spoke_45 = make_spoke(45)
+spoke_90 = make_spoke(90)
+spoke_135 = make_spoke(135)
+spoke_m45 = make_spoke(-45)
+spoke_m90 = make_spoke(-90)
+spoke_m135 = make_spoke(-135)
+
+light("area", at=(-2.5, -3.0, 6.2), look=(0, 2.0, 2.5), power=240, size=3.0, color=(0.45, 0.80, 1.0))
+light("area", at=(3.0, -2.0, 5.2), look=(0, 2.5, 3.0), power=200, size=2.8, color=(0.95, 0.30, 0.82))
+world(top=(0.025, 0.018, 0.065), horizon=(0.11, 0.045, 0.18), bottom=(0.02, 0.015, 0.04))
+camera((0.0, -8.2, 2.55), (0.0, 2.8, 3.80), fov=60)
+render(size=(540, 960), spp=16, ground=false, exposure=-0.2)

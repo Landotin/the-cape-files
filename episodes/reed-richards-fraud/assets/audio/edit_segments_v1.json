@@ -1,0 +1,20 @@
+[
+  {"id": "L01",  "start": 0.00,  "end": 4.72,  "tag": "RANT",  "gap_after": 0.14, "desc": "Avengers: Goonsday tried to tell us Reed Fraudchards is the smartest man alive."},
+  {"id": "L02a", "start": 4.96,  "end": 5.54,  "tag": "RANT",  "gap_after": 0.00, "desc": "He's a"},
+  {"id": "L02b", "start": 5.54,  "end": 6.60,  "tag": "DEEP",  "gap_after": 0.18, "text": "certified fraud", "desc": "CERTIFIED FRAUD! [2w DEEP]"},
+  {"id": "L03",  "start": 6.80,  "end": 13.86, "tag": "RANT",  "gap_after": 0.12, "desc": "First of all, the multiverse starts collapsing... MIT buddy for help."},
+  {"id": "L04",  "start": 13.92, "end": 19.06, "tag": "RANT",  "gap_after": 0.10, "desc": "Meanwhile, Sue literally warns him... ruthless dictator."},
+  {"id": "L05a", "start": 19.16, "end": 21.52, "tag": "ASIDE", "gap_after": 0.00, "desc": "[scoff] Reed really said, Trust me, bro."},
+  {"id": "L05b", "start": 21.52, "end": 22.92, "tag": "DEEP",  "gap_after": 0.20, "text": "we studied together", "desc": "WE STUDIED TOGETHER! [3w DEEP slow-mo]"},
+  {"id": "L06",  "start": 23.16, "end": 28.92, "tag": "RANT",  "gap_after": 0.12, "desc": "So Reed helps Victor deploy giant plasma cannons... push them apart."},
+  {"id": "L07",  "start": 29.02, "end": 36.50, "tag": "RANT",  "gap_after": 0.14, "desc": "Plot twist—the guy who runs a dictatorship... Battleworld."},
+  {"id": "L08",  "start": 36.70, "end": 45.05, "tag": "RANT",  "gap_after": 0.14, "desc": "Even worse, Reed is supposed to be scanning... Doomstadt Tower."},
+  {"id": "L09",  "start": 45.30, "end": 51.00, "tag": "RANT",  "gap_after": 0.12, "desc": "Wanda is down there... Franklin is locked down there."},
+  {"id": "L10",  "start": 51.14, "end": 54.68, "tag": "RANT",  "gap_after": 0.12, "desc": "Sue had to turn invisible and sneak into the basement to find it herself."},
+  {"id": "L11",  "start": 54.84, "end": 62.08, "tag": "RANT",  "gap_after": 0.16, "desc": "And after getting finesse-godded... Answer me! Did you do this?"},
+  {"id": "L12",  "start": 62.45, "end": 68.32, "tag": "RANT",  "gap_after": 0.12, "desc": "Now before some glazer in my comments cries... Victor held half the tech."},
+  {"id": "L13a", "start": 68.60, "end": 75.32, "tag": "RANT",  "gap_after": 0.00, "desc": "My brother in Christ, the man lives in a fortress called Doomstadt... calls himself"},
+  {"id": "L13b", "start": 76.04, "end": 77.96, "tag": "DEEP",  "gap_after": 0.18, "text": "literally doctor doom", "desc": "LITERALLY DOCTOR DOOM! [3w DEEP]"},
+  {"id": "L14",  "start": 78.30, "end": 85.08, "tag": "RANT",  "gap_after": 0.14, "desc": "By the end, Doom wipes their minds... like a hype man."},
+  {"id": "L15",  "start": 85.40, "end": 89.55, "tag": "END",   "gap_after": 0.00, "desc": "[sigh] Smartest man in Goonsday. Zero common sense."}
+]

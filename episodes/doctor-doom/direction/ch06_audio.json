@@ -1,0 +1,567 @@
+{
+  "duration": 186,
+  "musicOut": "music_p6.wav",
+  "sfxOut": "sfx_p6.wav",
+  "musicTargetDb": -24,
+  "movements": [
+    {
+      "at": 0.0,
+      "dur": 16.791667,
+      "mood": "brooding_throne"
+    },
+    {
+      "at": 16.791667,
+      "dur": 26.833333,
+      "mood": "urgent_warning"
+    },
+    {
+      "at": 43.625,
+      "dur": 14.916666999999997,
+      "mood": "tragic_strings"
+    },
+    {
+      "at": 58.541667,
+      "dur": 14.166666,
+      "mood": "factory_clockwork"
+    },
+    {
+      "at": 72.708333,
+      "dur": 8.58,
+      "mood": "deadpan_comedy"
+    },
+    {
+      "at": 82.708333,
+      "dur": 28.625,
+      "mood": "mythic_doom"
+    },
+    {
+      "at": 111.333333,
+      "dur": 11.666667000000004,
+      "mood": "factory_clockwork"
+    },
+    {
+      "at": 123.0,
+      "dur": 5.66666699999999,
+      "mood": "white_hot_shock"
+    },
+    {
+      "at": 128.666667,
+      "dur": 6.08333300000001,
+      "mood": "mythic_doom"
+    },
+    {
+      "at": 134.75,
+      "dur": 8.25,
+      "mood": "tragic_strings"
+    },
+    {
+      "at": 143.0,
+      "dur": 12.91666699999999,
+      "mood": "brooding_throne"
+    },
+    {
+      "at": 155.916667,
+      "dur": 16.41666600000002,
+      "mood": "urgent_warning"
+    },
+    {
+      "at": 172.333333,
+      "dur": 3.4166669999999897,
+      "mood": "white_hot_shock"
+    },
+    {
+      "at": 175.75,
+      "dur": 5.83333300000001,
+      "mood": "tragic_strings"
+    }
+  ],
+  "arps": [
+    {
+      "start": 23.416667,
+      "end": 33.916667,
+      "preset": "clockwork_robot"
+    },
+    {
+      "start": 58.541667,
+      "end": 70.5,
+      "preset": "suspense_tick"
+    },
+    {
+      "start": 95.583333,
+      "end": 111.333333,
+      "preset": "mystic_harp"
+    },
+    {
+      "start": 116.916667,
+      "end": 128.666667,
+      "preset": "forge_pulse"
+    },
+    {
+      "start": 151.833333,
+      "end": 172.333333,
+      "preset": "suspense_tick"
+    }
+  ],
+  "sfx": [
+    {
+      "type": "paper_snap",
+      "at": 4.041667,
+      "amp": 0.18
+    },
+    {
+      "type": "door_slam",
+      "at": 10.916667,
+      "amp": 0.18
+    },
+    {
+      "type": "crowd_bells",
+      "at": 13.333333,
+      "amp": 0.18
+    },
+    {
+      "type": "anvil_hammer",
+      "at": 21.916667,
+      "amp": 0.18
+    },
+    {
+      "type": "servo_factory",
+      "at": 25.291667,
+      "amp": 0.18
+    },
+    {
+      "type": "electric_zap",
+      "at": 28.375,
+      "amp": 0.18
+    },
+    {
+      "type": "electric_zap",
+      "at": 44.291667,
+      "amp": 0.18
+    },
+    {
+      "type": "gong_chime",
+      "at": 50.708333,
+      "amp": 0.18
+    },
+    {
+      "type": "servo_factory",
+      "at": 58.625,
+      "amp": 0.18
+    },
+    {
+      "type": "snow_wind",
+      "at": 65.583333,
+      "amp": 0.18
+    },
+    {
+      "type": "electric_zap",
+      "at": 69.166667,
+      "amp": 0.18
+    },
+    {
+      "type": "low_boom",
+      "at": 70.666667,
+      "amp": 0.18
+    },
+    {
+      "type": "low_boom",
+      "at": 96.0,
+      "amp": 0.18
+    },
+    {
+      "type": "chime_sparkle",
+      "at": 99.25,
+      "amp": 0.18
+    },
+    {
+      "type": "gong_chime",
+      "at": 102.375,
+      "amp": 0.18
+    },
+    {
+      "type": "anvil_hammer",
+      "at": 111.833333,
+      "amp": 0.18
+    },
+    {
+      "type": "servo_factory",
+      "at": 117.333333,
+      "amp": 0.18
+    },
+    {
+      "type": "thunder_crack",
+      "at": 123.5,
+      "amp": 0.18
+    },
+    {
+      "type": "magic_blast",
+      "at": 126.333333,
+      "amp": 0.18
+    },
+    {
+      "type": "electric_zap",
+      "at": 126.666667,
+      "amp": 0.18
+    },
+    {
+      "type": "gong_chime",
+      "at": 128.666667,
+      "amp": 0.18
+    },
+    {
+      "type": "chime_sparkle",
+      "at": 132.0,
+      "amp": 0.18
+    },
+    {
+      "type": "chime_sparkle",
+      "at": 139.791667,
+      "amp": 0.18
+    },
+    {
+      "type": "magic_blast",
+      "at": 150.833333,
+      "amp": 0.18
+    },
+    {
+      "type": "whoosh",
+      "at": 156.0,
+      "amp": 0.18
+    },
+    {
+      "type": "whoosh",
+      "at": 160.625,
+      "amp": 0.18
+    },
+    {
+      "type": "low_boom",
+      "at": 167.916667,
+      "amp": 0.18
+    },
+    {
+      "type": "magic_blast",
+      "at": 172.833333,
+      "amp": 0.18
+    },
+    {
+      "type": "whoosh",
+      "at": 172.875,
+      "amp": 0.18
+    },
+    {
+      "type": "paper_snap",
+      "at": 174.25,
+      "amp": 0.18
+    },
+    {
+      "type": "anvil_hammer",
+      "at": 176.041667,
+      "amp": 0.18
+    },
+    {
+      "type": "snow_wind",
+      "at": 177.541667,
+      "amp": 0.18
+    },
+    {
+      "type": "low_boom",
+      "at": 25.5,
+      "amp": 0.15,
+      "dur": 0.34
+    },
+    {
+      "type": "low_boom",
+      "at": 26.125,
+      "amp": 0.15,
+      "dur": 0.34
+    },
+    {
+      "type": "low_boom",
+      "at": 26.75,
+      "amp": 0.15,
+      "dur": 0.34
+    },
+    {
+      "type": "whoosh",
+      "at": 85.75,
+      "amp": 0.25
+    },
+    {
+      "type": "whoosh",
+      "at": 90.083333,
+      "amp": 0.25
+    },
+    {
+      "type": "whoosh",
+      "at": 93.083333,
+      "amp": 0.25
+    },
+    {
+      "type": "anvil_hammer",
+      "at": 135.416667,
+      "amp": 0.14,
+      "dur": 0.44,
+      "pitch": 1600
+    },
+    {
+      "type": "low_boom",
+      "at": 152.083333,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 152.375,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 153.208333,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 153.5,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 158.541667,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 158.833333,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 159.666667,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 159.958333,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 164.833333,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 165.125,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 165.958333,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    },
+    {
+      "type": "low_boom",
+      "at": 166.25,
+      "amp": 0.11,
+      "dur": 0.25,
+      "f0": 97,
+      "f1": 45
+    }
+  ],
+  "reactions": [
+    {
+      "at": 3.833333,
+      "file": "reactions_p5/laugh.wav",
+      "pan": 0.52,
+      "gain": 0.18
+    },
+    {
+      "at": 10.75,
+      "file": "reactions_p3/victor_scoff.wav",
+      "pan": 0.2,
+      "gain": 0.18
+    },
+    {
+      "at": 17.125,
+      "file": "reactions_p5/laugh.wav",
+      "pan": 0.5,
+      "gain": 0.18
+    },
+    {
+      "at": 19.666667,
+      "file": "reactions_p3/nurse_worried_gasp.wav",
+      "pan": 0.77,
+      "gain": 0.18
+    },
+    {
+      "at": 21.75,
+      "file": "reactions_p5/yelp.wav",
+      "pan": 0.72,
+      "gain": 0.18
+    },
+    {
+      "at": 28.458333,
+      "file": "reactions_p5/yelp.wav",
+      "pan": 0.21,
+      "gain": 0.18
+    },
+    {
+      "at": 44.375,
+      "file": "reactions_p3/nurse_worried_gasp.wav",
+      "pan": 0.28,
+      "gain": 0.18
+    },
+    {
+      "at": 46.958333,
+      "file": "reactions_p5/surprise.wav",
+      "pan": 0.49,
+      "gain": 0.18
+    },
+    {
+      "at": 58.875,
+      "file": "reactions_p5/surprise.wav",
+      "pan": 0.66,
+      "gain": 0.18
+    },
+    {
+      "at": 68.875,
+      "file": "reactions_p5/surprise.wav",
+      "pan": 0.5,
+      "gain": 0.18
+    },
+    {
+      "at": 77.0,
+      "file": "reactions_p4/baron_ousted_yell.wav",
+      "pan": 0.75,
+      "gain": 0.18
+    },
+    {
+      "at": 79.916667,
+      "file": "reactions_p3/victor_scoff.wav",
+      "pan": 0.23,
+      "gain": 0.18
+    },
+    {
+      "at": 88.541667,
+      "file": "reactions_p3/nurse_worried_gasp.wav",
+      "pan": 0.4,
+      "gain": 0.18
+    },
+    {
+      "at": 95.916667,
+      "file": "reactions_p5/yelp.wav",
+      "pan": 0.22,
+      "gain": 0.18
+    },
+    {
+      "at": 99.291667,
+      "file": "reactions_p4/monk_chant_hum.wav",
+      "pan": 0.53,
+      "gain": 0.18
+    },
+    {
+      "at": 111.666667,
+      "file": "reactions_p5/ben.wav",
+      "pan": 0.27,
+      "gain": 0.18
+    },
+    {
+      "at": 123.75,
+      "file": "reactions_p5/pain.wav",
+      "pan": 0.25,
+      "gain": 0.18
+    },
+    {
+      "at": 124.583333,
+      "file": "reactions_p5/pain.wav",
+      "pan": 0.46,
+      "gain": 0.18
+    },
+    {
+      "at": 140.125,
+      "file": "reactions_p5/reed_sigh.wav",
+      "pan": 0.5,
+      "gain": 0.18
+    },
+    {
+      "at": 148.625,
+      "file": "reactions_p5/ben.wav",
+      "pan": 0.29,
+      "gain": 0.18
+    },
+    {
+      "at": 152.166667,
+      "file": "reactions_p4/victor_snow_gasp.wav",
+      "pan": 0.5,
+      "gain": 0.18
+    },
+    {
+      "at": 158.625,
+      "file": "reactions_p4/victor_snow_gasp.wav",
+      "pan": 0.51,
+      "gain": 0.18
+    },
+    {
+      "at": 164.916667,
+      "file": "reactions_p4/victor_snow_gasp.wav",
+      "pan": 0.45,
+      "gain": 0.18
+    },
+    {
+      "at": 168.083333,
+      "file": "reactions_p5/ben.wav",
+      "pan": 0.73,
+      "gain": 0.18
+    },
+    {
+      "at": 170.0,
+      "file": "reactions_p3/reed_hello_laugh.wav",
+      "pan": 0.76,
+      "gain": 0.18
+    },
+    {
+      "at": 174.583333,
+      "file": "reactions_p5/pain.wav",
+      "pan": 0.5,
+      "gain": 0.18
+    },
+    {
+      "at": 181.916667,
+      "file": "reactions_p5/scoff.wav",
+      "pan": 0.46,
+      "gain": 0.18
+    }
+  ]
+}

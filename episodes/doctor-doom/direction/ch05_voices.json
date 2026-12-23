@@ -1,0 +1,76 @@
+{
+  "vocalReactions": [
+    {
+      "id": "reed_sigh",
+      "voice": "Fenrir",
+      "text": "Hhhh...",
+      "style": "One short nonverbal weary sigh, under one second, no other words."
+    },
+    {
+      "id": "sue",
+      "voice": "Aoede",
+      "text": "Ah!",
+      "style": "One short nonverbal sharp surprised gasp, under one second, no other words."
+    },
+    {
+      "id": "johnny",
+      "voice": "Puck",
+      "text": "Woohoo!",
+      "style": "One short nonverbal exuberant victory whoop, under one second, no other words."
+    },
+    {
+      "id": "ben",
+      "voice": "Fenrir",
+      "text": "Hrrrgh!",
+      "style": "One short nonverbal gruff exertion, under one second, no other words."
+    },
+    {
+      "id": "crowd",
+      "voice": "Leda",
+      "text": "Wooo!",
+      "style": "One short nonverbal bright cheer, under one second, no other words."
+    },
+    {
+      "id": "pirate",
+      "voice": "Fenrir",
+      "text": "Arrrr!",
+      "style": "One short nonverbal pirate bellow, under one second, no other words."
+    },
+    {
+      "id": "hum",
+      "voice": "Orus",
+      "text": "Mmmmm.",
+      "style": "One short nonverbal peaceful resonant hum, under one second, no other words."
+    },
+    {
+      "id": "pain",
+      "voice": "Puck",
+      "text": "Aaaagh!",
+      "style": "One short nonverbal sudden cry of pain, under one second, no other words."
+    },
+    {
+      "id": "laugh",
+      "voice": "Orus",
+      "text": "Ha ha ha!",
+      "style": "One short nonverbal deep triumphant laugh, under one second, no other words."
+    },
+    {
+      "id": "yelp",
+      "voice": "Orus",
+      "text": "Oof!",
+      "style": "One short nonverbal impact yelp, under one second, no other words."
+    },
+    {
+      "id": "surprise",
+      "voice": "Puck",
+      "text": "Huh?!",
+      "style": "One short nonverbal confused gasp, under one second, no other words."
+    },
+    {
+      "id": "scoff",
+      "voice": "Orus",
+      "text": "Hmph!",
+      "style": "One short nonverbal disgusted scoff, under one second, no other words."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Cloud Workflow Setup (Antigravity Cloud + GitHub + Google Drive + Colab)
+
+This repo is configured to work seamlessly across **3 accounts** with zero local-path lock-in.
+
+## Architecture
+- **GitHub (`Landotin/the-cape-files`, private):** `engine/`, `scripts/`, `sfx/`, episode sources/HTML/JS/JSON/images, `.agents/skills/` (auto-discovered in Antigravity Cloud!), and `colab/render_episode.ipynb`.
+- **Google Drive (`The Cape Files Media`):** large `.wav` audio and rendered `.mp4` outputs (gitignored). Root folder ID is saved in `colab/drive_config.json`.
+- **Google Colab (`colab/render_episode.ipynb`):** GPU-accelerated WhisperX alignment and `hyperframes render` for short-form videos.
+
+## One-time setup for your other 2 accounts
+1. **GitHub access:** Authorize the same GitHub account (`Landotin`) in Antigravity's GitHub integration on each account (or add your other GitHub usernames as collaborators on `Landotin/the-cape-files`).
+2. **Google Drive access:** Share the `The Cape Files Media` folder with your other 2 Google accounts (Editor role), then on each account right-click it in Drive → **Organize → Add shortcut to Drive → My Drive** so Colab sees `/content/drive/MyDrive/The Cape Files Media`.
+3. **Antigravity Cloud secrets:** Set `GEMINI_API_KEY` (from `.env.example`) as a workspace secret if running TTS in the cloud.
+4. **Google Colab secrets:** Add `GITHUB_TOKEN` (fine-grained PAT with Contents read/write for `Landotin/the-cape-files`) and optionally `GEMINI_API_KEY`.
+
+## Day-to-day workflow
+1. Edit story, scenes, or skills in **Antigravity Cloud** and push to GitHub.
+   - All 13 Cape Files + HyperFrames skills live in `.agents/skills/` and load automatically.
+2. Sync media locally (if needed) with:
+   ```bash
+   python3 scripts/sync_media_drive.py upload --skip-full-doom
+   python3 scripts/sync_media_drive.py download --episode reed-richards-fraud
+   ```
+3. Open `colab/render_episode.ipynb` on Google Colab, set `EPISODE`, and **Run all** to align/render and save the finished `.mp4` straight to Google Drive.

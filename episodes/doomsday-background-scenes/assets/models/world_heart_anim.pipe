@@ -1,0 +1,32 @@
+# Animated World Heart — seamless 2.0s (48f @ 24fps) Bob GLB clip
+_bob = 0.055 * sin(6.283185 * t / 2.0)
+_pulse = 1.0 + 0.08 * sin(12.56637 * t / 2.0)
+
+world_heart_core = icosphere(0.165, subdiv=1)
+  | scale(_pulse, _pulse, _pulse)
+  | rot(0, 0, 180 * t)
+  | move(0, 0, 0.32 + _bob)
+  | flat()
+  | mat("glow_emerald", color=(0.18, 0.96, 0.56), emissive=(0.18, 0.96, 0.56), emission=3.0)
+
+_shard_hub = icosphere(0.145, subdiv=0)
+_shard_eq = [cone(0.048, 0.008, 0.14, segs=6, at=(0.16*cos(a), 0.16*sin(a), 0), rot=(0, 90, a)) for a in range(0, 360, 60)]
+_shard_top = cone(0.055, 0.01, 0.16, segs=6, at=(0, 0, 0.15))
+_shard_bot = cone(0.055, 0.01, 0.16, segs=6, at=(0, 0, -0.15), rot=(180, 0, 0))
+world_heart_shards = _shard_hub | add(_shard_top) | add(_shard_bot) | add(_shard_eq)
+  | rot(0, 0, -180 * t)
+  | move(0, 0, 0.32 + _bob)
+  | flat()
+  | mat("glow_gold", color=(1.0, 0.84, 0.28), emissive=(1.0, 0.84, 0.28), emission=2.6)
+
+_ring_h = pipe(0.245, 0.205, 0.036, segs=24) | move(0, 0, -0.018)
+_ring_v1 = pipe(0.255, 0.215, 0.034, segs=24) | rot(90, 0, 0)
+_ring_v2 = pipe(0.255, 0.215, 0.034, segs=24) | rot(90, 0, 60)
+_ring_v3 = pipe(0.255, 0.215, 0.034, segs=24) | rot(90, 0, 120)
+world_heart_cage = _ring_h | add(_ring_v1) | add(_ring_v2) | add(_ring_v3)
+  | rot(18 * sin(6.283185 * t / 2.0), 0, 90 * t)
+  | move(0, 0, 0.32 + _bob)
+  | smooth()
+  | mat("brass", color=(0.86, 0.66, 0.28), metallic=0.92, roughness=0.22, wear=0.2)
+
+render(frames=48, fps=24)

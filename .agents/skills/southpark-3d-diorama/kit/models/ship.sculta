@@ -1,0 +1,145 @@
+units("m")
+# High-Detail Sculta Tall Sailing Ship:
+# - Lofted double-curved hull with carved raised wooden strake rails, stern balustrade & raised bulwarks
+# - Real CSG-carved recessed stern cabin windows with wooden mullion cross-bars + glowing interior + brass stern lantern
+# - 5 CSG-bored hull portholes with raised gleaming brass ring rims
+# - 3 masts with fighting-top crow's nests, yardarms, diagonal rigging shrouds, triangular bowsprit jib & horizontal stitched sail seams!
+
+def hull_sec(z, lx_stern, lx_bow, wy, n=32) = (z, [
+  (
+    (lx_stern + (lx_bow - lx_stern) * (0.5 - 0.5 * cos(i * 2 * pi / n))),
+    wy * sin(i * 2 * pi / n) * (0.65 + 0.35 * sin(abs((0.5 - 0.5 * cos(i * 2 * pi / n))) * pi))
+  ) for i in range(n)
+])
+
+_hull_outer = loft([
+  hull_sec(0.15, -4.4, 4.0, 0.55),
+  hull_sec(0.55, -4.9, 4.7, 1.05),
+  hull_sec(1.15, -5.2, 5.4, 1.32),
+  hull_sec(1.75, -5.4, 5.9, 1.42),
+  hull_sec(2.15, -5.5, 6.2, 1.35)
+])
+_hull_shell = _hull_outer | scale(1.025, 1.025, 1.0)
+
+# Hollow deck recess + 5 bored circular portholes + plank seam grooves
+_deck_cut = box(8.2, 2.15, 1.0) | move(0.6, 0, 2.22)
+_p0 = cylinder(0.15, 3.4, 16) | rot(90, 0, 0) | move(-2.0, 0, 1.22)
+_p1 = cylinder(0.15, 3.4, 16) | rot(90, 0, 0) | move(-0.8, 0, 1.22)
+_p2 = cylinder(0.15, 3.4, 16) | rot(90, 0, 0) | move( 0.4, 0, 1.22)
+_p3 = cylinder(0.15, 3.4, 16) | rot(90, 0, 0) | move( 1.6, 0, 1.22)
+_p4 = cylinder(0.15, 3.4, 16) | rot(90, 0, 0) | move( 2.8, 0, 1.22)
+
+hull = _hull_outer | cut(_deck_cut) | cut(_p0) | cut(_p1) | cut(_p2) | cut(_p3) | cut(_p4) | mat("hull_wood", color=(0.24, 0.13, 0.08), metallic=0.05, roughness=0.76)
+
+# Raised dark walnut horizontal hull strake wales & gunwale coping molding hugging the curved hull!
+_wale1 = box(11.4, 3.2, 0.11) | move(0.2, 0, 0.82) | intersect(_hull_shell)
+_wale2 = box(11.6, 3.2, 0.10) | move(0.2, 0, 1.48) | intersect(_hull_shell)
+_wale3 = box(11.8, 3.2, 0.12) | move(0.3, 0, 2.08) | intersect(_hull_shell)
+hull_wales = _wale1 | add(_wale2) | add(_wale3) | mat("dark_wood", color=(0.14, 0.08, 0.05), metallic=0.06, roughness=0.72)
+
+# Gleaming brass gunwale strake + 5 raised brass porthole frames + curved gold prow figurehead!
+_trim_band = box(10.8, 3.2, 0.11) | move(0.2, 0, 1.72) | intersect(_hull_shell | scale(1.015, 1.015, 1.0))
+_pr0 = (cylinder(0.21, 0.14, 16) | cut(cylinder(0.14, 0.22, 16))) | rot(90, 0, 0) | move(-2.0, -1.24, 1.22)
+_pr1 = (cylinder(0.21, 0.14, 16) | cut(cylinder(0.14, 0.22, 16))) | rot(90, 0, 0) | move(-0.8, -1.34, 1.22)
+_pr2 = (cylinder(0.21, 0.14, 16) | cut(cylinder(0.14, 0.22, 16))) | rot(90, 0, 0) | move( 0.4, -1.36, 1.22)
+_pr3 = (cylinder(0.21, 0.14, 16) | cut(cylinder(0.14, 0.22, 16))) | rot(90, 0, 0) | move( 1.6, -1.30, 1.22)
+_pr4 = (cylinder(0.21, 0.14, 16) | cut(cylinder(0.14, 0.22, 16))) | rot(90, 0, 0) | move( 2.8, -1.16, 1.22)
+_fighead = sphere(0.24) | scale(1.4, 0.65, 1.1) | move(5.85, 0, 2.08)
+brass_fittings = _trim_band | add(_pr0) | add(_pr1) | add(_pr2) | add(_pr3) | add(_pr4) | add(_fighead) | mat("gold_trim", color=(0.86, 0.68, 0.26), metallic=0.80, roughness=0.28)
+
+# Stern Captain's Cabin: beveled timber walls, carved overhanging roof cornice, 3 recessed windows + window mullions + railing posts!
+_cab_raw = box(2.70, 2.15, 1.28) | bevel(all, 0.05) | move(-4.05, 0, 2.54)
+_w0 = box(0.44, 0.38, 0.54) | move(-4.74, -1.04, 2.55)
+_w1 = box(0.44, 0.38, 0.54) | move(-4.05, -1.04, 2.55)
+_w2 = box(0.44, 0.38, 0.54) | move(-3.36, -1.04, 2.55)
+_cab_roof = box(2.96, 2.38, 0.14) | bevel(all, 0.04) | move(-4.05, 0, 3.22)
+# Mullion crossbars inside each window recess
+_m0v = box(0.045, 0.06, 0.56) | move(-4.74, -1.04, 2.55)
+_m0h = box(0.46, 0.06, 0.045) | move(-4.74, -1.04, 2.55)
+_m1v = box(0.045, 0.06, 0.56) | move(-4.05, -1.04, 2.55)
+_m1h = box(0.46, 0.06, 0.045) | move(-4.05, -1.04, 2.55)
+_m2v = box(0.045, 0.06, 0.56) | move(-3.36, -1.04, 2.55)
+_m2h = box(0.46, 0.06, 0.045) | move(-3.36, -1.04, 2.55)
+# Quarterdeck balustrade rail atop cabin roof
+_rail_top = box(2.75, 0.08, 0.08) | move(-4.05, -1.06, 3.68)
+_rp0 = cylinder(0.035, 0.42, 8) | move(-5.30, -1.06, 3.46)
+_rp1 = cylinder(0.035, 0.42, 8) | move(-4.68, -1.06, 3.46)
+_rp2 = cylinder(0.035, 0.42, 8) | move(-4.05, -1.06, 3.46)
+_rp3 = cylinder(0.035, 0.42, 8) | move(-3.42, -1.06, 3.46)
+_rp4 = cylinder(0.035, 0.42, 8) | move(-2.80, -1.06, 3.46)
+
+cabin = (_cab_raw | cut(_w0) | cut(_w1) | cut(_w2)
+  | add(_cab_roof) | add(_m0v) | add(_m0h) | add(_m1v) | add(_m1h) | add(_m2v) | add(_m2h)
+  | add(_rail_top) | add(_rp0) | add(_rp1) | add(_rp2) | add(_rp3) | add(_rp4)
+  | mat("cabin_wood", color=(0.18, 0.10, 0.06), metallic=0.05, roughness=0.72))
+
+# Glowing cabin windows, stern poop-deck lantern & porthole interiors
+_cab_gl = box(2.20, 1.78, 0.86) | move(-4.05, -0.06, 2.55)
+_ph_gl = box(5.40, 1.50, 0.42) | move(0.4, 0, 1.22)
+_stern_l = cylinder(0.14, 0.34, 6) | move(-5.48, 0, 3.62)
+ship_glow = _cab_gl | add(_ph_gl) | add(_stern_l) | mat("warm_glow", color=(1.0, 0.88, 0.48), metallic=0.0, roughness=0.20)
+
+# Bowsprit, 3 Masts, Crow's Nest Fighting Tops & Yardarms
+_bs = cylinder(0.09, 3.9, 12) | rot(0, 66, 0) | move(6.8, 0, 2.58)
+_m0 = cylinder(0.11, 5.9, 12) | move(-3.2, 0, 4.78)
+_m1 = cylinder(0.12, 7.3, 12) | move(-0.2, 0, 5.48)
+_m2 = cylinder(0.11, 6.5, 12) | move( 2.9, 0, 5.08)
+# Crow's nest wooden platforms on each mast!
+_cn0 = cylinder(0.42, 0.14, 8) | move(-3.2, 0, 5.42)
+_cn1 = cylinder(0.50, 0.16, 8) | move(-0.2, 0, 6.26)
+_cn2 = cylinder(0.44, 0.14, 8) | move( 2.9, 0, 5.82)
+_y0a = cylinder(0.055, 2.95, 10) | rot(0, 90, 0) | move(-3.2, -0.10, 5.20)
+_y0b = cylinder(0.048, 2.35, 10) | rot(0, 90, 0) | move(-3.2, -0.10, 7.05)
+_y1a = cylinder(0.060, 3.55, 10) | rot(0, 90, 0) | move(-0.2, -0.10, 5.95)
+_y1b = cylinder(0.052, 2.85, 10) | rot(0, 90, 0) | move(-0.2, -0.10, 8.25)
+_y2a = cylinder(0.055, 3.15, 10) | rot(0, 90, 0) | move( 2.9, -0.10, 5.55)
+_y2b = cylinder(0.048, 2.45, 10) | rot(0, 90, 0) | move( 2.9, -0.10, 7.55)
+masts_spars = (_bs | add(_m0) | add(_m1) | add(_m2) | add(_cn0) | add(_cn1) | add(_cn2)
+  | add(_y0a) | add(_y0b) | add(_y1a) | add(_y1b) | add(_y2a) | add(_y2b)
+  | mat("dark_wood", color=(0.16, 0.09, 0.05), metallic=0.05, roughness=0.76))
+
+# Diagonal rigging shrouds & forestay ropes
+_r0L = cylinder(0.018, 4.4, 6) | rot(0,  16, 0) | move(-3.82, -0.15, 3.90)
+_r0R = cylinder(0.018, 4.4, 6) | rot(0, -16, 0) | move(-2.58, -0.15, 3.90)
+_r1L = cylinder(0.018, 5.2, 6) | rot(0,  15, 0) | move(-0.88, -0.15, 4.35)
+_r1R = cylinder(0.018, 5.2, 6) | rot(0, -15, 0) | move( 0.48, -0.15, 4.35)
+_r2L = cylinder(0.018, 4.8, 6) | rot(0,  15, 0) | move( 2.24, -0.15, 4.10)
+_r2R = cylinder(0.018, 4.8, 6) | rot(0, -15, 0) | move( 3.56, -0.15, 4.10)
+_stay = cylinder(0.022, 6.2, 6) | rot(0, 48, 0) | move(5.35, -0.05, 5.45)
+rigging = _r0L | add(_r0R) | add(_r1L) | add(_r1R) | add(_r2L) | add(_r2R) | add(_stay) | mat("rope_hemp", color=(0.38, 0.30, 0.22), metallic=0.0, roughness=0.92)
+
+# Sculpted billowing sails with horizontal reefing stitch-seam ribs + triangular bowsprit jib sail!
+def sail_sec(z, w, belly) = (z, [
+  (-w*0.5, -belly*0.2), (-w*0.25, -belly*0.85), (0, -belly), (w*0.25, -belly*0.85), (w*0.5, -belly*0.2),
+  (w*0.5, -belly*0.2 + 0.06), (w*0.25, -belly*0.85 + 0.06), (0, -belly + 0.06), (-w*0.25, -belly*0.85 + 0.06), (-w*0.5, -belly*0.2 + 0.06)
+])
+def make_sail(cx, z0, h, w, b) = loft([
+  sail_sec(z0,          w*0.98, b*0.18),
+  sail_sec(z0 + h*0.30, w*1.02, b*0.88),
+  sail_sec(z0 + h*0.55, w*1.03, b*1.00),
+  sail_sec(z0 + h*0.80, w*1.00, b*0.76),
+  sail_sec(z0 + h,      w*0.95, b*0.15)
+]) | move(cx, -0.14, 0)
+
+_s0a = make_sail(-3.2, 3.25, 1.95, 2.5, 0.42)
+_s0b = make_sail(-3.2, 5.65, 1.40, 1.9, 0.34)
+_s1a = make_sail(-0.2, 3.70, 2.25, 3.1, 0.48)
+_s1b = make_sail(-0.2, 6.60, 1.65, 2.4, 0.38)
+_s2a = make_sail( 2.9, 3.50, 2.05, 2.7, 0.44)
+_s2b = make_sail( 2.9, 6.05, 1.50, 2.0, 0.34)
+
+# Triangular jib sail from foremast to bowsprit!
+_jib = loft([
+  (3.35, [(3.5, -0.04), (6.9, -0.04), (6.9, 0.03), (3.5, 0.03)]),
+  (4.80, [(3.2, -0.18), (5.2, -0.14), (5.2, -0.06), (3.2, -0.10)]),
+  (6.45, [(3.0, -0.06), (3.4, -0.06), (3.4, 0.01), (3.0, 0.01)])
+])
+sails = _s0a | add(_s0b) | add(_s1a) | add(_s1b) | add(_s2a) | add(_s2b) | add(_jib) | mat("sail_cloth", color=(0.89, 0.85, 0.76), metallic=0.0, roughness=0.92)
+
+# Subtle dark cloth reefing bands across the main sails for tactile illustration read
+_sb1 = box(3.05, 0.04, 0.04) | move(-0.2, -0.60, 4.95)
+_sb2 = box(2.65, 0.04, 0.04) | move( 2.9, -0.56, 4.65)
+_sb3 = box(2.45, 0.04, 0.04) | move(-3.2, -0.54, 4.35)
+sail_seams = _sb1 | add(_sb2) | add(_sb3) | mat("sail_seam", color=(0.70, 0.65, 0.56), metallic=0.0, roughness=0.95)
+
+pennant = cone(0.18, 0.01, 0.88) | rot(0, 90, 0) | move(0.32, 0, 9.08) | mat("flag_red", color=(0.74, 0.18, 0.22), metallic=0.0, roughness=0.75)

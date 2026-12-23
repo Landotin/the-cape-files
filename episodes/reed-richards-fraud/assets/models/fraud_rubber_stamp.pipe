@@ -1,0 +1,61 @@
+# Giant Comedic Fraud Rubber Stamp (~1.3m tall, ~1.1m wide, centered at origin)
+# Turned-wood ergonomic handle (revolve + spline), brushed brass collar ring,
+# beveled rectangular oak mount block, thick crimson rubber stamp pad underneath!
+
+# === Thick Crimson Rubber Stamp Pad (z = 0.0 .. 0.095) ===
+_pad_main = box(1.06, 0.62, 0.085, z0=0.01) | bevel(vertical, 0.035, segs=2)
+# Subtle raised rubber face border underneath so bottom sits cleanly at z = 0.0
+_pad_lip = box(1.02, 0.58, 0.02, z0=0.0) | bevel(vertical, 0.028, segs=2)
+_pad_cushion = box(1.08, 0.64, 0.035, z0=0.085) | bevel(vertical, 0.038, segs=2)
+stamp_rubber = _pad_main | add(_pad_lip) | add(_pad_cushion)
+  | mat("rubber", color=(0.76, 0.10, 0.12), roughness=0.72)
+
+# === Beveled Rectangular Oak Mount Block (z = 0.115 .. 0.345) ===
+_block_low = box(1.12, 0.68, 0.14, z0=0.115) | bevel(vertical, 0.055, segs=3)
+_block_mid = box(1.04, 0.60, 0.085, z0=0.24) | bevel(vertical, 0.06, segs=3) | bevel(top_rim, 0.03, segs=2)
+_block_plate = box(0.92, 0.50, 0.03, z0=0.315) | bevel(vertical, 0.04, segs=2)
+# Front brass nameplate bar with "FRAUD" recessed/raised on -Y front side!
+_block_groove = box(1.14, 0.025, 0.022, at=(0, -0.34, 0.185))
+stamp_oak = _block_low | add(_block_mid) | add(_block_plate) | cut(_block_groove)
+  | mat("wood", color=(0.56, 0.36, 0.18), color2=(0.38, 0.23, 0.10), roughness=0.48)
+
+# === Brushed Brass Collar Ring & Front Plaque ===
+_collar_base = cyl(0.20, 0.048, segs=40, z0=0.335) | bevel(top_rim, 0.014, segs=2)
+_collar_ring = pipe(0.18, 0.125, 0.075, segs=40) | move(0, 0, 0.405)
+_collar_lip = torus(0.165, 0.018, segs=40, rings=14) | move(0, 0, 0.44)
+stamp_brass_collar = _collar_base | add(_collar_ring) | add(_collar_lip) | smooth()
+  | mat("brass", color=(0.88, 0.69, 0.28), metallic=0.92, roughness=0.22)
+
+_plaque_plate = box(0.62, 0.028, 0.095, at=(0, -0.336, 0.205)) | bevel(vertical, 0.012, segs=2)
+_plaque_rivets = cyl(0.012, 0.035, segs=12, axis=y, at=[
+  (-0.275, -0.348, 0.205), (0.275, -0.348, 0.205)
+])
+stamp_brass_plaque = _plaque_plate | add(_plaque_rivets) | smooth()
+  | mat("brass", color=(0.88, 0.69, 0.28), metallic=0.92, roughness=0.22)
+
+stamp_label = text3d("FRAUD", size=0.068, depth=0.016) | rot(90, 0, 0) | move(0, -0.35, 0.205)
+  | mat("rubber", color=(0.76, 0.08, 0.10), roughness=0.65)
+
+# === Giant Turned-Wood Ergonomic Handle (revolve + spline, z = 0.43 .. 1.30) ===
+_handle_pts = spline([
+  (0.0, 0.43),
+  (0.145, 0.43),
+  (0.132, 0.50),
+  (0.098, 0.62),
+  (0.088, 0.72),
+  (0.125, 0.84),
+  (0.215, 0.96),
+  (0.258, 1.08),
+  (0.228, 1.19),
+  (0.145, 1.265),
+  (0.055, 1.296),
+  (0.0, 1.30)
+], 8)
+stamp_handle = revolve(_handle_pts, segs=48) | smooth()
+  | mat("walnut", color=(0.44, 0.24, 0.12), color2=(0.28, 0.14, 0.06), roughness=0.34, clearcoat=0.35)
+
+# Decorative turned wood neck ring
+stamp_neck_ring = torus(0.106, 0.016, segs=36, rings=14) | move(0, 0, 0.72) | smooth()
+  | mat("brass", color=(0.88, 0.69, 0.28), metallic=0.92, roughness=0.22)
+
+camera((1.35, -1.95, 1.25), (0, 0, 0.62), fov=40)

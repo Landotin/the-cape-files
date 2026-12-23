@@ -1,0 +1,1682 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.54,
+      "text": "There is a massive plot hole in Avengers: Goonsday.",
+      "words": [
+        {
+          "word": "There",
+          "start": 0.0,
+          "end": 0.1,
+          "score": 0.99
+        },
+        {
+          "word": "is",
+          "start": 0.1,
+          "end": 0.3,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 0.3,
+          "end": 0.46,
+          "score": 0.99
+        },
+        {
+          "word": "massive",
+          "start": 0.46,
+          "end": 0.9,
+          "score": 0.99
+        },
+        {
+          "word": "plot",
+          "start": 0.9,
+          "end": 1.24,
+          "score": 0.99
+        },
+        {
+          "word": "hole",
+          "start": 1.24,
+          "end": 1.46,
+          "score": 0.99
+        },
+        {
+          "word": "in",
+          "start": 1.46,
+          "end": 1.64,
+          "score": 0.99
+        },
+        {
+          "word": "Avengers:",
+          "start": 1.64,
+          "end": 1.88,
+          "score": 0.99
+        },
+        {
+          "word": "Goonsday.",
+          "start": 1.88,
+          "end": 2.54,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 2.88,
+      "end": 4.24,
+      "text": "And you blind-ass Marvel glazers",
+      "words": [
+        {
+          "word": "And",
+          "start": 2.88,
+          "end": 2.94,
+          "score": 0.99
+        },
+        {
+          "word": "you",
+          "start": 2.94,
+          "end": 3.04,
+          "score": 0.99
+        },
+        {
+          "word": "blind-ass",
+          "start": 3.04,
+          "end": 3.56,
+          "score": 0.99
+        },
+        {
+          "word": "Marvel",
+          "start": 3.56,
+          "end": 3.8,
+          "score": 0.99
+        },
+        {
+          "word": "glazers",
+          "start": 3.8,
+          "end": 4.24,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 4.24,
+      "end": 5.7,
+      "text": "are still clapping like seals for it.",
+      "words": [
+        {
+          "word": "are",
+          "start": 4.24,
+          "end": 4.4,
+          "score": 0.99
+        },
+        {
+          "word": "still",
+          "start": 4.4,
+          "end": 4.48,
+          "score": 0.99
+        },
+        {
+          "word": "clapping",
+          "start": 4.48,
+          "end": 4.74,
+          "score": 0.99
+        },
+        {
+          "word": "like",
+          "start": 4.74,
+          "end": 4.92,
+          "score": 0.99
+        },
+        {
+          "word": "seals",
+          "start": 4.92,
+          "end": 5.28,
+          "score": 0.99
+        },
+        {
+          "word": "for",
+          "start": 5.28,
+          "end": 5.56,
+          "score": 0.99
+        },
+        {
+          "word": "it.",
+          "start": 5.56,
+          "end": 5.7,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 5.9,
+      "end": 8.54,
+      "text": "Goat Maguire's Spider-Man has never met Tony.",
+      "words": [
+        {
+          "word": "Goat",
+          "start": 5.9,
+          "end": 6.08,
+          "score": 0.99
+        },
+        {
+          "word": "Maguire's",
+          "start": 6.08,
+          "end": 6.6,
+          "score": 0.99
+        },
+        {
+          "word": "Spider-Man",
+          "start": 6.6,
+          "end": 7.0,
+          "score": 0.99
+        },
+        {
+          "word": "has",
+          "start": 7.0,
+          "end": 7.2,
+          "score": 0.99
+        },
+        {
+          "word": "never",
+          "start": 7.2,
+          "end": 7.76,
+          "score": 0.99
+        },
+        {
+          "word": "met",
+          "start": 7.76,
+          "end": 8.16,
+          "score": 0.99
+        },
+        {
+          "word": "Tony.",
+          "start": 8.16,
+          "end": 8.54,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 8.88,
+      "end": 9.74,
+      "text": "Not fucking once.",
+      "words": [
+        {
+          "word": "Not",
+          "start": 8.88,
+          "end": 9.06,
+          "score": 0.99
+        },
+        {
+          "word": "fucking",
+          "start": 9.06,
+          "end": 9.34,
+          "score": 0.99
+        },
+        {
+          "word": "once.",
+          "start": 9.34,
+          "end": 9.74,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 9.94,
+      "end": 13.5,
+      "text": "No Avengers, no Stark Tower, no billionaire sugar daddy,",
+      "words": [
+        {
+          "word": "No",
+          "start": 9.94,
+          "end": 10.0,
+          "score": 0.99
+        },
+        {
+          "word": "Avengers,",
+          "start": 10.0,
+          "end": 10.44,
+          "score": 0.99
+        },
+        {
+          "word": "no",
+          "start": 10.84,
+          "end": 10.92,
+          "score": 0.99
+        },
+        {
+          "word": "Stark",
+          "start": 10.92,
+          "end": 11.14,
+          "score": 0.99
+        },
+        {
+          "word": "Tower,",
+          "start": 11.14,
+          "end": 11.56,
+          "score": 0.99
+        },
+        {
+          "word": "no",
+          "start": 12.08,
+          "end": 12.22,
+          "score": 0.99
+        },
+        {
+          "word": "billionaire",
+          "start": 12.22,
+          "end": 13.04,
+          "score": 0.99
+        },
+        {
+          "word": "sugar",
+          "start": 13.04,
+          "end": 13.16,
+          "score": 0.99
+        },
+        {
+          "word": "daddy,",
+          "start": 13.16,
+          "end": 13.5,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 13.66,
+      "end": 16.06,
+      "text": "Tony Stank babysitting his broke ass with free armor.",
+      "words": [
+        {
+          "word": "Tony",
+          "start": 13.66,
+          "end": 13.86,
+          "score": 0.99
+        },
+        {
+          "word": "Stank",
+          "start": 13.86,
+          "end": 14.34,
+          "score": 0.99
+        },
+        {
+          "word": "babysitting",
+          "start": 14.34,
+          "end": 14.86,
+          "score": 0.99
+        },
+        {
+          "word": "his",
+          "start": 14.86,
+          "end": 15.02,
+          "score": 0.99
+        },
+        {
+          "word": "broke",
+          "start": 15.02,
+          "end": 15.26,
+          "score": 0.99
+        },
+        {
+          "word": "ass",
+          "start": 15.26,
+          "end": 15.48,
+          "score": 0.99
+        },
+        {
+          "word": "with",
+          "start": 15.48,
+          "end": 15.64,
+          "score": 0.99
+        },
+        {
+          "word": "free",
+          "start": 15.64,
+          "end": 15.82,
+          "score": 0.99
+        },
+        {
+          "word": "armor.",
+          "start": 15.82,
+          "end": 16.06,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 16.36,
+      "end": 18.42,
+      "text": "Goat Maguire literally sews it himself.",
+      "words": [
+        {
+          "word": "Goat",
+          "start": 16.36,
+          "end": 16.56,
+          "score": 0.99
+        },
+        {
+          "word": "Maguire",
+          "start": 16.56,
+          "end": 16.82,
+          "score": 0.99
+        },
+        {
+          "word": "literally",
+          "start": 16.82,
+          "end": 17.22,
+          "score": 0.99
+        },
+        {
+          "word": "sews",
+          "start": 17.22,
+          "end": 17.68,
+          "score": 0.99
+        },
+        {
+          "word": "it",
+          "start": 17.68,
+          "end": 17.94,
+          "score": 0.99
+        },
+        {
+          "word": "himself.",
+          "start": 17.94,
+          "end": 18.42,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 18.82,
+      "end": 21.0,
+      "text": "Needle, thread, and rent money in a shoebox",
+      "words": [
+        {
+          "word": "Needle,",
+          "start": 18.82,
+          "end": 19.16,
+          "score": 0.99
+        },
+        {
+          "word": "thread,",
+          "start": 19.3,
+          "end": 19.48,
+          "score": 0.99
+        },
+        {
+          "word": "and",
+          "start": 19.74,
+          "end": 19.8,
+          "score": 0.99
+        },
+        {
+          "word": "rent",
+          "start": 19.8,
+          "end": 20.02,
+          "score": 0.99
+        },
+        {
+          "word": "money",
+          "start": 20.02,
+          "end": 20.24,
+          "score": 0.99
+        },
+        {
+          "word": "in",
+          "start": 20.24,
+          "end": 20.36,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 20.36,
+          "end": 20.44,
+          "score": 0.99
+        },
+        {
+          "word": "shoebox",
+          "start": 20.44,
+          "end": 21.0,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 21.0,
+      "end": 22.4,
+      "text": "while getting punked by his landlord.",
+      "words": [
+        {
+          "word": "while",
+          "start": 21.0,
+          "end": 21.3,
+          "score": 0.99
+        },
+        {
+          "word": "getting",
+          "start": 21.3,
+          "end": 21.46,
+          "score": 0.99
+        },
+        {
+          "word": "punked",
+          "start": 21.46,
+          "end": 21.84,
+          "score": 0.99
+        },
+        {
+          "word": "by",
+          "start": 21.84,
+          "end": 21.98,
+          "score": 0.99
+        },
+        {
+          "word": "his",
+          "start": 21.98,
+          "end": 22.08,
+          "score": 0.99
+        },
+        {
+          "word": "landlord.",
+          "start": 22.08,
+          "end": 22.4,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 22.7,
+      "end": 25.06,
+      "text": "Even in No Way Home, he meets Iron Boy Jr.,",
+      "words": [
+        {
+          "word": "Even",
+          "start": 22.7,
+          "end": 22.88,
+          "score": 0.99
+        },
+        {
+          "word": "in",
+          "start": 22.88,
+          "end": 23.02,
+          "score": 0.99
+        },
+        {
+          "word": "No",
+          "start": 23.02,
+          "end": 23.18,
+          "score": 0.99
+        },
+        {
+          "word": "Way",
+          "start": 23.18,
+          "end": 23.34,
+          "score": 0.99
+        },
+        {
+          "word": "Home,",
+          "start": 23.34,
+          "end": 23.64,
+          "score": 0.99
+        },
+        {
+          "word": "he",
+          "start": 23.72,
+          "end": 23.78,
+          "score": 0.99
+        },
+        {
+          "word": "meets",
+          "start": 23.78,
+          "end": 23.94,
+          "score": 0.99
+        },
+        {
+          "word": "Iron",
+          "start": 23.94,
+          "end": 24.22,
+          "score": 0.99
+        },
+        {
+          "word": "Boy",
+          "start": 24.22,
+          "end": 24.4,
+          "score": 0.99
+        },
+        {
+          "word": "Jr.,",
+          "start": 24.4,
+          "end": 25.06,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 25.06,
+      "end": 26.08,
+      "text": "he meets the Amazing Bum,",
+      "words": [
+        {
+          "word": "he",
+          "start": 25.06,
+          "end": 25.12,
+          "score": 0.99
+        },
+        {
+          "word": "meets",
+          "start": 25.12,
+          "end": 25.26,
+          "score": 0.99
+        },
+        {
+          "word": "the",
+          "start": 25.26,
+          "end": 25.38,
+          "score": 0.99
+        },
+        {
+          "word": "Amazing",
+          "start": 25.38,
+          "end": 25.58,
+          "score": 0.99
+        },
+        {
+          "word": "Bum,",
+          "start": 25.58,
+          "end": 26.08,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 26.2,
+      "end": 28.64,
+      "text": "and he still never gets within 10 fucking miles",
+      "words": [
+        {
+          "word": "and",
+          "start": 26.2,
+          "end": 26.32,
+          "score": 0.99
+        },
+        {
+          "word": "he",
+          "start": 26.32,
+          "end": 26.62,
+          "score": 0.99
+        },
+        {
+          "word": "still",
+          "start": 26.62,
+          "end": 26.92,
+          "score": 0.99
+        },
+        {
+          "word": "never",
+          "start": 26.92,
+          "end": 27.16,
+          "score": 0.99
+        },
+        {
+          "word": "gets",
+          "start": 27.16,
+          "end": 27.38,
+          "score": 0.99
+        },
+        {
+          "word": "within",
+          "start": 27.38,
+          "end": 27.6,
+          "score": 0.99
+        },
+        {
+          "word": "10",
+          "start": 27.6,
+          "end": 27.9,
+          "score": 0.99
+        },
+        {
+          "word": "fucking",
+          "start": 27.9,
+          "end": 28.12,
+          "score": 0.99
+        },
+        {
+          "word": "miles",
+          "start": 28.12,
+          "end": 28.64,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 28.64,
+      "end": 29.42,
+      "text": "of Tony Stank.",
+      "words": [
+        {
+          "word": "of",
+          "start": 28.64,
+          "end": 28.84,
+          "score": 0.99
+        },
+        {
+          "word": "Tony",
+          "start": 28.84,
+          "end": 29.06,
+          "score": 0.99
+        },
+        {
+          "word": "Stank.",
+          "start": 29.06,
+          "end": 29.42,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 29.42,
+      "end": 31.86,
+      "text": "So why the fuck does Goonsday drop him into a fight",
+      "words": [
+        {
+          "word": "So",
+          "start": 29.42,
+          "end": 29.82,
+          "score": 0.99
+        },
+        {
+          "word": "why",
+          "start": 29.82,
+          "end": 29.98,
+          "score": 0.99
+        },
+        {
+          "word": "the",
+          "start": 29.98,
+          "end": 30.12,
+          "score": 0.99
+        },
+        {
+          "word": "fuck",
+          "start": 30.12,
+          "end": 30.4,
+          "score": 0.99
+        },
+        {
+          "word": "does",
+          "start": 30.4,
+          "end": 30.6,
+          "score": 0.99
+        },
+        {
+          "word": "Goonsday",
+          "start": 30.6,
+          "end": 31.04,
+          "score": 0.99
+        },
+        {
+          "word": "drop",
+          "start": 31.04,
+          "end": 31.36,
+          "score": 0.99
+        },
+        {
+          "word": "him",
+          "start": 31.36,
+          "end": 31.52,
+          "score": 0.99
+        },
+        {
+          "word": "into",
+          "start": 31.52,
+          "end": 31.62,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 31.62,
+          "end": 31.72,
+          "score": 0.99
+        },
+        {
+          "word": "fight",
+          "start": 31.72,
+          "end": 31.86,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 31.86,
+      "end": 34.9,
+      "text": "with Wolverine, wearing a shiny upgraded nanotech suit?",
+      "words": [
+        {
+          "word": "with",
+          "start": 31.86,
+          "end": 32.0,
+          "score": 0.99
+        },
+        {
+          "word": "Wolverine,",
+          "start": 32.0,
+          "end": 32.64,
+          "score": 0.99
+        },
+        {
+          "word": "wearing",
+          "start": 32.86,
+          "end": 33.04,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 33.04,
+          "end": 33.22,
+          "score": 0.99
+        },
+        {
+          "word": "shiny",
+          "start": 33.22,
+          "end": 33.52,
+          "score": 0.99
+        },
+        {
+          "word": "upgraded",
+          "start": 33.52,
+          "end": 34.0,
+          "score": 0.99
+        },
+        {
+          "word": "nanotech",
+          "start": 34.0,
+          "end": 34.66,
+          "score": 0.99
+        },
+        {
+          "word": "suit?",
+          "start": 34.66,
+          "end": 34.9,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 35.16,
+      "end": 37.16,
+      "text": "If these brain-dead writers really copy-pasted",
+      "words": [
+        {
+          "word": "If",
+          "start": 35.16,
+          "end": 35.24,
+          "score": 0.99
+        },
+        {
+          "word": "these",
+          "start": 35.24,
+          "end": 35.36,
+          "score": 0.99
+        },
+        {
+          "word": "brain-dead",
+          "start": 35.36,
+          "end": 35.82,
+          "score": 0.99
+        },
+        {
+          "word": "writers",
+          "start": 35.82,
+          "end": 36.14,
+          "score": 0.99
+        },
+        {
+          "word": "really",
+          "start": 36.14,
+          "end": 36.36,
+          "score": 0.99
+        },
+        {
+          "word": "copy-pasted",
+          "start": 36.36,
+          "end": 37.16,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 37.16,
+      "end": 39.1,
+      "text": "Iron Spider tech onto Goat Maguire,",
+      "words": [
+        {
+          "word": "Iron",
+          "start": 37.16,
+          "end": 37.56,
+          "score": 0.99
+        },
+        {
+          "word": "Spider",
+          "start": 37.56,
+          "end": 37.86,
+          "score": 0.99
+        },
+        {
+          "word": "tech",
+          "start": 37.86,
+          "end": 38.16,
+          "score": 0.99
+        },
+        {
+          "word": "onto",
+          "start": 38.16,
+          "end": 38.34,
+          "score": 0.99
+        },
+        {
+          "word": "Goat",
+          "start": 38.34,
+          "end": 38.68,
+          "score": 0.99
+        },
+        {
+          "word": "Maguire,",
+          "start": 38.68,
+          "end": 39.1,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 39.42,
+      "end": 41.78,
+      "text": "that is pure fucking laziness.",
+      "words": [
+        {
+          "word": "that",
+          "start": 39.42,
+          "end": 39.52,
+          "score": 0.99
+        },
+        {
+          "word": "is",
+          "start": 39.52,
+          "end": 39.62,
+          "score": 0.99
+        },
+        {
+          "word": "pure",
+          "start": 39.62,
+          "end": 40.08,
+          "score": 0.99
+        },
+        {
+          "word": "fucking",
+          "start": 40.08,
+          "end": 40.8,
+          "score": 0.99
+        },
+        {
+          "word": "laziness.",
+          "start": 40.8,
+          "end": 41.78,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 42.38,
+      "end": 45.02,
+      "text": "Now watch the dickriders run to my comments begging to cope.",
+      "words": [
+        {
+          "word": "Now",
+          "start": 42.38,
+          "end": 42.58,
+          "score": 0.99
+        },
+        {
+          "word": "watch",
+          "start": 42.58,
+          "end": 42.96,
+          "score": 0.99
+        },
+        {
+          "word": "the",
+          "start": 42.96,
+          "end": 43.12,
+          "score": 0.99
+        },
+        {
+          "word": "dickriders",
+          "start": 43.12,
+          "end": 43.44,
+          "score": 0.99
+        },
+        {
+          "word": "run",
+          "start": 43.44,
+          "end": 43.76,
+          "score": 0.99
+        },
+        {
+          "word": "to",
+          "start": 43.76,
+          "end": 43.84,
+          "score": 0.99
+        },
+        {
+          "word": "my",
+          "start": 43.84,
+          "end": 43.96,
+          "score": 0.99
+        },
+        {
+          "word": "comments",
+          "start": 43.96,
+          "end": 44.22,
+          "score": 0.99
+        },
+        {
+          "word": "begging",
+          "start": 44.22,
+          "end": 44.56,
+          "score": 0.99
+        },
+        {
+          "word": "to",
+          "start": 44.56,
+          "end": 44.82,
+          "score": 0.99
+        },
+        {
+          "word": "cope.",
+          "start": 44.82,
+          "end": 45.02,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 45.4,
+      "end": 46.26,
+      "text": "Oh, what's your dumb excuse?",
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 45.4,
+          "end": 45.52,
+          "score": 0.99
+        },
+        {
+          "word": "what's",
+          "start": 45.54,
+          "end": 45.72,
+          "score": 0.99
+        },
+        {
+          "word": "your",
+          "start": 45.72,
+          "end": 45.82,
+          "score": 0.99
+        },
+        {
+          "word": "dumb",
+          "start": 45.82,
+          "end": 46.02,
+          "score": 0.99
+        },
+        {
+          "word": "excuse?",
+          "start": 46.02,
+          "end": 46.26,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 46.52,
+      "end": 48.44,
+      "text": "That Iron Boy Jr. met him in No Way Home",
+      "words": [
+        {
+          "word": "That",
+          "start": 46.52,
+          "end": 46.58,
+          "score": 0.99
+        },
+        {
+          "word": "Iron",
+          "start": 46.58,
+          "end": 46.84,
+          "score": 0.99
+        },
+        {
+          "word": "Boy",
+          "start": 46.84,
+          "end": 47.02,
+          "score": 0.99
+        },
+        {
+          "word": "Jr.",
+          "start": 47.02,
+          "end": 47.28,
+          "score": 0.99
+        },
+        {
+          "word": "met",
+          "start": 47.48,
+          "end": 47.6,
+          "score": 0.99
+        },
+        {
+          "word": "him",
+          "start": 47.6,
+          "end": 47.72,
+          "score": 0.99
+        },
+        {
+          "word": "in",
+          "start": 47.72,
+          "end": 47.82,
+          "score": 0.99
+        },
+        {
+          "word": "No",
+          "start": 47.82,
+          "end": 47.98,
+          "score": 0.99
+        },
+        {
+          "word": "Way",
+          "start": 47.98,
+          "end": 48.12,
+          "score": 0.99
+        },
+        {
+          "word": "Home",
+          "start": 48.12,
+          "end": 48.44,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 48.44,
+      "end": 50.58,
+      "text": "and handed over Tony Stank's fucking nanotech",
+      "words": [
+        {
+          "word": "and",
+          "start": 48.44,
+          "end": 48.54,
+          "score": 0.99
+        },
+        {
+          "word": "handed",
+          "start": 48.54,
+          "end": 48.98,
+          "score": 0.99
+        },
+        {
+          "word": "over",
+          "start": 48.98,
+          "end": 49.18,
+          "score": 0.99
+        },
+        {
+          "word": "Tony",
+          "start": 49.18,
+          "end": 49.44,
+          "score": 0.99
+        },
+        {
+          "word": "Stank's",
+          "start": 49.44,
+          "end": 49.8,
+          "score": 0.99
+        },
+        {
+          "word": "fucking",
+          "start": 49.8,
+          "end": 49.9,
+          "score": 0.99
+        },
+        {
+          "word": "nanotech",
+          "start": 49.9,
+          "end": 50.58,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 50.58,
+      "end": 51.36,
+      "text": "on Battleworld?",
+      "words": [
+        {
+          "word": "on",
+          "start": 50.58,
+          "end": 50.7,
+          "score": 0.99
+        },
+        {
+          "word": "Battleworld?",
+          "start": 50.7,
+          "end": 51.36,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 51.7,
+      "end": 54.3,
+      "text": "Congrats, you just turned the OG Spider-Goat into a bum.",
+      "words": [
+        {
+          "word": "Congrats,",
+          "start": 51.7,
+          "end": 52.06,
+          "score": 0.99
+        },
+        {
+          "word": "you",
+          "start": 52.24,
+          "end": 52.34,
+          "score": 0.99
+        },
+        {
+          "word": "just",
+          "start": 52.34,
+          "end": 52.5,
+          "score": 0.99
+        },
+        {
+          "word": "turned",
+          "start": 52.5,
+          "end": 52.64,
+          "score": 0.99
+        },
+        {
+          "word": "the",
+          "start": 52.64,
+          "end": 52.74,
+          "score": 0.99
+        },
+        {
+          "word": "OG",
+          "start": 52.74,
+          "end": 53.12,
+          "score": 0.99
+        },
+        {
+          "word": "Spider-Goat",
+          "start": 53.12,
+          "end": 53.78,
+          "score": 0.99
+        },
+        {
+          "word": "into",
+          "start": 53.78,
+          "end": 53.92,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 53.92,
+          "end": 54.1,
+          "score": 0.99
+        },
+        {
+          "word": "bum.",
+          "start": 54.1,
+          "end": 54.3,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 54.66,
+      "end": 56.76,
+      "text": "Begging his little brother for a hand-me-down suit.",
+      "words": [
+        {
+          "word": "Begging",
+          "start": 54.66,
+          "end": 54.92,
+          "score": 0.99
+        },
+        {
+          "word": "his",
+          "start": 54.92,
+          "end": 55.06,
+          "score": 0.99
+        },
+        {
+          "word": "little",
+          "start": 55.06,
+          "end": 55.26,
+          "score": 0.99
+        },
+        {
+          "word": "brother",
+          "start": 55.26,
+          "end": 55.5,
+          "score": 0.99
+        },
+        {
+          "word": "for",
+          "start": 55.5,
+          "end": 55.72,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 55.72,
+          "end": 55.8,
+          "score": 0.99
+        },
+        {
+          "word": "hand-me-down",
+          "start": 55.8,
+          "end": 56.32,
+          "score": 0.99
+        },
+        {
+          "word": "suit.",
+          "start": 56.32,
+          "end": 56.76,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 57.04,
+      "end": 58.42,
+      "text": "Yeah, it looks like Tom's old shit",
+      "words": [
+        {
+          "word": "Yeah,",
+          "start": 57.04,
+          "end": 57.28,
+          "score": 0.99
+        },
+        {
+          "word": "it",
+          "start": 57.44,
+          "end": 57.56,
+          "score": 0.99
+        },
+        {
+          "word": "looks",
+          "start": 57.56,
+          "end": 57.68,
+          "score": 0.99
+        },
+        {
+          "word": "like",
+          "start": 57.68,
+          "end": 57.82,
+          "score": 0.99
+        },
+        {
+          "word": "Tom's",
+          "start": 57.82,
+          "end": 58.14,
+          "score": 0.99
+        },
+        {
+          "word": "old",
+          "start": 58.14,
+          "end": 58.24,
+          "score": 0.99
+        },
+        {
+          "word": "shit",
+          "start": 58.24,
+          "end": 58.42,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 58.42,
+      "end": 59.48,
+      "text": "beat to hell and outdated",
+      "words": [
+        {
+          "word": "beat",
+          "start": 58.42,
+          "end": 58.72,
+          "score": 0.99
+        },
+        {
+          "word": "to",
+          "start": 58.72,
+          "end": 58.88,
+          "score": 0.99
+        },
+        {
+          "word": "hell",
+          "start": 58.88,
+          "end": 59.06,
+          "score": 0.99
+        },
+        {
+          "word": "and",
+          "start": 59.06,
+          "end": 59.16,
+          "score": 0.99
+        },
+        {
+          "word": "outdated",
+          "start": 59.16,
+          "end": 59.48,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 59.48,
+      "end": 61.7,
+      "text": "because you'd have to write their own fucking script for them",
+      "words": [
+        {
+          "word": "because",
+          "start": 59.48,
+          "end": 60.0,
+          "score": 0.99
+        },
+        {
+          "word": "you'd",
+          "start": 60.0,
+          "end": 60.24,
+          "score": 0.99
+        },
+        {
+          "word": "have",
+          "start": 60.24,
+          "end": 60.28,
+          "score": 0.99
+        },
+        {
+          "word": "to",
+          "start": 60.28,
+          "end": 60.36,
+          "score": 0.99
+        },
+        {
+          "word": "write",
+          "start": 60.36,
+          "end": 60.52,
+          "score": 0.99
+        },
+        {
+          "word": "their",
+          "start": 60.52,
+          "end": 60.66,
+          "score": 0.99
+        },
+        {
+          "word": "own",
+          "start": 60.66,
+          "end": 60.76,
+          "score": 0.99
+        },
+        {
+          "word": "fucking",
+          "start": 60.76,
+          "end": 60.92,
+          "score": 0.99
+        },
+        {
+          "word": "script",
+          "start": 60.92,
+          "end": 61.34,
+          "score": 0.99
+        },
+        {
+          "word": "for",
+          "start": 61.34,
+          "end": 61.58,
+          "score": 0.99
+        },
+        {
+          "word": "them",
+          "start": 61.58,
+          "end": 61.7,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 61.7,
+      "end": 62.62,
+      "text": "just to make it make sense.",
+      "words": [
+        {
+          "word": "just",
+          "start": 61.7,
+          "end": 61.84,
+          "score": 0.99
+        },
+        {
+          "word": "to",
+          "start": 61.84,
+          "end": 61.94,
+          "score": 0.99
+        },
+        {
+          "word": "make",
+          "start": 61.94,
+          "end": 62.06,
+          "score": 0.99
+        },
+        {
+          "word": "it",
+          "start": 62.06,
+          "end": 62.14,
+          "score": 0.99
+        },
+        {
+          "word": "make",
+          "start": 62.14,
+          "end": 62.26,
+          "score": 0.99
+        },
+        {
+          "word": "sense.",
+          "start": 62.26,
+          "end": 62.62,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 62.96,
+      "end": 64.78,
+      "text": "Stop coping for a billion-dollar studio",
+      "words": [
+        {
+          "word": "Stop",
+          "start": 62.96,
+          "end": 63.3,
+          "score": 0.99
+        },
+        {
+          "word": "coping",
+          "start": 63.3,
+          "end": 63.66,
+          "score": 0.99
+        },
+        {
+          "word": "for",
+          "start": 63.66,
+          "end": 63.88,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 63.88,
+          "end": 63.96,
+          "score": 0.99
+        },
+        {
+          "word": "billion-dollar",
+          "start": 63.96,
+          "end": 64.46,
+          "score": 0.99
+        },
+        {
+          "word": "studio",
+          "start": 64.46,
+          "end": 64.78,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 64.78,
+      "end": 66.2,
+      "text": "that thinks you're too stupid to notice.",
+      "words": [
+        {
+          "word": "that",
+          "start": 64.78,
+          "end": 64.94,
+          "score": 0.99
+        },
+        {
+          "word": "thinks",
+          "start": 64.94,
+          "end": 65.08,
+          "score": 0.99
+        },
+        {
+          "word": "you're",
+          "start": 65.08,
+          "end": 65.24,
+          "score": 0.99
+        },
+        {
+          "word": "too",
+          "start": 65.24,
+          "end": 65.38,
+          "score": 0.99
+        },
+        {
+          "word": "stupid",
+          "start": 65.38,
+          "end": 65.72,
+          "score": 0.99
+        },
+        {
+          "word": "to",
+          "start": 65.72,
+          "end": 65.86,
+          "score": 0.99
+        },
+        {
+          "word": "notice.",
+          "start": 65.86,
+          "end": 66.2,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 66.56,
+      "end": 67.66,
+      "text": "Until they explain it on screen,",
+      "words": [
+        {
+          "word": "Until",
+          "start": 66.56,
+          "end": 66.7,
+          "score": 0.99
+        },
+        {
+          "word": "they",
+          "start": 66.7,
+          "end": 66.84,
+          "score": 0.99
+        },
+        {
+          "word": "explain",
+          "start": 66.84,
+          "end": 67.1,
+          "score": 0.99
+        },
+        {
+          "word": "it",
+          "start": 67.1,
+          "end": 67.24,
+          "score": 0.99
+        },
+        {
+          "word": "on",
+          "start": 67.24,
+          "end": 67.45,
+          "score": 0.99
+        },
+        {
+          "word": "screen,",
+          "start": 67.45,
+          "end": 67.66,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 68.02,
+      "end": 70.78,
+      "text": "Goonsday gets hit with a plot hole.",
+      "words": [
+        {
+          "word": "Goonsday",
+          "start": 68.02,
+          "end": 68.3,
+          "score": 0.99
+        },
+        {
+          "word": "gets",
+          "start": 68.3,
+          "end": 68.44,
+          "score": 0.99
+        },
+        {
+          "word": "hit",
+          "start": 68.44,
+          "end": 68.6,
+          "score": 0.99
+        },
+        {
+          "word": "with",
+          "start": 68.6,
+          "end": 68.74,
+          "score": 0.99
+        },
+        {
+          "word": "a",
+          "start": 68.74,
+          "end": 68.98,
+          "score": 0.99
+        },
+        {
+          "word": "plot",
+          "start": 68.98,
+          "end": 69.68,
+          "score": 0.99
+        },
+        {
+          "word": "hole.",
+          "start": 69.68,
+          "end": 70.78,
+          "score": 0.99
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "the-cape-files",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate_episode.mjs",
+    "build": "node scripts/validate_episode.mjs && node scripts/build_bundle.mjs",
+    "dev": "npx hyperframes preview episodes/doctor-doom",
+    "check": "npx hyperframes check episodes/doctor-doom --json",
+    "render:p1": "npx hyperframes render episodes/doctor-doom -o episodes/doctor-doom/out/phase1_vertical_slice.mp4"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "hyperframes": "^0.10.46"
+  }
+}

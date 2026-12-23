@@ -1,0 +1,584 @@
+{
+  "duration": 85.8,
+  "chords": [
+    {
+      "at": 0.0,
+      "dur": 10.71,
+      "freqs": [
+        261.63,
+        329.63,
+        392.0,
+        493.88
+      ],
+      "amp": 0.082
+    },
+    {
+      "at": 10.71,
+      "dur": 13.26,
+      "freqs": [
+        220.0,
+        261.63,
+        329.63,
+        392.0
+      ],
+      "amp": 0.075
+    },
+    {
+      "at": 23.97,
+      "dur": 11.05,
+      "freqs": [
+        174.61,
+        220.0,
+        261.63,
+        329.63
+      ],
+      "amp": 0.082
+    },
+    {
+      "at": 35.02,
+      "dur": 11.38,
+      "freqs": [
+        196.0,
+        246.94,
+        293.66,
+        392.0
+      ],
+      "amp": 0.08
+    },
+    {
+      "at": 46.4,
+      "dur": 20.56,
+      "freqs": [
+        261.63,
+        329.63,
+        392.0,
+        440.0
+      ],
+      "amp": 0.078
+    },
+    {
+      "at": 66.96,
+      "dur": 11.71,
+      "freqs": [
+        220.0,
+        261.63,
+        329.63,
+        440.0
+      ],
+      "amp": 0.08
+    },
+    {
+      "at": 78.67,
+      "dur": 7.13,
+      "freqs": [
+        174.61,
+        220.0,
+        261.63,
+        349.23
+      ],
+      "amp": 0.056
+    }
+  ],
+  "arpeggio": {
+    "start": 0.4,
+    "end": 85.2,
+    "step": 0.625,
+    "amp": 0.044,
+    "notes": [
+      261.63,
+      329.63,
+      392.0,
+      329.63,
+      293.66,
+      392.0,
+      440.0,
+      392.0
+    ]
+  },
+  "sfx": [
+    {
+      "type": "whoosh",
+      "at": 0.25,
+      "dur": 0.45,
+      "f0": 220,
+      "f1": 520,
+      "amp": 0.16
+    },
+    {
+      "type": "door_slam",
+      "at": 1.81,
+      "dur": 0.32,
+      "f0": 150,
+      "f1": 40,
+      "amp": 0.29
+    },
+    {
+      "type": "low_boom",
+      "at": 1.87,
+      "dur": 0.9,
+      "f0": 95,
+      "f1": 34,
+      "amp": 0.28
+    },
+    {
+      "type": "pop",
+      "at": 3.84,
+      "dur": 0.14,
+      "f0": 190,
+      "f1": 520,
+      "amp": 0.18
+    },
+    {
+      "type": "pop",
+      "at": 7.28,
+      "dur": 0.14,
+      "f0": 190,
+      "f1": 500,
+      "amp": 0.18
+    },
+    {
+      "type": "scribble",
+      "at": 11.06,
+      "dur": 0.6,
+      "f0": 350,
+      "f1": 620,
+      "amp": 0.15
+    },
+    {
+      "type": "whoosh",
+      "at": 14.82,
+      "dur": 0.35,
+      "f0": 260,
+      "f1": 600,
+      "amp": 0.16
+    },
+    {
+      "type": "pop",
+      "at": 18.42,
+      "dur": 0.14,
+      "f0": 200,
+      "f1": 520,
+      "amp": 0.18
+    },
+    {
+      "type": "door_slam",
+      "at": 19.92,
+      "dur": 0.3,
+      "f0": 150,
+      "f1": 45,
+      "amp": 0.26
+    },
+    {
+      "type": "checkmark_ding",
+      "at": 20.09,
+      "dur": 0.5,
+      "f0": 660,
+      "f1": 990,
+      "amp": 0.17
+    },
+    {
+      "type": "low_boom",
+      "at": 22.38,
+      "dur": 0.8,
+      "f0": 110,
+      "f1": 38,
+      "amp": 0.27
+    },
+    {
+      "type": "whoosh",
+      "at": 24.12,
+      "dur": 0.5,
+      "f0": 240,
+      "f1": 620,
+      "amp": 0.19
+    },
+    {
+      "type": "shimmer",
+      "at": 26.88,
+      "dur": 1.0,
+      "f0": 720,
+      "f1": 360,
+      "amp": 0.17
+    },
+    {
+      "type": "door_slam",
+      "at": 28.5,
+      "dur": 0.32,
+      "f0": 160,
+      "f1": 42,
+      "amp": 0.28
+    },
+    {
+      "type": "low_boom",
+      "at": 28.56,
+      "dur": 0.9,
+      "f0": 95,
+      "f1": 34,
+      "amp": 0.28
+    },
+    {
+      "type": "pop",
+      "at": 31.13,
+      "dur": 0.14,
+      "f0": 210,
+      "f1": 560,
+      "amp": 0.19
+    },
+    {
+      "type": "pop",
+      "at": 32.97,
+      "dur": 0.14,
+      "f0": 180,
+      "f1": 480,
+      "amp": 0.19
+    },
+    {
+      "type": "scribble",
+      "at": 35.27,
+      "dur": 0.5,
+      "f0": 400,
+      "f1": 780,
+      "amp": 0.16
+    },
+    {
+      "type": "checkmark_ding",
+      "at": 36.37,
+      "dur": 0.45,
+      "f0": 680,
+      "f1": 1020,
+      "amp": 0.18
+    },
+    {
+      "type": "checkmark_ding",
+      "at": 37.94,
+      "dur": 0.45,
+      "f0": 640,
+      "f1": 960,
+      "amp": 0.17
+    },
+    {
+      "type": "explosion",
+      "at": 40.47,
+      "dur": 1.15,
+      "f0": 140,
+      "f1": 28,
+      "amp": 0.3
+    },
+    {
+      "type": "campfire_wind",
+      "at": 42.77,
+      "dur": 2.0,
+      "f0": 280,
+      "f1": 180,
+      "amp": 0.12
+    },
+    {
+      "type": "low_boom",
+      "at": 44.78,
+      "dur": 0.95,
+      "f0": 90,
+      "f1": 30,
+      "amp": 0.3
+    },
+    {
+      "type": "pop",
+      "at": 47.25,
+      "dur": 0.14,
+      "f0": 190,
+      "f1": 510,
+      "amp": 0.18
+    },
+    {
+      "type": "whoosh",
+      "at": 51.25,
+      "dur": 0.35,
+      "f0": 220,
+      "f1": 490,
+      "amp": 0.16
+    },
+    {
+      "type": "pop",
+      "at": 53.48,
+      "dur": 0.14,
+      "f0": 200,
+      "f1": 520,
+      "amp": 0.18
+    },
+    {
+      "type": "shimmer",
+      "at": 56.57,
+      "dur": 1.25,
+      "f0": 820,
+      "f1": 1100,
+      "amp": 0.16
+    },
+    {
+      "type": "pop",
+      "at": 59.13,
+      "dur": 0.14,
+      "f0": 190,
+      "f1": 480,
+      "amp": 0.18
+    },
+    {
+      "type": "pop",
+      "at": 61.42,
+      "dur": 0.14,
+      "f0": 210,
+      "f1": 540,
+      "amp": 0.18
+    },
+    {
+      "type": "pop",
+      "at": 64.03,
+      "dur": 0.14,
+      "f0": 230,
+      "f1": 570,
+      "amp": 0.18
+    },
+    {
+      "type": "pop",
+      "at": 67.41,
+      "dur": 0.14,
+      "f0": 260,
+      "f1": 620,
+      "amp": 0.18
+    },
+    {
+      "type": "pop",
+      "at": 67.86,
+      "dur": 0.14,
+      "f0": 280,
+      "f1": 660,
+      "amp": 0.18
+    },
+    {
+      "type": "whoosh",
+      "at": 70.16,
+      "dur": 0.4,
+      "f0": 240,
+      "f1": 580,
+      "amp": 0.17
+    },
+    {
+      "type": "door_slam",
+      "at": 72.87,
+      "dur": 0.3,
+      "f0": 140,
+      "f1": 44,
+      "amp": 0.25
+    },
+    {
+      "type": "scribble",
+      "at": 73.42,
+      "dur": 0.5,
+      "f0": 390,
+      "f1": 740,
+      "amp": 0.16
+    },
+    {
+      "type": "whoosh",
+      "at": 76.16,
+      "dur": 0.35,
+      "f0": 200,
+      "f1": 460,
+      "amp": 0.15
+    },
+    {
+      "type": "door_slam",
+      "at": 78.77,
+      "dur": 0.34,
+      "f0": 150,
+      "f1": 36,
+      "amp": 0.3
+    },
+    {
+      "type": "low_boom",
+      "at": 78.83,
+      "dur": 0.95,
+      "f0": 90,
+      "f1": 30,
+      "amp": 0.29
+    },
+    {
+      "type": "shimmer",
+      "at": 80.77,
+      "dur": 1.1,
+      "f0": 540,
+      "f1": 780,
+      "amp": 0.15
+    }
+  ],
+  "vocalReactions": [
+    {
+      "id": "old_steve_gasp",
+      "shot_id": "S02",
+      "at": 1.99,
+      "pan": 0.5,
+      "gain": 0.22,
+      "voice": "Fenrir",
+      "style": "Startled older man gasp under 1 second, no words.",
+      "text": "Gasp!"
+    },
+    {
+      "id": "sam_scoff_intro",
+      "shot_id": "S04",
+      "at": 7.68,
+      "pan": 0.35,
+      "gain": 0.19,
+      "voice": "Orus",
+      "style": "Brief puzzled hum under 1 second, no words.",
+      "text": "Hmm?"
+    },
+    {
+      "id": "judge_grunt",
+      "shot_id": "S07",
+      "at": 18.7,
+      "pan": 0.5,
+      "gain": 0.2,
+      "voice": "Orus",
+      "style": "Short stern authoritative grunt under 1 second, no words.",
+      "text": "Hmph."
+    },
+    {
+      "id": "judge_gasp",
+      "shot_id": "S09",
+      "at": 22.93,
+      "pan": 0.52,
+      "gain": 0.2,
+      "voice": "Aoede",
+      "style": "Quick startled breath under 1 second, no words.",
+      "text": "Gasp!"
+    },
+    {
+      "id": "peggy_gasp",
+      "shot_id": "S10",
+      "at": 25.32,
+      "pan": 0.72,
+      "gain": 0.23,
+      "voice": "Aoede",
+      "style": "Startled frightened female gasp under 1 second, no words.",
+      "text": "Gasp!"
+    },
+    {
+      "id": "steve_brace",
+      "shot_id": "S11",
+      "at": 27.53,
+      "pan": 0.3,
+      "gain": 0.2,
+      "voice": "Puck",
+      "style": "Brief alarmed male breath under 1 second, no words.",
+      "text": "Whoa!"
+    },
+    {
+      "id": "steve_land",
+      "shot_id": "S12",
+      "at": 28.73,
+      "pan": 0.32,
+      "gain": 0.21,
+      "voice": "Puck",
+      "style": "Quick surprised grunt landing hard under 1 second, no words.",
+      "text": "Oof!"
+    },
+    {
+      "id": "steve_chuckle",
+      "shot_id": "S14",
+      "at": 33.4,
+      "pan": 0.35,
+      "gain": 0.2,
+      "voice": "Fenrir",
+      "style": "Warm smug chuckle under 1 second, no words.",
+      "text": "Heh-heh!"
+    },
+    {
+      "id": "doom_recoil",
+      "shot_id": "S17",
+      "at": 40.89,
+      "pan": 0.52,
+      "gain": 0.24,
+      "voice": "Fenrir",
+      "style": "Low pained angry growl under 1 second, no words.",
+      "text": "Grrr!"
+    },
+    {
+      "id": "steve_pit_grunt",
+      "shot_id": "S19",
+      "at": 45.0,
+      "pan": 0.5,
+      "gain": 0.23,
+      "voice": "Puck",
+      "style": "Short strained landing grunt under 1 second, no words.",
+      "text": "Ugh!"
+    },
+    {
+      "id": "sam_scoff",
+      "shot_id": "S20",
+      "at": 46.8,
+      "pan": 0.72,
+      "gain": 0.22,
+      "voice": "Orus",
+      "style": "Brief incredulous scoff under 1 second, no words.",
+      "text": "Pfft!"
+    },
+    {
+      "id": "scott_chuckle",
+      "shot_id": "S22",
+      "at": 54.73,
+      "pan": 0.74,
+      "gain": 0.2,
+      "voice": "Puck",
+      "style": "Light goofy chuckle under 1 second, no words.",
+      "text": "Heh!"
+    },
+    {
+      "id": "glamour_giggle",
+      "shot_id": "S23",
+      "at": 56.87,
+      "pan": 0.5,
+      "gain": 0.17,
+      "voice": "Aoede",
+      "style": "Quick amused giggle under 1 second, no words.",
+      "text": "Tee-hee!"
+    },
+    {
+      "id": "sam_sigh",
+      "shot_id": "S24",
+      "at": 59.83,
+      "pan": 0.3,
+      "gain": 0.21,
+      "voice": "Fenrir",
+      "style": "Weary exasperated sigh under 1 second, no words.",
+      "text": "Huff..."
+    },
+    {
+      "id": "russo_smirk",
+      "shot_id": "S26",
+      "at": 64.53,
+      "pan": 0.56,
+      "gain": 0.21,
+      "voice": "Orus",
+      "style": "Sly teasing chuckle under 1 second, no words.",
+      "text": "Heh-heh!"
+    },
+    {
+      "id": "fan_rage_sigh",
+      "shot_id": "S27",
+      "at": 67.86,
+      "pan": 0.5,
+      "gain": 0.21,
+      "voice": "Puck",
+      "style": "Frantic irritated huff under 1 second, no words.",
+      "text": "Gah!"
+    },
+    {
+      "id": "fraud_smirk",
+      "shot_id": "S32",
+      "at": 81.27,
+      "pan": 0.5,
+      "gain": 0.21,
+      "voice": "Orus",
+      "style": "Sly mischievous quiet laugh under 1 second, no words.",
+      "text": "Heh!"
+    }
+  ]
+}

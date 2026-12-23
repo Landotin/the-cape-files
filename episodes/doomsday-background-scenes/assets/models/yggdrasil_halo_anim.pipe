@@ -1,0 +1,11 @@
+# Animated Yggdrasil End-of-Time Rune Halo — seamless 4.0s (96f @ 24fps) Bob GLB clip
+_ho = pipe(2.85, 2.74, 0.09, segs=48) | rot(90, 0, 0)
+_hi = pipe(2.15, 2.08, 0.06, segs=48) | rot(90, 0, 0)
+_sp = [box(0.86, 0.08, 0.08, at=(2.46*cos(a), 0, 2.46*sin(a)), rot=(0, -a, 0)) for a in range(0, 360, 45)]
+rune_halo = _ho | add(_sp) | add(_hi)
+  | rot(0, 90 * t, 0)
+  | move(0, 3.05, 4.82)
+  | smooth()
+  | mat("glow_gold", color=(0.95, 0.78, 0.32), emissive=(0.95, 0.78, 0.32), emission=2.0)
+
+render(frames=96, fps=24)

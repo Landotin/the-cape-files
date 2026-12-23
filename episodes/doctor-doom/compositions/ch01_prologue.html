@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #090b21;
+    }
+    .ch01-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    #overlay-2d-ch01 {
+      pointer-events: none;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="ch01_prologue"
+    data-start="0"
+    data-duration="64"
+    data-width="1920"
+    data-height="1080"
+    data-no-timeline
+  >
+    <canvas id="stage-3d-ch01" class="ch01-canvas" width="1920" height="1080" data-layout-allow-overflow></canvas>
+    <canvas id="overlay-2d-ch01" class="ch01-canvas" width="1920" height="1080" data-layout-allow-overflow></canvas>
+  </div>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="ch01_prologue"] #root') || document.querySelector('[data-composition-id="ch01_prologue"]');
+      const canvas3d = document.getElementById("stage-3d-ch01");
+      const canvas2d = document.getElementById("overlay-2d-ch01");
+      const width = Number(root?.dataset?.width || 1920);
+      const height = Number(root?.dataset?.height || 1080);
+
+      let director = null;
+      let pendingTime = 0;
+
+      window.__hf = window.__hf || { buildReady: {} };
+      window.__hf.buildReady = window.__hf.buildReady || {};
+
+      function boot() {
+        director = window.__CapeMountCh01({ canvas3d, canvas2d, width, height });
+        return director.init().then(() => {
+          director.renderAt(Math.max(0, Math.min(63.99, pendingTime)));
+        });
+      }
+
+      window.__hf.buildReady["ch01_prologue"] = boot();
+
+      window.addEventListener("hf-seek", (e) => {
+        const t = e && e.detail ? Number(e.detail.time || 0) : 0;
+        pendingTime = t;
+        if (director && t < 64.05) {
+          director.renderAt(Math.max(0, Math.min(63.99, t)));
+        }
+      });
+    })();
+  </script>
+</template>

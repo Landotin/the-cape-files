@@ -1,0 +1,22 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets & local-only tooling configs
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+
+# Scratch / temporary render outputs
+scratch/
+*.bak
+*.log
+.DS_Store
+
+# Large episode media (stored in shared Google Drive: "The Cape Files Media")
+episodes/**/*.mp4
+episodes/**/*.wav

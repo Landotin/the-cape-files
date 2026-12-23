@@ -1,0 +1,73 @@
+units("m")
+# High-Detail Sculta Harbor Pier Props:
+#   x=0.0: Beveled Cargo Crate w/ CSG-recessed plank-grooved faces, diagonal brace & forged iron corner brackets!
+#   x=2.0: Bulged Oak Barrel w/ 12 carved vertical stave grooves, 4 riveted iron hoops & recessed lid + bung!
+#   x=3.5: Molded Cast-Iron Mooring Bollard w/ stepped flange base, tie-horn & anchor bolts!
+#   x=5.0: Sculpted Burlap Grain Sack w/ gathered tied neck & rope cinch!
+
+def ring(z, r, n=18) = (z, [(r*cos(i*2*pi/n), r*sin(i*2*pi/n)) for i in range(n)])
+
+# 1. HIGH-DETAIL CARGO CRATE (x=0.0)
+_cr_outer = box(1.12, 0.98, 0.96) | bevel(all, 0.032) | move(0, 0, 0.48)
+_cr_cut_fb = box(0.84, 1.06, 0.70) | move(0, 0, 0.48)
+_cr_cut_lr = box(1.20, 0.70, 0.70) | move(0, 0, 0.48)
+_cr_diag = box(1.06, 0.92, 0.095) | rot(0, 38, 0) | move(0, 0, 0.48) | intersect(box(0.88, 0.94, 0.74) | move(0, 0, 0.48))
+crate_frame = _cr_outer | cut(_cr_cut_fb) | cut(_cr_cut_lr) | add(_cr_diag) | mat("crate_frame", color=(0.35, 0.22, 0.13), metallic=0.04, roughness=0.76)
+
+# Recessed inner panel box with carved horizontal plank seam grooves!
+_cr_core = box(0.96, 0.84, 0.82) | move(0, 0, 0.48)
+_gr1 = box(1.04, 0.92, 0.022) | move(0, 0, 0.30)
+_gr2 = box(1.04, 0.92, 0.022) | move(0, 0, 0.48)
+_gr3 = box(1.04, 0.92, 0.022) | move(0, 0, 0.66)
+crate_inner = _cr_core | cut(_gr1) | cut(_gr2) | cut(_gr3) | mat("crate_panel", color=(0.52, 0.34, 0.20), metallic=0.04, roughness=0.80)
+
+# Forged iron corner L-brackets at all 4 front corners
+_cb0 = box(0.16, 0.06, 0.16) | move(-0.48, -0.48, 0.08)
+_cb1 = box(0.16, 0.06, 0.16) | move( 0.48, -0.48, 0.08)
+_cb2 = box(0.16, 0.06, 0.16) | move(-0.48, -0.48, 0.88)
+_cb3 = box(0.16, 0.06, 0.16) | move( 0.48, -0.48, 0.88)
+crate_iron = _cb0 | add(_cb1) | add(_cb2) | add(_cb3) | mat("cast_iron", color=(0.20, 0.23, 0.28), metallic=0.76, roughness=0.38)
+
+# 2. HIGH-DETAIL STAVE-FLUTED OAK BARREL (x=2.0)
+def fluted_ring(z, r, n=48) = (z, [
+  ((r - 0.013 * (1 - abs(cos(i * 12 * pi / n)))) * cos(i * 2 * pi / n), (r - 0.013 * (1 - abs(cos(i * 12 * pi / n)))) * sin(i * 2 * pi / n))
+  for i in range(n)
+])
+_bar_body = loft([
+  fluted_ring(0.00, 0.26), fluted_ring(0.16, 0.32), fluted_ring(0.42, 0.355),
+  fluted_ring(0.68, 0.32), fluted_ring(0.84, 0.26)
+])
+_lid_recess = cylinder(0.22, 0.06, 18) | move(0, 0, 0.83)
+barrel_wood = (_bar_body | cut(_lid_recess)) | move(2.0, 0, 0) | mat("barrel_wood", color=(0.46, 0.29, 0.17), metallic=0.04, roughness=0.74)
+
+# 4 forged iron bands (top rim, upper mid, lower mid, bottom rim)
+_h0 = (cylinder(0.278, 0.042, 20) | cut(cylinder(0.23, 0.08, 20))) | move(2.0, 0, 0.05)
+_h1 = (cylinder(0.338, 0.048, 20) | cut(cylinder(0.28, 0.08, 20))) | move(2.0, 0, 0.24)
+_h2 = (cylinder(0.338, 0.048, 20) | cut(cylinder(0.28, 0.08, 20))) | move(2.0, 0, 0.60)
+_h3 = (cylinder(0.278, 0.042, 20) | cut(cylinder(0.23, 0.08, 20))) | move(2.0, 0, 0.79)
+barrel_hoops = _h0 | add(_h1) | add(_h2) | add(_h3) | mat("cast_iron", color=(0.18, 0.21, 0.26), metallic=0.78, roughness=0.36)
+
+# 3. HIGH-DETAIL CAST-IRON MOORING BOLLARD (x=3.5) w/ base flange, tie cross-horn & dome cap
+_bol_base = box(0.46, 0.46, 0.07) | bevel(all, 0.02) | move(3.5, 0, 0.035)
+_bol_col = loft([
+  ring(0.05, 0.19, 16), ring(0.36, 0.15, 16), ring(0.42, 0.22, 16),
+  ring(0.48, 0.20, 16), ring(0.52, 0.08, 16)
+]) | move(3.5, 0, 0)
+_bol_horn = cylinder(0.042, 0.46, 10) | rot(0, 90, 0) | move(3.5, 0, 0.31)
+bollard = _bol_base | add(_bol_col) | add(_bol_horn) | mat("cast_iron", color=(0.19, 0.22, 0.27), metallic=0.74, roughness=0.38)
+
+# 4. SCULPTED BURLAP GRAIN SACK (x=5.0) w/ sagging belly, pinched rope neck & flared top ruff!
+def sack_ring(z, rx, ry, n=20) = (z, [
+  ((rx + 0.022*sin(i*6*pi/n))*cos(i*2*pi/n), (ry + 0.018*cos(i*6*pi/n))*sin(i*2*pi/n))
+  for i in range(n)
+])
+sack_body = loft([
+  sack_ring(0.00, 0.34, 0.30),
+  sack_ring(0.18, 0.44, 0.38),
+  sack_ring(0.42, 0.40, 0.35),
+  sack_ring(0.66, 0.26, 0.23),
+  sack_ring(0.76, 0.13, 0.12),
+  sack_ring(0.89, 0.21, 0.18)
+]) | move(5.0, 0, 0) | mat("burlap", color=(0.74, 0.64, 0.44), metallic=0.0, roughness=0.90)
+
+sack_tie = (cylinder(0.155, 0.055, 16) | cut(cylinder(0.10, 0.09, 16))) | move(5.0, 0, 0.76) | mat("rope_tie", color=(0.48, 0.36, 0.20), metallic=0.0, roughness=0.88)

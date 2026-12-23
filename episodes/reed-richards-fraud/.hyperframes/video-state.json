@@ -1,0 +1,2475 @@
+{
+  "version": 1,
+  "historyId": "0691b312-9dda-4a46-8470-3919e0755ebb",
+  "currentRevision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+  "pendingChanges": false,
+  "files": {
+    "assets/audio/edit_segments.json": {
+      "hash": "0a35d00c4ab77c554bf34570339b0a9eac341074d2d43353799be2a0625a79c2",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/0a/0a35d00c4ab77c554bf34570339b0a9eac341074d2d43353799be2a0625a79c2"
+    },
+    "assets/audio/edit_segments_v1.json": {
+      "hash": "5264a3c71aac2c2941480f458a36ac3625c7a4b6e56ccd0511de73d15997ab2d",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/52/5264a3c71aac2c2941480f458a36ac3625c7a4b6e56ccd0511de73d15997ab2d"
+    },
+    "assets/audio/narration_words.json": {
+      "hash": "231ae87d5a3afde18078214894fc417398fba6185fbd8d94d0afc4ffb0356482",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/23/231ae87d5a3afde18078214894fc417398fba6185fbd8d94d0afc4ffb0356482"
+    },
+    "assets/audio/raw_words.json": {
+      "hash": "4c8c1cb9ea5ced6dfabf92dc6ca4b4b1c75cb7d763fc1fba649dd9273bdb33aa",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/4c/4c8c1cb9ea5ced6dfabf92dc6ca4b4b1c75cb7d763fc1fba649dd9273bdb33aa"
+    },
+    "assets/audio/raw_words_v2.json": {
+      "hash": "29ccb605c20b969be12f9b4370708548a1fb3aa0ffa555b5b455ed466e45ff7f",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/29/29ccb605c20b969be12f9b4370708548a1fb3aa0ffa555b5b455ed466e45ff7f"
+    },
+    "assets/models/doom_throne.glb": {
+      "hash": "65a5da417b9330f1e79aa92e694ca008d44bf830e6e54355daf108c5c4edf0a6",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/65/65a5da417b9330f1e79aa92e694ca008d44bf830e6e54355daf108c5c4edf0a6"
+    },
+    "assets/models/doom_throne.pipe": {
+      "hash": "6187a0ca84264484f729804b3164824632e49b6528bfafa0b45a25b95000c7cb",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/61/6187a0ca84264484f729804b3164824632e49b6528bfafa0b45a25b95000c7cb"
+    },
+    "assets/models/fraud_rubber_stamp.glb": {
+      "hash": "6c40dc837bfc129a114e7f32402817748795a09d31bbc280e06272091767eecc",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/6c/6c40dc837bfc129a114e7f32402817748795a09d31bbc280e06272091767eecc"
+    },
+    "assets/models/fraud_rubber_stamp.pipe": {
+      "hash": "46506c5223209eb6df8202b63aec514d86d8c559a73d74789d7c6f8c45d03a6d",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/46/46506c5223209eb6df8202b63aec514d86d8c559a73d74789d7c6f8c45d03a6d"
+    },
+    "assets/models/mit_diploma_pedestal.glb": {
+      "hash": "b78863c89cef31fc67931770a0064323a3e9ac2a661323b646d289094bc5201e",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/b7/b78863c89cef31fc67931770a0064323a3e9ac2a661323b646d289094bc5201e"
+    },
+    "assets/models/mit_diploma_pedestal.pipe": {
+      "hash": "f89a40476168cf7d06c445c216c2ed27aed0f0da26d4e047ec9e932937958165",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/f8/f89a40476168cf7d06c445c216c2ed27aed0f0da26d4e047ec9e932937958165"
+    },
+    "assets/models/plasma_cannon.glb": {
+      "hash": "34a46100eae2bd77817685769e587b9608a6484354724e81d3131895c44f9d27",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/34/34a46100eae2bd77817685769e587b9608a6484354724e81d3131895c44f9d27"
+    },
+    "assets/models/plasma_cannon.pipe": {
+      "hash": "b698de4d25e860296be641679b775ae59df7f01a9b94a0c3347c6d23a996edea",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/b6/b698de4d25e860296be641679b775ae59df7f01a9b94a0c3347c6d23a996edea"
+    },
+    "assets/models/stasis_pod.glb": {
+      "hash": "a50b21a86d4e136433cdd1cdadfca128dc60dffa79ac738a9348a301740cd12c",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/a5/a50b21a86d4e136433cdd1cdadfca128dc60dffa79ac738a9348a301740cd12c"
+    },
+    "assets/models/stasis_pod.pipe": {
+      "hash": "a6d952349d3ad559a792c24b19f79e4e9ffb51ac22895b23b93bda036fd63e87",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/a6/a6d952349d3ad559a792c24b19f79e4e9ffb51ac22895b23b93bda036fd63e87"
+    },
+    "compositions/ch01_reed_fraud.html": {
+      "hash": "c04981045d9932bb2ddcc0840ec80632b551302f2143868fa794fdf9dbc966ab",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/c0/c04981045d9932bb2ddcc0840ec80632b551302f2143868fa794fdf9dbc966ab"
+    },
+    "direction/STORYBOARD.md": {
+      "hash": "4bbcf0780d10e3832bb6eb19148e2dc154709ce7b7bef0946a288d20b37b14dc",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/4b/4bbcf0780d10e3832bb6eb19148e2dc154709ce7b7bef0946a288d20b37b14dc"
+    },
+    "direction/aistudio_prompts.md": {
+      "hash": "934fd70880f3fd1dd92b3706efbf0daced7f5e72fe90d9d6f03df4a98bffd7f8",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/93/934fd70880f3fd1dd92b3706efbf0daced7f5e72fe90d9d6f03df4a98bffd7f8"
+    },
+    "direction/ch01_audio.json": {
+      "hash": "6101aa4f476f5bb3074e470a8b4fd6c7acf600d85f98f2d661e2bba7649e7cd5",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/61/6101aa4f476f5bb3074e470a8b4fd6c7acf600d85f98f2d661e2bba7649e7cd5"
+    },
+    "direction/research_brief.md": {
+      "hash": "0dd401fb39d3744dc61aae681b3d2a6d97dc0f2560e1b66a623c788f7a5f676e",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/0d/0dd401fb39d3744dc61aae681b3d2a6d97dc0f2560e1b66a623c788f7a5f676e"
+    },
+    "direction/script.txt": {
+      "hash": "7fbff2228f25f980a5427d1335971e618d0b97ceadf38e8e53ca3952295a37c4",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/7f/7fbff2228f25f980a5427d1335971e618d0b97ceadf38e8e53ca3952295a37c4"
+    },
+    "index.html": {
+      "hash": "fd230ecf9c9f85247a7383d5a5c1b86ae9250ab967979c716509e5a2d5143e2e",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/fd/fd230ecf9c9f85247a7383d5a5c1b86ae9250ab967979c716509e5a2d5143e2e"
+    },
+    "manifest/cast.js": {
+      "hash": "9bd64a67d8262878fcf71dde4fdd6b2e93d1c85b78a4299ca34713e9e35b3626",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/9b/9bd64a67d8262878fcf71dde4fdd6b2e93d1c85b78a4299ca34713e9e35b3626"
+    },
+    "manifest/ch01_shots.js": {
+      "hash": "cdd6966040dff1d76a489d1fbbd3b69911901a8346f390c927ca527a0f405b97",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/cd/cdd6966040dff1d76a489d1fbbd3b69911901a8346f390c927ca527a0f405b97"
+    },
+    "manifest/lighting.js": {
+      "hash": "ce30a7a276a1a8d059d02b50861c9741c67c24358efe2f3078f6a04c0e235ac9",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/ce/ce30a7a276a1a8d059d02b50861c9741c67c24358efe2f3078f6a04c0e235ac9"
+    },
+    "manifest/narration.json": {
+      "hash": "81ccc71c4f9b3eb61e1f997e1f6104555a2570e94720b28816886182666fa848",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/81/81ccc71c4f9b3eb61e1f997e1f6104555a2570e94720b28816886182666fa848"
+    },
+    "scratch/bob_doom_throne.png": {
+      "hash": "8ec8f68546e724f9530a542a2d403bc967dd64ad63e1719807613d86f5525c33",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/8e/8ec8f68546e724f9530a542a2d403bc967dd64ad63e1719807613d86f5525c33"
+    },
+    "scratch/bob_fraud_rubber_stamp.png": {
+      "hash": "cc7e9ab9d996139e50bb5c7f18d661c32fb6a8cae5baa8db1a2c01db1be5fa77",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/cc/cc7e9ab9d996139e50bb5c7f18d661c32fb6a8cae5baa8db1a2c01db1be5fa77"
+    },
+    "scratch/bob_mit_diploma_pedestal.png": {
+      "hash": "2f95ac6fd92663e024b3adbda4bd3d787375fd8a94470bf8d7bb26e97f658f1d",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/2f/2f95ac6fd92663e024b3adbda4bd3d787375fd8a94470bf8d7bb26e97f658f1d"
+    },
+    "scratch/bob_plasma_cannon.png": {
+      "hash": "53a5fc04eeae5a110944a5d25061f7bd3dda78dfacd5ff78dd83d6db10bbbc19",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/53/53a5fc04eeae5a110944a5d25061f7bd3dda78dfacd5ff78dd83d6db10bbbc19"
+    },
+    "scratch/bob_stasis_pod.png": {
+      "hash": "24a79877de3411e1f9c8b41dd9d6f2b259883ced190f8f4fec37f04981d3195c",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/24/24a79877de3411e1f9c8b41dd9d6f2b259883ced190f8f4fec37f04981d3195c"
+    },
+    "sets/_set_utils.js": {
+      "hash": "3b76adbb547f5bf28b14b1095721776398c6388c8fd6cfa783152441cd5232aa",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/3b/3b76adbb547f5bf28b14b1095721776398c6388c8fd6cfa783152441cd5232aa"
+    },
+    "sets/set_battleworld_throne.js": {
+      "hash": "59ab9bffa62e6ad4c5982d6e6644940933a57b67b7c3cc3296948b51c47d9fb1",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/59/59ab9bffa62e6ad4c5982d6e6644940933a57b67b7c3cc3296948b51c47d9fb1"
+    },
+    "sets/set_baxter_lab.js": {
+      "hash": "8fb25fada1cbb56572a8dc9fb7b589e46ff966a9aed6e95eba209b89f363eb64",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/8f/8fb25fada1cbb56572a8dc9fb7b589e46ff966a9aed6e95eba209b89f363eb64"
+    },
+    "sets/set_cannon_earth_edge.js": {
+      "hash": "1a57866a13cb7b908342d93469afd32e862fc6e7ce99d3ed7e5b556b25105035",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/1a/1a57866a13cb7b908342d93469afd32e862fc6e7ce99d3ed7e5b556b25105035"
+    },
+    "sets/set_comment_desk.js": {
+      "hash": "060d0c12338ed1c74927ad7f0b39b75ba5fe82de5b37872e749b34b407d44129",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/06/060d0c12338ed1c74927ad7f0b39b75ba5fe82de5b37872e749b34b407d44129"
+    },
+    "sets/set_doomstadt_exterior.js": {
+      "hash": "145eca60ed36abfc5a5b45866b468288f0aac34b8ee14624ae2cb93e14144850",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/14/145eca60ed36abfc5a5b45866b468288f0aac34b8ee14624ae2cb93e14144850"
+    },
+    "sets/set_doomstadt_vault.js": {
+      "hash": "996433747bc36d1065c2fbf2f3be69cb5850bf0950caff3ed0f64a281011c159",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/99/996433747bc36d1065c2fbf2f3be69cb5850bf0950caff3ed0f64a281011c159"
+    },
+    "src/cast_gear.js": {
+      "hash": "f94417285060af7c094ce4907d394147eb225515fa2e04da48323fb1032abdc6",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/f9/f94417285060af7c094ce4907d394147eb225515fa2e04da48323fb1032abdc6"
+    },
+    "src/episode_entry.js": {
+      "hash": "b91675209b8e8ccc5e031f993444aa1b756afd88ec77faf08d6e5c2bbd9b17f3",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/b9/b91675209b8e8ccc5e031f993444aa1b756afd88ec77faf08d6e5c2bbd9b17f3"
+    },
+    "src/vfx_2d.js": {
+      "hash": "faa69fb7363db57e43e25bf78516adffb4bfecbffd7de2d9eb1b597e6bce34b6",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/fa/faa69fb7363db57e43e25bf78516adffb4bfecbffd7de2d9eb1b597e6bce34b6"
+    },
+    "assets/audio/music.wav": {
+      "hash": "686f1b7b63a82f9cc6461abb5835b4f02130e9908d78cfd50ab3a28d6ec8b4b5",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/68/686f1b7b63a82f9cc6461abb5835b4f02130e9908d78cfd50ab3a28d6ec8b4b5"
+    },
+    "assets/audio/narration.mp3": {
+      "hash": "ad39cb2270e26d607d7ee4ffbd016ae6dd01005727cd45e32a516b31a6c5115b",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/ad/ad39cb2270e26d607d7ee4ffbd016ae6dd01005727cd45e32a516b31a6c5115b"
+    },
+    "assets/audio/narration.wav": {
+      "hash": "97e5a1e9efaf2f2572dd4e2295b4247b9b10b4d83c10f64171781b3f6c0acc6c",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/97/97e5a1e9efaf2f2572dd4e2295b4247b9b10b4d83c10f64171781b3f6c0acc6c"
+    },
+    "assets/audio/narration_ai_studio_raw.wav": {
+      "hash": "8c7eb32e4f38d6b3310c0bba872414f29ec619943c6a37c516b40dd821f511a2",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/8c/8c7eb32e4f38d6b3310c0bba872414f29ec619943c6a37c516b40dd821f511a2"
+    },
+    "assets/audio/narration_ai_studio_raw_v1.wav": {
+      "hash": "02a689dc34170dc49e4a216821aefe56904c8a2a7dbc9cbb2828141b2720a04c",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/02/02a689dc34170dc49e4a216821aefe56904c8a2a7dbc9cbb2828141b2720a04c"
+    },
+    "assets/audio/narration_pre_pad.wav": {
+      "hash": "442a67d1f11bb66918408ae8e8566eb562a978dd93340eeca65f9181da55a680",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/44/442a67d1f11bb66918408ae8e8566eb562a978dd93340eeca65f9181da55a680"
+    },
+    "assets/audio/narration_v1.mp3": {
+      "hash": "015d06103b9c30f7e424055137420f64bdeac78e98800408c9011539a55c12a0",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/01/015d06103b9c30f7e424055137420f64bdeac78e98800408c9011539a55c12a0"
+    },
+    "assets/audio/narration_v1.wav": {
+      "hash": "460ed132a49db2818d3f258325b8ca9a3ef5292e66f34ad6b314d648838038ca",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/46/460ed132a49db2818d3f258325b8ca9a3ef5292e66f34ad6b314d648838038ca"
+    },
+    "assets/audio/sfx.wav": {
+      "hash": "987350f7d85d138873f827191c0e88187720da4651c90382f417c2286818b878",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/98/987350f7d85d138873f827191c0e88187720da4651c90382f417c2286818b878"
+    },
+    "assets/bundles/episode_bundle.js": {
+      "hash": "9d784a03ee64d8abba4ed8ca406b30d29aa3b7a05f5918656089b2169cd7e70f",
+      "content": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/9d/9d784a03ee64d8abba4ed8ca406b30d29aa3b7a05f5918656089b2169cd7e70f"
+    }
+  },
+  "revisions": {
+    "5b897e4d-6168-4ea2-9092-065c433cb8e8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797918847847,
+      "endedAt": 1797918847864,
+      "files": {
+        "assets/bundles/episode_bundle.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/fd/fdb83e1ac366947aadc23c36b487a7bcfa8b1cc201e1decbada0828882195c0f",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/62/62f39842f6c94e2b898840c0573f61c6256e48fdffe4f555eea92d25321fb398"
+        },
+        "assets/models/mit_diploma_pedestal.glb": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/69/69a543f3c6813942dfde506a3223859fa9d604f38f67d83fd105f65b617c5d4d",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/b7/b78863c89cef31fc67931770a0064323a3e9ac2a661323b646d289094bc5201e"
+        },
+        "assets/models/mit_diploma_pedestal.pipe": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/24/24dc5a3a127f67d27a5b9a0fbcd0bb323b08737f51ff597a4fc48f52352b0904",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/f8/f89a40476168cf7d06c445c216c2ed27aed0f0da26d4e047ec9e932937958165"
+        },
+        "manifest/cast.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/60/60da4fc95b937a5f2d07de59423626069367d7f32f8fd9a6c2fb1985f43b4f4c",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/9b/9bd64a67d8262878fcf71dde4fdd6b2e93d1c85b78a4299ca34713e9e35b3626"
+        },
+        "manifest/ch01_shots.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/2f/2fece637a2760350559e678e813c2ee644dbc35801a9bf1a644eb2c22e105e66",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/23/239779867e7da635e0d1162499e7af1a13071fceb49269d6360639f9fb378e76"
+        },
+        "scratch/bob_mit_diploma_pedestal.png": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/c2/c2bd91df362066ddb7ebdec69eec6c5624567653089d5a0f661b0ed115f8bda9",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/2f/2f95ac6fd92663e024b3adbda4bd3d787375fd8a94470bf8d7bb26e97f658f1d"
+        },
+        "sets/set_battleworld_throne.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/8b/8b0bff3124270634275e3e803774b197936c9dd43eae70db396e6b243b2c3096",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/59/59ab9bffa62e6ad4c5982d6e6644940933a57b67b7c3cc3296948b51c47d9fb1"
+        },
+        "sets/set_baxter_lab.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/ee/ee78861c4a2de7fb7759e0a0d717941f5fc65566fe6b8bcea898b20849e54904",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/e6/e619e64b2dd657401ccff6d0c8fce82afdbbdf75b33375c0cca2dd62cf5137df"
+        },
+        "sets/set_cannon_earth_edge.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/f9/f9905a7a61cec0ccfb65481412a75ce1139f26900ff8fac051e58751cd2d3fb7",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/1a/1a57866a13cb7b908342d93469afd32e862fc6e7ce99d3ed7e5b556b25105035"
+        },
+        "sets/set_comment_desk.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/5e/5e4a688484a43e7c0dd394cbd4fd3e6a0718e3b451cb672ae4289706db00c857",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/08/0894e5f051ea4317b62c024b4d7c3025637d26c7dc38fee14e8b8b4f65439577"
+        },
+        "sets/set_doomstadt_vault.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/09/0977d2a1724ef2c9cb2f63eae845e8160f368e61ecacc45746232e0f60526569",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/99/996433747bc36d1065c2fbf2f3be69cb5850bf0950caff3ed0f64a281011c159"
+        },
+        "src/cast_gear.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/e5/e5b9b61b2377fde13cda7ecd5b9567dd1a9ffc1acb166073ba3ae97fbd1a2754",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/f9/f94417285060af7c094ce4907d394147eb225515fa2e04da48323fb1032abdc6"
+        },
+        "src/vfx_2d.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/5d/5da0750f145e96ddb39e20f5419ff17a0dcd32ef92acd3b67e81b9ea92931659",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/fa/faa69fb7363db57e43e25bf78516adffb4bfecbffd7de2d9eb1b597e6bce34b6"
+        }
+      }
+    },
+    "d09097df-ceca-4dd7-a7b7-87260aa910ee": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797919097660,
+      "endedAt": 1797919097673,
+      "files": {
+        "assets/bundles/episode_bundle.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/62/62f39842f6c94e2b898840c0573f61c6256e48fdffe4f555eea92d25321fb398",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/9d/9d784a03ee64d8abba4ed8ca406b30d29aa3b7a05f5918656089b2169cd7e70f"
+        },
+        "manifest/ch01_shots.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/23/239779867e7da635e0d1162499e7af1a13071fceb49269d6360639f9fb378e76",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/cd/cdd6966040dff1d76a489d1fbbd3b69911901a8346f390c927ca527a0f405b97"
+        },
+        "sets/set_baxter_lab.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/e6/e619e64b2dd657401ccff6d0c8fce82afdbbdf75b33375c0cca2dd62cf5137df",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/8f/8fb25fada1cbb56572a8dc9fb7b589e46ff966a9aed6e95eba209b89f363eb64"
+        },
+        "sets/set_comment_desk.js": {
+          "before": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/08/0894e5f051ea4317b62c024b4d7c3025637d26c7dc38fee14e8b8b4f65439577",
+          "after": "/home/jed/.cache/hyperframes/history/0691b312-9dda-4a46-8470-3919e0755ebb/blobs/06/060d0c12338ed1c74927ad7f0b39b75ba5fe82de5b37872e749b34b407d44129"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "444801d0-ff46-43db-bcd3-dcac2eab9667"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "444801d0-ff46-43db-bcd3-dcac2eab9667",
+        "scope": "project",
+        "report": "/media/jed/04906F4E906F45701/The Cape Files/episodes/reed-richards-fraud/.hyperframes/artifacts/checks/444801d0-ff46-43db-bcd3-dcac2eab9667.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 120000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797918075478,
+        "contentHash": "a8a156d114cd892a190641f3479ebb242e127df0126cc392bc8c24fdc3724a7d",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+      "id": "3001338c-10c6-4756-ac43-afcce6db3153-5"
+    },
+    "revisions": {
+      "5b897e4d-6168-4ea2-9092-065c433cb8e8": [
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-0",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-00-at-0.875s.png",
+          "time": 0.875,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866886,
+          "contentHash": "a8b1955395fb78dd7cc7e59bb2f4ad6db7b90266e651d4bdd37d4b2f4a7ab9b9",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-1",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-01-at-2.667s.png",
+          "time": 2.667,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866886,
+          "contentHash": "b937be500f95afdfa937383f189b7063a90916d4af20129a1466bc2e263bf5a0",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-2",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-02-at-4.542s.png",
+          "time": 4.542,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866887,
+          "contentHash": "5fe06f36bbc428da565bc1d915ea653888692cac6030fa55128d67478f44e15e",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-3",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-03-at-6.458s.png",
+          "time": 6.458,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866887,
+          "contentHash": "9c68bf5ea4e5323cb0afe920556427185fccafb03181c0ef1378fdd1580fbc7e",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-4",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-04-at-8.333s.png",
+          "time": 8.333,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866887,
+          "contentHash": "9d82fb6329629eed9beb126841a72cc1aa0eca331218addd793876593d735201",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-5",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-05-at-10.125s.png",
+          "time": 10.125,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866887,
+          "contentHash": "a0aca36556a0bb3c425ba7c3c3d747b12dc0e68e7a46b6831ec8e788121d0584",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-6",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-06-at-11.792s.png",
+          "time": 11.792,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866887,
+          "contentHash": "e203898b1f6f0a51ae069b7b6ea2cf4b57e31a66b8d8c5ab0a1235b52e3e68c8",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-7",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-07-at-13.396s.png",
+          "time": 13.396,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866888,
+          "contentHash": "18180c0303fe26b89cba774e4565af15c3c3acc1ca1cc37f63757fb378a9ca65",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-8",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-08-at-15.146s.png",
+          "time": 15.146,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866888,
+          "contentHash": "d67ae518d99acd00d8c59d2d49ee86223a135291ee4ac47b132875fe32cbdc8d",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-9",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-09-at-16.917s.png",
+          "time": 16.917,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866888,
+          "contentHash": "4028b0480423d83c1efab663b22ae985f1959021a71ab203f41823c3e5e1df37",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-10",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-10-at-18.875s.png",
+          "time": 18.875,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866888,
+          "contentHash": "e3351b41b80d325296869b1b2522fd847693a11318d32aeccf39e8ed11a6358a",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-11",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-11-at-21.5s.png",
+          "time": 21.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866889,
+          "contentHash": "3c13a64e545854aa47c6d4be4ac268b145f502ce7317b1e441e32c97c0a2fba6",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-12",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-12-at-24s.png",
+          "time": 24,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866889,
+          "contentHash": "d0d272118ffbf0a38bc8d0b2fa07e1f92e41bbc2f82d9ed54be0b34f036b2c75",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-13",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-13-at-26s.png",
+          "time": 26,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866889,
+          "contentHash": "ca610b57dbe0b2d9bfc796f6d2bd5c4c7c3f0ddc258b2429c07598f63c10e110",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-14",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-14-at-27.917s.png",
+          "time": 27.917,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866889,
+          "contentHash": "50c1d14a9a9962d6be0e31ad39225363cc8c493bf5db7734fa70aa4e57238f21",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-15",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-15-at-29.792s.png",
+          "time": 29.792,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866890,
+          "contentHash": "34a3c0db2cd96f16f7ae93a9f30093a069645cf95ed04d6f326a6e4272e4100e",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-16",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-16-at-31.75s.png",
+          "time": 31.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866890,
+          "contentHash": "263d702f78d649342b4e6dc3baa83af2d51b5ea4bbe33a00a8fe8ae79f057f68",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-17",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-17-at-34.167s.png",
+          "time": 34.167,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866890,
+          "contentHash": "04e1912b14384632af3b6eb37d410a631c67e034218e6dcaf6b8a8a15ce87a78",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-18",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-18-at-36.583s.png",
+          "time": 36.583,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866890,
+          "contentHash": "2792686eb357bcfdf1eab62deb71c8ab22cb5d8a2dca3359a79ab38262c928ec",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-19",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-19-at-38.542s.png",
+          "time": 38.542,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866890,
+          "contentHash": "9ef207ac3bd0013cb69d9c22ae43aeeac0ca0597923849716f73acf6f067a0a1",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-20",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-20-at-40.958s.png",
+          "time": 40.958,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866890,
+          "contentHash": "a7db18b9bb56839dc489f72c0c465519af1b0f0a6f9e94fd2dd118541154c6db",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-21",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-21-at-43.104s.png",
+          "time": 43.104,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866890,
+          "contentHash": "0655acc574acffffbad04797ca8c1ae359ba55d9f8c9b7f1e49400932c445fed",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-22",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-22-at-44.479s.png",
+          "time": 44.479,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866891,
+          "contentHash": "3459d2d7ccfe057bbfacb3b799e7879c6bc87a4c9ee84030efcc4542918f35d4",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-23",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-23-at-45.958s.png",
+          "time": 45.958,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866891,
+          "contentHash": "947bf4a3ba1d86bb25f7e03b69eeb2ac33863ba5847c148cebce9c8c4344b459",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-24",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-24-at-47.5s.png",
+          "time": 47.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866891,
+          "contentHash": "31ad801a6085aa29fcdabdfef0171b6c73b554db4319164a12974908d5adf782",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-25",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-25-at-49.042s.png",
+          "time": 49.042,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866891,
+          "contentHash": "d5a5d8fe8c185c27662449fe26c62dc1fe3c51eb2aeffa200adb32dc04b487f7",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-26",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-26-at-50.625s.png",
+          "time": 50.625,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866891,
+          "contentHash": "cc381efbe2dd52afef6156808cbe325a25ecb356f50272e6c244dbdc7dec454e",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-27",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-27-at-52.542s.png",
+          "time": 52.542,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866892,
+          "contentHash": "990936ab9c5fdefbb0a8bb4931189fa93e84b466ef56dac5f653155fb5e644f9",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-28",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-28-at-54.375s.png",
+          "time": 54.375,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866892,
+          "contentHash": "16478a538e6424013832fa8234418dd6f68d4a83696ff8ccf71eb96d87692dff",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-29",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-29-at-55.833s.png",
+          "time": 55.833,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866892,
+          "contentHash": "bd302cd59390069c642c7b7bb6d08b74ccf3184e2ff72e015a1b4de2395a15dc",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-30",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-30-at-57.75s.png",
+          "time": 57.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866892,
+          "contentHash": "c8355067eafe57e16d9b66131e2f3817611a04be7ba8f1fa6ce19606ff2f0046",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-31",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-31-at-60.042s.png",
+          "time": 60.042,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866892,
+          "contentHash": "50e3993153d51c4e8ef24088a306e3282f1a81cac2ac99c821bed918825aefa4",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-32",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-32-at-62.292s.png",
+          "time": 62.292,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866893,
+          "contentHash": "e5ed0856d9a499115d6f0b0505fb49be41d700fa5b12888fdbfc4d78bb3c38f7",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-33",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-33-at-64.208s.png",
+          "time": 64.208,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866893,
+          "contentHash": "fff4179cde0993eac92d0c0034cb8297010ffe58e97b26d71ae4d0a551906a09",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-34",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-34-at-65.792s.png",
+          "time": 65.792,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866893,
+          "contentHash": "a17032d5383d227c58b5899fcf0722e4a031b5bd576efbc05eeb60ac873fdb3f",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-35",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-35-at-67.771s.png",
+          "time": 67.771,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866893,
+          "contentHash": "55f727afcb8ecd7c513259413a138668ed70b5b1ddaa8341a9e68c46aeb1f476",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-36",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-36-at-69.729s.png",
+          "time": 69.729,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866894,
+          "contentHash": "521dbcf6fb6661658fbe02b83ab3a17d291a699bc163e2de1da3fa980e3d54d7",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-37",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-37-at-71.208s.png",
+          "time": 71.208,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866895,
+          "contentHash": "24b53832a2bc4ddec9831431a19ccadeeaeeea61c585b7eeaab30b11706f1098",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-38",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-38-at-73.083s.png",
+          "time": 73.083,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866895,
+          "contentHash": "6b70e72016257ccade83ebdfd20cded79515726427b5b2315a4de93a67ab4bcd",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-39",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-39-at-75.167s.png",
+          "time": 75.167,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866895,
+          "contentHash": "d43bba61a3cd0c0d73119bd89cb74e3d05aa74f2d8c2eb09fc7a69ddd48f15af",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-40",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-40-at-77.542s.png",
+          "time": 77.542,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866896,
+          "contentHash": "5521bee348dfcc10919df65be3b44b632419689c400ae32758851ab7f7e555e6",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-41",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-41-at-6.25s.png",
+          "time": 6.25,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866896,
+          "contentHash": "240d6405f0a3b5c49e53766d55be7c13b0350825af917ce3a5890e934e2ac5c1",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-42",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-42-at-24.2s.png",
+          "time": 24.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866896,
+          "contentHash": "18b32efa45a48edcba50fbc342cc457033d31ad9e077e419ed56eef58c25fbb7",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-43",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-43-at-30s.png",
+          "time": 30,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866896,
+          "contentHash": "87f9a9c3282fdfb8d3a435c59b97846f79291387ec3fd8cc3feabb8b1a472dbb",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-44",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-44-at-47.45s.png",
+          "time": 47.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866896,
+          "contentHash": "b7c19e45580f29f939836515a2181f1a017062769a726bbe21dbe5efc8c96c73",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-45",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-45-at-50.65s.png",
+          "time": 50.65,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866897,
+          "contentHash": "dd4cd4117cf764ad26bfb0c9660faac92b44d1da09aa99930f30c764f34e02e7",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-46",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-46-at-67.85s.png",
+          "time": 67.85,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866897,
+          "contentHash": "ff9da2d5c1c19e7712eb9405c679ed62cb3ae0505737436945540d6f7e1a21f2",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-47",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-47-at-77.6s.png",
+          "time": 77.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866897,
+          "contentHash": "5077c731163598fa7e8fa518e7b2243e3271d4c20b5aa25b0ed8c09d3f58d644",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "22bb7b8c-67c1-4abc-a9ca-7d66b2ce4dc1-48",
+          "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r2/raw/frame-48-at-78.75s.png",
+          "time": 78.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797918866897,
+          "contentHash": "b882d34eb8424f1d6fded154840c24330030f453fd411e02f75f14d60089aa35",
+          "revision": "5b897e4d-6168-4ea2-9092-065c433cb8e8",
+          "inputFingerprint": "97e02b346b236b672ef56b72936da57049f58bcfb7ed98d00f471e316122a6a6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "d09097df-ceca-4dd7-a7b7-87260aa910ee": [
+        {
+          "scope": "full",
+          "id": "3001338c-10c6-4756-ac43-afcce6db3153-0",
+          "image": "/media/jed/04906F4E906F45701/The Cape Files/scratch/reed_audit_r3/frame-00-at-16.917s.png",
+          "time": 16.917,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797919103200,
+          "contentHash": "849c7438fedc8e4eb1f6ebb7ef5c0737c6e0c8e6185d60781c482c78a3da20bd",
+          "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+          "inputFingerprint": "3b8d96be6097d78a576c0d245cfc34e73ae19bed96e5c90506818919ff930aef",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3001338c-10c6-4756-ac43-afcce6db3153-1",
+          "image": "/media/jed/04906F4E906F45701/The Cape Files/scratch/reed_audit_r3/frame-01-at-43.104s.png",
+          "time": 43.104,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797919103201,
+          "contentHash": "721193716a5732a2a4147edf4b96b2a3411cb3935c5b285685222c19dc27adde",
+          "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+          "inputFingerprint": "3b8d96be6097d78a576c0d245cfc34e73ae19bed96e5c90506818919ff930aef",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3001338c-10c6-4756-ac43-afcce6db3153-2",
+          "image": "/media/jed/04906F4E906F45701/The Cape Files/scratch/reed_audit_r3/frame-02-at-45.958s.png",
+          "time": 45.958,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797919103202,
+          "contentHash": "e15203a829b4a5f025bec060acdf55e7596428f9f0d100e18bc32a3b26db4bf9",
+          "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+          "inputFingerprint": "3b8d96be6097d78a576c0d245cfc34e73ae19bed96e5c90506818919ff930aef",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3001338c-10c6-4756-ac43-afcce6db3153-3",
+          "image": "/media/jed/04906F4E906F45701/The Cape Files/scratch/reed_audit_r3/frame-03-at-57.75s.png",
+          "time": 57.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797919103202,
+          "contentHash": "d9510650d1bd018b0465b9a6a765ae9033f7c9d495ef7616266bf14b9505c705",
+          "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+          "inputFingerprint": "3b8d96be6097d78a576c0d245cfc34e73ae19bed96e5c90506818919ff930aef",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3001338c-10c6-4756-ac43-afcce6db3153-4",
+          "image": "/media/jed/04906F4E906F45701/The Cape Files/scratch/reed_audit_r3/frame-04-at-60.042s.png",
+          "time": 60.042,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797919103202,
+          "contentHash": "122d9b0f167cd4279b53c0309e07803d52209992b1acd8ccdb5dfa3b5079a635",
+          "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+          "inputFingerprint": "3b8d96be6097d78a576c0d245cfc34e73ae19bed96e5c90506818919ff930aef",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3001338c-10c6-4756-ac43-afcce6db3153-5",
+          "image": "/media/jed/04906F4E906F45701/The Cape Files/scratch/reed_audit_r3/frame-05-at-78.75s.png",
+          "time": 78.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797919103202,
+          "contentHash": "b882d34eb8424f1d6fded154840c24330030f453fd411e02f75f14d60089aa35",
+          "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee",
+          "inputFingerprint": "3b8d96be6097d78a576c0d245cfc34e73ae19bed96e5c90506818919ff930aef",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-0",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-00-at-0.875s.png",
+        "time": 0.875,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114298,
+        "contentHash": "3eb78b934b96d1538745c1090817a93693a874ee5a08b6f43712ebbc3ac280cf",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-1",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-01-at-2.667s.png",
+        "time": 2.667,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114298,
+        "contentHash": "6f7b80b42c9dd20a6c0722df09047ee2ebae7fdde0e4535743b6edbb54dfb90f",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-2",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-02-at-4.542s.png",
+        "time": 4.542,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114298,
+        "contentHash": "e85acaa8f3f5e95c4247c11bf00bbbed54eb7feff8de083f8e7f408669fa2a65",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-3",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-03-at-6.458s.png",
+        "time": 6.458,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114298,
+        "contentHash": "1cf8fe6af50d4b112103504caafa116a87dc7f8d30271dbbc371ad14962a6a0a",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-4",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-04-at-8.333s.png",
+        "time": 8.333,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114298,
+        "contentHash": "a6eb232b4bb5ae5da22e42d95f3022d6d4c4b5db3b457828521fee9a61b5ad5c",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-5",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-05-at-10.125s.png",
+        "time": 10.125,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "627091edbc94360e06493ff6c3bcd4fd7c388fb1104eda4881b2d91507835b87",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-6",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-06-at-11.792s.png",
+        "time": 11.792,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "f44847d32c1247cd55f04f72046cadc9b727a001141737c9145ca63ae4b5024e",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-7",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-07-at-13.396s.png",
+        "time": 13.396,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "dc5be25b8cd7d759d17c36c96d94e9428c00f7243ddcc2e57fbdb86de58665a9",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-8",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-08-at-15.146s.png",
+        "time": 15.146,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "a3209e54cd5fc3dd35316258bf1459893c67f85e08e4980e01f3c1e14d6eaa64",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-9",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-09-at-16.917s.png",
+        "time": 16.917,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "19df68bb216f28a9428b5cef8b8ad4cb312926de0032522da28e2b2d5118e27e",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-10",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-10-at-18.875s.png",
+        "time": 18.875,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "e3351b41b80d325296869b1b2522fd847693a11318d32aeccf39e8ed11a6358a",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-11",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-11-at-21.5s.png",
+        "time": 21.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "b3ac9b12c40831e90b20a167f7ce6cdc54e0e4f33aab8889a27068a9f42768a9",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-12",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-12-at-24s.png",
+        "time": 24,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "4983044cb5422471d3523f648ca66909833979e7482dc32e162297d3538c4c84",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-13",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-13-at-26s.png",
+        "time": 26,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "31fd637360cd3807e40dbc5a8f318d354e7e3fff9e66cba6c7eff3cb7c3f1cf6",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-14",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-14-at-27.917s.png",
+        "time": 27.917,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "3fcef4fa45bc08e4f6fb16d5da552fad3553a26c93855f52750ea4d694ce4594",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-15",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-15-at-29.792s.png",
+        "time": 29.792,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "2c8d4c368bf8bba4af2f7ebb68fef11ad06939014ad3ac84a43fd043b1913296",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-16",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-16-at-31.75s.png",
+        "time": 31.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "7373e683a6e49246b17c069d2cf99785e0c51b62742f78fc96484795b7d4e99a",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-17",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-17-at-34.167s.png",
+        "time": 34.167,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "083e6f215979f97d7bdaf1966ad2508a55882cd7057cec4a3cc76a8044093928",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-18",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-18-at-36.583s.png",
+        "time": 36.583,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "ec68425a21b0035769ec207d61d0e895f2fefc0af7e611c592dc58b0a728bf2b",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-19",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-19-at-38.542s.png",
+        "time": 38.542,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "2009f95f7ab3c2b7cadb59678b5991835e5da4c49f52fc6dea144395b334bd29",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-20",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-20-at-40.958s.png",
+        "time": 40.958,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "5780830a331a6743fea50af7a1907df45efe9f05237a6d36e6eb4a0374e86824",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-21",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-21-at-43.104s.png",
+        "time": 43.104,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "b9367b992b81551433dfa35d111b98778975449c53722d687605f0f98c6849c5",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-22",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-22-at-44.479s.png",
+        "time": 44.479,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "e2f262041fae57bf0d0b58c94a0e8cd030bd2743dbc2c0ba28d1d121a34c3d35",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-23",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-23-at-45.958s.png",
+        "time": 45.958,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "dcd18a0e46b42395158e3355fde0398a2f453d16d9ae1f6c3a38e1bfebac7721",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-24",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-24-at-47.5s.png",
+        "time": 47.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114299,
+        "contentHash": "0b957bd589659d810b37e8c03186cfabb37f8db38707b79a95ab7496daafd206",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-25",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-25-at-49.042s.png",
+        "time": 49.042,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "4ea9293422be2ebf24637e40acb42f38fefe8cfffea35dfb6fe0cfa3d6563079",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-26",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-26-at-50.625s.png",
+        "time": 50.625,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "db04cf62152a737b8c260b3618861c214c63594ccdb50d4d69a4fa53c5e3657e",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-27",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-27-at-52.542s.png",
+        "time": 52.542,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "9c20af56b4f58c2acae8aa6ef6d15c658587ead4b77d3a9ffce52a9e408fb8af",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-28",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-28-at-54.375s.png",
+        "time": 54.375,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "255b54e2db6c8ccb6ef2d7ea6b530c39c316f56403ecfcf1f36809614d8604bb",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-29",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-29-at-55.833s.png",
+        "time": 55.833,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "ed3f7d4eae3b8442a51f61b61c174a5c6abc5ea390628d9e440a3874d53985c2",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-30",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-30-at-57.75s.png",
+        "time": 57.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "a7530efd50abfb4f8588aecec17feb5c968da8176a8b177be214019465545447",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-31",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-31-at-60.042s.png",
+        "time": 60.042,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "68f5ecf285d7530c3d0d0c754c895542cb77cd7a35679cef719414a8408dfb0c",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-32",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-32-at-62.292s.png",
+        "time": 62.292,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "a8c76b7c57c74622edc00e1ffef8352f970c7023957fcab2b7fecb4984cdea55",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-33",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-33-at-64.208s.png",
+        "time": 64.208,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "fff4179cde0993eac92d0c0034cb8297010ffe58e97b26d71ae4d0a551906a09",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-34",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-34-at-65.792s.png",
+        "time": 65.792,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "a17032d5383d227c58b5899fcf0722e4a031b5bd576efbc05eeb60ac873fdb3f",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-35",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-35-at-67.771s.png",
+        "time": 67.771,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "8c8548eef9a13021297aede65f7132a1ec434a295c3e83cfc71b09c65887d211",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-36",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-36-at-69.729s.png",
+        "time": 69.729,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114300,
+        "contentHash": "45cf7ec9ad1c98934c6d2c154bdbccff7594f85bb6ed1389f5ba7d531f29f418",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-37",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-37-at-71.208s.png",
+        "time": 71.208,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "4e67901326dab65d32587f28e748b9a199371911b0eb4becb39e233798b79bd1",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-38",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-38-at-73.083s.png",
+        "time": 73.083,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "fa5a892414f95019179c438e379a0a9cb0b7e472413430306073a6d995d68aec",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-39",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-39-at-75.167s.png",
+        "time": 75.167,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "756032c88bb8d3cca33c38ba6d9f58c2b917a3fe03d186fb5f80a0abf2adcf31",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-40",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-40-at-77.542s.png",
+        "time": 77.542,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "bb6fe34d2d80014dd5a3fa853bcef24fa4c908575023514ff4d1a0ca2fe8f99c",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-41",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-41-at-6.2s.png",
+        "time": 6.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "e33752bfef417c85843ec7ff7bc804d4dfa3f36848fdc99f9b96751c9e8b3961",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-42",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-42-at-24.2s.png",
+        "time": 24.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "c93ad1f26341d9045502338b0f49141f24801c048f87c49a4eccaeda2dc747d5",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-43",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-43-at-28.1s.png",
+        "time": 28.1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "ea685afa4b5f486586b3757ebbe9e50072116cbd261d2c23cc59bc0e2d614089",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-44",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-44-at-30s.png",
+        "time": 30,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "cba5261fc17cab99be4f1f492873655b029e41825396a046f61e380bc8eeedc7",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-45",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-45-at-47.45s.png",
+        "time": 47.45,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "fabe69fc61d6e433f76ce3a845faeb3ae0245bdffc08309bc1518f411ac277c2",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-46",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-46-at-50.65s.png",
+        "time": 50.65,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114301,
+        "contentHash": "57461a69562fcb0bf65e04df4916c271c02092742bf0272be0b34367e182b5ed",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-47",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-47-at-67.85s.png",
+        "time": 67.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114302,
+        "contentHash": "cfa0f427f325d1bad767f7cda23333078fd2f826f3c98b0597be45b233c9046e",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-48",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-48-at-77.6s.png",
+        "time": 77.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114302,
+        "contentHash": "bd39ec245807676815db153e4290380dc4640427e06c2b2a302f0a33237d29a1",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a2754e14-d3b4-4bde-b504-af2ec7d4823b-49",
+        "image": "/home/jed/Large Storage/The Cape Files/scratch/reed_audit_r1/raw/frame-49-at-78.75s.png",
+        "time": 78.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797918114302,
+        "contentHash": "e33881f0c83b04e6df6a142cd2d6ff58769d2b06c168c1103a9e6a06b9f3e902",
+        "revision": null,
+        "inputFingerprint": "30cab7096473067e2332dc31a3ce4b6e98b39dcd2bc2a5d8e50e8bd04936103b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "cf7c14d6-eca2-4bee-8406-875bd854695b",
+      "completedAt": 1797919289030,
+      "output": "/media/jed/04906F4E906F45701/The Cape Files/episodes/reed-richards-fraud/out/reed_richards_fraud_9x16.mp4",
+      "status": "completed",
+      "revision": "d09097df-ceca-4dd7-a7b7-87260aa910ee"
+    },
+    "retainedRevisions": [
+      "d09097df-ceca-4dd7-a7b7-87260aa910ee"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

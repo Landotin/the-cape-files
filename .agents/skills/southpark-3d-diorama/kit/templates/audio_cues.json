@@ -1,0 +1,29 @@
+{
+  "duration": 12.0,
+  "chords": [
+    { "at": 0.0, "dur": 6.5, "freqs": [73.42, 146.83, 220.0, 293.66], "amp": 0.14 },
+    { "at": 6.0, "dur": 6.0, "freqs": [116.54, 174.61, 233.08, 293.66], "amp": 0.14 }
+  ],
+  "arpeggio": {
+    "start": 0.25,
+    "end": 11.5,
+    "step": 0.625,
+    "amp": 0.05,
+    "notes": [293.66, 440.0, 349.23, 329.63]
+  },
+  "sfx": [
+    { "type": "pop", "at": 0.15, "dur": 0.16, "f0": 180, "f1": 520, "amp": 0.22 },
+    { "type": "campfire_wind", "at": 4.0, "dur": 8.0, "amp": 0.09 }
+  ],
+  "vocalReactions": [
+    {
+      "id": "hero_chuckle",
+      "at": 6.2,
+      "pan": 0.55,
+      "gain": 0.24,
+      "voice": "Fenrir",
+      "style": "Warm gentle brief chuckle under 1 second.",
+      "text": "Ha-ha!"
+    }
+  ]
+}
