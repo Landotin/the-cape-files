@@ -2,25 +2,26 @@
 """
 Reusable post-processor for manually generated Google AI Studio WAVs (Option C workflow).
 
-Default preset is `orus_clean` (Comic Flash velocity/brightness match, zero rasp/chipmunk):
-  - Main narration (RANT / ASIDE / END): `aresample=44100`, internal dead-air trimming
-    (`silenceremove` with FFmpeg 6.1 `stop_silence=0.045`, disable via `--no-trim-silence`),
-    formant-preserved `rubberband` (`pitch=1.22`, `tempo=1.18`, `formant=preserved`, `pitchq=quality`),
-    intact male body (`highpass 95 Hz`, `lowpass 9500 Hz`), smooth de-rasp EQ (`-1.5 dB @ 2.8/4.2 kHz`,
-    `-1.5 dB` highshelf @ `6.8 kHz`), clean broadcast compression (`ratio=3.2`, `attack=8`,
-    `release=75`), **ZERO `asoftclip`/`tanh`**, **ZERO `asetrate`**, `-18.5 dB` RMS.
+Default preset is `orus_analog` (zero-robotic Comic Flash pitch lift, zero `rubberband` warble):
+  - Main narration (RANT / ASIDE / END): gentle breath trim
+    (`silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.22:stop_threshold=-40dB:stop_silence=0.09`),
+    `aresample=44100`, pure analog `asetrate=round(44100*1.18),aresample=44100` (`+2.87 st`,
+    `atempo=1.000` omitted when `analog_speed == analog_pitch` — zero time-stretch or vocoder artifacts!),
+    warm body EQ (`180 Hz +1.2 dB`), gentle de-ess (`3.2 kHz -0.8 dB`, `6.0 kHz -1.2 dB`),
+    clean broadcast comp (`ratio=2.5`, `attack=10`, `release=80`, `makeup=1.6`), zero `asoftclip`/`tanh`, `-18.5 dB` RMS.
   - Deep slow-mo highlight (RAGE/DEEP, <= 3 words MAX per hit — KEPT ON):
     deep formant drop (0.64x, -7.7 st), 0.90x crisp slow-mo, gritty midrange bite (1.8 kHz +7.5 dB,
     tanh overdrive) at -15.2 dB RMS so punchlines hit hard without dragging.
   - Transparent master limiter (`alimiter=limit=-1.5dB:level=false:attack=5:release=50`); legacy
-    `refmatch`, `chipmunk`, and `normal` presets remain opt-in via `--voice-style`.
+    `orus_clean` (rubberband), `refmatch`, `chipmunk`, and `normal` presets remain opt-in via `--voice-style`.
 
 Usage:
   python3 postprocess_aistudio_wav.py \
     --input "episodes/<slug>/assets/audio/narration_ai_studio_raw.wav" \
     --segments "episodes/<slug>/assets/audio/edit_segments.json" \
     --out-dir "episodes/<slug>/assets/audio" \
-    [--voice-style orus_clean|refmatch|chipmunk|normal] \
+    [--voice-style orus_analog|orus_clean|refmatch|chipmunk|normal] \
+    [--analog-pitch 1.18] [--analog-speed 1.18] \
     [--rb-pitch 1.22] [--rb-tempo 1.18] [--no-trim-silence] [--pad-tail 0.45] \
     [--ref-pitch 1.185] [--ref-speed 1.07] \
     [--chip-pitch 1.50] [--speed 1.08] \
@@ -30,6 +31,7 @@ Usage:
 import argparse
 import json
 import re
+import shutil
 import subprocess
 import os
 import pathlib
@@ -46,7 +48,7 @@ TARGET_RMS = {
 }
 
 
-def build_filters(voice_style: str, chip_pitch: float, speed: float, deep_pitch: float, deep_speed: float, ref_pitch: float = 1.185, ref_speed: float = 1.07, rb_pitch: float = 1.22, rb_tempo: float = 1.18):
+def build_filters(voice_style: str, chip_pitch: float, speed: float, deep_pitch: float, deep_speed: float, ref_pitch: float = 1.185, ref_speed: float = 1.07, rb_pitch: float = 1.22, rb_tempo: float = 1.18, analog_pitch: float = 1.18, analog_speed: float = 1.18):
     deep_atempo = round(deep_speed / deep_pitch, 4)
     deep = (
         "aresample=44100,"
@@ -56,6 +58,21 @@ def build_filters(voice_style: str, chip_pitch: float, speed: float, deep_pitch:
         "equalizer=f=1800:t=q:w=1.0:g=7.5,"
         "asoftclip=type=tanh:param=2.6"
     )
+    if voice_style == "orus_analog":
+        # Approved zero-robotic Comic Flash preset: pure analog asetrate lift (1.18x @ 1.000x atempo,
+        # zero rubberband vocoder warble, zero tanh grit), warm body EQ, gentle de-ess, light comp.
+        analog_atempo = analog_speed / analog_pitch
+        atempo_part = f"atempo={analog_atempo:.4f}," if abs(analog_atempo - 1.0) > 0.002 else ""
+        base_analog = (
+            "aresample=44100,"
+            f"asetrate={round(44100 * analog_pitch)},aresample=44100,{atempo_part}"
+            "highpass=f=90,lowpass=f=11000,"
+            "equalizer=f=180:t=q:w=1.3:g=1.2,"
+            "equalizer=f=3200:t=q:w=1.2:g=-0.8,"
+            "equalizer=f=6000:t=q:w=1.2:g=-1.2,"
+            "acompressor=threshold=-18dB:ratio=2.5:attack=10:release=80:makeup=1.6"
+        )
+        return {"RANT": base_analog, "ASIDE": base_analog, "END": base_analog, "RAGE": deep, "DEEP": deep}
     if voice_style == "orus_clean":
         # Zero-rasp, zero-chipmunk fast-paced Orus preset:
         # aresample=44100 FIRST, formant-preserved rubberband pitch lift, NO asoftclip/tanh, smooth de-rasp EQ.
@@ -171,7 +188,9 @@ def main():
     ap.add_argument("--input", required=True, help="Raw Google AI Studio WAV path")
     ap.add_argument("--segments", required=True, help="JSON list of {id, start, end, tag, gap_after, text/desc}")
     ap.add_argument("--out-dir", required=True, help="Output directory for narration.wav / .mp3 / narration_words.json")
-    ap.add_argument("--voice-style", choices=["orus_clean", "refmatch", "chipmunk", "normal"], default="orus_clean")
+    ap.add_argument("--voice-style", choices=["orus_analog", "orus_clean", "refmatch", "chipmunk", "normal"], default="orus_analog")
+    ap.add_argument("--analog-pitch", type=float, default=1.18)
+    ap.add_argument("--analog-speed", type=float, default=1.18)
     ap.add_argument("--rb-pitch", type=float, default=1.22)
     ap.add_argument("--rb-tempo", type=float, default=1.18)
     ap.add_argument("--no-trim-silence", action="store_true", help="Disable internal RANT/ASIDE/END dead-air trimming (Comic Flash trim is ON by default).")
@@ -205,11 +224,11 @@ def main():
                     "Slice only the 1-3 peak words (or pass --allow-long-deep)."
                 )
 
-    filters = build_filters(args.voice_style, args.chip_pitch, args.speed, args.deep_pitch, args.deep_speed, args.ref_pitch, args.ref_speed, args.rb_pitch, args.rb_tempo)
+    filters = build_filters(args.voice_style, args.chip_pitch, args.speed, args.deep_pitch, args.deep_speed, args.ref_pitch, args.ref_speed, args.rb_pitch, args.rb_tempo, args.analog_pitch, args.analog_speed)
     raw_dur = probe_duration(raw_wav)
     print(
         f"Input: {raw_wav.name} ({raw_dur:.2f}s) | style={args.voice_style} "
-        f"rb={args.rb_pitch}x@{args.rb_tempo}x chip={args.chip_pitch}x@{args.speed}x deep={args.deep_pitch}x@{args.deep_speed}x"
+        f"analog={args.analog_pitch}x@{args.analog_speed}x rb={args.rb_pitch}x@{args.rb_tempo}x chip={args.chip_pitch}x@{args.speed}x deep={args.deep_pitch}x@{args.deep_speed}x"
     )
     print(f"{'ID':6} {'TAG':5} {'DUR':>5} {'GAIN':>6} {'RMS':>6} {'PEAK':>6} {'GAP':>5}  DESC")
 
@@ -246,11 +265,16 @@ def main():
                 f"atrim=start={s:.4f}:end={e:.4f}",
                 "asetpts=PTS-STARTPTS",
             ]
-            # Default Comic Flash pacing: trim internal dead-air pauses on RANT/ASIDE/END (FFmpeg 6.1 uses stop_silence, NOT leave_silence)
+            # Trim internal dead-air pauses on RANT/ASIDE/END (FFmpeg 6.1 uses stop_silence, NOT leave_silence)
             if not args.no_trim_silence and tag not in ("RAGE", "DEEP"):
-                af_parts.append(
-                    "silenceremove=start_periods=1:start_threshold=-38dB:stop_periods=-1:stop_duration=0.11:stop_threshold=-35dB:stop_silence=0.045"
-                )
+                if args.voice_style == "orus_analog":
+                    af_parts.append(
+                        "silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.22:stop_threshold=-40dB:stop_silence=0.09"
+                    )
+                else:
+                    af_parts.append(
+                        "silenceremove=start_periods=1:start_threshold=-38dB:stop_periods=-1:stop_duration=0.11:stop_threshold=-35dB:stop_silence=0.045"
+                    )
             af_parts += [
                 f"afade=t=in:st=0:d={fade_ms}",
                 filters[tag],
@@ -268,7 +292,7 @@ def main():
             )
 
             rms, pk = get_audio_stats(raw_fx)
-            target = (-15.2 if tag in ("RAGE", "DEEP") else -18.5) if args.voice_style in ("orus_clean", "refmatch") else TARGET_RMS[tag]
+            target = (-15.2 if tag in ("RAGE", "DEEP") else -18.5) if args.voice_style in ("orus_analog", "orus_clean", "refmatch") else TARGET_RMS[tag]
             gain_db = (target - rms) if rms != float("-inf") else 0.0
             if pk != float("-inf") and pk + gain_db > -1.2:
                 gain_db = -1.2 - pk
@@ -332,7 +356,7 @@ def main():
                 ],
                 check=True,
             )
-            padded.replace(out_wav)
+            shutil.move(str(padded), str(out_wav))
 
     subprocess.run(
         ["ffmpeg", "-y", "-v", "error", "-i", str(out_wav), "-c:a", "libmp3lame", "-b:a", "192k", str(out_mp3)],

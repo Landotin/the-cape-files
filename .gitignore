@@ -3,6 +3,7 @@ node_modules/
 __pycache__/
 *.py[cod]
 .venv/
+tools/rvc/
 
 # Secrets & local-only tooling configs
 .env

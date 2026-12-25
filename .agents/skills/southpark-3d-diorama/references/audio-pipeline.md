@@ -21,22 +21,22 @@ Because free-tier automated Gemini API TTS frequently hits daily quotas (`3.1-fl
   --input "episodes/<slug>/assets/audio/narration_ai_studio_raw.wav" \
   --segments "episodes/<slug>/assets/audio/edit_segments.json" \
   --out-dir "episodes/<slug>/assets/audio" \
-  --voice-style orus_clean \
+  --voice-style orus_analog \
   --verify-whisper
 ```
 
-#### Clean Fast-Paced `Orus` Default DSP Preset (`orus_clean` — Comic Flash Velocity, ZERO `asoftclip`/`tanh`, ZERO `asetrate` chipmunk; `<= 3 word` deep-voice highlighting KEPT ON)
-Matched to the clean, crisp, fast-paced *Comic Flash* archetype (`~230–245 WPM` spoken, zero dead air, still super clear and understandable):
+#### Approved Zero-Robotic Fast-Paced `Orus` Default DSP Preset (`orus_analog` — Pure Analog `1.18×` Lift, ZERO `rubberband` Warble, ZERO `asoftclip`/`tanh`)
+Replaces legacy `orus_clean` (`rubberband=pitch=1.22:tempo=1.18:formant=preserved` caused metallic phase-vocoder warble and `stop_silence=0.045` sounded clipped/robotic on 24 kHz neural TTS). Pure analog resampling at `1.18×` (`+2.87 st`, `atempo=1.000` omitted — zero time-stretch artifacts!) nails the crisp Comic Flash pitch naturally:
 
 | Tag | Default Chain | Target RMS | Key Rule |
 | --- | --- | --- | --- |
-| **`RANT` / `ASIDE` / `END`** | `silenceremove=start_periods=1:start_threshold=-38dB:stop_periods=-1:stop_duration=0.11:stop_threshold=-35dB:stop_silence=0.045,aresample=44100,rubberband=pitch=1.2200:tempo=1.1800:formant=preserved:pitchq=quality,highpass=f=95,lowpass=f=9500,equalizer=f=200:t=q:w=1.2:g=-1.2,equalizer=f=1200:t=q:w=1.3:g=0.8,equalizer=f=2800:t=q:w=1.1:g=-1.5,equalizer=f=4200:t=q:w=1.1:g=-1.5,highshelf=f=6800:g=-1.5,acompressor=threshold=-17dB:ratio=3.2:attack=8:release=75:makeup=2.2` | **`-18.5 dB`** | Internal pause trim ON by default (`--no-trim-silence` to disable; FFmpeg 6.1 uses **`stop_silence`**, NOT `leave_silence`), clean `formant=preserved` lift (`--rb-pitch 1.22 --rb-tempo 1.18`), zero `tanh`, zero rasp. |
+| **`RANT` / `ASIDE` / `END`** | `silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.22:stop_threshold=-40dB:stop_silence=0.09,aresample=44100,asetrate=52038,aresample=44100,highpass=f=90,lowpass=f=11000,equalizer=f=180:t=q:w=1.3:g=1.2,equalizer=f=3200:t=q:w=1.2:g=-0.8,equalizer=f=6000:t=q:w=1.2:g=-1.2,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=80:makeup=1.6` | **`-18.5 dB`** | Gentle breath trim ON (`--no-trim-silence` to disable; FFmpeg 6.1 uses **`stop_silence`**, NOT `leave_silence`), pure analog `asetrate=round(44100*1.18)` (`--analog-pitch 1.18 --analog-speed 1.18`, `atempo` omitted when equal!), zero `rubberband`, zero `tanh`. |
 | **`DEEP` / `RAGE`** | `aresample=44100,asetrate=round(44100*0.64),aresample=44100,atempo=1.4062,highpass=f=85,lowpass=f=5000,equalizer=f=145:t=q:w=1.1:g=4.0,equalizer=f=1800:t=q:w=1.0:g=7.5,asoftclip=type=tanh:param=2.6` | **`-15.2 dB`** | **`1–3 words MAX` per hit!** (`-7.7 st`, `--deep-speed 0.90`, `6 ms` fades, `0.00 s` intra-sentence gap; script blocks `> 3` words unless `--allow-long-deep`) |
 
-- Outputs `narration.wav`, `narration.mp3` (`192k`), and refreshed `narration_words.json` via Whisper (`alimiter=limit=-1.5dB:level=false:attack=5:release=50`). Pass `--pad-tail 0.45` to snap cleanly to the next integer `24 fps` frame with tail subtitle hold.
-- **Critical FFmpeg guardrails:** (1) Always run `aresample=44100` **before** `asetrate`/`rubberband` (otherwise 24 kHz AI Studio WAVs double pitch / halve duration); (2) never run `rubberband` on raspy/fry source audio (turns fry metallic) and never use `asetrate` for main voice pitch-lift (shrinks formants into chipmunk); (3) **always pass `level=false` to `alimiter`** (default `level=enabled` auto-levels UP and causes true-peak overshoots); (4) **FFmpeg 6.1 `silenceremove` uses `stop_silence`, NOT `leave_silence`**.
-- Keep inter-segment `gap_after` tight (`0.055 s` normal / `0.08 s` after `DEEP`) and pair with a brisk upbeat dramatic/comedic music bed (`step 0.24–0.30 s`, `cutoff 1640–1960 Hz`) `~16–18 dB` underneath. Always re-run `faster_whisper` and re-lock shot cuts/subtitles after changing narration tempo.
-- Legacy `--voice-style refmatch` (`asetrate=1.185` + `tanh=1.40`), `chipmunk`, and `normal` presets remain available as opt-in flags.
+- Outputs `narration.wav`, `narration.mp3` (`192k`), and refreshed `narration_words.json` via Whisper (`alimiter=limit=-1.5dB:level=false:attack=5:release=50`). Pass `--pad-tail 0.45` to snap cleanly to the next integer `24 fps` frame with tail subtitle hold. Uses `shutil.move` so `/tmp` → external-drive mounts never throw cross-device `OSError 18`.
+- **Critical FFmpeg guardrails:** (1) Always run `aresample=44100` **before** `asetrate` (otherwise 24 kHz AI Studio WAVs double pitch / halve duration); (2) avoid `rubberband` pitch-lifts `> 1.10×` with `formant=preserved` on 24 kHz TTS (metallic/robotic warble); (3) **always pass `level=false` to `alimiter`** (default `level=enabled` auto-levels UP and causes true-peak overshoots); (4) **FFmpeg 6.1 `silenceremove` uses `stop_silence`, NOT `leave_silence`**.
+- Keep inter-segment `gap_after` tight (`0.06–0.08 s` after `DEEP`, `0.00 s` intra-sentence) and pair with a brisk upbeat dramatic/comedic music bed (`step 0.24–0.30 s`, `cutoff 1640–1960 Hz`) `~16–18 dB` underneath. Always re-run `faster_whisper` and re-lock shot cuts/subtitles after changing narration tempo.
+- Legacy `--voice-style orus_clean` (rubberband), `refmatch` (`asetrate=1.185` + `tanh=1.40`), `chipmunk`, and `normal` presets remain available as opt-in flags.
 
 #### Default Funny Modern Meme SFX Library (`sfx/` & `kit/sfx/`, from `myinstants.com`)
 For Comic-Rant Shorts, **default to real short meme SFX** (~1 punch every `1.4–1.6 s`, locked to exact Whisper word timestamps) instead of pure synth pops/slams:
@@ -50,6 +50,37 @@ Brisk, hyped, annoyed mid-20s American male YouTube comic storyteller venting to
 ```
 - **Split long scripts into short 3–4 line clips** (each clip kept as one unbroken block) so AI Studio doesn't drift back to cheerful/neutral halfway through.
 - **Rewrite neutral setup verbs** before TTS (`"Victor asks"` → `"this idiot literally asks"`, `"meanwhile"` → `"meanwhile, surprise surprise,"`) — text carries half the agitation.
+
+## Option D: Reusable RVC v2 Character Voice Preset (`CartmanClassico`, Local GPU / Colab)
+
+Use this when you want an **authentic South Park / Eric Cartman voice** on top of clean **Google AI Studio** or **Gemini TTS** acting — without robotic DSP/chipmunk warble:
+
+1. **Generate a clean, expressive base read** in Google AI Studio (or Gemini TTS API, e.g., `Orus`) — **zero** `[RAGE]` deep-bass drops, **zero** `tanh`/distortion, **zero** `raspy`/`screaming`/`hoarse` style instructions. Let the clean read carry the anger and timing; RVC handles the Cartman voice cleanly on top.
+2. **One-time setup** (downloads shallow `IAHispano/Applio` CLI, `rmvpe.pt`, `contentvec`, and `CartmanClassico.zip` into gitignored `tools/rvc/` — **never commit `.pth`/`.index` weights**):
+
+```bash
+python3 .agents/skills/southpark-3d-diorama/scripts/apply_rvc_voice.py --setup --preset cartman
+```
+
+3. **Convert a single Google AI Studio WAV** (auto-splits on silence into VRAM-safe `<= 8s` chunks so 4 GB GPUs like RTX 3050 never OOM, `~1.7–2.0s` per line on CUDA):
+
+```bash
+python3 .agents/skills/southpark-3d-diorama/scripts/apply_rvc_voice.py \
+  --input "episodes/<slug>/assets/audio/narration_ai_studio_raw.wav" \
+  --out-dir "episodes/<slug>/assets/audio" \
+  --preset cartman \
+  --out-name narration_cartman_rvc
+```
+
+   *(Or pass `--alignment ".../rant_batches/alignment.json" --slices-dir ".../rant_batches/slices"` to convert clean pre-DSP `generate_tts.mjs` slices directly!)*
+
+| Preset | Model | Default Settings | Notes |
+| --- | --- | --- | --- |
+| **`cartman`** (default) | `CartmanClassico` RVC v2 (HF) | `pitch +3`, `index_rate 0.55`, `protect 0.33`, `volume_envelope 0.25`, `rmvpe` | Best balance — unmistakably Cartman, clearest consonants |
+| **`cartman_high`** | `CartmanClassico` RVC v2 (HF) | `pitch +6`, `index_rate 0.72`, `protect 0.33`, `rmvpe` | Higher/squeakier Season 1 Cartman (may slightly slur hard shouts) |
+
+- Pass `--speed 1.12` (or `1.15–1.18`) for tighter `<65s` Short pacing, then re-run WhisperX on the converted `narration_cartman_rvc.wav` so shot cuts and word-synced subtitles lock accurately.
+- Auto-reuses existing `Clipping/.venv/lib/python*/site-packages` when present so PyTorch/CUDA is never duplicated, and writes `loudnorm=I=-16.5:TP=-1.5:LRA=9` padded to an exact integer `24 fps` frame duration.
 
 ## Option B: Automated Gemini API Batch Audio (Fallback / Full-Auto)
 
@@ -108,18 +139,33 @@ node /home/jed/.agents/skills/southpark-3d-diorama/scripts/generate_tts.mjs \
   --out-dir "episodes/<slug>/assets/audio/reactions"
 ```
 
-### Step 4 — Synthesize Ironic Wholesome Score & Frame-Locked SFX (Data-Driven!)
-For Comic-Rant episodes, pair the narration with **one continuous gentle, nostalgic piano/strings waltz** underneath (`-22` to `-25 dBFS`) — **do NOT switch to dark epic music during `[RAGE]` lines**; the comedic contrast comes from wholesome music staying innocent while the narrator loses his mind. Overlap music movement crossfades by **`+0.45 s`** (zero abrupt dead gaps), keep ending beds/arps **midrange-present (`cutoff >= 1450–1950 Hz`)** instead of bass-only pads (`82–164 Hz`) that disappear on phone/laptop speakers, and place **closing SFX / reaction stings** on the final beat so the outro never hits `-70 LUFS`. Write a declarative JSON cue spec (`episodes/<slug>/direction/chNN_audio.json` with mood presets + SFX + stereo-panned `reactions`) and run **[compose_soundtrack.py](../scripts/compose_soundtrack.py)**:
+### Step 4 — Download-First BGM Library (`bgm/` + `prep_bgm.py`) — DEFAULT for Comic-Rant Shorts
+Procedural sine-wave pads (`compose_soundtrack.py`) sit mostly below `600 Hz`, lack drums/groove, and disappear on phone speakers. **Default to ONE continuous real royalty-free track** from **`/home/jed/Large Storage/The Cape Files/bgm/`** (mirroring `sfx/`, see `bgm/CATALOG.md` for CC BY 4.0 attribution) — do **NOT** stitch 12 different mood switches inside a 60s Short:
+
+| Bucket | Default Feel | Starter Tracks |
+| --- | --- | --- |
+| **`bgm/signature_rant/`** | Warm electric piano / Rhodes / melancholic groove (default — reuse 1 hero track for channel identity!) | `pleasant_porridge.mp3` (119 BPM), `dirt_rhodes.mp3` (82 BPM), `bittersweet.mp3` (73 BPM) |
+| **`bgm/dramatic_strings/`** | Urgent bowed strings + percussion (fights, multiverse chaos) | `prelude_and_action.mp3` (132 BPM), `clenched_teeth.mp3` (164 BPM), `constancy_part_one.mp3` (128 BPM) |
+| **`bgm/ironic_comedy/`** | Lighthearted major-key quirk / pizzicato contrast (roasts, "innocent" defenses) | `investigations.mp3` (94 BPM), `monkeys_spinning_monkeys.mp3` (144 BPM), `the_show_must_be_go.mp3` (110 BPM) |
+| **`bgm/action_beat/`** | Dark driving synths / heavy beat (gladiator, boss fights, power scaling) | `the_complex.mp3` (104 BPM), `mta.mp3` (95 BPM), `deep_haze.mp3` (120 BPM) |
+
+Run **[prep_bgm.py](../scripts/prep_bgm.py)** to trim/loop to exact `narration.wav` duration, high-pass rumble (`100 Hz` rant/drama/comedy, `42 Hz` action), carve a gentle `1.8 kHz` vocal pocket (`-3.0` to `-4.0 dB`), calibrate **`-13` to `-14 dB` below narration RMS**, and optionally apply light narration-driven sidechain ducking (`--duck`) + write an audition MP3 (`--preview-mix`):
 
 ```bash
-python3 scripts/compose_soundtrack.py \
-  --spec "episodes/<slug>/direction/chNN_audio.json" \
-  --out-dir "episodes/<slug>/assets/audio"
+python3 scripts/prep_bgm.py \
+  --track bgm/signature_rant/pleasant_porridge.mp3 \
+  --narration "episodes/<slug>/assets/audio/narration.wav" \
+  --out "episodes/<slug>/assets/audio/music.wav" \
+  --duck \
+  --sfx "episodes/<slug>/assets/audio/sfx.wav" \
+  --preview-mix "episodes/<slug>/assets/audio/preview_with_bgm.mp3"
 ```
 
+*Fallback (Bespoke Documentary Ambience Only):* Keep **[compose_soundtrack.py](../scripts/compose_soundtrack.py)** (`direction/chNN_audio.json`) only when explicitly scoring multi-minute documentary chapters or when you need procedural stereo-panned SFX/reaction mixing.
+
 ### Target Mix Levels in `index.html`
-- `narration`: `data-volume="1"` (preserves `refmatch -18.5 dB` + `RAGE/DEEP -15.2 dB` highlight contrast)
-- `music`: `data-volume="0.65"`–`0.75` (synthesized around `-22` to `-25 dBFS` RMS so it stays gentle and ironic underneath speech)
+- `narration`: `data-volume="1"` (preserves `orus_clean -18.5 dB` + `RAGE/DEEP -15.2 dB` highlight contrast)
+- `music`: `data-volume="1"` when generated by **`prep_bgm.py`** (already calibrated `-13` to `-14 dB` below narration RMS; use `0.65`–`0.75` only for legacy `compose_soundtrack.py` beds)
 - `sfx`: `data-volume="0.88"` (clean accents on pops, reveals, impacts, closing stings, and ambience)
 - Final rendered mix target: **`-16` to `-11 LUFS`**, true peak **`<= -1.4 dBFS`**, zero clipping, **zero 1s windows `< -24 dB`** across active runtime (`0..end-1s`).
 - **Mandatory per-clause `ebur128` LUFS audit:** Inspect the **final summary `I:` value** (last `I:` line in `ebur128` output, not the initial `-70.0` line) on the rendered MP4 for `[RANT]` baseline, `[ASIDE]` lines, and ending clauses. Every spoken clause must sit within **`~3 LU`** of `[RANT]` so the ending never feels silent.
