@@ -1,0 +1,166 @@
+# Multi-Prop Hero Clutter Sheet (Bob 1.1, Z-up, meters, separated along X for extractScultaParts)
+# - trash_can_*     at x = 0.0
+# - crate_*         at x = 2.0
+# - candle_rack_*   at x = 4.0
+# - driver_cap_*    at x = 6.0
+# - bomb_pedestal_* at x = 8.0
+
+# ==============================================================================
+# 1. NYC GALVANIZED TRASH CAN (x = 0.0) + tilted ribbed lid beside it
+# ==============================================================================
+_tc_body = cyl(0.25, 0.66, segs=28, z0=0.0)
+_tc_rib = pipe(0.264, 0.242, 0.028, segs=28)
+_tc_rim = pipe(0.272, 0.228, 0.036, segs=28, z0=0.635)
+_tc_cav = cyl(0.225, 0.58, segs=24, z0=0.10)
+_tc_handle = tube(spline([
+    (-0.245, -0.05, 0.52),
+    (-0.305, -0.05, 0.52),
+    (-0.305, 0.05, 0.52),
+    (-0.245, 0.05, 0.52)
+], 4), r=0.011, segs=10)
+trash_can_body = _tc_body
+  | add(_tc_rib, at=[(0, 0, z) for z in (0.14, 0.26, 0.38, 0.50)])
+  | add(_tc_rim)
+  | add(_tc_handle)
+  | add(_tc_handle | mirror(x))
+  | cut(_tc_cav)
+  | mat("steel", color="#6d7682", metallic=0.82, roughness=0.42)
+
+_lid_dom = revolve([
+    (0.0, 0.08),
+    (0.11, 0.075),
+    (0.21, 0.052),
+    (0.265, 0.025),
+    (0.275, 0.0),
+    (0.255, 0.0),
+    (0.255, 0.02),
+    (0.0, 0.02)
+], segs=28)
+_lid_handle = tube(spline([
+    (-0.07, 0, 0.07),
+    (-0.06, 0, 0.125),
+    (0.06, 0, 0.125),
+    (0.07, 0, 0.07)
+], 4), r=0.011, segs=10)
+_lid_cut = box(2, 2, 2, z0=-2.0)
+trash_can_lid = (_lid_dom | add(_lid_handle))
+  | rot(0, 66, -15) | move(0.39, -0.06, 0.245) | cut(_lid_cut)
+  | mat("steel", color="#7a838f", metallic=0.84, roughness=0.38)
+
+# ==============================================================================
+# 2. WOODEN SHIPPING CRATE (x = 2.0)
+# ==============================================================================
+_cx = 2.0
+_cw = 0.66
+_ch = 0.60
+_cr_core = box(_cw - 0.06, _cw - 0.06, _ch - 0.06, z0=0.03, at=(_cx, 0, 0))
+_cr_post = box(0.075, 0.075, _ch, z0=0.0) | bevel(vertical, 0.008, segs=1)
+_cr_rail_h = box(_cw, 0.06, 0.075) | bevel(all, 0.006, segs=1)
+_cr_rail_d = box(0.06, _cw, 0.075) | bevel(all, 0.006, segs=1)
+_cr_diag = box(0.07, 0.045, 0.72) | rot(0, 42, 0)
+crate_wood = _cr_core
+  | add(_cr_post, at=[(_cx + dx, dy, 0) for dx in (-0.295, 0.295) for dy in (-0.295, 0.295)])
+  | add(_cr_rail_h, at=[(_cx, dy, z) for dy in (-0.302, 0.302) for z in (0.038, _ch - 0.038)])
+  | add(_cr_rail_d, at=[(dx, 0, z) for dx in (_cx - 0.302, _cx + 0.302) for z in (0.038, _ch - 0.038)])
+  | add(_cr_diag, at=[(_cx, -0.308, _ch * 0.5), (_cx, 0.308, _ch * 0.5)])
+  | mat("wood", color="#8c6239", roughness=0.78)
+
+_cr_brkt_pts = [(_cx + dx, dy, z) for dx in (-0.298, 0.298) for dy in (-0.298, 0.298) for z in (0.045, _ch - 0.045)]
+crate_iron_corners = box(0.09, 0.09, 0.085, at=_cr_brkt_pts)
+  | bevel(all, 0.006, segs=1)
+  | mat("steel", color="#32363e", metallic=0.80, roughness=0.44)
+
+# ==============================================================================
+# 3. GOTHIC WROUGHT-IRON VOTIVE CANDLE RACK (x = 4.0)
+# ==============================================================================
+_rx = 4.0
+_rk_leg = box(0.032, 0.032, 0.88, z0=0.0)
+_rk_foot = box(0.06, 0.34, 0.032, z0=0.0) | bevel(all, 0.008, segs=1)
+_rk_shelf_1 = box(0.86, 0.14, 0.024, z0=0.52, at=(_rx, -0.10, 0)) | bevel(all, 0.004, segs=1)
+_rk_shelf_2 = box(0.86, 0.14, 0.024, z0=0.68, at=(_rx, 0.0, 0)) | bevel(all, 0.004, segs=1)
+_rk_shelf_3 = box(0.86, 0.14, 0.024, z0=0.84, at=(_rx, 0.10, 0)) | bevel(all, 0.004, segs=1)
+_rk_cross_bar = box(0.86, 0.028, 0.028, at=(_rx, 0, 0.18))
+candle_rack_iron = _rk_shelf_1
+  | add(_rk_shelf_2)
+  | add(_rk_shelf_3)
+  | add(_rk_cross_bar)
+  | add(_rk_foot, at=[(_rx - 0.42, 0, 0), (_rx + 0.42, 0, 0)])
+  | add(_rk_leg, at=[(_rx - 0.42, -0.10, 0), (_rx + 0.42, -0.10, 0), (_rx - 0.42, 0.10, 0), (_rx + 0.42, 0.10, 0)])
+  | mat("steel", color="#242730", metallic=0.82, roughness=0.45)
+
+_wax_xs = [-0.30, -0.15, 0.0, 0.15, 0.30]
+_wax_pts = [(_rx + dx, -0.10, 0.542) for dx in _wax_xs] + [(_rx + dx, 0.0, 0.702) for dx in _wax_xs] + [(_rx + dx, 0.10, 0.862) for dx in _wax_xs]
+candle_rack_wax = cyl(0.024, 0.085, segs=12, z0=0.0, at=_wax_pts)
+  | mat("ceramic", color="#f2ead4", roughness=0.65)
+
+_flame_pts = [(_rx + dx, -0.10, 0.652) for dx in _wax_xs] + [(_rx + dx, 0.0, 0.812) for dx in _wax_xs] + [(_rx + dx, 0.10, 0.972) for dx in _wax_xs]
+candle_rack_glow_flame = cone(0.013, 0.002, 0.052, segs=10, at=_flame_pts)
+  | mat("glow_flame", color="#ffbe42", emissive="#ff9c24", emission=8.0)
+
+# ==============================================================================
+# 4. TINY CHAUFFEUR / UBER DRIVER CAP (x = 6.0) — watertight revolved crown!
+# ==============================================================================
+_dx = 6.0
+_cap_prof = [
+    (0.0, 0.0),
+    (0.118, 0.0),
+    (0.118, 0.052),
+    (0.142, 0.092),
+    (0.132, 0.128),
+    (0.068, 0.138),
+    (0.0, 0.138)
+]
+driver_cap_body = revolve(_cap_prof, segs=32) | scale(1.0, 1.07, 1.0) | move(_dx, 0, 0)
+  | mat("fabric", color="#1d2b44", roughness=0.72)
+
+_visor_pts = [
+    (-0.105, -0.04),
+    (-0.112, -0.145),
+    (-0.075, -0.195),
+    (0.0, -0.212),
+    (0.075, -0.195),
+    (0.112, -0.145),
+    (0.105, -0.04)
+]
+driver_cap_visor = extrude2d(_visor_pts, z0=0.002, z1=0.018)
+  | bevel(rim, 0.006, segs=2) | move(_dx, 0, 0)
+  | mat("leather", color="#14161c", roughness=0.18, clearcoat=0.7)
+
+driver_cap_band_gold = pipe(0.123, 0.110, 0.014, segs=32, z0=0.040)
+  | scale(1.0, 1.07, 1.0) | move(_dx, 0, 0)
+  | mat("gold", color="#deb036", metallic=0.88, roughness=0.22)
+
+driver_cap_badge = cyl(0.022, 0.014, segs=12) | rot(90, 0, 0) | move(_dx, -0.136, 0.088)
+  | mat("gold", color="#deb036", metallic=0.88, roughness=0.22)
+
+# ==============================================================================
+# 5. BOMB PEDESTAL (x = 8.0)
+# ==============================================================================
+_px = 8.0
+_ped_prof = [
+    (0.0, 0.0),
+    (0.32, 0.0),
+    (0.32, 0.06),
+    (0.27, 0.11),
+    (0.20, 0.14),
+    (0.18, 0.60),
+    (0.24, 0.64),
+    (0.28, 0.68),
+    (0.28, 0.74),
+    (0.0, 0.74)
+]
+bomb_pedestal_base = revolve(_ped_prof, segs=8) | move(_px, 0, 0)
+  | mat("steel", color="#333b4a", metallic=0.65, roughness=0.45)
+
+_prong = box(0.042, 0.055, 0.095, z0=0.72) | bevel(all, 0.008, segs=1) | move(0.24, 0, 0)
+bomb_pedestal_collar = pipe(0.285, 0.22, 0.036, segs=24, z0=0.71, at=(_px, 0, 0))
+  | add(_prong | radial(4, axis=z) | move(_px, 0, 0))
+  | mat("brass", color="#b88c38", metallic=0.86, roughness=0.30)
+
+bomb_pedestal_glow_ring = pipe(0.215, 0.185, 0.022, segs=24, z0=0.58, at=(_px, 0, 0))
+  | mat("glow_cyan", color="#38f6ff", emissive="#38f6ff", emission=6.0)
+
+light("area", at=(2.0, -4.5, 3.8), look=(4.0, 0, 0.4), power=900, size=2.4)
+light("area", at=(7.5, -2.5, 2.5), look=(5.0, 0, 0.4), power=450, size=1.8, color="#ffe8c8")
+camera((4.0, -5.8, 2.1), (4.0, 0, 0.42), fov=42)
+render(size=(800, 320), spp=16)

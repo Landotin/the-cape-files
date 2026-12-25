@@ -1,0 +1,139 @@
+# Anti-Matter Bomb Hero Prop (Bob 1.1, Z-up, meters, front -Y -> Three.js +Z)
+# Total height ~0.77m, grounded at z0=0
+
+_cage_r = 0.175
+_core_z = 0.37
+
+# --- Stepped brass base (z=0..0.132) ---
+_base_prof = [
+    (0.0, 0.0),
+    (0.22, 0.0),
+    (0.22, 0.025),
+    (0.20, 0.045),
+    (0.185, 0.045),
+    (0.185, 0.075),
+    (0.205, 0.088),
+    (0.205, 0.115),
+    (0.165, 0.132),
+    (0.0, 0.132)
+]
+_base_rivet = cyl(0.011, 0.018, segs=12) | rot(90, 0, 0)
+bomb_base = revolve(_base_prof, segs=48)
+  | add(_base_rivet, at=[(0.204 * sin(i * 30), -0.204 * cos(i * 30), 0.102) for i in range(12)])
+  | mat("brass", color="#b88c38", metallic=0.88, roughness=0.28)
+
+# --- Dark rubberized bottom cushion ring ---
+bomb_foot_pad = pipe(0.226, 0.185, 0.016, segs=48, z0=0.0)
+  | mat("rubber", color="#1e222b", roughness=0.82)
+
+# --- Stepped brass top cap + dome + pressure valve ---
+_cap_prof = [
+    (0.0, 0.605),
+    (0.165, 0.605),
+    (0.205, 0.622),
+    (0.205, 0.648),
+    (0.182, 0.662),
+    (0.165, 0.662),
+    (0.145, 0.692),
+    (0.095, 0.715),
+    (0.048, 0.725),
+    (0.048, 0.742),
+    (0.0, 0.742)
+]
+_top_valve = pipe(0.056, 0.032, 0.022, segs=24, z0=0.722)
+  | add(box(0.14, 0.02, 0.016, z0=0.742))
+  | add(cyl(0.024, 0.038, segs=20, z0=0.728))
+bomb_cap = revolve(_cap_prof, segs=48)
+  | add(_top_valve)
+  | add(_base_rivet, at=[(0.204 * sin(i * 30), -0.204 * cos(i * 30), 0.635) for i in range(12)])
+  | mat("brass", color="#b88c38", metallic=0.88, roughness=0.28)
+
+# --- Upper & lower inner steel collars (separate parts for zero warnings) ---
+bomb_collar_lo = pipe(0.172, 0.132, 0.038, segs=40, z0=0.128) | bevel(rim, 0.004, segs=2)
+  | mat("steel", color="#3a4252", metallic=0.85, roughness=0.32)
+
+bomb_collar_hi = pipe(0.172, 0.132, 0.038, segs=40, z0=0.574) | bevel(rim, 0.004, segs=2)
+  | mat("steel", color="#3a4252", metallic=0.85, roughness=0.32)
+
+# --- Central glowing cyan anti-matter core sphere ---
+bomb_core = sphere(0.128, segs=36, rings=24, at=(0, 0, _core_z))
+  | mat("glow_cyan", color="#38f6ff", emissive="#38f6ff", emission=7.5, roughness=0.1)
+
+# --- Twin internal containment glowing rings ---
+bomb_energy_ring_lo = torus(0.152, 0.014, segs=48, rings=16, at=(0, 0, 0.215))
+  | mat("glow_cyan", color="#5efaff", emissive="#40f0ff", emission=6.0, roughness=0.12)
+
+bomb_energy_ring_hi = torus(0.152, 0.014, segs=48, rings=16, at=(0, 0, 0.525))
+  | mat("glow_cyan", color="#5efaff", emissive="#40f0ff", emission=6.0, roughness=0.12)
+
+# --- 6 Vertical carved gunmetal cage ribs with bracket shoes ---
+_rib_bar = box(0.028, 0.032, 0.515, z0=0.112) | bevel(vertical, 0.006, segs=2)
+_rib_shoe = box(0.044, 0.048, 0.045) | bevel(all, 0.005, segs=1)
+_rib_single = _rib_bar
+  | add(_rib_shoe, at=(0, 0, 0.135))
+  | add(_rib_shoe, at=(0, 0, 0.605))
+  | move(0, _cage_r, 0)
+bomb_cage = _rib_single | radial(6, axis=z)
+  | mat("steel", color="#2c3340", metallic=0.82, roughness=0.36)
+
+# --- Equatorial heavy containment ring with 6 bolted clamp blocks ---
+_eq_ring = pipe(0.212, 0.172, 0.046, segs=48, at=(0, 0, _core_z)) | bevel(rim, 0.006, segs=2)
+_eq_clamp = box(0.056, 0.044, 0.068) | bevel(all, 0.006, segs=1) | move(0, 0.198, _core_z)
+bomb_equator = _eq_ring
+  | add(_eq_clamp | radial(6, axis=z))
+  | mat("steel", color="#3d4657", metallic=0.86, roughness=0.28)
+
+# --- Bold yellow hazard trim band on equator ---
+bomb_hazard_trim = pipe(0.215, 0.205, 0.014, segs=48, at=(0, 0, _core_z))
+  | mat("brass", color="#eab308", metallic=0.25, roughness=0.45)
+
+# --- Front (-Y) Pressure Dial Housing, Bezel, Face, and Needle (clear of clamp!) ---
+_dial_y = -0.232
+_dial_z = _core_z
+bomb_dial_housing = cyl(0.060, 0.028, segs=32) | rot(90, 0, 0) | move(0, _dial_y + 0.016, _dial_z)
+  | mat("steel", color="#2c3340", metallic=0.85, roughness=0.30)
+
+bomb_dial_bezel = pipe(0.064, 0.049, 0.026, segs=32) | rot(90, 0, 0) | move(0, _dial_y - 0.003, _dial_z)
+  | mat("brass", color="#c99c3c", metallic=0.9, roughness=0.25)
+
+bomb_dial_face = cyl(0.050, 0.012, segs=32) | rot(90, 0, 0) | move(0, _dial_y - 0.002, _dial_z)
+  | mat("ceramic", color="#f5efe0", roughness=0.4)
+
+bomb_dial_needle = box(0.007, 0.006, 0.036, z0=-0.004) | rot(0, -35, 0) | move(0, _dial_y - 0.011, _dial_z)
+  | add(cyl(0.009, 0.009, segs=16) | rot(90, 0, 0) | move(0, _dial_y - 0.011, _dial_z))
+  | mat("red_plastic", color="#dc2626", roughness=0.35)
+
+# --- Twin Side Carry Handles (separate parts for zero warnings) ---
+_handle_l_path = spline([
+    (-0.185, 0, 0.625),
+    (-0.245, 0, 0.620),
+    (-0.258, 0, 0.560),
+    (-0.252, 0, 0.455),
+    (-0.238, 0, 0.382),
+    (-0.192, 0, 0.370)
+], 8)
+_handle_r_path = spline([
+    (0.185, 0, 0.625),
+    (0.245, 0, 0.620),
+    (0.258, 0, 0.560),
+    (0.252, 0, 0.455),
+    (0.238, 0, 0.382),
+    (0.192, 0, 0.370)
+], 8)
+bomb_handle_l = tube(_handle_l_path, r=0.013, segs=16)
+  | mat("brass", color="#b88c38", metallic=0.82, roughness=0.34)
+
+bomb_handle_r = tube(_handle_r_path, r=0.013, segs=16)
+  | mat("brass", color="#b88c38", metallic=0.82, roughness=0.34)
+
+# --- Small warning indicator LEDs on top cap front ---
+bomb_status_led_l = sphere(0.014, segs=16, rings=10, at=(-0.055, -0.155, 0.668))
+  | mat("glow_amber", color="#ff5522", emissive="#ff4411", emission=6.0)
+
+bomb_status_led_r = sphere(0.014, segs=16, rings=10, at=(0.055, -0.155, 0.668))
+  | mat("glow_amber", color="#ff5522", emissive="#ff4411", emission=6.0)
+
+light("area", at=(-1.2, -1.6, 1.5), look=(0, 0, 0.38), power=160, size=0.9)
+light("area", at=(1.3, -1.0, 0.9), look=(0, 0, 0.38), power=90, size=0.8, color="#b8e8ff")
+camera((0.68, -1.18, 0.62), (0, 0, 0.37), fov=38)
+render(size=(600, 600), spp=24)

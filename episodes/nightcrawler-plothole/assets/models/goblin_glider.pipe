@@ -1,0 +1,107 @@
+# Green Goblin Glider Hero Prop (Bob 1.1, Z-up, meters, nose faces -Y -> Three.js +Z)
+# Wingspan ~1.84m, length ~1.05m, grounded cleanly at z0=0
+
+# --- Bat-wing half silhouette (mirrored across X) ---
+_wing_pts = [
+    (0.0, -0.46),
+    (0.11, -0.35),
+    (0.24, -0.20),
+    (0.42, -0.18),
+    (0.70, -0.28),
+    (0.88, -0.38),
+    (0.92, -0.14),
+    (0.80, 0.06),
+    (0.60, 0.14),
+    (0.56, 0.30),
+    (0.38, 0.22),
+    (0.24, 0.36),
+    (0.08, 0.26),
+    (0.0, 0.34)
+]
+_wing_half = extrude2d(_wing_pts, z0=0.14, z1=0.205) | bevel(rim, 0.016, segs=2)
+glider_wings = _wing_half | mirror(x)
+  | mat("steel", color="#1a6b38", metallic=0.78, roughness=0.28)
+
+# --- Metallic gold leading-edge wing trim & spine armor (separate named parts) ---
+_trim_pts = [
+    (0.14, -0.26),
+    (0.40, -0.19),
+    (0.72, -0.29),
+    (0.86, -0.34),
+    (0.83, -0.22),
+    (0.66, -0.17),
+    (0.40, -0.11),
+    (0.16, -0.16)
+]
+glider_trim_r = extrude2d(_trim_pts, z0=0.155, z1=0.222) | bevel(rim, 0.008, segs=2)
+  | mat("gold", color="#cfa028", metallic=0.88, roughness=0.24)
+
+glider_trim_l = extrude2d([(-px, py) for (px, py) in _trim_pts], z0=0.155, z1=0.222) | bevel(rim, 0.008, segs=2)
+  | mat("gold", color="#cfa028", metallic=0.88, roughness=0.24)
+
+glider_spine = extrude2d([
+    (0.0, -0.52),
+    (0.08, -0.30),
+    (0.12, 0.05),
+    (0.09, 0.31),
+    (0.0, 0.35)
+], z0=0.175, z1=0.265) | bevel(rim, 0.012, segs=2) | mirror(x)
+  | mat("gold", color="#cfa028", metallic=0.88, roughness=0.24)
+
+# --- Razor Center Nose Fin / Prow (points FORWARD toward -Y!) ---
+_nose_fin_pts = [
+    (-0.58, 0.14),
+    (-0.20, 0.37),
+    (-0.02, 0.30),
+    (-0.16, 0.14)
+]
+glider_nose_fin = extrude2d(_nose_fin_pts, z0=-0.028, z1=0.028)
+  | rot(90, 0, 90)
+  | bevel(rim, 0.006, segs=1)
+  | mat("steel", color="#185e32", metallic=0.82, roughness=0.26)
+
+# --- Twin Side Fore-Blades / Tusks (sharp points forward toward -Y!) ---
+_tusk = cone(0.032, 0.004, 0.28, segs=12) | rot(90, 0, 0) | move(0.17, -0.38, 0.172)
+glider_tusks = _tusk | mirror(x)
+  | mat("chrome", color="#8c99a6", metallic=0.92, roughness=0.18)
+
+# --- Sculpted Foot-Clamp Stirrup Pads (seated solidly into wing top) ---
+_pad_base = box(0.22, 0.32, 0.06, z0=0.185) | bevel(all, 0.008, segs=2) | move(0.27, 0.02, 0)
+_clamp_front = box(0.24, 0.05, 0.08, z0=0.21) | bevel(all, 0.008, segs=1) | move(0.27, -0.12, 0)
+_clamp_back = box(0.18, 0.05, 0.09, z0=0.21) | bevel(all, 0.008, segs=1) | move(0.27, 0.16, 0)
+glider_footpads = (_pad_base | add(_clamp_front) | add(_clamp_back)) | mirror(x)
+  | mat("rubber", color="#22252d", roughness=0.72)
+
+# --- Sleek Welded Lower Belly Hull & Cross-Braced Side Fairings (1 solid watertight piece, z0=0) ---
+_belly_core = box(0.38, 0.56, 0.185, z0=0.0) | bevel(all, 0.028, segs=2) | move(0, 0.02, 0)
+_belly_bridge = box(0.68, 0.32, 0.115, z0=0.07) | bevel(all, 0.020, segs=2) | move(0, 0.03, 0)
+_side_fairing = box(0.13, 0.42, 0.135, z0=0.05) | bevel(all, 0.022, segs=2) | move(0.29, 0.04, 0)
+glider_belly = _belly_core | add(_belly_bridge) | add(_side_fairing | mirror(x))
+  | mat("steel", color="#2f3640", metallic=0.80, roughness=0.35)
+
+# --- Twin Rear Turbine Thruster Pods (+Y rear) ---
+_pod_body = cyl(0.095, 0.34, segs=24) | rot(90, 0, 0) | move(0.30, 0.24, 0.155)
+_pod_nozzle = cone(0.102, 0.078, 0.11, segs=24) | rot(-90, 0, 0) | move(0.30, 0.42, 0.155)
+_pod_collar = pipe(0.112, 0.088, 0.045, segs=24) | rot(90, 0, 0) | move(0.30, 0.36, 0.155)
+glider_thrusters = (_pod_body | add(_pod_nozzle) | add(_pod_collar)) | mirror(x)
+  | mat("steel", color="#3b434f", metallic=0.88, roughness=0.26)
+
+# --- Glowing Toxic-Green Thruster Exhaust Cores & Under-Wing Repulsors ---
+glider_glow_exhaust = cyl(0.068, 0.035, segs=24) | rot(90, 0, 0) | move(0.30, 0.468, 0.155) | mirror(x)
+  | mat("glow_green", color="#46ff5e", emissive="#2cff44", emission=8.0, roughness=0.1)
+
+glider_glow_repulsors = cyl(0.072, 0.028, segs=20) | move(0.58, -0.06, 0.140) | mirror(x)
+  | mat("glow_green", color="#46ff5e", emissive="#2cff44", emission=8.0, roughness=0.1)
+
+glider_glow_eye = sphere(0.026, segs=16, rings=10, at=(0, -0.42, 0.205))
+  | mat("glow_green", color="#7dff72", emissive="#3dff45", emission=7.0)
+
+# --- Small Pumpkin-Bomb Side Micro-Rails (seated flush inside wing underside) ---
+_rail = box(0.045, 0.18, 0.048, z0=0.132) | bevel(all, 0.008, segs=1) | move(0.56, -0.18, 0)
+glider_rails = _rail | mirror(x)
+  | mat("brass", color="#b88424", metallic=0.82, roughness=0.30)
+
+light("area", at=(-1.8, -2.0, 2.2), look=(0, 0, 0.18), power=260, size=1.1)
+light("area", at=(1.8, 1.4, 1.2), look=(0, 0, 0.18), power=160, size=0.9, color="#a8ffba")
+camera((1.35, -1.95, 1.15), (0, 0.0, 0.16), fov=38)
+render(size=(640, 480), spp=24)

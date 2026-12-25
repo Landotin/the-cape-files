@@ -1,0 +1,417 @@
+{
+  "duration": 74.75,
+  "sampleRate": 44100,
+  "totalSamples": 3296475,
+  "narration": {
+    "file": "assets/audio/narration.wav",
+    "rms_db": -20.58,
+    "lufs": -18.3,
+    "true_peak_dbfs": -1.7,
+    "volume": 1.0
+  },
+  "bgm": {
+    "file": "assets/audio/music.wav",
+    "rms_db": -34.07,
+    "rel_to_narration_db": -13.49,
+    "lufs": -30.9,
+    "true_peak_dbfs": -14.3,
+    "volume": 1.0,
+    "style": "ironic wholesome piano/Rhodes/music-box waltz",
+    "key": "D major",
+    "bpm": 135.0,
+    "time_signature": "3/4",
+    "bars": 54,
+    "final_cadence_at": 72.0,
+    "target_rel_db": -13.5,
+    "target_rms_db": -34.08,
+    "final_rms_db": -34.07,
+    "ducked": true,
+    "hp_hz": 100,
+    "pocket_hz": 1800,
+    "pocket_db": -3.2
+  },
+  "sfxMix": {
+    "file": "assets/audio/sfx.wav",
+    "cueCount": 37,
+    "avgSpacingSec": 2.02,
+    "rms_db": -30.29,
+    "lufs": -23.0,
+    "true_peak_dbfs": -9.0,
+    "volume": 0.88
+  },
+  "previewMix": {
+    "preview_ebur128_limited": {
+      "I": -15.2,
+      "LRA": 3.3,
+      "TP": -1.5
+    },
+    "preview_ebur128_unlimited_sum": {
+      "I": -15.2,
+      "LRA": 3.3,
+      "TP": -0.7
+    },
+    "preview_rms_db": -20.1,
+    "low_windows_under_neg24db": [
+      [
+        16,
+        -24.89
+      ],
+      [
+        24,
+        -24.05
+      ],
+      [
+        32,
+        -25.76
+      ],
+      [
+        43,
+        -26.49
+      ],
+      [
+        46,
+        -25.82
+      ],
+      [
+        69,
+        -29.7
+      ]
+    ],
+    "final_1s_rms_db": -26.54
+  },
+  "sfx": [
+    {
+      "at": 0.1,
+      "clip": "fast_whoosh",
+      "file": "sfx/fast_whoosh.mp3",
+      "max_dur": 0.72,
+      "gain_db": -7.5,
+      "pitch_st": 0.0,
+      "note": "hook intro whoosh"
+    },
+    {
+      "at": 1.5,
+      "clip": "pop",
+      "file": "sfx/pop.mp3",
+      "max_dur": 0.31,
+      "gain_db": -8.0,
+      "pitch_st": 0.0,
+      "note": "Nightcrawler intro pop"
+    },
+    {
+      "at": 4.05,
+      "clip": "vine_boom",
+      "file": "sfx/vine_boom.mp3",
+      "max_dur": 0.95,
+      "gain_db": -6.2,
+      "pitch_st": 0.0,
+      "note": "Like he literally teleports!"
+    },
+    {
+      "at": 6.85,
+      "clip": "pop",
+      "file": "sfx/pop.mp3",
+      "max_dur": 0.31,
+      "gain_db": -8.0,
+      "pitch_st": 2.0,
+      "note": "Cyclops callout pop"
+    },
+    {
+      "at": 8.08,
+      "clip": "slap",
+      "file": "sfx/slap.mp3",
+      "max_dur": 0.48,
+      "gain_db": -5.0,
+      "pitch_st": 0.0,
+      "note": "complete dumbass light slap"
+    },
+    {
+      "at": 10.35,
+      "clip": "fast_swoosh",
+      "file": "sfx/fast_swoosh.mp3",
+      "max_dur": 0.75,
+      "gain_db": -7.5,
+      "pitch_st": 0.0,
+      "note": "rule 1 cut swoosh"
+    },
+    {
+      "at": 13.78,
+      "clip": "win_error",
+      "file": "sfx/win_error.mp3",
+      "max_dur": 0.65,
+      "gain_db": -6.5,
+      "pitch_st": 0.0,
+      "note": "X2 rules error ding"
+    },
+    {
+      "at": 15.46,
+      "clip": "pop",
+      "file": "sfx/pop.mp3",
+      "max_dur": 0.31,
+      "gain_db": -8.5,
+      "pitch_st": 3.0,
+      "note": "2 miles max badge pop"
+    },
+    {
+      "at": 18.18,
+      "clip": "metal_pipe",
+      "file": "sfx/metal_pipe.mp3",
+      "max_dur": 0.95,
+      "gain_db": -3.5,
+      "pitch_st": 0.0,
+      "note": "brick wall impact"
+    },
+    {
+      "at": 19.48,
+      "clip": "bruh",
+      "file": "sfx/bruh.mp3",
+      "max_dur": 0.75,
+      "gain_db": -11.0,
+      "pitch_st": 0.0,
+      "note": "quiet deadpan Rough way to lose a teleporter"
+    },
+    {
+      "at": 22.78,
+      "clip": "fast_swish",
+      "file": "sfx/fast_swish.mp3",
+      "max_dur": 0.55,
+      "gain_db": -7.0,
+      "pitch_st": 0.0,
+      "note": "bamf the bomb in"
+    },
+    {
+      "at": 23.8,
+      "clip": "pop",
+      "file": "sfx/pop.mp3",
+      "max_dur": 0.31,
+      "gain_db": -7.5,
+      "pitch_st": 1.5,
+      "note": "bamf right out"
+    },
+    {
+      "at": 24.98,
+      "clip": "record_scratch",
+      "file": "sfx/record_scratch.mp3",
+      "max_dur": 0.62,
+      "gain_db": -5.8,
+      "pitch_st": 0.0,
+      "note": "One tiny problem."
+    },
+    {
+      "at": 26.5,
+      "clip": "gong",
+      "file": "sfx/gong.mp3",
+      "max_dur": 1.45,
+      "gain_db": -11.5,
+      "pitch_st": 0.0,
+      "note": "soft golden chapel contrast reveal"
+    },
+    {
+      "at": 29.74,
+      "clip": "fast_swish",
+      "file": "sfx/fast_swish.mp3",
+      "max_dur": 0.55,
+      "gain_db": -7.2,
+      "pitch_st": 0.0,
+      "note": "sin tattoos swish"
+    },
+    {
+      "at": 31.56,
+      "clip": "pop",
+      "file": "sfx/pop.mp3",
+      "max_dur": 0.31,
+      "gain_db": -8.5,
+      "pitch_st": -2.0,
+      "note": "every time he sins pop"
+    },
+    {
+      "at": 34.34,
+      "clip": "vine_boom",
+      "file": "sfx/vine_boom.mp3",
+      "max_dur": 0.95,
+      "gain_db": -6.2,
+      "pitch_st": 0.0,
+      "note": "billion new tattoos boom"
+    },
+    {
+      "at": 36.1,
+      "clip": "win_error",
+      "file": "sfx/win_error.mp3",
+      "max_dur": 0.65,
+      "gain_db": -6.5,
+      "pitch_st": 0.0,
+      "note": "run out of skin error"
+    },
+    {
+      "at": 37.24,
+      "clip": "fast_whoosh",
+      "file": "sfx/fast_whoosh.mp3",
+      "max_dur": 0.68,
+      "gain_db": -7.5,
+      "pitch_st": 0.0,
+      "note": "HR checklist card whoosh"
+    },
+    {
+      "at": 40.5,
+      "clip": "bonk",
+      "file": "sfx/bonk.mp3",
+      "max_dur": 0.42,
+      "gain_db": -7.2,
+      "pitch_st": 0.0,
+      "note": "red X slam 1 - suicide bomb"
+    },
+    {
+      "at": 42.84,
+      "clip": "bonk",
+      "file": "sfx/bonk.mp3",
+      "max_dur": 0.42,
+      "gain_db": -7.2,
+      "pitch_st": -1.5,
+      "note": "red X slam 2 - wiping out planet"
+    },
+    {
+      "at": 44.1,
+      "clip": "apple_pay",
+      "file": "sfx/apple_pay.mp3",
+      "max_dur": 0.85,
+      "gain_db": -4.8,
+      "pitch_st": 0.0,
+      "note": "green checkmarks ping"
+    },
+    {
+      "at": 45.38,
+      "clip": "pop",
+      "file": "sfx/pop.mp3",
+      "max_dur": 0.31,
+      "gain_db": -8.2,
+      "pitch_st": 1.0,
+      "note": "Wolverine pop"
+    },
+    {
+      "at": 46.08,
+      "clip": "pop",
+      "file": "sfx/pop.mp3",
+      "max_dur": 0.31,
+      "gain_db": -8.2,
+      "pitch_st": 3.5,
+      "note": "Deadpool pop"
+    },
+    {
+      "at": 47.14,
+      "clip": "fast_whoosh",
+      "file": "sfx/fast_whoosh.mp3",
+      "max_dur": 0.62,
+      "gain_db": -8.0,
+      "pitch_st": 0.0,
+      "note": "Five minutes later cut"
+    },
+    {
+      "at": 49.42,
+      "clip": "punch_hd",
+      "file": "sfx/punch_hd.mp3",
+      "max_dur": 0.78,
+      "gain_db": -4.8,
+      "pitch_st": 0.0,
+      "note": "shuttle crash impact"
+    },
+    {
+      "at": 50.84,
+      "clip": "fast_swoosh",
+      "file": "sfx/fast_swoosh.mp3",
+      "max_dur": 0.62,
+      "gain_db": -8.0,
+      "pitch_st": 0.0,
+      "note": "Then Tobey's cut"
+    },
+    {
+      "at": 53.36,
+      "clip": "anime_punch",
+      "file": "sfx/anime_punch.mp3",
+      "max_dur": 0.62,
+      "gain_db": -3.2,
+      "pitch_st": 0.0,
+      "note": "Tobey cooks punch"
+    },
+    {
+      "at": 54.02,
+      "clip": "slap",
+      "file": "sfx/slap.mp3",
+      "max_dur": 0.48,
+      "gain_db": -3.5,
+      "pitch_st": 0.0,
+      "note": "both bums 2v1 slap"
+    },
+    {
+      "at": 56.14,
+      "clip": "metal_pipe",
+      "file": "sfx/metal_pipe.mp3",
+      "max_dur": 0.92,
+      "gain_db": -3.8,
+      "pitch_st": 0.0,
+      "note": "Goblin glider wrecks bomb"
+    },
+    {
+      "at": 57.2,
+      "clip": "mgs_alert",
+      "file": "sfx/mgs_alert.mp3",
+      "max_dur": 0.68,
+      "gain_db": -5.4,
+      "pitch_st": 0.0,
+      "note": "grandpa Magneto enters"
+    },
+    {
+      "at": 60.64,
+      "clip": "vine_boom",
+      "file": "sfx/vine_boom.mp3",
+      "max_dur": 0.95,
+      "gain_db": -5.6,
+      "pitch_st": 0.0,
+      "note": "FINISH THEIR FUCKING JOB boom"
+    },
+    {
+      "at": 60.92,
+      "clip": "gong",
+      "file": "sfx/gong.mp3",
+      "max_dur": 1.2,
+      "gain_db": -8.5,
+      "pitch_st": 0.0,
+      "note": "job! dramatic gong"
+    },
+    {
+      "at": 62.1,
+      "clip": "fast_whoosh",
+      "file": "sfx/fast_whoosh.mp3",
+      "max_dur": 0.72,
+      "gain_db": -7.8,
+      "pitch_st": 0.0,
+      "note": "X-Jet cabin cut"
+    },
+    {
+      "at": 66.72,
+      "clip": "apple_pay",
+      "file": "sfx/apple_pay.mp3",
+      "max_dur": 0.85,
+      "gain_db": -4.6,
+      "pitch_st": 0.0,
+      "note": "Uber receipt $0.00 TIP"
+    },
+    {
+      "at": 69.94,
+      "clip": "spongebob_fail",
+      "file": "sfx/spongebob_fail.mp3",
+      "max_dur": 0.9,
+      "gain_db": -11.0,
+      "pitch_st": 0.0,
+      "note": "subtle low tail under carpool kicker"
+    },
+    {
+      "at": 73.88,
+      "clip": "bruh",
+      "file": "sfx/bruh.mp3",
+      "max_dur": 0.72,
+      "gain_db": -10.5,
+      "pitch_st": 0.0,
+      "note": "gentle deadpan tail sting on chest"
+    }
+  ]
+}

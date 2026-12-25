@@ -1,0 +1,2309 @@
+{
+  "duration": 74.75,
+  "fps": 24,
+  "totalFrames": 1794,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.64,
+      "text": "Why the fuck didn't they send Nightcrawler instead of Wade and Logan? Like he literally teleports.",
+      "words": [
+        {
+          "word": "Why",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "the",
+          "start": 0.22,
+          "end": 0.4
+        },
+        {
+          "word": "fuck",
+          "start": 0.4,
+          "end": 0.82
+        },
+        {
+          "word": "didn't",
+          "start": 0.82,
+          "end": 1.18
+        },
+        {
+          "word": "they",
+          "start": 1.18,
+          "end": 1.34
+        },
+        {
+          "word": "send",
+          "start": 1.34,
+          "end": 1.56
+        },
+        {
+          "word": "Nightcrawler",
+          "start": 1.56,
+          "end": 2.26
+        },
+        {
+          "word": "instead",
+          "start": 2.26,
+          "end": 2.72
+        },
+        {
+          "word": "of",
+          "start": 2.72,
+          "end": 2.86
+        },
+        {
+          "word": "Wade",
+          "start": 2.86,
+          "end": 3.14
+        },
+        {
+          "word": "and",
+          "start": 3.14,
+          "end": 3.34
+        },
+        {
+          "word": "Logan?",
+          "start": 3.34,
+          "end": 3.68
+        },
+        {
+          "word": "Like",
+          "start": 4.08,
+          "end": 4.26
+        },
+        {
+          "word": "he",
+          "start": 4.26,
+          "end": 4.56
+        },
+        {
+          "word": "literally",
+          "start": 4.56,
+          "end": 4.98
+        },
+        {
+          "word": "teleports.",
+          "start": 4.98,
+          "end": 5.64
+        }
+      ]
+    },
+    {
+      "start": 6.3,
+      "end": 9.94,
+      "text": "Before you call Cyclops a complete dumbass, just hear me out.",
+      "words": [
+        {
+          "word": "Before",
+          "start": 6.3,
+          "end": 6.48
+        },
+        {
+          "word": "you",
+          "start": 6.48,
+          "end": 6.64
+        },
+        {
+          "word": "call",
+          "start": 6.64,
+          "end": 6.88
+        },
+        {
+          "word": "Cyclops",
+          "start": 6.88,
+          "end": 7.32
+        },
+        {
+          "word": "a",
+          "start": 7.32,
+          "end": 7.54
+        },
+        {
+          "word": "complete",
+          "start": 7.54,
+          "end": 8.08
+        },
+        {
+          "word": "dumbass,",
+          "start": 8.08,
+          "end": 8.68
+        },
+        {
+          "word": "just",
+          "start": 8.84,
+          "end": 8.94
+        },
+        {
+          "word": "hear",
+          "start": 8.94,
+          "end": 9.38
+        },
+        {
+          "word": "me",
+          "start": 9.38,
+          "end": 9.5
+        },
+        {
+          "word": "out.",
+          "start": 9.5,
+          "end": 9.94
+        }
+      ]
+    },
+    {
+      "start": 10.42,
+      "end": 18.66,
+      "text": "First of all, my goat Kurt can't even jump across universes, X2 rules, line of sight, and 2 miles max, or he spawns straight inside a brick wall.",
+      "words": [
+        {
+          "word": "First",
+          "start": 10.42,
+          "end": 10.46
+        },
+        {
+          "word": "of",
+          "start": 10.46,
+          "end": 10.62
+        },
+        {
+          "word": "all,",
+          "start": 10.62,
+          "end": 10.76
+        },
+        {
+          "word": "my",
+          "start": 10.92,
+          "end": 10.98
+        },
+        {
+          "word": "goat",
+          "start": 10.98,
+          "end": 11.22
+        },
+        {
+          "word": "Kurt",
+          "start": 11.22,
+          "end": 11.44
+        },
+        {
+          "word": "can't",
+          "start": 11.44,
+          "end": 11.8
+        },
+        {
+          "word": "even",
+          "start": 11.8,
+          "end": 11.92
+        },
+        {
+          "word": "jump",
+          "start": 11.92,
+          "end": 12.28
+        },
+        {
+          "word": "across",
+          "start": 12.28,
+          "end": 12.68
+        },
+        {
+          "word": "universes,",
+          "start": 12.68,
+          "end": 13.24
+        },
+        {
+          "word": "X2",
+          "start": 13.78,
+          "end": 14.14
+        },
+        {
+          "word": "rules,",
+          "start": 14.14,
+          "end": 14.42
+        },
+        {
+          "word": "line",
+          "start": 14.82,
+          "end": 14.84
+        },
+        {
+          "word": "of",
+          "start": 14.84,
+          "end": 15.0
+        },
+        {
+          "word": "sight,",
+          "start": 15.0,
+          "end": 15.24
+        },
+        {
+          "word": "and",
+          "start": 15.4,
+          "end": 15.46
+        },
+        {
+          "word": "2",
+          "start": 15.46,
+          "end": 15.7
+        },
+        {
+          "word": "miles",
+          "start": 15.7,
+          "end": 15.9
+        },
+        {
+          "word": "max,",
+          "start": 15.9,
+          "end": 16.22
+        },
+        {
+          "word": "or",
+          "start": 16.38,
+          "end": 16.52
+        },
+        {
+          "word": "he",
+          "start": 16.52,
+          "end": 16.94
+        },
+        {
+          "word": "spawns",
+          "start": 16.94,
+          "end": 17.24
+        },
+        {
+          "word": "straight",
+          "start": 17.24,
+          "end": 17.68
+        },
+        {
+          "word": "inside",
+          "start": 17.68,
+          "end": 18.04
+        },
+        {
+          "word": "a",
+          "start": 18.04,
+          "end": 18.2
+        },
+        {
+          "word": "brick",
+          "start": 18.2,
+          "end": 18.36
+        },
+        {
+          "word": "wall.",
+          "start": 18.36,
+          "end": 18.66
+        }
+      ]
+    },
+    {
+      "start": 19.48,
+      "end": 20.54,
+      "text": "Rough way to lose a teleporter.",
+      "words": [
+        {
+          "word": "Tough",
+          "start": 19.48,
+          "end": 19.6
+        },
+        {
+          "word": "way",
+          "start": 19.6,
+          "end": 19.78
+        },
+        {
+          "word": "to",
+          "start": 19.78,
+          "end": 19.88
+        },
+        {
+          "word": "lose",
+          "start": 19.88,
+          "end": 19.98
+        },
+        {
+          "word": "a",
+          "start": 19.98,
+          "end": 20.14
+        },
+        {
+          "word": "teleporter.",
+          "start": 20.14,
+          "end": 20.54
+        }
+      ]
+    },
+    {
+      "start": 21.16,
+      "end": 26.42,
+      "text": "Okay, fine, drop him off first, bamf the bomb in, and bamf right out. One tiny problem.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 21.16,
+          "end": 21.42
+        },
+        {
+          "word": "fine,",
+          "start": 21.54,
+          "end": 21.7
+        },
+        {
+          "word": "drop",
+          "start": 21.8,
+          "end": 22.0
+        },
+        {
+          "word": "it",
+          "start": 22.0,
+          "end": 22.12
+        },
+        {
+          "word": "off",
+          "start": 22.12,
+          "end": 22.3
+        },
+        {
+          "word": "first,",
+          "start": 22.3,
+          "end": 22.6
+        },
+        {
+          "word": "bamf",
+          "start": 22.8,
+          "end": 23.08
+        },
+        {
+          "word": "the",
+          "start": 23.08,
+          "end": 23.18
+        },
+        {
+          "word": "bomb",
+          "start": 23.18,
+          "end": 23.36
+        },
+        {
+          "word": "in,",
+          "start": 23.36,
+          "end": 23.6
+        },
+        {
+          "word": "and",
+          "start": 23.62,
+          "end": 23.82
+        },
+        {
+          "word": "bamf",
+          "start": 23.82,
+          "end": 24.08
+        },
+        {
+          "word": "right",
+          "start": 24.08,
+          "end": 24.22
+        },
+        {
+          "word": "out.",
+          "start": 24.22,
+          "end": 24.44
+        },
+        {
+          "word": "One",
+          "start": 24.98,
+          "end": 25.3
+        },
+        {
+          "word": "tiny",
+          "start": 25.3,
+          "end": 25.84
+        },
+        {
+          "word": "problem.",
+          "start": 25.84,
+          "end": 26.42
+        }
+      ]
+    },
+    {
+      "start": 26.42,
+      "end": 31.92,
+      "text": "This sweet angel is a devout Catholic who literally tattoos his body every time he sins.",
+      "words": [
+        {
+          "word": "This",
+          "start": 26.42,
+          "end": 27.12
+        },
+        {
+          "word": "sweet",
+          "start": 27.12,
+          "end": 27.5
+        },
+        {
+          "word": "angel",
+          "start": 27.5,
+          "end": 27.8
+        },
+        {
+          "word": "is",
+          "start": 27.8,
+          "end": 28.06
+        },
+        {
+          "word": "a",
+          "start": 28.06,
+          "end": 28.2
+        },
+        {
+          "word": "devout",
+          "start": 28.2,
+          "end": 28.48
+        },
+        {
+          "word": "Catholic",
+          "start": 28.48,
+          "end": 28.94
+        },
+        {
+          "word": "who",
+          "start": 28.94,
+          "end": 29.22
+        },
+        {
+          "word": "literally",
+          "start": 29.22,
+          "end": 29.74
+        },
+        {
+          "word": "tattoos",
+          "start": 29.74,
+          "end": 30.2
+        },
+        {
+          "word": "his",
+          "start": 30.2,
+          "end": 30.5
+        },
+        {
+          "word": "body",
+          "start": 30.5,
+          "end": 30.74
+        },
+        {
+          "word": "every",
+          "start": 30.74,
+          "end": 31.14
+        },
+        {
+          "word": "time",
+          "start": 31.14,
+          "end": 31.38
+        },
+        {
+          "word": "he",
+          "start": 31.38,
+          "end": 31.56
+        },
+        {
+          "word": "sins.",
+          "start": 31.56,
+          "end": 31.92
+        }
+      ]
+    },
+    {
+      "start": 32.86,
+      "end": 36.42,
+      "text": "Bro, one planet is a billion new tattoos. He'd run out of skin.",
+      "words": [
+        {
+          "word": "Bro,",
+          "start": 32.86,
+          "end": 32.88
+        },
+        {
+          "word": "one",
+          "start": 33.32,
+          "end": 33.54
+        },
+        {
+          "word": "planet",
+          "start": 33.54,
+          "end": 33.84
+        },
+        {
+          "word": "is",
+          "start": 33.84,
+          "end": 34.1
+        },
+        {
+          "word": "a",
+          "start": 34.1,
+          "end": 34.34
+        },
+        {
+          "word": "billion",
+          "start": 34.34,
+          "end": 34.6
+        },
+        {
+          "word": "new",
+          "start": 34.6,
+          "end": 35.04
+        },
+        {
+          "word": "tattoos.",
+          "start": 35.04,
+          "end": 35.48
+        },
+        {
+          "word": "He'd",
+          "start": 35.66,
+          "end": 35.8
+        },
+        {
+          "word": "run",
+          "start": 35.8,
+          "end": 35.9
+        },
+        {
+          "word": "out",
+          "start": 35.9,
+          "end": 36.06
+        },
+        {
+          "word": "of",
+          "start": 36.06,
+          "end": 36.16
+        },
+        {
+          "word": "skin.",
+          "start": 36.16,
+          "end": 36.42
+        }
+      ]
+    },
+    {
+      "start": 37.24,
+      "end": 43.12,
+      "text": "So X-Men HR runs a checklist. Who survives a suicide bomb and won't cry about wiping out a planet?",
+      "words": [
+        {
+          "word": "So",
+          "start": 37.24,
+          "end": 37.38
+        },
+        {
+          "word": "X",
+          "start": 37.38,
+          "end": 37.72
+        },
+        {
+          "word": "-Men",
+          "start": 37.72,
+          "end": 37.86
+        },
+        {
+          "word": "HR",
+          "start": 37.86,
+          "end": 38.26
+        },
+        {
+          "word": "runs",
+          "start": 38.26,
+          "end": 38.48
+        },
+        {
+          "word": "a",
+          "start": 38.48,
+          "end": 38.68
+        },
+        {
+          "word": "checklist.",
+          "start": 38.68,
+          "end": 39.0
+        },
+        {
+          "word": "Who",
+          "start": 39.5,
+          "end": 39.52
+        },
+        {
+          "word": "survives",
+          "start": 39.52,
+          "end": 39.9
+        },
+        {
+          "word": "a",
+          "start": 39.9,
+          "end": 40.14
+        },
+        {
+          "word": "suicide",
+          "start": 40.14,
+          "end": 40.5
+        },
+        {
+          "word": "bomb",
+          "start": 40.5,
+          "end": 40.8
+        },
+        {
+          "word": "and",
+          "start": 40.8,
+          "end": 41.14
+        },
+        {
+          "word": "won't",
+          "start": 41.14,
+          "end": 41.6
+        },
+        {
+          "word": "cry",
+          "start": 41.6,
+          "end": 41.92
+        },
+        {
+          "word": "about",
+          "start": 41.92,
+          "end": 42.22
+        },
+        {
+          "word": "wiping",
+          "start": 42.22,
+          "end": 42.5
+        },
+        {
+          "word": "out",
+          "start": 42.5,
+          "end": 42.76
+        },
+        {
+          "word": "a",
+          "start": 42.76,
+          "end": 42.84
+        },
+        {
+          "word": "planet?",
+          "start": 42.84,
+          "end": 43.12
+        }
+      ]
+    },
+    {
+      "start": 43.92,
+      "end": 46.42,
+      "text": "Green checkmarks go straight to Wolverine and Deadpool.",
+      "words": [
+        {
+          "word": "Green",
+          "start": 43.92,
+          "end": 44.1
+        },
+        {
+          "word": "check",
+          "start": 44.1,
+          "end": 44.3
+        },
+        {
+          "word": "marks",
+          "start": 44.3,
+          "end": 44.52
+        },
+        {
+          "word": "go",
+          "start": 44.52,
+          "end": 44.74
+        },
+        {
+          "word": "straight",
+          "start": 44.74,
+          "end": 45.1
+        },
+        {
+          "word": "to",
+          "start": 45.1,
+          "end": 45.38
+        },
+        {
+          "word": "Wolverine",
+          "start": 45.38,
+          "end": 45.7
+        },
+        {
+          "word": "and",
+          "start": 45.7,
+          "end": 46.08
+        },
+        {
+          "word": "Deadpool.",
+          "start": 46.08,
+          "end": 46.42
+        }
+      ]
+    },
+    {
+      "start": 47.14,
+      "end": 50.84,
+      "text": "Five minutes later, Deadpool botches the landing and crashes them straight into the dirt.",
+      "words": [
+        {
+          "word": "Five",
+          "start": 47.14,
+          "end": 47.34
+        },
+        {
+          "word": "minutes",
+          "start": 47.34,
+          "end": 47.54
+        },
+        {
+          "word": "later,",
+          "start": 47.54,
+          "end": 47.84
+        },
+        {
+          "word": "Deadpool",
+          "start": 48.08,
+          "end": 48.32
+        },
+        {
+          "word": "botches",
+          "start": 48.32,
+          "end": 48.78
+        },
+        {
+          "word": "the",
+          "start": 48.78,
+          "end": 48.94
+        },
+        {
+          "word": "landing",
+          "start": 48.94,
+          "end": 49.2
+        },
+        {
+          "word": "and",
+          "start": 49.2,
+          "end": 49.42
+        },
+        {
+          "word": "crashes",
+          "start": 49.42,
+          "end": 49.74
+        },
+        {
+          "word": "them",
+          "start": 49.74,
+          "end": 49.96
+        },
+        {
+          "word": "straight",
+          "start": 49.96,
+          "end": 50.32
+        },
+        {
+          "word": "into",
+          "start": 50.32,
+          "end": 50.5
+        },
+        {
+          "word": "the",
+          "start": 50.5,
+          "end": 50.62
+        },
+        {
+          "word": "dirt.",
+          "start": 50.62,
+          "end": 50.84
+        }
+      ]
+    },
+    {
+      "start": 50.84,
+      "end": 56.74,
+      "text": "Then Tobey's 50-year-old Spider-Man cooks both bums 2v1 and wrecks the bomb with a Goblin glider.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 50.84,
+          "end": 51.62
+        },
+        {
+          "word": "Toby's",
+          "start": 51.62,
+          "end": 52.22
+        },
+        {
+          "word": "50",
+          "start": 52.22,
+          "end": 52.48
+        },
+        {
+          "word": "-year",
+          "start": 52.48,
+          "end": 52.6
+        },
+        {
+          "word": "-old",
+          "start": 52.6,
+          "end": 52.74
+        },
+        {
+          "word": "Spider",
+          "start": 52.74,
+          "end": 53.1
+        },
+        {
+          "word": "-Man",
+          "start": 53.1,
+          "end": 53.36
+        },
+        {
+          "word": "cooks",
+          "start": 53.36,
+          "end": 53.6
+        },
+        {
+          "word": "both",
+          "start": 53.6,
+          "end": 54.02
+        },
+        {
+          "word": "bums",
+          "start": 54.02,
+          "end": 54.36
+        },
+        {
+          "word": "2v1",
+          "start": 54.36,
+          "end": 55.1
+        },
+        {
+          "word": "and",
+          "start": 55.1,
+          "end": 55.32
+        },
+        {
+          "word": "wrecks",
+          "start": 55.32,
+          "end": 55.6
+        },
+        {
+          "word": "the",
+          "start": 55.6,
+          "end": 55.74
+        },
+        {
+          "word": "bomb",
+          "start": 55.74,
+          "end": 55.9
+        },
+        {
+          "word": "with",
+          "start": 55.9,
+          "end": 56.02
+        },
+        {
+          "word": "a",
+          "start": 56.02,
+          "end": 56.14
+        },
+        {
+          "word": "goblin",
+          "start": 56.14,
+          "end": 56.36
+        },
+        {
+          "word": "glider.",
+          "start": 56.36,
+          "end": 56.74
+        }
+      ]
+    },
+    {
+      "start": 57.12,
+      "end": 61.36,
+      "text": "So a 90-year-old grandpa had to float in and finish their fucking job.",
+      "words": [
+        {
+          "word": "So",
+          "start": 57.12,
+          "end": 57.32
+        },
+        {
+          "word": "a",
+          "start": 57.32,
+          "end": 57.56
+        },
+        {
+          "word": "90",
+          "start": 57.56,
+          "end": 57.96
+        },
+        {
+          "word": "-year",
+          "start": 57.96,
+          "end": 58.16
+        },
+        {
+          "word": "-old",
+          "start": 58.16,
+          "end": 58.34
+        },
+        {
+          "word": "grandpa",
+          "start": 58.34,
+          "end": 58.86
+        },
+        {
+          "word": "had",
+          "start": 58.86,
+          "end": 59.06
+        },
+        {
+          "word": "to",
+          "start": 59.06,
+          "end": 59.22
+        },
+        {
+          "word": "float",
+          "start": 59.22,
+          "end": 59.44
+        },
+        {
+          "word": "in",
+          "start": 59.44,
+          "end": 59.66
+        },
+        {
+          "word": "and",
+          "start": 59.66,
+          "end": 59.88
+        },
+        {
+          "word": "finish",
+          "start": 59.88,
+          "end": 60.32
+        },
+        {
+          "word": "their",
+          "start": 60.32,
+          "end": 60.64
+        },
+        {
+          "word": "fucking",
+          "start": 60.64,
+          "end": 60.92
+        },
+        {
+          "word": "job.",
+          "start": 60.92,
+          "end": 61.36
+        }
+      ]
+    },
+    {
+      "start": 62.1,
+      "end": 64.92,
+      "text": "Meanwhile, my goat Nightcrawler still didn't make it out alive.",
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start": 62.1,
+          "end": 62.3
+        },
+        {
+          "word": "my",
+          "start": 62.64,
+          "end": 62.72
+        },
+        {
+          "word": "goat",
+          "start": 62.72,
+          "end": 62.88
+        },
+        {
+          "word": "Nightcrawler",
+          "start": 62.88,
+          "end": 63.26
+        },
+        {
+          "word": "still",
+          "start": 63.26,
+          "end": 63.76
+        },
+        {
+          "word": "didn't",
+          "start": 63.76,
+          "end": 64.14
+        },
+        {
+          "word": "make",
+          "start": 64.14,
+          "end": 64.32
+        },
+        {
+          "word": "it",
+          "start": 64.32,
+          "end": 64.42
+        },
+        {
+          "word": "out",
+          "start": 64.42,
+          "end": 64.56
+        },
+        {
+          "word": "alive.",
+          "start": 64.56,
+          "end": 64.92
+        }
+      ]
+    },
+    {
+      "start": 65.5,
+      "end": 69.1,
+      "text": "They killed him running X-Jet Uber shifts for Avengers he met 20 minutes ago.",
+      "words": [
+        {
+          "word": "It",
+          "start": 65.5,
+          "end": 65.62
+        },
+        {
+          "word": "killed",
+          "start": 65.62,
+          "end": 65.88
+        },
+        {
+          "word": "him",
+          "start": 65.88,
+          "end": 66.04
+        },
+        {
+          "word": "running",
+          "start": 66.04,
+          "end": 66.2
+        },
+        {
+          "word": "ex",
+          "start": 66.2,
+          "end": 66.46
+        },
+        {
+          "word": "-chet",
+          "start": 66.46,
+          "end": 66.72
+        },
+        {
+          "word": "Uber",
+          "start": 66.72,
+          "end": 66.96
+        },
+        {
+          "word": "shifts",
+          "start": 66.96,
+          "end": 67.28
+        },
+        {
+          "word": "for",
+          "start": 67.28,
+          "end": 67.52
+        },
+        {
+          "word": "Avengers",
+          "start": 67.52,
+          "end": 67.78
+        },
+        {
+          "word": "he",
+          "start": 67.78,
+          "end": 68.02
+        },
+        {
+          "word": "met",
+          "start": 68.02,
+          "end": 68.16
+        },
+        {
+          "word": "20",
+          "start": 68.16,
+          "end": 68.52
+        },
+        {
+          "word": "minutes",
+          "start": 68.52,
+          "end": 68.78
+        },
+        {
+          "word": "ago.",
+          "start": 68.78,
+          "end": 69.1
+        }
+      ]
+    },
+    {
+      "start": 69.94,
+      "end": 74.16,
+      "text": "Survived a whole incursion just to die driving carpool with shrapnel in his chest.",
+      "words": [
+        {
+          "word": "Survived",
+          "start": 69.94,
+          "end": 70.46
+        },
+        {
+          "word": "a",
+          "start": 70.46,
+          "end": 70.6
+        },
+        {
+          "word": "whole",
+          "start": 70.6,
+          "end": 70.8
+        },
+        {
+          "word": "incursion",
+          "start": 70.8,
+          "end": 71.42
+        },
+        {
+          "word": "just",
+          "start": 71.42,
+          "end": 71.7
+        },
+        {
+          "word": "to",
+          "start": 71.7,
+          "end": 71.84
+        },
+        {
+          "word": "die",
+          "start": 71.84,
+          "end": 72.02
+        },
+        {
+          "word": "driving",
+          "start": 72.02,
+          "end": 72.5
+        },
+        {
+          "word": "carpool",
+          "start": 72.5,
+          "end": 72.94
+        },
+        {
+          "word": "with",
+          "start": 72.94,
+          "end": 73.12
+        },
+        {
+          "word": "shrapnel",
+          "start": 73.12,
+          "end": 73.54
+        },
+        {
+          "word": "in",
+          "start": 73.54,
+          "end": 73.76
+        },
+        {
+          "word": "his",
+          "start": 73.76,
+          "end": 73.88
+        },
+        {
+          "word": "chest.",
+          "start": 73.88,
+          "end": 74.16
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "the",
+      "start": 0.22,
+      "end": 0.4
+    },
+    {
+      "word": "fuck",
+      "start": 0.4,
+      "end": 0.82
+    },
+    {
+      "word": "didn't",
+      "start": 0.82,
+      "end": 1.18
+    },
+    {
+      "word": "they",
+      "start": 1.18,
+      "end": 1.34
+    },
+    {
+      "word": "send",
+      "start": 1.34,
+      "end": 1.56
+    },
+    {
+      "word": "Nightcrawler",
+      "start": 1.56,
+      "end": 2.26
+    },
+    {
+      "word": "instead",
+      "start": 2.26,
+      "end": 2.72
+    },
+    {
+      "word": "of",
+      "start": 2.72,
+      "end": 2.86
+    },
+    {
+      "word": "Wade",
+      "start": 2.86,
+      "end": 3.14
+    },
+    {
+      "word": "and",
+      "start": 3.14,
+      "end": 3.34
+    },
+    {
+      "word": "Logan?",
+      "start": 3.34,
+      "end": 3.68
+    },
+    {
+      "word": "Like",
+      "start": 4.08,
+      "end": 4.26
+    },
+    {
+      "word": "he",
+      "start": 4.26,
+      "end": 4.56
+    },
+    {
+      "word": "literally",
+      "start": 4.56,
+      "end": 4.98
+    },
+    {
+      "word": "teleports.",
+      "start": 4.98,
+      "end": 5.64
+    },
+    {
+      "word": "Before",
+      "start": 6.3,
+      "end": 6.48
+    },
+    {
+      "word": "you",
+      "start": 6.48,
+      "end": 6.64
+    },
+    {
+      "word": "call",
+      "start": 6.64,
+      "end": 6.88
+    },
+    {
+      "word": "Cyclops",
+      "start": 6.88,
+      "end": 7.32
+    },
+    {
+      "word": "a",
+      "start": 7.32,
+      "end": 7.54
+    },
+    {
+      "word": "complete",
+      "start": 7.54,
+      "end": 8.08
+    },
+    {
+      "word": "dumbass,",
+      "start": 8.08,
+      "end": 8.68
+    },
+    {
+      "word": "just",
+      "start": 8.84,
+      "end": 8.94
+    },
+    {
+      "word": "hear",
+      "start": 8.94,
+      "end": 9.38
+    },
+    {
+      "word": "me",
+      "start": 9.38,
+      "end": 9.5
+    },
+    {
+      "word": "out.",
+      "start": 9.5,
+      "end": 9.94
+    },
+    {
+      "word": "First",
+      "start": 10.42,
+      "end": 10.46
+    },
+    {
+      "word": "of",
+      "start": 10.46,
+      "end": 10.62
+    },
+    {
+      "word": "all,",
+      "start": 10.62,
+      "end": 10.76
+    },
+    {
+      "word": "my",
+      "start": 10.92,
+      "end": 10.98
+    },
+    {
+      "word": "goat",
+      "start": 10.98,
+      "end": 11.22
+    },
+    {
+      "word": "Kurt",
+      "start": 11.22,
+      "end": 11.44
+    },
+    {
+      "word": "can't",
+      "start": 11.44,
+      "end": 11.8
+    },
+    {
+      "word": "even",
+      "start": 11.8,
+      "end": 11.92
+    },
+    {
+      "word": "jump",
+      "start": 11.92,
+      "end": 12.28
+    },
+    {
+      "word": "across",
+      "start": 12.28,
+      "end": 12.68
+    },
+    {
+      "word": "universes,",
+      "start": 12.68,
+      "end": 13.24
+    },
+    {
+      "word": "X2",
+      "start": 13.78,
+      "end": 14.14
+    },
+    {
+      "word": "rules,",
+      "start": 14.14,
+      "end": 14.42
+    },
+    {
+      "word": "line",
+      "start": 14.82,
+      "end": 14.84
+    },
+    {
+      "word": "of",
+      "start": 14.84,
+      "end": 15.0
+    },
+    {
+      "word": "sight,",
+      "start": 15.0,
+      "end": 15.24
+    },
+    {
+      "word": "and",
+      "start": 15.4,
+      "end": 15.46
+    },
+    {
+      "word": "2",
+      "start": 15.46,
+      "end": 15.7
+    },
+    {
+      "word": "miles",
+      "start": 15.7,
+      "end": 15.9
+    },
+    {
+      "word": "max,",
+      "start": 15.9,
+      "end": 16.22
+    },
+    {
+      "word": "or",
+      "start": 16.38,
+      "end": 16.52
+    },
+    {
+      "word": "he",
+      "start": 16.52,
+      "end": 16.94
+    },
+    {
+      "word": "spawns",
+      "start": 16.94,
+      "end": 17.24
+    },
+    {
+      "word": "straight",
+      "start": 17.24,
+      "end": 17.68
+    },
+    {
+      "word": "inside",
+      "start": 17.68,
+      "end": 18.04
+    },
+    {
+      "word": "a",
+      "start": 18.04,
+      "end": 18.2
+    },
+    {
+      "word": "brick",
+      "start": 18.2,
+      "end": 18.36
+    },
+    {
+      "word": "wall.",
+      "start": 18.36,
+      "end": 18.66
+    },
+    {
+      "word": "Rough",
+      "start": 19.48,
+      "end": 19.6
+    },
+    {
+      "word": "way",
+      "start": 19.6,
+      "end": 19.78
+    },
+    {
+      "word": "to",
+      "start": 19.78,
+      "end": 19.88
+    },
+    {
+      "word": "lose",
+      "start": 19.88,
+      "end": 19.98
+    },
+    {
+      "word": "a",
+      "start": 19.98,
+      "end": 20.14
+    },
+    {
+      "word": "teleporter.",
+      "start": 20.14,
+      "end": 20.54
+    },
+    {
+      "word": "Okay,",
+      "start": 21.16,
+      "end": 21.42
+    },
+    {
+      "word": "fine,",
+      "start": 21.54,
+      "end": 21.7
+    },
+    {
+      "word": "drop",
+      "start": 21.8,
+      "end": 22.0
+    },
+    {
+      "word": "him",
+      "start": 22.0,
+      "end": 22.12
+    },
+    {
+      "word": "off",
+      "start": 22.12,
+      "end": 22.3
+    },
+    {
+      "word": "first,",
+      "start": 22.3,
+      "end": 22.6
+    },
+    {
+      "word": "bamf",
+      "start": 22.8,
+      "end": 23.08
+    },
+    {
+      "word": "the",
+      "start": 23.08,
+      "end": 23.18
+    },
+    {
+      "word": "bomb",
+      "start": 23.18,
+      "end": 23.36
+    },
+    {
+      "word": "in,",
+      "start": 23.36,
+      "end": 23.6
+    },
+    {
+      "word": "and",
+      "start": 23.62,
+      "end": 23.82
+    },
+    {
+      "word": "bamf",
+      "start": 23.82,
+      "end": 24.08
+    },
+    {
+      "word": "right",
+      "start": 24.08,
+      "end": 24.22
+    },
+    {
+      "word": "out.",
+      "start": 24.22,
+      "end": 24.44
+    },
+    {
+      "word": "One",
+      "start": 24.98,
+      "end": 25.3
+    },
+    {
+      "word": "tiny",
+      "start": 25.3,
+      "end": 25.84
+    },
+    {
+      "word": "problem.",
+      "start": 25.84,
+      "end": 26.42
+    },
+    {
+      "word": "This",
+      "start": 26.42,
+      "end": 27.12
+    },
+    {
+      "word": "sweet",
+      "start": 27.12,
+      "end": 27.5
+    },
+    {
+      "word": "angel",
+      "start": 27.5,
+      "end": 27.8
+    },
+    {
+      "word": "is",
+      "start": 27.8,
+      "end": 28.06
+    },
+    {
+      "word": "a",
+      "start": 28.06,
+      "end": 28.2
+    },
+    {
+      "word": "devout",
+      "start": 28.2,
+      "end": 28.48
+    },
+    {
+      "word": "Catholic",
+      "start": 28.48,
+      "end": 28.94
+    },
+    {
+      "word": "who",
+      "start": 28.94,
+      "end": 29.22
+    },
+    {
+      "word": "literally",
+      "start": 29.22,
+      "end": 29.74
+    },
+    {
+      "word": "tattoos",
+      "start": 29.74,
+      "end": 30.2
+    },
+    {
+      "word": "his",
+      "start": 30.2,
+      "end": 30.5
+    },
+    {
+      "word": "body",
+      "start": 30.5,
+      "end": 30.74
+    },
+    {
+      "word": "every",
+      "start": 30.74,
+      "end": 31.14
+    },
+    {
+      "word": "time",
+      "start": 31.14,
+      "end": 31.38
+    },
+    {
+      "word": "he",
+      "start": 31.38,
+      "end": 31.56
+    },
+    {
+      "word": "sins.",
+      "start": 31.56,
+      "end": 31.92
+    },
+    {
+      "word": "Bro,",
+      "start": 32.86,
+      "end": 32.88
+    },
+    {
+      "word": "one",
+      "start": 33.32,
+      "end": 33.54
+    },
+    {
+      "word": "planet",
+      "start": 33.54,
+      "end": 33.84
+    },
+    {
+      "word": "is",
+      "start": 33.84,
+      "end": 34.1
+    },
+    {
+      "word": "a",
+      "start": 34.1,
+      "end": 34.34
+    },
+    {
+      "word": "billion",
+      "start": 34.34,
+      "end": 34.6
+    },
+    {
+      "word": "new",
+      "start": 34.6,
+      "end": 35.04
+    },
+    {
+      "word": "tattoos.",
+      "start": 35.04,
+      "end": 35.48
+    },
+    {
+      "word": "He'd",
+      "start": 35.66,
+      "end": 35.8
+    },
+    {
+      "word": "run",
+      "start": 35.8,
+      "end": 35.9
+    },
+    {
+      "word": "out",
+      "start": 35.9,
+      "end": 36.06
+    },
+    {
+      "word": "of",
+      "start": 36.06,
+      "end": 36.16
+    },
+    {
+      "word": "skin.",
+      "start": 36.16,
+      "end": 36.42
+    },
+    {
+      "word": "So",
+      "start": 37.24,
+      "end": 37.38
+    },
+    {
+      "word": "X-Men",
+      "start": 37.38,
+      "end": 37.86
+    },
+    {
+      "word": "HR",
+      "start": 37.86,
+      "end": 38.26
+    },
+    {
+      "word": "runs",
+      "start": 38.26,
+      "end": 38.48
+    },
+    {
+      "word": "a",
+      "start": 38.48,
+      "end": 38.68
+    },
+    {
+      "word": "checklist.",
+      "start": 38.68,
+      "end": 39.0
+    },
+    {
+      "word": "Who",
+      "start": 39.5,
+      "end": 39.52
+    },
+    {
+      "word": "survives",
+      "start": 39.52,
+      "end": 39.9
+    },
+    {
+      "word": "a",
+      "start": 39.9,
+      "end": 40.14
+    },
+    {
+      "word": "suicide",
+      "start": 40.14,
+      "end": 40.5
+    },
+    {
+      "word": "bomb",
+      "start": 40.5,
+      "end": 40.8
+    },
+    {
+      "word": "and",
+      "start": 40.8,
+      "end": 41.14
+    },
+    {
+      "word": "won't",
+      "start": 41.14,
+      "end": 41.6
+    },
+    {
+      "word": "cry",
+      "start": 41.6,
+      "end": 41.92
+    },
+    {
+      "word": "about",
+      "start": 41.92,
+      "end": 42.22
+    },
+    {
+      "word": "wiping",
+      "start": 42.22,
+      "end": 42.5
+    },
+    {
+      "word": "out",
+      "start": 42.5,
+      "end": 42.76
+    },
+    {
+      "word": "a",
+      "start": 42.76,
+      "end": 42.84
+    },
+    {
+      "word": "planet?",
+      "start": 42.84,
+      "end": 43.12
+    },
+    {
+      "word": "Green",
+      "start": 43.92,
+      "end": 44.1
+    },
+    {
+      "word": "check",
+      "start": 44.1,
+      "end": 44.3
+    },
+    {
+      "word": "marks",
+      "start": 44.3,
+      "end": 44.52
+    },
+    {
+      "word": "go",
+      "start": 44.52,
+      "end": 44.74
+    },
+    {
+      "word": "straight",
+      "start": 44.74,
+      "end": 45.1
+    },
+    {
+      "word": "to",
+      "start": 45.1,
+      "end": 45.38
+    },
+    {
+      "word": "Wolverine",
+      "start": 45.38,
+      "end": 45.7
+    },
+    {
+      "word": "and",
+      "start": 45.7,
+      "end": 46.08
+    },
+    {
+      "word": "Deadpool.",
+      "start": 46.08,
+      "end": 46.42
+    },
+    {
+      "word": "Five",
+      "start": 47.14,
+      "end": 47.34
+    },
+    {
+      "word": "minutes",
+      "start": 47.34,
+      "end": 47.54
+    },
+    {
+      "word": "later,",
+      "start": 47.54,
+      "end": 47.84
+    },
+    {
+      "word": "Deadpool",
+      "start": 48.08,
+      "end": 48.32
+    },
+    {
+      "word": "botches",
+      "start": 48.32,
+      "end": 48.78
+    },
+    {
+      "word": "the",
+      "start": 48.78,
+      "end": 48.94
+    },
+    {
+      "word": "landing",
+      "start": 48.94,
+      "end": 49.2
+    },
+    {
+      "word": "and",
+      "start": 49.2,
+      "end": 49.42
+    },
+    {
+      "word": "crashes",
+      "start": 49.42,
+      "end": 49.74
+    },
+    {
+      "word": "them",
+      "start": 49.74,
+      "end": 49.96
+    },
+    {
+      "word": "straight",
+      "start": 49.96,
+      "end": 50.32
+    },
+    {
+      "word": "into",
+      "start": 50.32,
+      "end": 50.5
+    },
+    {
+      "word": "the",
+      "start": 50.5,
+      "end": 50.62
+    },
+    {
+      "word": "dirt.",
+      "start": 50.62,
+      "end": 50.84
+    },
+    {
+      "word": "Then",
+      "start": 50.84,
+      "end": 51.62
+    },
+    {
+      "word": "Tobey's",
+      "start": 51.62,
+      "end": 52.22
+    },
+    {
+      "word": "50-year-old",
+      "start": 52.22,
+      "end": 52.74
+    },
+    {
+      "word": "Spider-Man",
+      "start": 52.74,
+      "end": 53.36
+    },
+    {
+      "word": "cooks",
+      "start": 53.36,
+      "end": 53.6
+    },
+    {
+      "word": "both",
+      "start": 53.6,
+      "end": 54.02
+    },
+    {
+      "word": "bums",
+      "start": 54.02,
+      "end": 54.36
+    },
+    {
+      "word": "2v1",
+      "start": 54.36,
+      "end": 55.1
+    },
+    {
+      "word": "and",
+      "start": 55.1,
+      "end": 55.32
+    },
+    {
+      "word": "wrecks",
+      "start": 55.32,
+      "end": 55.6
+    },
+    {
+      "word": "the",
+      "start": 55.6,
+      "end": 55.74
+    },
+    {
+      "word": "bomb",
+      "start": 55.74,
+      "end": 55.9
+    },
+    {
+      "word": "with",
+      "start": 55.9,
+      "end": 56.02
+    },
+    {
+      "word": "a",
+      "start": 56.02,
+      "end": 56.14
+    },
+    {
+      "word": "Goblin",
+      "start": 56.14,
+      "end": 56.36
+    },
+    {
+      "word": "glider.",
+      "start": 56.36,
+      "end": 56.74
+    },
+    {
+      "word": "So",
+      "start": 57.12,
+      "end": 57.32
+    },
+    {
+      "word": "a",
+      "start": 57.32,
+      "end": 57.56
+    },
+    {
+      "word": "90-year-old",
+      "start": 57.56,
+      "end": 58.34
+    },
+    {
+      "word": "grandpa",
+      "start": 58.34,
+      "end": 58.86
+    },
+    {
+      "word": "had",
+      "start": 58.86,
+      "end": 59.06
+    },
+    {
+      "word": "to",
+      "start": 59.06,
+      "end": 59.22
+    },
+    {
+      "word": "float",
+      "start": 59.22,
+      "end": 59.44
+    },
+    {
+      "word": "in",
+      "start": 59.44,
+      "end": 59.66
+    },
+    {
+      "word": "and",
+      "start": 59.66,
+      "end": 59.88
+    },
+    {
+      "word": "finish",
+      "start": 59.88,
+      "end": 60.32
+    },
+    {
+      "word": "their",
+      "start": 60.32,
+      "end": 60.64
+    },
+    {
+      "word": "fucking",
+      "start": 60.64,
+      "end": 60.92
+    },
+    {
+      "word": "job.",
+      "start": 60.92,
+      "end": 61.36
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 62.1,
+      "end": 62.3
+    },
+    {
+      "word": "my",
+      "start": 62.64,
+      "end": 62.72
+    },
+    {
+      "word": "goat",
+      "start": 62.72,
+      "end": 62.88
+    },
+    {
+      "word": "Nightcrawler",
+      "start": 62.88,
+      "end": 63.26
+    },
+    {
+      "word": "still",
+      "start": 63.26,
+      "end": 63.76
+    },
+    {
+      "word": "didn't",
+      "start": 63.76,
+      "end": 64.14
+    },
+    {
+      "word": "make",
+      "start": 64.14,
+      "end": 64.32
+    },
+    {
+      "word": "it",
+      "start": 64.32,
+      "end": 64.42
+    },
+    {
+      "word": "out",
+      "start": 64.42,
+      "end": 64.56
+    },
+    {
+      "word": "alive.",
+      "start": 64.56,
+      "end": 64.92
+    },
+    {
+      "word": "They",
+      "start": 65.5,
+      "end": 65.62
+    },
+    {
+      "word": "killed",
+      "start": 65.62,
+      "end": 65.88
+    },
+    {
+      "word": "him",
+      "start": 65.88,
+      "end": 66.04
+    },
+    {
+      "word": "running",
+      "start": 66.04,
+      "end": 66.2
+    },
+    {
+      "word": "X-Jet",
+      "start": 66.2,
+      "end": 66.72
+    },
+    {
+      "word": "Uber",
+      "start": 66.72,
+      "end": 66.96
+    },
+    {
+      "word": "shifts",
+      "start": 66.96,
+      "end": 67.28
+    },
+    {
+      "word": "for",
+      "start": 67.28,
+      "end": 67.52
+    },
+    {
+      "word": "Avengers",
+      "start": 67.52,
+      "end": 67.78
+    },
+    {
+      "word": "he",
+      "start": 67.78,
+      "end": 68.02
+    },
+    {
+      "word": "met",
+      "start": 68.02,
+      "end": 68.16
+    },
+    {
+      "word": "20",
+      "start": 68.16,
+      "end": 68.52
+    },
+    {
+      "word": "minutes",
+      "start": 68.52,
+      "end": 68.78
+    },
+    {
+      "word": "ago.",
+      "start": 68.78,
+      "end": 69.1
+    },
+    {
+      "word": "Survived",
+      "start": 69.94,
+      "end": 70.46
+    },
+    {
+      "word": "a",
+      "start": 70.46,
+      "end": 70.6
+    },
+    {
+      "word": "whole",
+      "start": 70.6,
+      "end": 70.8
+    },
+    {
+      "word": "incursion",
+      "start": 70.8,
+      "end": 71.42
+    },
+    {
+      "word": "just",
+      "start": 71.42,
+      "end": 71.7
+    },
+    {
+      "word": "to",
+      "start": 71.7,
+      "end": 71.84
+    },
+    {
+      "word": "die",
+      "start": 71.84,
+      "end": 72.02
+    },
+    {
+      "word": "driving",
+      "start": 72.02,
+      "end": 72.5
+    },
+    {
+      "word": "carpool",
+      "start": 72.5,
+      "end": 72.94
+    },
+    {
+      "word": "with",
+      "start": 72.94,
+      "end": 73.12
+    },
+    {
+      "word": "shrapnel",
+      "start": 73.12,
+      "end": 73.54
+    },
+    {
+      "word": "in",
+      "start": 73.54,
+      "end": 73.76
+    },
+    {
+      "word": "his",
+      "start": 73.76,
+      "end": 73.88
+    },
+    {
+      "word": "chest.",
+      "start": 73.88,
+      "end": 74.16
+    }
+  ]
+}

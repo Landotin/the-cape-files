@@ -1,0 +1,896 @@
+{
+  "meta": {
+    "title": "Why They Didn't Send Nightcrawler in Doomsday",
+    "slug": "nightcrawler-bomb-mission",
+    "format": "vertical_slice",
+    "aspect_ratio": "9:16",
+    "target_duration_sec": 56.0,
+    "target_wpm": 238,
+    "central_paradox": "Why didn't the X-Men assign a teleporter who can bamf a bomb past Spider-Man, instead of two regenerating clowns who crashed on landing?",
+    "renderer_target": "southpark-3d-diorama",
+    "voice_pipeline": "orus_clean"
+  },
+  "cast": [
+    {
+      "id": "nightcrawler",
+      "display_name": "Nightcrawler",
+      "callout_label": "nightcrawler",
+      "role": "lead",
+      "visual_design": {
+        "height": 1.75,
+        "skinColor": "#2D4288",
+        "eyeColor": "#F4D03F",
+        "hair": { "style": "swept_dark_grey", "color": "#1E2235" },
+        "palette_notes": "Indigo-blue skin, pointed ears, glowing yellow eyes, 3-fingered hands, spade-tipped prehensile tail, black/crimson X2-inspired tactical jacket with subtle silver sin-mark tattoos on cheeks and forearms."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "cyclops",
+      "display_name": "Cyclops",
+      "callout_label": "cyclops",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.83,
+        "skinColor": "#E4A882",
+        "eyeColor": "#D92626",
+        "hair": { "style": "parted_short", "color": "#5A3825" },
+        "palette_notes": "Navy and gold X-Men suit, wide metallic ruby-quartz visor with glowing crimson slit, stern jawline, gold X belt buckle."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "wolverine",
+      "display_name": "Wolverine",
+      "callout_label": "wolverine",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.68,
+        "skinColor": "#D99C79",
+        "eyeColor": "#2C1F1A",
+        "hair": { "style": "swept_chops", "color": "#1B1B1D" },
+        "palette_notes": "Weathered yellow and deep blue Doomsday suit with black tiger stripes, shoulder pads, triple adamantium claws, heavy mutton chops."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "deadpool",
+      "display_name": "Deadpool",
+      "callout_label": "deadpool",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.82,
+        "skinColor": "#B91C1C",
+        "eyeColor": "#FFFFFF",
+        "hair": { "style": "masked", "color": "#B91C1C" },
+        "palette_notes": "Crimson and matte-black tactical suit, expressive white eye patches, twin crossed katanas behind shoulders, ammo pouches."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "spiderman_tobey",
+      "display_name": "Spider-Man",
+      "callout_label": "tobey's spidey",
+      "role": "antagonist",
+      "visual_design": {
+        "height": 1.76,
+        "skinColor": "#C0392B",
+        "eyeColor": "#F8FAFC",
+        "hair": { "style": "masked", "color": "#C0392B" },
+        "palette_notes": "Classic Raimi crimson/deep-blue suit with silver raised webbing, angular triangular white lenses, grounded weathered posture."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "magneto",
+      "display_name": "Magneto",
+      "callout_label": "magneto",
+      "role": "mentor",
+      "visual_design": {
+        "height": 1.85,
+        "skinColor": "#E5C2A3",
+        "eyeColor": "#4B5563",
+        "hair": { "style": "elder_white", "color": "#E5E7EB" },
+        "palette_notes": "Regal dark crimson armor under billowing purple cape, iconic rounded purple helmet, weathered 90-year-old beard/face."
+      },
+      "reaction_voice": "Fenrir"
+    }
+  ],
+  "sets": [
+    {
+      "id": "space_globe",
+      "reuse_builtin": true,
+      "lighting_variants": ["incursion_collision"],
+      "architectural_notes": "Built-in spinning 3D Earth upgraded with dual colliding planets (Earth-10005 & Earth-1127), amber/violet incursion crack aura, starfield nebula."
+    },
+    {
+      "id": "x_mansion_war_room",
+      "reuse_builtin": false,
+      "lighting_variants": ["war_room_amber"],
+      "architectural_notes": "Wood-paneled Xavier war room, arched leaded windows showing autumn grounds, glowing holographic strategy table, brass desk lamps with soft downward light pools, framed X-banners, bookshelves, baked corner AO."
+    },
+    {
+      "id": "brick_alley_x2",
+      "reuse_builtin": false,
+      "lighting_variants": ["rainy_blue_night"],
+      "architectural_notes": "Layered wet red-brick European alley with cutaway cross-section brick wall for teleport gag, wrought-iron streetlamp cone, hanging laundry lines, puddles, sulfur smoke mist pools, distant cathedral spires."
+    },
+    {
+      "id": "gothic_chapel",
+      "reuse_builtin": false,
+      "lighting_variants": ["sunlit_gold"],
+      "architectural_notes": "Bright warm stained-glass rose window casting diagonal golden shafts, floating dust motes, carved wooden pews, stone pillars with baked AO, gilded altar cross, flickering votive candles."
+    },
+    {
+      "id": "nyc_incursion_street",
+      "reuse_builtin": false,
+      "lighting_variants": ["amber_dusk_ruin"],
+      "architectural_notes": "Raimi-inspired red-brick Manhattan canyon with fire escapes, rooftop water towers, amber incursion sky overhead, crashed X-shuttle nosecone billowing smoke, cracked asphalt debris, streetlamp pools."
+    },
+    {
+      "id": "xjet_cabin",
+      "reuse_builtin": false,
+      "lighting_variants": ["evac_red_alert"],
+      "architectural_notes": "Brushed steel Blackbird fuselage interior, curved structural ribs, open rear ramp over crumbling fiery tarmac and racing clouds, emergency red beacon light cones, jump-seats holding silhouette Avengers."
+    },
+    {
+      "id": "corkboard_insert",
+      "reuse_builtin": false,
+      "lighting_variants": ["hr_checklist", "x2_range_map", "uber_receipt"],
+      "architectural_notes": "Dedicated full-frame createHeroInsertCard 2D-in-3D oak-framed corkboard/blueprint surface with pushpins, polaroids, masking tape, desk-lamp warm pool, animated markers and stamps."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "Hook",
+      "est_start": 0.0,
+      "est_end": 2.9,
+      "clause": "Why the fuck didn't they send Nightcrawler instead of Wade and Logan?",
+      "archetype": "character_callout",
+      "set": "x_mansion_war_room",
+      "lighting": "war_room_amber",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "9:16 vertical war-room opening: Cyclops stands at the strategy table pointing past an annoyed Wolverine & waving Deadpool toward Nightcrawler casually popping into the upper-right third in indigo sulfur smoke. Lowercase callout tracks Nightcrawler cleanly above y=72%.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "o_small", "hand": "wave", "action": "Pops out of purple smoke puff mid-wave" },
+            { "at_pct": 0.55, "expression": "worried", "mouth": "wavy_nervous", "hand": "open", "action": "Tail curls awkwardly as Wade glares over" }
+          ]
+        },
+        {
+          "id": "deadpool",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy", "mouth": "smug", "hand": "point", "action": "Gestures wildly at himself like 'pick me!'" },
+            { "at_pct": 0.6, "expression": "annoyed", "mouth": "frown", "hand": "hip", "action": "Crosses weight onto hip staring at Kurt" }
+          ]
+        },
+        {
+          "id": "wolverine",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "gritted", "hand": "fist", "action": "Slouches with knuckles tense" },
+            { "at_pct": 0.6, "expression": "angry", "mouth": "grin_teeth", "hand": "fist", "action": "Side-eyes Deadpool in disgust" }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "nightcrawler",
+        "trigger_word": "Nightcrawler",
+        "placement": "upper_right",
+        "arrow_target": "nightcrawler"
+      },
+      "audio_cue": "pop + whoosh on Nightcrawler bamf + Puck startled 'Huh?'"
+    },
+    {
+      "id": "S02",
+      "chapter": "Hook",
+      "est_start": 2.9,
+      "est_end": 4.35,
+      "clause": "LIKE, HE LITERALLY TELEPORTS!",
+      "archetype": "contrast_cut",
+      "set": "space_globe",
+      "lighting": "incursion_collision",
+      "framing": "low_angle_hero",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Low-angle vertical cosmic punch-in: Earth-10005 and Tobey's Earth loom overhead cracking amber/violet. Nightcrawler blinks mid-air between them holding a glowing blue anti-matter bomb in raised right hand (propHand: 'right'), purple smoke bursting behind him.",
+      "interactive_prop": {
+        "type": "spinning_globe",
+        "detail": "Dual colliding Earths crack along the rim while purple bamf trails arc between them"
+      },
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "levitating_center",
+          "propHand": "right",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "open_happy", "hand": "grip", "action": "Blinks in clutching anti-matter bomb aloft" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "smile", "hand": "grip", "action": "Confident acrobatic tilt between colliding Earths" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "low_boom + impact bass hit on RAGE line"
+    },
+    {
+      "id": "S03",
+      "chapter": "Pivot",
+      "est_start": 4.35,
+      "est_end": 6.9,
+      "clause": "Before you call Cyclops a complete dumbass, just hear me out.",
+      "archetype": "character_callout",
+      "set": "x_mansion_war_room",
+      "lighting": "war_room_amber",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight DOF portrait of Cyclops pinching the bridge of his glowing ruby visor with weary exasperation, glowing mission map bokeh behind him. Lowercase callout 'cyclops' pops upper-left.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "cyclops",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "frown", "hand": "beard_pinch", "action": "Rubs temple under visor sighing heavily" },
+            { "at_pct": 0.55, "expression": "stern", "mouth": "neutral", "hand": "point", "action": "Raises single index finger gesturing 'wait a second'" }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "cyclops",
+        "trigger_word": "Cyclops",
+        "placement": "upper_left",
+        "arrow_target": "cyclops"
+      },
+      "audio_cue": "Orus dry scoff 'Pfft!' + subtle pop on callout"
+    },
+    {
+      "id": "S04",
+      "chapter": "Rule 1: Range & Wall",
+      "est_start": 6.9,
+      "est_end": 9.3,
+      "clause": "First of all, my goat Kurt can't even jump across universes.",
+      "archetype": "ots_reverse",
+      "set": "x_mansion_war_room",
+      "lighting": "war_room_amber",
+      "framing": "over_the_shoulder",
+      "camera_move": "gentle_pan",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "OTS reverse angle behind Cyclops' silhouetted shoulder looking at Nightcrawler standing awkwardly beside a huge holographic chasm separating two Earth icons — Kurt nervously scratches his neck and shakes his head 'no'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "cyclops",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "open", "action": "View back shoulder framing left foreground" },
+            { "at_pct": 0.5, "expression": "annoyed", "mouth": "frown", "hand": "hip", "action": "Shifts stance unimpressed" }
+          ]
+        },
+        {
+          "id": "nightcrawler",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "wavy_nervous", "hand": "open", "action": "Shrugs helplessly pointing at tiny dashed line" },
+            { "at_pct": 0.6, "expression": "sad", "mouth": "frown", "hand": "panic", "action": "Waves both hands declining cosmic jump" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "Puck nervous 'Uh-uh!'"
+    },
+    {
+      "id": "S05",
+      "chapter": "Rule 1: Range & Wall",
+      "est_start": 9.3,
+      "est_end": 11.4,
+      "clause": "X2 rules: line-of-sight and two miles max,",
+      "archetype": "diegetic_explainer",
+      "set": "corkboard_insert",
+      "lighting": "x2_range_map",
+      "framing": "insert_prop",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-frame oak-framed blueprint map card: tiny green '2 MILES MAX' circle around Nightcrawler icon vs absurdly huge dashed red arrow spanning '238,900+ MILES / WRONG UNIVERSE' stamped with bold red X.",
+      "interactive_prop": {
+        "type": "map_route",
+        "detail": "Animated dashed line shoots past '2 MILES MAX' green ring and gets slammed with red X stamp at 65% of shot"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "scribble + checkmark_ding then dull thud on red X"
+    },
+    {
+      "id": "S06",
+      "chapter": "Rule 1: Range & Wall",
+      "est_start": 11.4,
+      "est_end": 13.7,
+      "clause": "or he spawns straight inside a brick wall.",
+      "archetype": "prop_slam",
+      "set": "brick_alley_x2",
+      "lighting": "rainy_blue_night",
+      "framing": "wide_establishing",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Foreground wet wrought-iron railing parallax frames a cutaway brick alley wall. Puff of purple smoke explodes mid-wall leaving Nightcrawler's horrified upper torso and flailing tail sticking straight out of solid red bricks with dust puffs.",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Brick cracks radiate outward on teleport impact with floating mortar dust puffs"
+      },
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shocked", "mouth": "shout", "hand": "panic", "action": "Slams half-wedged into brick wall eyes wide" },
+            { "at_pct": 0.5, "expression": "scared", "mouth": "gritted", "hand": "panic", "action": "12 fps tremble flailing legs/tail helplessly" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh + door_slam brick crunch + Puck yelping 'Whoa!'"
+    },
+    {
+      "id": "S07",
+      "chapter": "Rule 1: Range & Wall",
+      "est_start": 13.7,
+      "est_end": 15.3,
+      "clause": "Rough way to lose a teleporter.",
+      "archetype": "tight_dof_portrait",
+      "set": "brick_alley_x2",
+      "lighting": "rainy_blue_night",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_pull_out",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Deadpan tight closeup of Nightcrawler stuck up to his shoulders in wet masonry, blinking slowly in the rain while a single loose brick dust pebble clinks past his nose.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "frown", "hand": "open", "action": "Stares deadpan into camera covered in dust" },
+            { "at_pct": 0.55, "expression": "sad", "mouth": "wavy_nervous", "hand": "open", "action": "Slow exhausted blink and tiny sigh" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "brief music dip + Puck soft sigh 'Mmm...'"
+    },
+    {
+      "id": "S08",
+      "chapter": "Rule 2: Catholic Faith",
+      "est_start": 15.3,
+      "est_end": 18.1,
+      "clause": "Okay, fine. Drop him off first, bamf the bomb in, and bamf right out.",
+      "archetype": "triptych",
+      "set": "nyc_incursion_street",
+      "lighting": "amber_dusk_ruin",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Crisp 3-beat visual plan inside one fast tracking shot: Nightcrawler drops neatly from an open hatch, blinks into a purple puff setting the glowing bomb down (propHand: 'right'), then blinks cleanly back out smiling thumbs-up.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "propHand": "right",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy", "mouth": "smile", "hand": "grip", "action": "Drops in holding bomb confidently" },
+            { "at_pct": 0.5, "expression": "smug", "mouth": "grin_teeth", "hand": "wave", "action": "Sets bomb down and bamfs cleanly away" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "triple pop/whoosh bamf rhythm"
+    },
+    {
+      "id": "S09",
+      "chapter": "Rule 2: Catholic Faith",
+      "est_start": 18.1,
+      "est_end": 20.8,
+      "clause": "One tiny problem. This sweet angel is a devout Catholic",
+      "archetype": "contrast_cut",
+      "set": "gothic_chapel",
+      "lighting": "sunlit_gold",
+      "framing": "wide_establishing",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hard luminance snap from smoky amber NYC to radiant sunlit stained-glass chapel! Golden beams and incense motes frame Kurt kneeling reverently between carved wooden pews before a glowing altar cross, hands clasped politely.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "smile", "hand": "cup_palm", "action": "Kneels peacefully praying with halo sunbeam" },
+            { "at_pct": 0.6, "expression": "curious", "mouth": "neutral", "hand": "cup_palm", "action": "Glances up at stained glass innocently" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "shimmer cathedral swell + Leda soft awe"
+    },
+    {
+      "id": "S10",
+      "chapter": "Rule 2: Catholic Faith",
+      "est_start": 20.8,
+      "est_end": 23.0,
+      "clause": "who literally tattoos his body every time he sins.",
+      "archetype": "tight_dof_portrait",
+      "set": "gothic_chapel",
+      "lighting": "sunlit_gold",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Foreground votive candle bank parallax frames Kurt rolling up his sleeve slightly as neat tiny silver angelic tally-tattoos visibly line his blue forearm and cheek in warm candlelight.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "neutral", "hand": "hold", "action": "Examines subtle silver marks on forearm" },
+            { "at_pct": 0.6, "expression": "sad", "mouth": "frown", "hand": "beard_pinch", "action": "Winces imagining adding another mark" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "scribble tattoo needle buzz"
+    },
+    {
+      "id": "S11",
+      "chapter": "Rule 2: Catholic Faith",
+      "est_start": 23.0,
+      "est_end": 25.8,
+      "clause": "Bro, one planet is a billion new tattoos. He'd run out of skin.",
+      "archetype": "aligned_dissolve",
+      "set": "gothic_chapel",
+      "lighting": "sunlit_gold",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "aligned_dissolve",
+      "visual_concept": "Identical camera lock dissolves Kurt's clean blue face into being hilariously blanketed head-to-toe in frantic glowing tally marks and a giant red 'ERROR: OUT OF SKIN' ticker badge popping beside his ear.",
+      "interactive_prop": {
+        "type": "gauge",
+        "detail": "Sin Tattoo meter rockets from 14 to 8,000,000,000+ bursting red past the top"
+      },
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "o_small", "hand": "open", "action": "Freezes as tally marks multiply rapidly" },
+            { "at_pct": 0.5, "expression": "shocked", "mouth": "shout", "hand": "panic", "action": "Both hands slam cheeks in total horror" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "rapid scribble burst + low_boom + Puck panicked 'Oh!'"
+    },
+    {
+      "id": "S12",
+      "chapter": "X-Men HR Checklist",
+      "est_start": 25.8,
+      "est_end": 27.9,
+      "clause": "So X-Men HR runs a checklist.",
+      "archetype": "diegetic_explainer",
+      "set": "corkboard_insert",
+      "lighting": "hr_checklist",
+      "framing": "insert_prop",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-frame oak-framed HR corkboard titled 'BOMB MISSION CANDIDATES' with pinned polaroid headshots of Nightcrawler, Wolverine, and Deadpool under a warm brass desk-lamp pool.",
+      "interactive_prop": {
+        "type": "formula_sheet",
+        "detail": "Clipboard header snaps down with masking tape and animated highlighter sweep"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "whoosh + scribble marker squeak"
+    },
+    {
+      "id": "S13",
+      "chapter": "X-Men HR Checklist",
+      "est_start": 27.9,
+      "est_end": 30.8,
+      "clause": "Who survives a suicide bomb, and won't cry about wiping out a planet?",
+      "archetype": "diegetic_explainer",
+      "set": "corkboard_insert",
+      "lighting": "hr_checklist",
+      "framing": "insert_prop",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Camera slides across the two checklist rows: '1. SURVIVES SUICIDE BOMB' and '2. OKAY WITH GENOCIDE?'. Huge red X stamps slam straight over Nightcrawler's polite smiling polaroid.",
+      "interactive_prop": {
+        "type": "formula_sheet",
+        "detail": "Twin crimson X stamps slam over Nightcrawler column with dust puffs"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "double door_slam stamp thuds"
+    },
+    {
+      "id": "S14",
+      "chapter": "X-Men HR Checklist",
+      "est_start": 30.8,
+      "est_end": 33.1,
+      "clause": "Green checkmarks go straight to Wolverine and Deadpool.",
+      "archetype": "character_callout",
+      "set": "x_mansion_war_room",
+      "lighting": "war_room_amber",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Two glowing green checkmark stamps pop floating above Wolverine (scowling thumbs-down holding bomb crate straps) and Deadpool (ecstatic double-finger-guns waving a shiny clipboard). Callouts pop neatly above each shoulder.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "wolverine",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Pops adamantium claws reluctantly" },
+            { "at_pct": 0.55, "expression": "bored", "mouth": "frown", "hand": "hip", "action": "Deadpan shrug accepting suicide job" }
+          ]
+        },
+        {
+          "id": "deadpool",
+          "position_hint": "right_third",
+          "propHand": "right",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy", "mouth": "open_happy", "hand": "grip", "action": "Waves bomb strap excitedly like a field trip" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "grin_teeth", "hand": "wave", "action": "Gives enthusiastic double nod" }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "wolverine",
+        "trigger_word": "Wolverine",
+        "placement": "upper_left",
+        "arrow_target": "wolverine"
+      },
+      "audio_cue": "checkmark_ding x2 + Fenrir low grunt + Puck cheerful 'Heh!'"
+    },
+    {
+      "id": "S15",
+      "chapter": "The Actual Mission",
+      "est_start": 33.1,
+      "est_end": 35.8,
+      "clause": "Five minutes later, Deadpool botches the landing and crashes them straight into the dirt.",
+      "archetype": "prop_slam",
+      "set": "nyc_incursion_street",
+      "lighting": "amber_dusk_ruin",
+      "framing": "wide_establishing",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Smoking X-shuttle nosecone slams crooked into cracked Manhattan asphalt with spinning debris and billowing dust cloud. Wolverine crawls furiously off the hood while Deadpool sheepishly raises both palms shrugging 'oops!'.",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Shuttle nosecone buries into street pavement with 6-frame impact shake & smoke ring"
+      },
+      "actors": [
+        {
+          "id": "wolverine",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shocked", "mouth": "shout", "hand": "fist", "action": "Tumbles out dusty raging at Wade" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "grin_teeth", "hand": "point", "action": "Glares murderously at Deadpool" }
+          ]
+        },
+        {
+          "id": "deadpool",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "wavy_nervous", "hand": "panic", "action": "Stands tangled in seat straps sheepishly" },
+            { "at_pct": 0.6, "expression": "happy", "mouth": "smile", "hand": "wave", "action": "Awkward 'my bad!' shrug" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "explosion + low_boom crash + Fenrir furious growl"
+    },
+    {
+      "id": "S16",
+      "chapter": "The Actual Mission",
+      "est_start": 35.8,
+      "est_end": 38.4,
+      "clause": "Then Tobey's fifty-year-old Spider-Man cooks both bums 2v1",
+      "archetype": "character_callout",
+      "set": "nyc_incursion_street",
+      "lighting": "amber_dusk_ruin",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Heroic low-angle against red-brick Raimi fire escapes and water towers: Tobey's Spider-Man effortlessly webs Wolverine's claws shut with left hand while kicking Deadpool sideways into a trash can pile. Callout 'tobey's spidey' pops upper-center.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "spiderman_tobey",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "point", "action": "Fires crisp silver web lines outward" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "neutral", "hand": "fist", "action": "Lands classic crouch unbothered" }
+          ]
+        },
+        {
+          "id": "wolverine",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "gritted", "hand": "panic", "action": "Pulled backward wrapped in webs" },
+            { "at_pct": 0.6, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Struggles uselessly inside cocoon" }
+          ]
+        },
+        {
+          "id": "deadpool",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shocked", "mouth": "shock_o", "hand": "panic", "action": "Sent reeling sideways into alley clutter" },
+            { "at_pct": 0.6, "expression": "sad", "mouth": "frown", "hand": "open", "action": "Flops flat clutching knees" }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "tobey's spidey",
+        "trigger_word": "Tobey's",
+        "placement": "upper_left",
+        "arrow_target": "spiderman_tobey"
+      },
+      "audio_cue": "whoosh web thwip + Puck effort 'Hah!' + pop callout"
+    },
+    {
+      "id": "S17",
+      "chapter": "The Actual Mission",
+      "est_start": 38.4,
+      "est_end": 40.3,
+      "clause": "and wrecks the bomb with a Goblin glider.",
+      "archetype": "prop_slam",
+      "set": "nyc_incursion_street",
+      "lighting": "amber_dusk_ruin",
+      "framing": "insert_prop",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Close-up kinetic impact shot: sleek metallic Green Goblin glider rockets diagonally across frame smashing straight through the glowing anti-matter bomb casing, scattering blue sparks and popping its dial off.",
+      "interactive_prop": {
+        "type": "sign_slam",
+        "detail": "Goblin glider slices cleanly into bomb casing with sparks & 6-frame shake"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "whoosh jet whine + explosion metallic crunch"
+    },
+    {
+      "id": "S18",
+      "chapter": "Grandpa Enters",
+      "est_start": 40.3,
+      "est_end": 42.9,
+      "clause": "So a ninety-year-old grandpa had to float in and",
+      "archetype": "ots_reverse",
+      "set": "nyc_incursion_street",
+      "lighting": "amber_dusk_ruin",
+      "framing": "over_the_shoulder",
+      "camera_move": "crane_rise",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "OTS past defeated Logan & Wade looking up toward the crackling amber sky: purple-caped Magneto descends calmly like a disappointed grandfather, hands radiating violet magnetic rings pulling the broken bomb pieces straight up toward him.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "wolverine",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "o_small", "hand": "open", "action": "View back foreground looking upward" },
+            { "at_pct": 0.6, "expression": "sad", "mouth": "frown", "hand": "open", "action": "Slumps shoulders defeated" }
+          ]
+        },
+        {
+          "id": "magneto",
+          "position_hint": "levitating_center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "neutral", "hand": "cup_palm", "action": "Floats effortlessly arms raised summoning metal" },
+            { "at_pct": 0.6, "expression": "stern", "mouth": "frown", "hand": "fist", "action": "Snaps bomb casing back together mid-air" }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "magneto",
+        "trigger_word": "grandpa",
+        "placement": "upper_right",
+        "arrow_target": "magneto"
+      },
+      "audio_cue": "shimmer magnetic hum rising pitch + music brief pause"
+    },
+    {
+      "id": "S19",
+      "chapter": "Grandpa Enters",
+      "est_start": 42.9,
+      "est_end": 44.35,
+      "clause": "FINISH THEIR FUCKING JOB!",
+      "archetype": "contrast_cut",
+      "set": "space_globe",
+      "lighting": "incursion_collision",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Monumental cosmic horizon reveal (distinct from S02): Magneto slams his fists downward from orbit sending the rearmed anti-matter bomb straight into Tobey's Earth, triggering a massive white-orange planetary detonation ring!",
+      "interactive_prop": {
+        "type": "spinning_globe",
+        "detail": "Tobey's Earth splits apart with fiery shockwave ring expanding across deep space"
+      },
+      "actors": [
+        {
+          "id": "magneto",
+          "position_hint": "levitating_center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Slams both fists downward triggering detonation" },
+            { "at_pct": 0.55, "expression": "cold", "mouth": "neutral", "hand": "open", "action": "Hovers stoic illuminated by planet explosion" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "MASSIVE explosion + low_boom + Fenrir resonant scoff"
+    },
+    {
+      "id": "S20",
+      "chapter": "The Uber Twist",
+      "est_start": 44.35,
+      "est_end": 46.9,
+      "clause": "Meanwhile, my goat Nightcrawler still didn't make it out alive.",
+      "archetype": "establishing_diorama",
+      "set": "xjet_cabin",
+      "lighting": "evac_red_alert",
+      "framing": "wide_establishing",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Harsh tonal cut into flashing-red Blackbird interior rising off crumbling Earth-10005 tarmac visible out the open rear ramp. Silhouetted surviving Avengers huddle in jump-seats while exhausted Nightcrawler teleports through smoke clutching his chest.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "gritted", "hand": "hold", "action": "Staggers out of smoke clutching bruised ribs" },
+            { "at_pct": 0.6, "expression": "sad", "mouth": "sad_deep", "hand": "open", "action": "Drops to one knee panting heavily" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "campfire_wind jet roar + Puck strained gasp"
+    },
+    {
+      "id": "S21",
+      "chapter": "The Uber Twist",
+      "est_start": 46.9,
+      "est_end": 49.4,
+      "clause": "They killed him running X-Jet Uber shifts",
+      "archetype": "diegetic_explainer",
+      "set": "corkboard_insert",
+      "lighting": "uber_receipt",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dedicated full-frame Uber-style receipt card pinned to corkboard: 'DRIVER: KURT W. — 5.0★ — PASSENGERS: 12 STRANGERS — TIP: $0.00 — FARE: LITERALLY HIS LIFE'. Crisp animated rating stamp slams down.",
+      "interactive_prop": {
+        "type": "formula_sheet",
+        "detail": "5-star rating graphic fills yellow while '$0.00 TIP' flashes red"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "checkmark_ding + comical pop cash chime"
+    },
+    {
+      "id": "S22",
+      "chapter": "The Uber Twist",
+      "est_start": 49.4,
+      "est_end": 51.8,
+      "clause": "for Avengers he met twenty minutes ago.",
+      "archetype": "contrast_cut",
+      "set": "xjet_cabin",
+      "lighting": "evac_red_alert",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Foreground jump-seat strap parallax frames baffled silhouette Avengers strapped safely into plush seats giving awkward tiny polite thumbs-ups while Nightcrawler collapses sideways exhausted in the aisle holding a tiny driver cap.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "propHand": "left",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "frown", "hand": "grip", "action": "Collapses back holding tiny driver cap exhausted" },
+            { "at_pct": 0.55, "expression": "sad", "mouth": "wavy_nervous", "hand": "open", "action": "Side-eyes clueless strapped-in Avengers" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "Puck awkward tiny chuckle 'Heh...' + subtle sigh"
+    },
+    {
+      "id": "S23",
+      "chapter": "Kicker",
+      "est_start": 51.8,
+      "est_end": 54.0,
+      "clause": "Survived a whole incursion just to die driving carpool",
+      "archetype": "tight_dof_portrait",
+      "set": "xjet_cabin",
+      "lighting": "evac_red_alert",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Foreground silhouette seatback frames a tight sad-comedy DOF closeup of Nightcrawler slumped politely against the riveted X-Jet bulkhead, tiny flashing red warning light reflected on his blue cheek, clutching a paper 'PASSENGER DROP-OFF' sign.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "propHand": "right",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "sad_deep", "hand": "grip", "action": "Leans against steel wall fading weakly" },
+            { "at_pct": 0.55, "expression": "happy_closed", "mouth": "smile", "hand": "grip", "action": "Polite martyr half-smile into red light" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "ekg_beeps faint slow pulse under wholesome waltz"
+    },
+    {
+      "id": "S24",
+      "chapter": "Kicker",
+      "est_start": 54.0,
+      "est_end": 56.0,
+      "clause": "with shrapnel in his chest.",
+      "archetype": "prop_slam",
+      "set": "xjet_cabin",
+      "lighting": "evac_red_alert",
+      "framing": "high_angle_dread",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "High-angle pull-out looking down the dimming X-Jet aisle: Nightcrawler flatlines dramatically with a tiny cartoon steel shard stuck cleanly in his vest badge while oblivious silhouette passengers awkwardly look out the window.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "nightcrawler",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sleep", "mouth": "baby_sleep", "hand": "open", "action": "Eyes gently shut, tail goes limp on floor" },
+            { "at_pct": 0.6, "expression": "sleep", "mouth": "neutral", "hand": "open", "action": "Final faint puff of purple smoke fades away" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "single flat ekg beep + gentle waltz final chord"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+# Dedicated 2D-in-3D Corkboard Insert Stage (Bob 1.1, native 9:16 framing)
+# Coordinates: Bob Z-up -> Three.js Y-up ((x,y,z)_Bob -> (x,z,-y)_Three)
+# JS dynamic graphic plane sits flush at y = 0.14 in Bob (z = -0.14 in Three.js)
+# Safe insert surface bounds: x in [-1.40, 1.40], z in [0.20, 4.20] (w=2.80m, h=4.00m)
+
+# ── Studio Floor (14m x 14m hardwood, top at z = 0) ─────────────────────────
+floor_studio = box(14.0, 14.0, 0.12, z0=-0.12) | flat() | mat("walnut", color="#5a3f2b", roughness=0.62)
+
+# ── Rich Wooden-Slat Studio Wall (10m x 12m centered at y = 0.5) ────────────
+wall_backing = box(12.0, 0.16, 12.0, at=(0, 0.58, 6.0)) | flat() | mat("dark_walnut", color="#2c1d13", roughness=0.80)
+
+_slats_a = [box(0.135, 0.08, 12.0, at=(-5.76 + i * 0.36, 0.47, 6.0)) for i in range(33)]
+wall_slats_a = join(_slats_a) | flat() | mat("walnut", color="#6a4b33", roughness=0.60)
+
+_slats_b = [box(0.135, 0.08, 12.0, at=(-5.58 + i * 0.36, 0.47, 6.0)) for i in range(32)]
+wall_slats_b = join(_slats_b) | flat() | mat("wood", color="#593e29", roughness=0.64)
+
+_base_trim = box(12.0, 0.14, 0.24, at=(0, 0.42, 0.12))
+_dado_rail = box(12.0, 0.12, 0.10, at=(0, 0.43, 6.20))
+studio_trim = join([_base_trim, _dado_rail]) | flat() | mat("dark_walnut", color="#3a2517", roughness=0.56)
+
+# ── Massive Beveled Oak Corkboard Frame (w=3.2m, h=4.4m, center=(0,0.25,2.2)) ─
+# Frame outer: x in [-1.60, 1.60], z in [0.00, 4.40], y in [0.04, 0.46]
+# Inner window: x in [-1.42, 1.42], z in [0.18, 4.22] (2.84m x 4.04m)
+_outer = box(3.20, 0.42, 4.40, at=(0, 0.25, 2.20)) | bevel(convex, 0.035, segs=3)
+_inner_cut = box(2.84, 0.56, 4.04, at=(0, 0.20, 2.20))
+_back_cleat = box(3.04, 0.14, 4.24, at=(0, 0.39, 2.20))
+corkboard_frame = _outer | cut(_inner_cut) | add(_back_cleat) | flat() | mat("walnut", color="#7d522e", roughness=0.48)
+
+# Subtle dark inner shadow lip inside frame recess
+_lip_t = box(2.86, 0.08, 0.035, at=(0, 0.12, 4.21))
+_lip_b = box(2.86, 0.08, 0.035, at=(0, 0.12, 0.19))
+_lip_l = box(0.035, 0.08, 4.04, at=(-1.41, 0.12, 2.20))
+_lip_r = box(0.035, 0.08, 4.04, at=(1.41, 0.12, 2.20))
+frame_inner_lip = join([_lip_t, _lip_b, _lip_l, _lip_r]) | flat() | mat("dark_walnut", color="#3d2615", roughness=0.60)
+
+# Bottom slim oak marker/pin ledge ground-accent (below insert canvas!)
+frame_ledge = box(3.26, 0.16, 0.08, at=(0, 0.03, 0.08)) | bevel(convex, 0.015, segs=2) | flat() | mat("walnut", color="#6d4525", roughness=0.50)
+
+# ── Recessed Clean Tan Cork Backing (front -Y face at y = 0.16!) ─────────────
+# JS dynamic plane at y = 0.14 in Bob (z = -0.14 in Three) floats cleanly 2cm in front!
+cork_backing = box(2.86, 0.20, 4.06, at=(0, 0.26, 2.20)) | flat() | mat("cork", color="#b88854", roughness=0.95)
+
+# ── Brass Corner L-Brackets & Rivet Studs ───────────────────────────────────
+def corner_bracket(sx, sz) = [
+    box(0.32, 0.032, 0.10, at=(sx * 1.46, 0.032, 2.20 + sz * 2.16)),
+    box(0.10, 0.032, 0.32, at=(sx * 1.56, 0.032, 2.20 + sz * 2.04)),
+    sphere(0.022, at=(sx * 1.38, 0.018, 2.20 + sz * 2.16), segs=10, rings=8),
+    sphere(0.022, at=(sx * 1.56, 0.018, 2.20 + sz * 1.96), segs=10, rings=8),
+  ]
+
+brass_brackets = join(
+    corner_bracket(-1, 1) + corner_bracket(1, 1) + corner_bracket(-1, -1) + corner_bracket(1, -1)
+  ) | mat("brass", color="#d2a648", metallic=0.88, roughness=0.26)
+
+# ── 6 Colored Pushpins Framing Cork Margin (clear of central graphic area) ──
+def pushpin(px, pz) = revolve([
+    (0.0, 0.0), (0.008, 0.0), (0.008, 0.04), (0.036, 0.045),
+    (0.022, 0.085), (0.042, 0.105), (0.040, 0.118), (0.0, 0.118)
+  ], segs=16) | rot(90, 0, 0) | move(px, 0.17, pz)
+
+pins_red = join([pushpin(-1.32, 4.02), pushpin(1.32, 0.38)]) | mat("plastic", color="#d43535", roughness=0.28)
+pins_blue = join([pushpin(1.32, 4.02), pushpin(-1.32, 0.38)]) | mat("plastic", color="#2d6fd4", roughness=0.28)
+pins_yellow = join([pushpin(-1.34, 2.20)]) | mat("plastic", color="#e8b82e", roughness=0.28)
+pins_green = join([pushpin(1.34, 2.20)]) | mat("plastic", color="#36a252", roughness=0.28)
+
+# ── Overhead Articulated Brass Gooseneck Gallery Lamp (glow_lamp) ────────────
+_arm_l = tube([(-0.48, 0.44, 4.78), (-0.48, 0.10, 5.05), (-0.48, -0.34, 4.92), (-0.48, -0.46, 4.74)], r=0.022, segs=12)
+_arm_r = tube([(0.48, 0.44, 4.78), (0.48, 0.10, 5.05), (0.48, -0.34, 4.92), (0.48, -0.46, 4.74)], r=0.022, segs=12)
+_mount_l = cyl(0.095, 0.06, axis=y, at=(-0.48, 0.44, 4.78), segs=20)
+_mount_r = cyl(0.095, 0.06, axis=y, at=(0.48, 0.44, 4.78), segs=20)
+_joint_l = sphere(0.042, at=(-0.48, -0.34, 4.92), segs=12, rings=8)
+_joint_r = sphere(0.042, at=(0.48, -0.34, 4.92), segs=12, rings=8)
+# Flared brass gallery hood angled slightly down toward corkboard center
+_hood = cyl(0.115, 1.48, axis=x, at=(0, -0.48, 4.68), segs=20)
+  | cut(box(1.56, 0.30, 0.20, at=(0, -0.44, 4.56), rot=(-22, 0, 0)))
+_hood_cap_l = cyl(0.118, 0.03, axis=x, at=(-0.74, -0.48, 4.68), segs=20)
+_hood_cap_r = cyl(0.118, 0.03, axis=x, at=(0.74, -0.48, 4.68), segs=20)
+lamp_brass = join([_arm_l, _arm_r, _mount_l, _mount_r, _joint_l, _joint_r, _hood, _hood_cap_l, _hood_cap_r])
+  | mat("brass", color="#cfa142", metallic=0.88, roughness=0.26)
+
+glow_lamp = box(1.34, 0.085, 0.045, at=(0, -0.46, 4.65), rot=(-22, 0, 0))
+  | mat("glow_lamp", color="#ffe49e", emissive="#ffcc66", emission=5.2)
+
+# ── Lighting & Preview Camera (front straight-on for 9:16 insert framing) ───
+world(color="#3d3024", strength=0.65)
+light("area", at=(0, -0.95, 4.55), look=(0, 0.16, 2.30), color="#ffdfa6", power=650, size=(1.5, 0.4))
+light("area", at=(-1.6, -2.8, 3.2), look=(0, 0.2, 2.2), color="#fff4e0", power=700, size=(2.2, 2.2))
+camera((0, -6.8, 2.55), (0, 0.25, 2.50), fov=54)
+render(size=(450, 800), spp=16, ground=false)

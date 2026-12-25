@@ -1,0 +1,164 @@
+# Set 3: Blackbird / X-Jet Interior Cabin (9:16 vertical, Bob Z-up -> Three.js Y-up)
+# Actors stand at z=0 facing -Y (Three.js y=0 facing +Z). Center aisle x in [-1.2, 1.2], y in [-1, 4.5] wide open!
+
+# ---------- Slatted Deck Floor (w=5.2m, d=9.2m, z0=-0.10, top flush at z=0) ----------
+cabin_floor = box(5.2, 9.2, 0.10, at=(0, 0.9, 0), z0=-0.10)
+  | mat("xjet_deck_slate", color="#293240", color2="#1d2430", shader="stripes", scale=4.0, roughness=0.84, metallic=0.04, wear=0.35, dirt=0.3)
+
+# Raised low-profile floor tread strips flanking the aisle (center aisle x in [-1.2, 1.2] stays 100% flat!)
+_tread_l = [box(0.88, 0.12, 0.018, at=(-1.82, ty, 0), z0=-0.004) for ty in linspace(-2.2, 4.8, 15)]
+_tread_r = [box(0.88, 0.12, 0.018, at=(1.82, ty, 0), z0=-0.004) for ty in linspace(-2.2, 4.8, 15)]
+floor_treads = join(_tread_l + _tread_r)
+  | mat("xjet_tread_metal", color="#4e596b", metallic=0.25, roughness=0.68)
+
+# Subtle yellow aisle-edge hazard guide stripes (very thin 4mm flush, matte so no specular bloom!)
+_stripe_l = box(0.08, 8.6, 0.008, at=(-1.26, 1.0, 0), z0=-0.004)
+_stripe_r = box(0.08, 8.6, 0.008, at=(1.26, 1.0, 0), z0=-0.004)
+aisle_stripes = join(_stripe_l, _stripe_r)
+  | mat("xjet_hazard_yellow", color="#c48c26", roughness=0.86, metallic=0.0, wear=0.4)
+
+# ---------- Fuselage Side Walls & Arched Ceiling Shell (w=5.2m, d=9.0m, h=6.2m, open front at y=-3.6) ----------
+# Left and right wall shells with recessed oval porthole cuts
+_port_ys = [0.0, 2.0, 4.0]
+_port_cut_l = join([cyl(0.32, 0.60, axis=x, segs=18) | scale(1, 1.35, 1) | move(-2.55, py, 2.35) for py in _port_ys])
+_port_cut_r = join([cyl(0.32, 0.60, axis=x, segs=18) | scale(1, 1.35, 1) | move(2.55, py, 2.35) for py in _port_ys])
+_bay_cut_l = join([box(0.18, 1.25, 1.15, at=(-2.46, py, 1.15)) for py in [1.0, 3.0]])
+_bay_cut_r = join([box(0.18, 1.25, 1.15, at=(2.46, py, 1.15)) for py in [1.0, 3.0]])
+
+_wall_l = box(0.28, 9.0, 4.10, at=(-2.58, 0.9, 0), z0=0) | cut(_port_cut_l) | cut(_bay_cut_l)
+_wall_r = box(0.28, 9.0, 4.10, at=(2.58, 0.9, 0), z0=0) | cut(_port_cut_r) | cut(_bay_cut_r)
+# Canted upper shoulders connecting walls (x=+-2.58, z=4.0) to ceiling crown (x=+-1.25, z=5.98)
+_shoulder_l = box(2.45, 9.0, 0.28) | rot(0, -56, 0) | move(-1.92, 0.9, 4.98)
+_shoulder_r = box(2.45, 9.0, 0.28) | rot(0, 56, 0) | move(1.92, 0.9, 4.98)
+_roof_cap = box(2.76, 9.0, 0.30, at=(0, 0.9, 5.96))
+# Outer kickplate ledge
+_kick_l = box(0.18, 9.0, 0.32, at=(-2.42, 0.9, 0), z0=0)
+_kick_r = box(0.18, 9.0, 0.32, at=(2.42, 0.9, 0), z0=0)
+cabin_shell = join([_wall_l, _wall_r, _shoulder_l, _shoulder_r, _roof_cap, _kick_l, _kick_r])
+  | mat("xjet_hull_slate", color="#3f4c5e", color2="#323d4c", shader="noise", scale=1.5, metallic=0.68, roughness=0.42, wear=0.32)
+
+# Recessed avionics backing plates inside the side wall bays
+_bay_back_l = [box(0.10, 1.32, 1.22, at=(-2.58, py, 1.15)) for py in [1.0, 3.0]]
+_bay_back_r = [box(0.10, 1.32, 1.22, at=(2.58, py, 1.15)) for py in [1.0, 3.0]]
+avionics_panels = join(_bay_back_l + _bay_back_r)
+  | mat("xjet_avionics_dark", color="#2d3644", metallic=0.60, roughness=0.48)
+
+# Fiery exterior glow behind oval porthole windows + bezels
+_port_bez_l = [torus(0.32, 0.045, segs=20, rings=8) | rot(0, 90, 0) | scale(1, 1.35, 1) | move(-2.45, py, 2.35) for py in _port_ys]
+_port_bez_r = [torus(0.32, 0.045, segs=20, rings=8) | rot(0, 90, 0) | scale(1, 1.35, 1) | move(2.45, py, 2.35) for py in _port_ys]
+porthole_bezels = join(_port_bez_l + _port_bez_r)
+  | mat("xjet_bezel_steel", color="#606d80", metallic=0.82, roughness=0.32)
+
+_port_glow_l = [cyl(0.29, 0.04, axis=x, segs=18) | scale(1, 1.35, 1) | move(-2.62, py, 2.35) for py in _port_ys]
+_port_glow_r = [cyl(0.29, 0.04, axis=x, segs=18) | scale(1, 1.35, 1) | move(2.62, py, 2.35) for py in _port_ys]
+glow_portholes = join(_port_glow_l + _port_glow_r)
+  | mat("glow_porthole_fire", color="#ff9d4a", emissive="#ff6b21", emission=2.6, roughness=0.2)
+
+# ---------- Curved Structural Arching Ribs at y = -1, 1, 3, 5 ----------
+def _make_rib(ry) = join([
+  box(0.26, 0.26, 4.00, at=(-2.35, ry, 0), z0=0),
+  box(0.26, 0.26, 4.00, at=(2.35, ry, 0), z0=0),
+  box(2.38, 0.26, 0.26) | rot(0, -56, 0) | move(-1.78, ry, 4.86),
+  box(2.38, 0.26, 0.26) | rot(0, 56, 0) | move(1.78, ry, 4.86),
+  box(2.56, 0.28, 0.26, at=(0, ry, 5.76)),
+  # Corner knee gussets for heavy Blackbird engineering look
+  box(0.42, 0.20, 0.42) | rot(0, 45, 0) | move(-2.26, ry, 3.85),
+  box(0.42, 0.20, 0.42) | rot(0, 45, 0) | move(2.26, ry, 3.85),
+  box(0.38, 0.20, 0.34) | rot(0, 35, 0) | move(-2.22, ry, 0.22),
+  box(0.38, 0.20, 0.34) | rot(0, -35, 0) | move(2.22, ry, 0.22)
+])
+cabin_ribs = join([_make_rib(ry) for ry in [-1.0, 1.0, 3.0, 5.0]])
+  | mat("xjet_rib_titanium", color="#566478", metallic=0.78, roughness=0.35, wear=0.25)
+
+# Overhead ceiling ventilation duct spine (z=5.65)
+ceiling_duct = box(0.76, 8.6, 0.22, at=(0, 0.9, 5.68))
+  | mat("xjet_duct_metal", color="#4d5a6d", metallic=0.74, roughness=0.38)
+
+# ---------- Open Rear Boarding Ramp Bulkhead at y=5.4 (huge doorway framing fiery clouds!) ----------
+_rear_door_cut = box(3.66, 0.80, 4.25, at=(0, 5.4, 0), z0=-0.02)
+rear_bulkhead = box(5.5, 0.36, 6.25, at=(0, 5.4, 0), z0=0)
+  | cut(_rear_door_cut)
+  | mat("xjet_rear_bulkhead", color="#465366", metallic=0.72, roughness=0.40)
+
+# Heavy open rear ramp sloping out downward behind doorway (y=5.4..8.0)
+_ramp_plate = box(3.56, 2.75, 0.16) | rot(-14, 0, 0) | move(0, 6.68, -0.34)
+_ramp_ribs = [box(3.48, 0.14, 0.05) | rot(-14, 0, 0) | move(0, 5.6 + i * 0.42, -0.04 - i * 0.105) for i in range(6)]
+_piston_l = tube([(-1.90, 5.38, 2.95), (-1.78, 6.95, -0.32)], r=0.065, segs=12)
+_piston_r = tube([(1.90, 5.38, 2.95), (1.78, 6.95, -0.32)], r=0.065, segs=12)
+rear_ramp = join([_ramp_plate, _piston_l, _piston_r] + _ramp_ribs)
+  | mat("xjet_ramp_steel", color="#4c596b", metallic=0.76, roughness=0.42)
+
+# Hazard chevron bumper frame around rear ramp doorway
+_door_frame = join([
+  box(0.22, 0.42, 4.35, at=(-1.92, 5.38, 0), z0=0),
+  box(0.22, 0.42, 4.35, at=(1.92, 5.38, 0), z0=0),
+  box(4.06, 0.42, 0.24, at=(0, 5.38, 4.32))
+])
+rear_door_frame = _door_frame
+  | mat("xjet_door_caution", color="#d09428", roughness=0.52, wear=0.38)
+
+# ---------- Sculpted Padded Jump-Seats at x=+-1.85, y=1.0, 2.4, 3.8 (facing inward!) ----------
+def _mk_seat_frame(sx, sy, dir) = join([
+  box(0.46, 0.56, 0.06, at=(sx, sy, 0.42)),
+  cyl(0.032, 0.42, at=(sx - dir * 0.16, sy - 0.22, 0.21), segs=10),
+  cyl(0.032, 0.42, at=(sx - dir * 0.16, sy + 0.22, 0.21), segs=10),
+  cyl(0.032, 0.42, at=(sx + dir * 0.16, sy - 0.22, 0.21), segs=10),
+  cyl(0.032, 0.42, at=(sx + dir * 0.16, sy + 0.22, 0.21), segs=10),
+  box(0.08, 0.62, 0.88, at=(sx - dir * 0.26, sy, 0.90))
+])
+def _mk_seat_pad(sx, sy, dir) = join([
+  box(0.48, 0.58, 0.12, at=(sx + dir * 0.02, sy, 0.50)) | bevel(top_rim, 0.025, segs=2),
+  box(0.12, 0.56, 0.72, at=(sx - dir * 0.18, sy, 0.92)) | bevel(all, 0.025, segs=2),
+  box(0.12, 0.34, 0.24, at=(sx - dir * 0.18, sy, 1.44)) | bevel(all, 0.028, segs=2)
+])
+def _mk_harness(sx, sy, dir) = join([
+  box(0.04, 0.08, 0.62, at=(sx - dir * 0.11, sy - 0.14, 0.98)),
+  box(0.04, 0.08, 0.62, at=(sx - dir * 0.11, sy + 0.14, 0.98))
+])
+
+_seat_specs = [(-1.85, 1.0, 1), (-1.85, 2.4, 1), (-1.85, 3.8, 1), (1.85, 1.0, -1), (1.85, 2.4, -1), (1.85, 3.8, -1)]
+jumpseat_frames = join([_mk_seat_frame(s[0], s[1], s[2]) for s in _seat_specs])
+  | mat("xjet_seat_frame", color="#3a4350", metallic=0.80, roughness=0.38)
+jumpseat_pads = join([_mk_seat_pad(s[0], s[1], s[2]) for s in _seat_specs])
+  | mat("xjet_seat_leather", color="#2c3a4f", roughness=0.68, wear=0.32)
+jumpseat_harnesses = join([_mk_harness(s[0], s[1], s[2]) for s in _seat_specs])
+  | mat("xjet_harness_red", color="#b8382c", roughness=0.72, wear=0.25)
+
+# ---------- Overhead Grab Rails & Hanging Safety Grip Straps ----------
+_rail_l = cyl(0.032, 7.6, axis=y, at=(-1.05, 1.3, 3.72), segs=12)
+_rail_r = cyl(0.032, 7.6, axis=y, at=(1.05, 1.3, 3.72), segs=12)
+_hangers = [cyl(0.022, 1.85, at=(rx, ry, 4.66), segs=10) for rx in [-1.05, 1.05] for ry in [-1.0, 1.0, 3.0, 5.0]]
+overhead_rails = join([_rail_l, _rail_r] + _hangers)
+  | mat("xjet_rail_chrome", color="#8c97a8", metallic=0.88, roughness=0.26)
+
+def _mk_strap(rx, sy) = join([
+  box(0.04, 0.05, 0.42, at=(rx, sy, 3.50)),
+  torus(0.075, 0.016, segs=14, rings=8) | rot(0, 90, 0) | move(rx, sy, 3.23)
+])
+grab_straps = join([_mk_strap(rx, sy) for rx in [-1.05, 1.05] for sy in [-0.2, 1.5, 3.2, 4.4]])
+  | mat("xjet_strap_yellow", color="#d6a034", roughness=0.72, wear=0.3)
+
+# ---------- Twin Ceiling Emergency Red Beacon Domes & Floor Runner Glow Strips ----------
+_bbez_1 = cyl(0.24, 0.14, at=(0, 0.5, 5.52), segs=20)
+_bbez_2 = cyl(0.24, 0.14, at=(0, 3.5, 5.52), segs=20)
+beacon_bezels = join(_bbez_1, _bbez_2)
+  | mat("xjet_beacon_housing", color="#29303a", metallic=0.82, roughness=0.36)
+
+_dome_1 = sphere(0.18, segs=20, rings=12) | move(0, 0.5, 5.42)
+_dome_2 = sphere(0.18, segs=20, rings=12) | move(0, 3.5, 5.42)
+glow_red = join(_dome_1, _dome_2)
+  | mat("glow_red", color="#ff5a4a", emissive="#ff2a1f", emission=5.0, roughness=0.14)
+
+_strip_l = box(0.04, 7.6, 0.05, at=(-2.32, 1.2, 0.16))
+_strip_r = box(0.04, 7.6, 0.05, at=(2.32, 1.2, 0.16))
+glow_red_strips = join(_strip_l, _strip_r)
+  | mat("glow_red_strip", color="#ff4d3d", emissive="#ff2a1f", emission=3.0, roughness=0.2)
+
+# ---------- Mood lighting & preview camera ----------
+world(top="#2c1d18", horizon="#e0712e", bottom="#181214", fog=0.012, fog_color="#7c3e26", fog_height=14.0)
+light("point", at=(0, 0.5, 5.15), color="#ff3c2e", power=1200)
+light("point", at=(0, 3.5, 5.15), color="#ff3c2e", power=1200)
+light("area", at=(0, 7.2, 2.2), look=(0, 1.5, 1.8), color="#ff9946", power=1900, size=(3.8, 3.8))
+light("area", at=(0, -3.8, 3.2), look=(0, 1.5, 1.8), color="#9cb6d8", power=1000, size=(3.4, 3.0))
+camera((0.0, -5.0, 2.0), (0.0, 3.6, 2.2), fov=56)
+render(size=(450, 800), spp=16, ground=false)
