@@ -1,0 +1,174 @@
+# Auto-generated pure Bob v1.3.1 shot: S22 (incursion_orbit)
+# Frames: 1436..1488 (52f @ 24fps)
+# Incursion Planets Diorama (Bob 1.1, Z-up, meters, front -Y -> Three.js +Z)
+# Earth-10005 (X-Men): x = -1.9, z = 0.0, r = 1.15
+# Earth-1127 (Tobey):  x =  1.9, z = 0.4, r = 1.15
+# Glowing amber incursion rift ring between them!
+
+_ex = -1.9
+_ez = 2.000
+_tx = 1.9
+_tz = 2.350
+_er = 1.15
+
+# Helper: organic faceted continent extruded along Y (facing -Y/+Y) or X/Z
+_x_shell = sphere(_er + 0.032, segs=48, rings=32, at=(_ex, 3.800, _ez))
+_x_ice_shell = sphere(_er + 0.022, segs=40, rings=24, at=(_ex, 3.800, _ez))
+
+# ==============================================================================
+# EARTH-10005 (Cool Blue Satin Ocean + Organic Sage Green Continents + Polar Cap)
+# ==============================================================================
+earth_xmen_ocean = sphere(_er, segs=56, rings=36, at=(_ex, 3.800, _ez))
+  | mat("plastic", color="#2264ad", roughness=0.45, metallic=0.05)
+
+# Front-facing Americas-inspired organic continent (extruded along Y, projected on sphere)
+_na_pts = [
+    (-0.55, 0.72), (-0.15, 0.85), (0.28, 0.62), (0.22, 0.35),
+    (0.05, 0.18), (-0.08, 0.02), (-0.25, 0.08), (-0.36, 0.28),
+    (-0.62, 0.42), (-0.72, 0.62)
+]
+_sa_pts = [
+    (-0.08, -0.04), (0.22, -0.10), (0.42, -0.32), (0.34, -0.62),
+    (0.14, -0.88), (-0.06, -0.82), (-0.18, -0.52), (-0.22, -0.22)
+]
+_eu_pts = [
+    (-0.58, 0.58), (-0.18, 0.72), (0.22, 0.64), (0.58, 0.45),
+    (0.68, 0.18), (0.36, 0.04), (0.04, 0.14), (-0.38, 0.22)
+]
+_af_pts = [
+    (-0.42, 0.10), (0.14, 0.16), (0.42, -0.12), (0.28, -0.56),
+    (0.02, -0.78), (-0.24, -0.52), (-0.32, -0.18)
+]
+_w_cont_1 = extrude2d(_na_pts, z0=-1.35, z1=-0.2) | rot(-90, 0, 0) | move(_ex - 0.18, 3.800, _ez + 0.12)
+_w_cont_2 = extrude2d(_sa_pts, z0=-1.35, z1=-0.2) | rot(-90, 0, 0) | move(_ex + 0.16, 3.800, _ez + 0.04)
+_w_cont_3 = extrude2d(_eu_pts, z0=0.2, z1=1.35) | rot(-90, 0, 0) | move(_ex, 3.800, _ez)
+_w_cont_4 = extrude2d(_af_pts, z0=0.2, z1=1.35) | rot(-90, 0, 0) | move(_ex - 0.15, 3.800, _ez - 0.08)
+
+earth_xmen_cont_1 = _w_cont_1 | intersect(_x_shell) | mat("leaf", color="#5b9c64", roughness=0.76)
+earth_xmen_cont_2 = _w_cont_2 | intersect(_x_shell) | mat("leaf", color="#4e8c58", roughness=0.76)
+earth_xmen_cont_3 = _w_cont_3 | intersect(_x_shell) | mat("leaf", color="#67a66d", roughness=0.76)
+earth_xmen_cont_4 = _w_cont_4 | intersect(_x_shell) | mat("leaf", color="#54915e", roughness=0.76)
+
+# Island blob near side facing right
+_x_isl = sphere(0.28, segs=16, rings=12, at=(_ex + 0.72, (3.800 -0.82), _ez - 0.18)) | scale(1.0, 1.0, 0.8)
+earth_xmen_island = _x_isl | intersect(_x_shell) | mat("leaf", color="#6eaa70", roughness=0.76)
+
+# Scalloped polar ice cap (clean non-crossing polygon)
+_ice_pts = [
+    (0.56, 0.0), (0.50, 0.28), (0.30, 0.50), (0.0, 0.58),
+    (-0.29, 0.48), (-0.51, 0.30), (-0.56, 0.02), (-0.48, -0.28),
+    (-0.26, -0.49), (0.0, -0.56), (0.28, -0.48), (0.49, -0.29)
+]
+earth_xmen_ice_n = extrude2d(_ice_pts, z0=_ez + 0.88, z1=_ez + 1.35)
+  | move(_ex, 3.800, 0) | intersect(_x_ice_shell)
+  | mat("ceramic", color="#dceaf5", roughness=0.68)
+
+# ==============================================================================
+# EARTH-1127 (Raimi/Tobey: Rich Blue Ocean + Warm Continents + Amber Crack)
+# ==============================================================================
+_t_shell = sphere(_er + 0.032, segs=48, rings=32, at=(_tx, 3.800, _tz))
+_t_ice_shell = sphere(_er + 0.022, segs=40, rings=24, at=(_tx, 3.800, _tz))
+
+earth_tobey_ocean = sphere(_er, segs=56, rings=36, at=(_tx, 3.800, _tz))
+  | mat("plastic", color="#1e6ab8", roughness=0.42, metallic=0.05)
+
+_te_pts = [
+    (-0.52, 0.62), (-0.08, 0.78), (0.38, 0.62), (0.62, 0.34),
+    (0.45, 0.06), (0.12, 0.16), (-0.18, 0.08), (-0.42, 0.28),
+    (-0.62, 0.45)
+]
+_ta_pts = [
+    (-0.26, 0.02), (0.28, 0.08), (0.48, -0.22), (0.34, -0.68),
+    (0.08, -0.84), (-0.22, -0.62), (-0.38, -0.28)
+]
+_tw_pts = [
+    (-0.62, 0.46), (-0.24, 0.68), (0.18, 0.56), (0.28, 0.16),
+    (0.04, -0.18), (-0.28, -0.08), (-0.54, 0.14)
+]
+_ts_pts = [
+    (-0.22, -0.24), (0.24, -0.18), (0.42, -0.52), (0.18, -0.82),
+    (-0.14, -0.76), (-0.30, -0.48)
+]
+_t_cont_1 = extrude2d(_te_pts, z0=-1.35, z1=-0.2) | rot(-90, 0, 0) | move(_tx + 0.05, 3.800, _tz + 0.12)
+_t_cont_2 = extrude2d(_ta_pts, z0=-1.35, z1=-0.2) | rot(-90, 0, 0) | move(_tx + 0.28, 3.800, _tz - 0.08)
+_t_cont_3 = extrude2d(_tw_pts, z0=0.2, z1=1.35) | rot(-90, 0, 0) | move(_tx - 0.08, 3.800, _tz + 0.05)
+_t_cont_4 = extrude2d(_ts_pts, z0=0.2, z1=1.35) | rot(-90, 0, 0) | move(_tx + 0.18, 3.800, _tz - 0.10)
+
+earth_tobey_cont_1 = _t_cont_1 | intersect(_t_shell) | mat("clay", color="#9d8d4a", roughness=0.74)
+earth_tobey_cont_2 = _t_cont_2 | intersect(_t_shell) | mat("clay", color="#b87c4b", roughness=0.74)
+earth_tobey_cont_3 = _t_cont_3 | intersect(_t_shell) | mat("clay", color="#8c944c", roughness=0.74)
+earth_tobey_cont_4 = _t_cont_4 | intersect(_t_shell) | mat("clay", color="#a8834d", roughness=0.74)
+
+earth_tobey_ice_n = extrude2d(_ice_pts, z0=_tz + 0.88, z1=_tz + 1.35)
+  | move(_tx, 3.800, 0) | intersect(_t_ice_shell)
+  | mat("ceramic", color="#efe8dc", roughness=0.68)
+
+# Dramatic glowing amber incursion crack arcs crawling across Earth-1127's facing-left crust!
+_crack_path_1 = spline([
+    (_tx - 0.92, (3.800 -0.62), _tz + 0.45),
+    (_tx - 0.72, (3.800 -0.88), _tz + 0.12),
+    (_tx - 0.56, (3.800 -0.98), _tz - 0.24),
+    (_tx - 0.78, (3.800 -0.82), _tz - 0.54)
+], 10)
+_crack_path_2 = spline([
+    (_tx - 0.72, (3.800 -0.88), _tz + 0.12),
+    (_tx - 0.36, (3.800 -1.10), _tz + 0.26),
+    (_tx - 0.08, (3.800 -1.14), _tz + 0.05)
+], 8)
+_crack_path_3 = spline([
+    (_tx - 0.56, (3.800 -0.98), _tz - 0.24),
+    (_tx - 0.24, (3.800 -1.08), _tz - 0.38),
+    (_tx + 0.06, (3.800 -1.02), _tz - 0.58)
+], 8)
+earth_tobey_crack_1 = tube(_crack_path_1, r=0.044, segs=12)
+  | intersect(sphere(_er + 0.046, segs=40, rings=28, at=(_tx, 3.800, _tz)))
+  | mat("glow_amber", color="#ffaa22", emissive="#ff7b00", emission=9.0)
+
+earth_tobey_crack_2 = tube(_crack_path_2, r=0.036, segs=10)
+  | intersect(sphere(_er + 0.046, segs=40, rings=28, at=(_tx, 3.800, _tz)))
+  | mat("glow_amber", color="#ffcc44", emissive="#ff8800", emission=9.0)
+
+earth_tobey_crack_3 = tube(_crack_path_3, r=0.032, segs=10)
+  | intersect(sphere(_er + 0.046, segs=40, rings=28, at=(_tx, 3.800, _tz)))
+  | mat("glow_amber", color="#ff921c", emissive="#ff6600", emission=9.0)
+
+# ==============================================================================
+# GLOWING INCURSION RIFT RING SLICING BETWEEN BOTH EARTHS (x = 0, z = 0.2)
+# ==============================================================================
+incursion_rift_ring_main = torus(1.22, 0.064, segs=64, rings=18)
+  | rot(8 + t * 48, 72, 14 + t * 22) | move(0.0, 3.800, 2.150)
+  | mat("glow_amber", color="#ffaa2b", emissive="#ff7700", emission=9.5)
+
+incursion_rift_ring_inner = torus(0.96, 0.036, segs=56, rings=14)
+  | rot(-6, 78, -10) | move(0.0, 3.800, 2.150)
+  | mat("glow_rift", color="#ff60c8", emissive="#ff3db8", emission=8.0)
+
+# Outer jagged rift shard ring radiating around the collision plane
+_shard = cone(0.072, 0.006, 0.42, segs=6) | rot(0, 90, 0) | move(1.38, 0, 0)
+incursion_rift_shards = _shard | radial(12, axis=z) | rot(8 + t * 55, 72, 14 - t * 30) | move(0.0, 3.800, 2.150)
+  | mat("glow_amber", color="#ffce55", emissive="#ff8c1a", emission=8.5)
+
+cosmic_sky_bg = load("episodes/nightcrawler-plothole/bob_sets/unit_quad.obj") | scale(26.000, 1.0, 36.000) | move(0, 9.200, 2.000) | mat("cosmic_sky_bg_m", texture="episodes/nightcrawler-plothole/assets/backdrops/cosmic_incursion_sky.png", emissive="#ffffff", emission=1.15, roughness=1.0)
+
+_ex_t = clamp(t - 0.45, 0, 2.5)
+_sw_r = 0.25 + _ex_t * 3.8
+shock_ring = torus(_sw_r, 0.14 * (1.0 - clamp(_ex_t / 1.8, 0, 0.7)), segs=48, rings=12, rot=(90, 0, 0), at=(0.45, 3.250, 2.200))
+  | mat("blast_ring", color="#ffdd77", emissive="#ff6600", emission=10.0)
+_bl_core = sphere(0.20 + clamp(_ex_t * 1.9, 0, 1.45), segs=22, rings=14, at=(0.65, 3.400, 2.250))
+  | mat("blast_core", color="#fff4c4", emissive="#ff8811", emission=12.0 * (1.0 - clamp((_ex_t - 0.6) / 1.2, 0, 0.5)))
+_mfrags = [
+  box(0.18, 0.14, 0.10) | rot(_ex_t * 240 + i * 33, _ex_t * 180, i * 47)
+  | move(0.65 + cos(radians(i * 22.5)) * (_ex_t * 3.2), 3.300 - _ex_t * 0.9, 2.250 + sin(radians(i * 22.5)) * (_ex_t * 2.8))
+  for i in range(16)
+]
+blast_debris = join(_mfrags) | mat("blast_rock", color="#ff9d42", emissive="#d9480f", emission=4.5)
+
+world(top="#07081a", horizon="#181238", bottom="#05040f", strength=0.65)
+light("area", at=(-3.8, -4.5, 4.2), look=(0, 3.800, 2.000), color="#cfe4ff", power=2200, size=(3.2, 3.2))
+light("area", at=(3.2, -3.5, 3.0), look=(0.8, 3.800, 2.000), color="#ffc480", power=1900, size=(2.6, 2.6))
+
+_cam_at = keys(t, [(0.0000, (0.0000, -6.3500, 1.3200)), (0.4800, (0.0000, -5.5500, 1.5200), "in"), (2.1700, (0.1500, -6.1500, 1.6200), "out")], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.2200, 1.5000, 1.7500)), (0.4800, (0.2200, 1.5000, 1.8500), "in"), (2.1700, (0.2500, 1.5000, 1.8500), "out")], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 54.0000), (0.4800, 52.0000, "in"), (2.1700, 55.0000, "out")], ease="smooth")
+camera((_cam_at[0] + (((0.2400 * (1.0 - clamp((t - 0.4800) / 0.6500, 0, 1)) * sin((t - 0.4800) * 37.0 + 0.0)) if (t >= 0.4800 and t <= 1.1300) else 0)), _cam_at[1] + (((0.1080 * (1.0 - clamp((t - 0.4800) / 0.6500, 0, 1)) * sin((t - 0.4800) * 29.0 + 1.3)) if (t >= 0.4800 and t <= 1.1300) else 0)), _cam_at[2] + (((0.2400 * (1.0 - clamp((t - 0.4800) / 0.6500, 0, 1)) * sin((t - 0.4800) * 43.0 + 2.7)) if (t >= 0.4800 and t <= 1.1300) else 0))), (_cam_lk[0] + (((0.2400 * (1.0 - clamp((t - 0.4800) / 0.6500, 0, 1)) * sin((t - 0.4800) * 37.0 + 0.0)) if (t >= 0.4800 and t <= 1.1300) else 0)) * 0.6, _cam_lk[1], _cam_lk[2] + (((0.2400 * (1.0 - clamp((t - 0.4800) / 0.6500, 0, 1)) * sin((t - 0.4800) * 43.0 + 2.7)) if (t >= 0.4800 and t <= 1.1300) else 0)) * 0.6), fov=_cam_fv)
+render(size=(540, 960), spp=12, bounces=3, frames=52, fps=24, shutter=0.38, ground=false, transparent=false, tonemap="aces")

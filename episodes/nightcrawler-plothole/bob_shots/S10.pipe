@@ -1,0 +1,206 @@
+# Auto-generated pure Bob v1.3.1 shot: S10 (chapel)
+# Frames: 596..634 (38f @ 24fps)
+# Gothic Sunlit Chapel — 3D Diorama Interior Set (Bob 1.1, native 9:16 framing)
+# Coordinates: Bob Z-up -> Three.js Y-up ((x,y,z)_Bob -> (x,z,-y)_Three)
+# Clear center aisle: x in [-1.25, 1.25], y in [-1.0, 3.1], z = 0 (foreground y < 0.9 fully clear)
+# Towering sandstone back wall h = 9.0m, rose window opening centered at (0, 4.8, 5.15).
+
+# ── Floor (14m x 14m checkered cream/slate stone, top at z = 0) ──────────────
+floor_grout = box(14.0, 14.0, 0.12, z0=-0.138) | flat() | mat("stone", color="#3a3530", roughness=0.90)
+
+_tiles_cream = [box(0.97, 0.97, 0.018, at=(-6.5 + ix, -6.5 + iy, -0.009))
+                for ix in range(14) for iy in range(14) if (ix + iy) % 2 == 0]
+floor_cream = join(_tiles_cream) | flat() | mat("marble", color="#ccbc9f", roughness=0.52)
+
+_tiles_slate = [box(0.97, 0.97, 0.018, at=(-6.5 + ix, -6.5 + iy, -0.009))
+                for ix in range(14) for iy in range(14) if (ix + iy) % 2 == 1]
+floor_slate = join(_tiles_slate) | flat() | mat("slate", color="#56606d", roughness=0.58)
+
+# Subtle warm runner edge inlay flanking the center aisle
+aisle_trim = join([
+    box(0.06, 8.6, 0.012, at=(-1.18, -1.1, 0.006)),
+    box(0.06, 8.6, 0.012, at=(1.18, -1.1, 0.006)),
+  ]) | mat("brass", color="#b89448", metallic=0.72, roughness=0.38)
+
+# ── Towering Vaulted Sandstone Back Wall & Side Walls (h = 9.0m) ────────────
+_rose_cz = 5.15
+_rose_r = 1.82
+_rose_cut = cyl(_rose_r, 1.8, axis=y, at=(0, 4.80, _rose_cz), segs=48)
+
+wall_rear = box(14.0, 0.56, 9.20, at=(0, 4.88, 4.60))
+  | cut(_rose_cut)
+  | flat()
+  | mat("stone", color="#b49672", roughness=0.80)
+
+# Side walls with shallow pilaster buttresses enclosing the nave
+wall_side_l = box(0.52, 11.2, 9.20, at=(-5.60, -0.4, 4.60)) | flat() | mat("stone", color="#a38764", roughness=0.82)
+wall_side_r = box(0.52, 11.2, 9.20, at=(5.60, -0.4, 4.60)) | flat() | mat("stone", color="#a38764", roughness=0.82)
+
+# Darker dado band & blind gothic lancet frames on rear wall
+_dado_r = box(13.2, 0.14, 1.48, at=(0, 4.56, 0.74))
+_dado_l = box(0.14, 11.0, 1.48, at=(-5.28, -0.4, 0.74))
+_dado_rr = box(0.14, 11.0, 1.48, at=(5.28, -0.4, 0.74))
+_dado_cap = box(13.2, 0.22, 0.12, at=(0, 4.54, 1.50))
+_rear_butt = [box(0.52, 0.34, 8.9, at=(bx, 4.46, 4.45)) for bx in (-4.45, -2.35, 2.35, 4.45)]
+_side_butt = [box(0.32, 0.52, 8.9, at=(sx, sy, 4.45)) for sx in (-5.20, 5.20) for sy in (-2.4, 0.0, 2.4)]
+wall_stone_trim = join([_dado_r, _dado_l, _dado_rr, _dado_cap] + _rear_butt + _side_butt)
+  | flat()
+  | mat("stone", color="#8c7356", roughness=0.78)
+
+# ── Pointed Gothic Arch Frame & Radiant Rose Window Tracery ─────────────────
+_arch_l = arc_tube((0.92, 4.50, 5.15), 2.98, 3.08, start=107.2, end=180, r=0.18, segs=28)
+_arch_r = arc_tube((-0.92, 4.50, 5.15), 2.98, 3.08, start=0, end=72.8, r=0.18, segs=28)
+_arch_key = box(0.42, 0.44, 0.56, at=(0, 4.50, 8.08))
+_arch_pil_l = box(0.34, 0.38, 5.20, at=(-2.06, 4.50, 2.60))
+_arch_pil_r = box(0.34, 0.38, 5.20, at=(2.06, 4.50, 2.60))
+
+# Outer & inner concentric stone rose rings + 12 radial tracery spokes + center hub
+_rose_outer = torus(_rose_r + 0.04, 0.15, segs=48, rings=14, rot=(90, 0, 0), at=(0, 4.62, _rose_cz))
+_rose_mid = torus(1.12, 0.065, segs=40, rings=12, rot=(90, 0, 0), at=(0, 4.64, _rose_cz))
+_rose_hub = torus(0.42, 0.055, segs=28, rings=10, rot=(90, 0, 0), at=(0, 4.64, _rose_cz))
+_spokes = [box(0.058, 0.14, _rose_r * 2.0, at=(0, 4.64, _rose_cz), rot=(0, i * 30, 0)) for i in range(6)]
+_petal_rings = [torus(0.24, 0.032, segs=18, rings=8, rot=(90, 0, 0),
+                      at=(1.46 * cos(radians(i * 30 + 15)), 4.64, _rose_cz + 1.46 * sin(radians(i * 30 + 15))))
+                for i in range(12)]
+rose_tracery = join([_arch_l, _arch_r, _arch_key, _arch_pil_l, _arch_pil_r, _rose_outer, _rose_mid, _rose_hub] + _spokes + _petal_rings)
+  | flat()
+  | mat("stone", color="#7e674d", roughness=0.72)
+
+# Glowing golden stained-glass rose ring & tiny accent jewel ring (unlit bloom in Three.js!)
+_glow_ring_outer = torus(_rose_r - 0.12, 0.055, segs=48, rings=10, rot=(90, 0, 0), at=(0, 4.72, _rose_cz))
+_glow_ring_inner = torus(1.06, 0.045, segs=36, rings=10, rot=(90, 0, 0), at=(0, 4.72, _rose_cz))
+_glow_core = torus(0.36, 0.042, segs=24, rings=8, rot=(90, 0, 0), at=(0, 4.72, _rose_cz))
+glow_gold = join([_glow_ring_outer, _glow_ring_inner, _glow_core])
+  | mat("glow_gold", color="#ffda75", emissive="#ffbe3b", emission=4.6)
+
+# ── 4 Fluted Stone Columns (x = +-3.2, y = 1.2 / 3.8) + Overhead Vault Ribs ─
+def fluted_col(cx, cy) = (
+    cyl(0.38, 5.20, at=(cx, cy, 3.22), segs=24)
+    | cut(cyl(0.055, 4.70, at=[(cx + 0.375 * cos(radians(i * 30)), cy + 0.375 * sin(radians(i * 30)), 3.22) for i in range(12)], segs=8))
+  )
+
+_col_bases = [box(1.08, 1.08, 0.24, at=(cx, cy, 0.12)) for cx in (-3.2, 3.2) for cy in (1.2, 3.8)]
+_col_plinth = [box(0.92, 0.92, 0.26, at=(cx, cy, 0.37)) for cx in (-3.2, 3.2) for cy in (1.2, 3.8)]
+_col_torus = [torus(0.42, 0.075, segs=24, rings=10, at=(cx, cy, 0.56)) for cx in (-3.2, 3.2) for cy in (1.2, 3.8)]
+_col_caps1 = [box(0.96, 0.96, 0.22, at=(cx, cy, 5.92)) for cx in (-3.2, 3.2) for cy in (1.2, 3.8)]
+_col_caps2 = [box(1.16, 1.16, 0.22, at=(cx, cy, 6.14)) for cx in (-3.2, 3.2) for cy in (1.2, 3.8)]
+_col_upper = [cyl(0.30, 2.85, at=(cx, cy, 7.62), segs=16) for cx in (-3.2, 3.2) for cy in (1.2, 3.8)]
+_col_shafts = [fluted_col(cx, cy) for cx in (-3.2, 3.2) for cy in (1.2, 3.8)]
+
+columns_stone = join(_col_bases + _col_plinth + _col_torus + _col_caps1 + _col_caps2 + _col_upper + _col_shafts)
+  | flat()
+  | mat("stone", color="#c6b192", roughness=0.72)
+
+# Overhead gothic vault transverse ribs & ceiling slab so low-angle crane rises look complete
+_rib_1 = arc_tube((0, 1.2, 6.10), 3.20, 2.85, start=0, end=180, r=0.18, segs=32)
+_rib_2 = arc_tube((0, 3.8, 6.10), 3.20, 2.85, start=0, end=180, r=0.18, segs=32)
+_rib_3 = arc_tube((0, -1.2, 6.10), 3.20, 2.85, start=0, end=180, r=0.18, segs=32)
+_ridge = box(0.30, 9.6, 0.26, at=(0, 0.4, 8.95))
+_ceil = box(14.0, 12.0, 0.18, at=(0, -0.4, 9.18))
+vault_ribs = join([_rib_1, _rib_2, _rib_3, _ridge, _ceil]) | flat() | mat("stone", color="#937b5f", roughness=0.78)
+
+# ── 2 Rows of Carved Wooden Pews (wide clear center aisle x in [-1.25, 1.25]) ─
+def pew_unit(cx, cy) = join([
+    # Left & right gothic arched side standards
+    box(0.09, 0.56, 0.96, at=(cx - 1.18, cy, 0.48)),
+    box(0.09, 0.56, 0.96, at=(cx + 1.18, cy, 0.48)),
+    cyl(0.24, 0.09, axis=x, at=(cx - 1.18, cy, 0.96), segs=16) | scale(1.0, 1.15, 0.72),
+    cyl(0.24, 0.09, axis=x, at=(cx + 1.18, cy, 0.96), segs=16) | scale(1.0, 1.15, 0.72),
+    # Seat plank, angled backrest, top rail cap, modesty front panel
+    box(2.36, 0.46, 0.065, at=(cx, cy + 0.02, 0.46)),
+    box(2.36, 0.075, 0.58, at=(cx, cy - 0.19, 0.74), rot=(10, 0, 0)),
+    box(2.40, 0.12, 0.075, at=(cx, cy - 0.24, 1.03)),
+    box(2.34, 0.05, 0.34, at=(cx, cy - 0.16, 0.22)),
+    # Finial knobs on aisle side
+    sphere(0.062, at=(cx + (1.18 if cx < 0 else -1.18), cy - 0.22, 1.12), segs=12, rings=8),
+  ])
+
+pews_wood = join([
+    pew_unit(-2.55, 1.30),
+    pew_unit(2.55, 1.30),
+    pew_unit(-2.55, 2.42),
+    pew_unit(2.55, 2.42),
+  ]) | flat() | mat("walnut", color="#684327", roughness=0.58)
+
+# ── Stepped Marble Altar Dais (y=3.2..4.6) & Carved Altar Table ─────────────
+_step1 = box(5.40, 1.60, 0.16, at=(0, 3.92, 0.08))
+_step2 = box(4.60, 1.24, 0.16, at=(0, 4.10, 0.24))
+altar_dais = join([_step1, _step2]) | flat() | mat("marble", color="#d8ccb6", roughness=0.40)
+
+_altar_base = box(2.12, 0.88, 0.14, at=(0, 4.02, 0.39))
+_altar_body = box(1.94, 0.76, 0.76, at=(0, 4.02, 0.84))
+_altar_top = box(2.22, 0.96, 0.12, at=(0, 4.02, 1.26))
+_altar_arches = [box(0.36, 0.05, 0.50, at=(ax, 3.63, 0.84)) for ax in (-0.64, 0.0, 0.64)]
+altar_marble = join([_altar_base, _altar_body, _altar_top] + _altar_arches) | flat() | mat("marble", color="#e0d6c2", roughness=0.36)
+
+# Soft cream-gold altar cloth drape
+altar_cloth = box(1.60, 0.99, 0.16, at=(0, 4.02, 1.25)) | flat() | mat("fabric", color="#efe7d4", roughness=0.84)
+
+# ── Gilded Altar Cross (glow_cross subtle brass/gold) ───────────────────────
+_cx_base = revolve([(0.0, 0.0), (0.24, 0.0), (0.22, 0.06), (0.14, 0.12), (0.09, 0.20), (0.0, 0.20)], segs=20) | move(0, 4.06, 1.32)
+_cx_vert = box(0.11, 0.075, 1.48, at=(0, 4.06, 2.22))
+_cx_arms = box(0.92, 0.075, 0.11, at=(0, 4.06, 2.50))
+_cx_tips = [
+    sphere(0.072, at=(0, 4.06, 2.98), segs=12, rings=8),
+    sphere(0.072, at=(-0.48, 4.06, 2.50), segs=12, rings=8),
+    sphere(0.072, at=(0.48, 4.06, 2.50), segs=12, rings=8),
+  ]
+_cx_halo = torus(0.28, 0.028, segs=28, rings=10, rot=(90, 0, 0), at=(0, 4.06, 2.50))
+glow_cross = join([_cx_base, _cx_vert, _cx_arms, _cx_halo] + _cx_tips)
+  | mat("glow_cross", color="#dfb044", emissive="#c89228", emission=1.6)
+
+# ── Brass Candleholders Flanking Altar & Floor Candelabras ──────────────────
+def altar_holder(hx, hy, hz) = revolve([
+    (0.0, 0.0), (0.11, 0.0), (0.10, 0.04), (0.04, 0.09),
+    (0.025, 0.24), (0.05, 0.28), (0.025, 0.32), (0.08, 0.40), (0.0, 0.40)
+  ], segs=18) | move(hx, hy, hz)
+
+def floor_candelabra(hx, hy) = revolve([
+    (0.0, 0.0), (0.24, 0.0), (0.22, 0.07), (0.11, 0.14),
+    (0.038, 0.26), (0.032, 0.90), (0.06, 0.96), (0.032, 1.02),
+    (0.028, 1.48), (0.10, 1.56), (0.0, 1.56)
+  ], segs=18) | move(hx, hy, 0.32)
+
+candles_brass = join([
+    altar_holder(-0.88, 3.98, 1.32),
+    altar_holder(0.88, 3.98, 1.32),
+    floor_candelabra(-1.78, 3.68),
+    floor_candelabra(1.78, 3.68),
+  ]) | mat("brass", color="#cfa244", metallic=0.88, roughness=0.28)
+
+candles_wax = join([
+    cyl(0.036, 0.30, at=(-0.88, 3.98, 1.86), segs=14),
+    cyl(0.036, 0.30, at=(0.88, 3.98, 1.86), segs=14),
+    cyl(0.045, 0.34, at=(-1.78, 3.68, 2.04), segs=14),
+    cyl(0.045, 0.34, at=(1.78, 3.68, 2.04), segs=14),
+  ]) | mat("ceramic", color="#f2ead4", roughness=0.46)
+
+glow_flames = join([
+    cone(0.024, 0.002, 0.085, at=(-0.88, 3.98, 2.06), segs=10),
+    cone(0.024, 0.002, 0.085, at=(0.88, 3.98, 2.06), segs=10),
+    cone(0.030, 0.002, 0.10, at=(-1.78, 3.68, 2.27), segs=10),
+    cone(0.030, 0.002, 0.10, at=(1.78, 3.68, 2.27), segs=10),
+  ]) | mat("glow_gold", color="#ffe080", emissive="#ffb830", emission=5.2 + 1.8 * sin(t * 14.0))
+
+# ── Lighting & Preview Camera (front looking into +Y) ───────────────────────
+chapel_glass_bg = load("episodes/nightcrawler-plothole/bob_sets/unit_quad.obj") | scale(6.200, 1.0, 8.500) | move(0, 5.800, 4.900) | mat("chapel_glass_bg_m", texture="episodes/nightcrawler-plothole/assets/backdrops/chapel_rose_window.png", emissive="#ffffff", emission=1.55, roughness=1.0)
+
+def _cr_rack(rx, ry) = join([
+  box(0.76, 0.28, 0.06, at=(rx, ry, 0.92)),
+  cyl(0.025, 0.90, at=(rx - 0.30, ry, 0.45), segs=10),
+  cyl(0.025, 0.90, at=(rx + 0.30, ry, 0.45), segs=10),
+  box(0.78, 0.34, 0.05, at=(rx, ry, 0.025)),
+])
+candle_racks = join([_cr_rack(-1.55, -0.35), _cr_rack(1.55, 0.45)]) | mat("brass", color="#4e3d2a", metallic=0.72, roughness=0.42)
+candle_rack_wax = join([cyl(0.022, 0.14 + 0.03 * (i % 3), at=(-1.80 + i * 0.10, -0.35, 1.02), segs=8) for i in range(6)] +
+                       [cyl(0.022, 0.14 + 0.03 * (i % 3), at=(1.30 + i * 0.10, 0.45, 1.02), segs=8) for i in range(6)]) | mat("wax", color="#f5ebd2", roughness=0.45)
+candle_rack_flames = join([sphere(0.020, at=(-1.80 + i * 0.10, -0.35, 1.13 + 0.03 * (i % 3)), segs=8, rings=6) for i in range(6)] +
+                          [sphere(0.020, at=(1.30 + i * 0.10, 0.45, 1.13 + 0.03 * (i % 3)), segs=8, rings=6) for i in range(6)]) | mat("glow_cflame", color="#ffe490", emissive="#ffaa22", emission=6.5 + 1.5 * sin(t * 16.0))
+world(color="#b88d56", strength=0.65)
+light("area", at=(0, -1.8, 5.2), look=(0, 1.8, 1.8), color="#fff0d4", power=1500, size=(3.2, 2.4))
+light("area", at=(0, 5.4, 5.15), look=(0, 1.0, 1.2), color="#ffcb6e", power=2900, size=(2.6, 2.6))
+light("point", at=(-1.55, -0.35, 1.35), color="#ffc866", power=65 + 18 * sin(t * 13.0))
+light("point", at=(1.55, 0.45, 1.35), color="#ffc866", power=65 + 18 * cos(t * 15.0))
+
+camera(keys(t, [(0.0000, (0.0000, -6.3500, 3.3500)), (1.5800, (0.0000, -5.0500, 1.7200), "out")], ease="smooth"), keys(t, [(0.0000, (0.0000, 1.2000, 1.6500)), (1.5800, (0.0000, 0.5000, 1.3200), "out")], ease="smooth"), fov=keys(t, [(0.0000, 54.0000), (1.5800, 49.0000, "out")], ease="smooth"))
+render(size=(540, 960), spp=12, bounces=3, frames=38, fps=24, shutter=0.22, ground=false, transparent=false, tonemap="aces")

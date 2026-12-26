@@ -251,7 +251,7 @@ export function drawX2RangeMap(c, w, h, t) {
   c.fillText("BLIND JUMP = STUCK IN BRICK WALL", w * 0.5, h * 0.728);
 }
 
-/** Dedicated 2D Insert Card 2: X-Men HR Checklist (kept cleanly above y=75.5% caption line!) */
+/** Dedicated 2D Insert Card 2: X-Men HR Checklist (staggered reveal + clean stamp clearance!) */
 export function drawHrChecklist(c, w, h, t, { showStamps = false, showWinners = false } = {}) {
   c.fillStyle = "#f4ede0";
   c.fillRect(0, 0, w, h);
@@ -269,41 +269,53 @@ export function drawHrChecklist(c, w, h, t, { showStamps = false, showWinners = 
   c.fillText("X-MEN HR CHECKLIST", w * 0.5, h * 0.095);
 
   const cols = [
-    { name: "KURT", color: "#2d448e", x: w * 0.42, ok: false },
-    { name: "LOGAN", color: "#ca8a04", x: w * 0.65, ok: true },
-    { name: "WADE", color: "#b91c1c", x: w * 0.87, ok: true },
+    { name: "KURT", color: "#2d448e", x: w * 0.445, ok: false },
+    { name: "LOGAN", color: "#ca8a04", x: w * 0.665, ok: true },
+    { name: "WADE", color: "#b91c1c", x: w * 0.875, ok: true },
   ];
 
-  for (const col of cols) {
+  cols.forEach((col, cIdx) => {
+    const appear = showStamps ? 1 : Math.min(1, Math.max(0, (t - cIdx * 0.18) * 5.0));
+    if (appear <= 0) return;
+    c.save();
+    c.globalAlpha = appear;
+    c.translate(col.x, h * 0.262);
+    const pop = showStamps ? 1 : 0.72 + 0.28 * appear;
+    c.scale(pop, pop);
     c.fillStyle = col.color;
-    c.beginPath(); c.roundRect(col.x - w * 0.095, h * 0.185, w * 0.19, h * 0.155, 16); c.fill();
+    c.beginPath(); c.roundRect(-w * 0.092, -h * 0.077, w * 0.184, h * 0.154, 16); c.fill();
     c.fillStyle = "#f8fafc";
-    c.font = `900 ${Math.round(h * 0.030)}px "Poppins", sans-serif`;
-    c.fillText(col.name, col.x, h * 0.318);
-    // Cute mini lineless eyes icon
+    c.font = `900 ${Math.round(h * 0.029)}px "Poppins", sans-serif`;
+    c.fillText(col.name, 0, h * 0.056);
     c.fillStyle = "#f5efe4";
-    c.beginPath(); c.ellipse(col.x - 18, h * 0.242, 15, 18, 0, 0, Math.PI * 2); c.fill();
-    c.beginPath(); c.ellipse(col.x + 18, h * 0.242, 15, 18, 0, 0, Math.PI * 2); c.fill();
+    c.beginPath(); c.ellipse(-18, -h * 0.020, 15, 18, 0, 0, Math.PI * 2); c.fill();
+    c.beginPath(); c.ellipse(18, -h * 0.020, 15, 18, 0, 0, Math.PI * 2); c.fill();
     c.fillStyle = col.name === "KURT" ? "#facc15" : "#18181b";
-    c.beginPath(); c.arc(col.x - 16, h * 0.245, 7, 0, Math.PI * 2); c.fill();
-    c.beginPath(); c.arc(col.x + 16, h * 0.245, 7, 0, Math.PI * 2); c.fill();
-  }
+    c.beginPath(); c.arc(-16, -h * 0.017, 7, 0, Math.PI * 2); c.fill();
+    c.beginPath(); c.arc(16, -h * 0.017, 7, 0, Math.PI * 2); c.fill();
+    c.restore();
+  });
 
   const rows = [
-    { label: "SURVIVES\nBOMB?", y: h * 0.45 },
-    { label: "OKAY W/\nGENOCIDE?", y: h * 0.62 },
+    { label: "SURVIVES\nBOMB?", y: h * 0.45, revealAt: showStamps ? 0.0 : 0.70, stampAt: 0.20 },
+    { label: "OKAY W/\nGENOCIDE?", y: h * 0.62, revealAt: showStamps ? 0.0 : 1.45, stampAt: 1.78 },
   ];
-  c.textAlign = "left";
-  c.fillStyle = "#1f2937";
-  for (const row of rows) {
+
+  rows.forEach((row) => {
+    const rowP = showStamps ? 1 : Math.min(1, Math.max(0, (t - row.revealAt) * 4.5));
+    if (rowP <= 0) return;
+    c.save();
+    c.globalAlpha = rowP;
+    c.translate((1 - rowP) * -45, 0);
+
+    c.textAlign = "left";
+    c.fillStyle = "#1f2937";
     const lines = row.label.split("\n");
     c.font = `900 ${Math.round(h * 0.030)}px "Poppins", sans-serif`;
     c.fillText(lines[0], w * 0.04, row.y - 14);
     c.fillText(lines[1], w * 0.04, row.y + 20);
-  }
 
-  c.textAlign = "center";
-  rows.forEach((row, rIdx) => {
+    c.textAlign = "center";
     cols.forEach((col, cIdx) => {
       const bx = col.x, by = row.y;
       c.fillStyle = "#ffffff";
@@ -311,35 +323,44 @@ export function drawHrChecklist(c, w, h, t, { showStamps = false, showWinners = 
       c.lineWidth = 4;
       c.beginPath(); c.roundRect(bx - 38, by - 38, 76, 76, 12); c.fill(); c.stroke();
 
-      const stampDelay = showStamps ? (rIdx * 0.75 + cIdx * 0.1) : 99;
-      if (t >= stampDelay && !col.ok) {
-        c.strokeStyle = "#dc2626";
-        c.lineWidth = 13;
-        c.lineCap = "round";
-        c.beginPath(); c.moveTo(bx - 24, by - 24); c.lineTo(bx + 24, by + 24); c.stroke();
-        c.beginPath(); c.moveTo(bx + 24, by - 24); c.lineTo(bx - 24, by + 24); c.stroke();
-      }
-      if ((showWinners || t >= stampDelay + 1.1) && col.ok) {
-        c.strokeStyle = "#16a34a";
-        c.lineWidth = 13;
+      const stampDelay = showStamps ? (row.stampAt + cIdx * 0.14) : 99;
+      if (t >= stampDelay) {
+        const sp = Math.min(1, (t - stampDelay) * 6.5);
+        c.save();
+        c.translate(bx, by);
+        c.scale(1.3 - 0.3 * sp, 1.3 - 0.3 * sp);
         c.lineCap = "round";
         c.lineJoin = "round";
-        c.beginPath(); c.moveTo(bx - 24, by + 2); c.lineTo(bx - 6, by + 22); c.lineTo(bx + 28, by - 22); c.stroke();
+        if (!col.ok) {
+          c.strokeStyle = "#dc2626";
+          c.lineWidth = 13;
+          c.beginPath(); c.moveTo(-24, -24); c.lineTo(24, 24); c.stroke();
+          c.beginPath(); c.moveTo(24, -24); c.lineTo(-24, 24); c.stroke();
+        } else {
+          c.strokeStyle = "#16a34a";
+          c.lineWidth = 13;
+          c.beginPath(); c.moveTo(-24, 2); c.lineTo(-6, 22); c.lineTo(28, -22); c.stroke();
+        }
+        c.restore();
       }
     });
+    c.restore();
   });
 
-  if (showStamps && t > 0.75) {
+  if (showStamps && t >= 2.02) {
+    const sp = Math.min(1, (t - 2.02) * 6.5);
     c.save();
-    c.translate(w * 0.42, h * 0.535);
-    c.rotate(-0.22);
-    c.fillStyle = "rgba(185, 28, 28, 0.96)";
-    c.fillRect(-138, -34, 276, 68);
+    c.translate(w * 0.495, h * 0.535);
+    c.rotate(-0.18);
+    c.scale(1.3 - 0.3 * sp, 1.3 - 0.3 * sp);
+    c.fillStyle = "rgba(185, 28, 28, 0.97)";
+    c.fillRect(-124, -32, 248, 64);
     c.strokeStyle = "#fef2f2";
     c.lineWidth = 5;
-    c.strokeRect(-130, -27, 260, 54);
+    c.strokeRect(-117, -26, 234, 52);
     c.fillStyle = "#ffffff";
-    c.font = `900 ${Math.round(h * 0.029)}px "Poppins", sans-serif`;
+    c.font = `900 ${Math.round(h * 0.028)}px "Poppins", sans-serif`;
+    c.textAlign = "center";
     c.textBaseline = "middle";
     c.fillText("TOO NICE", 0, 2);
     c.restore();
@@ -361,11 +382,23 @@ export function drawUberReceipt(c, w, h, t) {
   c.font = `900 ${Math.round(h * 0.042)}px "Poppins", sans-serif`;
   c.fillText("DRIVER: KURT W.", w * 0.5, h * 0.24);
 
+  const drawStar = (cx, cy, outerR, innerR) => {
+    c.beginPath();
+    for (let k = 0; k < 10; k++) {
+      const ang = -Math.PI / 2 + (k * Math.PI) / 5;
+      const r = k % 2 === 0 ? outerR : innerR;
+      const px = cx + Math.cos(ang) * r;
+      const py = cy + Math.sin(ang) * r;
+      if (k === 0) c.moveTo(px, py);
+      else c.lineTo(px, py);
+    }
+    c.closePath();
+    c.fill();
+  };
   const stars = Math.min(5, Math.floor(t * 7) + 1);
   for (let i = 0; i < 5; i++) {
     c.fillStyle = i < stars ? "#eab308" : "#cbd5e1";
-    c.font = `900 ${Math.round(h * 0.072)}px sans-serif`;
-    c.fillText("★", w * (0.22 + i * 0.14), h * 0.34);
+    drawStar(w * (0.22 + i * 0.14), h * 0.318, h * 0.036, h * 0.0155);
   }
 
   c.strokeStyle = "#cbd5e1";

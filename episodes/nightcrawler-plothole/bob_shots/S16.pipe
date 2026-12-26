@@ -1,0 +1,268 @@
+# Auto-generated pure Bob v1.3.1 shot: S16 (war_room)
+# Frames: 1050..1128 (78f @ 24fps)
+# X-Mansion War Room — 3D Diorama Interior Set (Bob 1.1, native 9:16 framing)
+# Coordinates: Bob Z-up -> Three.js Y-up ((x,y,z)_Bob -> (x,z,-y)_Three)
+# Clear actor zone: x in [-2.0, 2.0], y in [-1.0, 0.8], z = 0 (Three: x in [-2,2], z in [-0.8, 1.0], y = 0)
+# Foreground sightline (y < -0.6) unobstructed. Walls reach z = 8.4m.
+
+# ── Floor (14m x 14m hardwood planks, top at z = 0) ─────────────────────────
+floor_sub = box(14.0, 14.0, 0.12, z0=-0.138) | mat("dark_walnut", color="#3d291c", roughness=0.78)
+
+_plank_a = [box(0.54, 14.0, 0.018, at=(-6.72 + i * 1.12, 0.0, -0.009)) for i in range(13)]
+floor_planks_a = join(_plank_a) | flat() | mat("walnut", color="#6e4d34", roughness=0.58, plank=0.54)
+
+_plank_b = [box(0.54, 14.0, 0.018, at=(-6.16 + i * 1.12, 0.0, -0.009)) for i in range(12)]
+floor_planks_b = join(_plank_b) | flat() | mat("wood", color="#5a3e29", roughness=0.62, plank=0.54)
+
+# Subtle recessed brass inlay ring around central table zone
+floor_inlay = pipe(1.38, 1.32, 0.008, at=(0, 1.85, 0.004), segs=48) | mat("brass", color="#b8903e", metallic=0.82, roughness=0.34)
+
+# ── Rear & Side Paneled Walnut Walls (h = 8.4m) ─────────────────────────────
+def arch_cutter(cx) = box(1.78, 1.6, 3.32, at=(cx, 4.4, 3.16)) | add(cyl(0.89, 1.6, axis=y, at=(cx, 4.4, 4.80), segs=36))
+
+_win_l = arch_cutter(-2.35)
+_win_r = arch_cutter(2.35)
+
+wall_rear = box(14.0, 0.44, 8.40, at=(0, 4.38, 4.20))
+  | cut(_win_l) | cut(_win_r)
+  | flat()
+  | mat("walnut", color="#583c28", roughness=0.64)
+
+wall_side_l = box(0.42, 10.6, 8.40, at=(-5.80, -0.5, 4.20)) | flat() | mat("walnut", color="#4e3524", roughness=0.68)
+wall_side_r = box(0.42, 10.6, 8.40, at=(5.80, -0.5, 4.20)) | flat() | mat("walnut", color="#4e3524", roughness=0.68)
+
+# ── Wainscot, Baseboard, Chair Rail & Crown Cornice ─────────────────────────
+_base_rear = box(13.2, 0.12, 0.28, at=(0, 4.13, 0.14))
+_base_l = box(0.12, 10.4, 0.28, at=(-5.56, -0.5, 0.14))
+_base_r = box(0.12, 10.4, 0.28, at=(5.56, -0.5, 0.14))
+_chair_rear = box(13.2, 0.14, 0.10, at=(0, 4.12, 1.38))
+_chair_l = box(0.14, 10.4, 0.10, at=(-5.55, -0.5, 1.38))
+_chair_r = box(0.14, 10.4, 0.10, at=(5.55, -0.5, 1.38))
+_wain_rear = box(13.0, 0.06, 1.12, at=(0, 4.15, 0.80))
+_crown_rear = box(13.4, 0.34, 0.36, at=(0, 4.02, 8.18))
+_crown_rear2 = box(13.4, 0.22, 0.24, at=(0, 4.08, 7.90))
+_crown_l = box(0.34, 10.6, 0.36, at=(-5.46, -0.5, 8.18))
+_crown_r = box(0.34, 10.6, 0.36, at=(5.46, -0.5, 8.18))
+
+_pilasters = [box(0.30, 0.18, 7.80, at=(px, 4.11, 3.90)) for px in (-5.25, -3.45, -1.25, 1.25, 3.45, 5.25)]
+_side_pilasters = [box(0.18, 0.34, 7.80, at=(sx, sy, 3.90)) for sx in (-5.52, 5.52) for sy in (-2.6, 0.2, 2.8)]
+_wpanels = [box(0.86, 0.05, 0.72, at=(px, 4.11, 0.80)) for px in (-4.35, -2.85, -1.85, -0.60, 0.60, 1.85, 2.85, 4.35)]
+
+# Center tall framed molding panel with recessed coffered lower trim
+_ctr_top = box(2.04, 0.08, 0.10, at=(0, 4.13, 7.22))
+_ctr_bot = box(2.04, 0.08, 0.10, at=(0, 4.13, 1.85))
+_ctr_l = box(0.10, 0.08, 5.45, at=(-0.97, 4.13, 4.54))
+_ctr_r = box(0.10, 0.08, 5.45, at=(0.97, 4.13, 4.54))
+_ctr_mid = box(2.04, 0.08, 0.09, at=(0, 4.13, 4.65))
+
+# Inner double-frame coffer rectangles on lower center panel so it has architectural relief
+_low_f1 = box(1.52, 0.06, 0.07, at=(0, 4.12, 4.28))
+_low_f2 = box(1.52, 0.06, 0.07, at=(0, 4.12, 3.24))
+_low_f3 = box(0.07, 0.06, 1.11, at=(-0.725, 4.12, 3.76))
+_low_f4 = box(0.07, 0.06, 1.11, at=(0.725, 4.12, 3.76))
+_low_g1 = box(1.52, 0.06, 0.07, at=(0, 4.12, 2.98))
+_low_g2 = box(1.52, 0.06, 0.07, at=(0, 4.12, 2.12))
+_low_g3 = box(0.07, 0.06, 0.93, at=(-0.725, 4.12, 2.55))
+_low_g4 = box(0.07, 0.06, 0.93, at=(0.725, 4.12, 2.55))
+# Small mantel shelf separating upper X crest from lower paneled bay
+_mantel = box(2.16, 0.24, 0.12, at=(0, 4.05, 4.66))
+
+trim_walnut = join([_base_rear, _base_l, _base_r, _chair_rear, _chair_l, _chair_r, _wain_rear,
+                    _crown_rear, _crown_rear2, _crown_l, _crown_r,
+                    _ctr_top, _ctr_bot, _ctr_l, _ctr_r, _ctr_mid, _mantel,
+                    _low_f1, _low_f2, _low_f3, _low_f4, _low_g1, _low_g2, _low_g3, _low_g4]
+                   + _pilasters + _side_pilasters + _wpanels)
+  | flat()
+  | mat("dark_walnut", color="#3f2818", roughness=0.56)
+
+# Recessed deep navy upper inset behind X-emblem & muted walnut-oak lower inset
+center_panel_bg = box(1.84, 0.04, 2.42, at=(0, 4.15, 5.93)) | flat() | mat("fabric", color="#22344a", roughness=0.86)
+center_panel_low = box(1.84, 0.04, 2.66, at=(0, 4.15, 3.26)) | flat() | mat("wood", color="#4d3524", roughness=0.68)
+
+# ── Arched Leaded Mullioned Windows (openings show autumn backdrop) ─────────
+def win_frame_parts(cx) = [
+    box(0.14, 0.46, 3.36, at=(cx - 0.87, 4.35, 3.18)),
+    box(0.14, 0.46, 3.36, at=(cx + 0.87, 4.35, 3.18)),
+    box(2.12, 0.56, 0.14, at=(cx, 4.28, 1.48)),
+    arc_tube((cx, 4.18, 4.80), 0.89, 0.89, start=0, end=180, r=0.072, segs=32),
+    arc_tube((cx, 4.22, 4.80), 0.62, 0.62, start=0, end=180, r=0.032, segs=28),
+    box(0.05, 0.08, 4.14, at=(cx, 4.22, 3.57)),
+    box(0.04, 0.07, 3.74, at=(cx - 0.44, 4.22, 3.38)),
+    box(0.04, 0.07, 3.74, at=(cx + 0.44, 4.22, 3.38)),
+    box(1.74, 0.07, 0.05, at=(cx, 4.22, 2.55)),
+    box(1.74, 0.07, 0.05, at=(cx, 4.22, 3.65)),
+    box(1.74, 0.08, 0.07, at=(cx, 4.22, 4.80)),
+    box(0.04, 0.06, 0.86, at=(cx - 0.31, 4.22, 5.14), rot=(0, -35, 0)),
+    box(0.04, 0.06, 0.86, at=(cx + 0.31, 4.22, 5.14), rot=(0, 35, 0)),
+  ]
+
+window_frames = join(win_frame_parts(-2.35) + win_frame_parts(2.35))
+  | flat()
+  | mat("dark_walnut", color="#2d1c11", roughness=0.52)
+
+window_sill_brass = join([box(2.00, 0.06, 0.04, at=(-2.35, 4.02, 1.56)), box(2.00, 0.06, 0.04, at=(2.35, 4.02, 1.56))])
+  | mat("brass", color="#c69d46", metallic=0.84, roughness=0.30)
+
+# ── Center Brass X-Emblem Crest, Wall Map Boss & Pennant Banners ────────────
+_x_ring = torus(0.56, 0.055, segs=36, rings=16, rot=(90, 0, 0), at=(0, 4.06, 5.95))
+_x_bar1 = box(0.11, 0.07, 1.04, at=(0, 4.05, 5.95), rot=(0, 42, 0))
+_x_bar2 = box(0.11, 0.07, 1.04, at=(0, 4.05, 5.95), rot=(0, -42, 0))
+x_crest_brass = join([_x_ring, _x_bar1, _x_bar2]) | mat("brass", color="#d8ad4c", metallic=0.88, roughness=0.26)
+_lo_plaque = box(0.86, 0.04, 0.22, at=(0, 4.10, 3.76))
+_lo_studs = [sphere(0.025, at=(sx, 4.08, 3.76), segs=10, rings=8) for sx in (-0.34, 0.34)]
+center_plaque_bronze = join([_lo_plaque] + _lo_studs) | flat() | mat("metal", color="#6f532c", metallic=0.55, roughness=0.62)
+
+# Pennant-tailed navy banners flanking center panel
+_pennant_2d = extrude2d([(-0.24, 0.0), (0.0, 0.32), (0.24, 0.0), (0.24, 2.38), (-0.24, 2.38)], 0.03)
+  | rot(90, 0, 0) | move(0, 0.015, 0)
+wall_banners = join([
+    _pennant_2d | move(-1.25, 3.98, 4.55),
+    _pennant_2d | move(1.25, 3.98, 4.55),
+  ]) | flat() | mat("fabric", color="#22364f", roughness=0.88)
+
+banner_trim = join([
+    cyl(0.025, 0.64, axis=x, at=(-1.25, 3.96, 6.95), segs=12),
+    cyl(0.025, 0.64, axis=x, at=(1.25, 3.96, 6.95), segs=12),
+    box(0.42, 0.038, 0.07, at=(-1.25, 3.972, 5.10)),
+    box(0.42, 0.038, 0.07, at=(1.25, 3.972, 5.10)),
+    sphere(0.042, at=(-1.58, 3.96, 6.95), segs=10, rings=8),
+    sphere(0.042, at=(-0.92, 3.96, 6.95), segs=10, rings=8),
+    sphere(0.042, at=(0.92, 3.96, 6.95), segs=10, rings=8),
+    sphere(0.042, at=(1.58, 3.96, 6.95), segs=10, rings=8),
+  ]) | mat("brass", color="#cc9f42", metallic=0.85, roughness=0.30)
+
+# Tiny decorative brass wall globe + brass candlesticks on mantel (z=4.72)
+_gl_stand = cyl(0.08, 0.08, at=(0, 4.02, 4.76), segs=16)
+_gl_orb = sphere(0.14, at=(0, 4.02, 4.96), segs=18, rings=12)
+mantel_accent = join([_gl_stand, _gl_orb]) | mat("brass", color="#c69c46", metallic=0.78, roughness=0.32)
+
+# ── Tall Side Bookshelves with Multi-Colored Book Rows ──────────────────────
+def bookcase_unit() = join([
+    box(1.68, 0.06, 6.10, at=(0, 0.25, 3.05)),
+    box(0.10, 0.56, 6.10, at=(-0.79, 0.0, 3.05)),
+    box(0.10, 0.56, 6.10, at=(0.79, 0.0, 3.05)),
+    box(1.88, 0.68, 0.20, at=(0, -0.02, 6.12)),
+    box(1.80, 0.62, 0.14, at=(0, 0.0, 5.96)),
+    box(1.82, 0.62, 0.26, at=(0, -0.02, 0.13)),
+  ] + [box(1.56, 0.50, 0.06, at=(0, 0.01, 0.90 + i * 0.78)) for i in range(7)])
+
+_bc = bookcase_unit()
+bookshelves = join([
+    _bc | move(-4.35, 3.85, 0),
+    _bc | move(4.35, 3.85, 0),
+    _bc | rot(0, 0, -90) | move(-5.28, 1.35, 0),
+    _bc | rot(0, 0, 90) | move(5.28, 1.35, 0),
+  ]) | flat() | mat("dark_walnut", color="#432b1a", roughness=0.58)
+
+def book_box(sh, k, cx, cy, rz, seed_off) = box(
+    0.080 + 0.028 * rand(sh * 17 + k + seed_off, seed=37),
+    0.24 + 0.08 * rand(sh * 17 + k + seed_off, seed=23),
+    0.34 + 0.18 * rand(sh * 17 + k + seed_off, seed=11),
+    at=(-0.65 + k * 0.118, 0.06, 0.93 + sh * 0.78 + (0.34 + 0.18 * rand(sh * 17 + k + seed_off, seed=11)) * 0.5)
+  ) | rot(0, 0, rz) | move(cx, cy, 0)
+
+def books_for_shelf(cx, cy, rz, seed_off, pick_mod) = [
+    book_box(sh, k, cx, cy, rz, seed_off)
+    for sh in range(6) for k in range(12)
+    if (sh * 17 + k + seed_off) % 4 == pick_mod
+  ]
+
+def book_group(pick_mod) = join(
+    books_for_shelf(-4.35, 3.85, 0, 1, pick_mod)
+    + books_for_shelf(4.35, 3.85, 0, 3, pick_mod)
+    + books_for_shelf(-5.28, 1.35, -90, 5, pick_mod)
+    + books_for_shelf(5.28, 1.35, 90, 7, pick_mod)
+  ) | flat()
+
+books_crimson = book_group(0) | mat("leather", color="#85302d", roughness=0.72)
+books_navy = book_group(1) | mat("leather", color="#2a425e", roughness=0.72)
+books_olive = book_group(2) | mat("leather", color="#485c3e", roughness=0.74)
+books_ochre = book_group(3) | mat("leather", color="#a68140", roughness=0.70)
+
+# ── Central Holographic Strategy Table (y=1.85, r=0.95m, h=0.82m) ───────────
+_ty = 1.85
+table_base = revolve([(0.0, 0.0), (0.62, 0.0), (0.60, 0.08), (0.48, 0.14), (0.34, 0.24),
+                      (0.28, 0.42), (0.36, 0.56), (0.44, 0.64), (0.0, 0.64)], segs=36)
+  | move(0, _ty, 0)
+  | mat("dark_walnut", color="#3a2619", roughness=0.50)
+
+_top_slab = cyl(0.95, 0.16, at=(0, _ty, 0.72), segs=48)
+_top_cavity = cyl(0.76, 0.14, at=(0, _ty, 0.79), segs=48)
+table_top = _top_slab | cut(_top_cavity) | mat("slate", color="#2d3844", metallic=0.45, roughness=0.38)
+
+_brass_rim = torus(0.96, 0.042, segs=48, rings=16, at=(0, _ty, 0.78))
+_brass_inner = pipe(0.78, 0.73, 0.036, at=(0, _ty, 0.786), segs=48)
+_brass_collar = torus(0.32, 0.032, segs=32, rings=12, at=(0, _ty, 0.42))
+_brass_foot = torus(0.60, 0.028, segs=36, rings=12, at=(0, _ty, 0.05))
+_brass_lugs = [box(0.08, 0.12, 0.06, at=(0, 0.90, 0.79)) | rot(0, 0, i * 45) | move(0, _ty, 0) for i in range(8)]
+table_brass = join([_brass_rim, _brass_inner, _brass_collar, _brass_foot] + _brass_lugs)
+  | mat("brass", color="#d2a648", metallic=0.88, roughness=0.26)
+
+# Glowing cyan holographic table disc
+glow_holo = cyl(0.73, 0.03, at=(0, _ty, 0.755), segs=48)
+  | mat("glow_holo", color="#4ee8ff", emissive="#3bd8ff", emission=4.2)
+
+table_proj_ring = pipe(0.46, 0.42, 0.016, at=(0, _ty, 0.782), segs=40)
+  | mat("brass", color="#5faec0", metallic=0.72, roughness=0.32)
+
+# ── Two Brass Floor/Banker Lamps Flanking Rear (glow_amber) ─────────────────
+def lamp_stand(lx, ly) = [
+    revolve([(0.0, 0.0), (0.28, 0.0), (0.26, 0.06), (0.12, 0.12),
+             (0.04, 0.22), (0.032, 1.05), (0.055, 1.10), (0.032, 1.15),
+             (0.028, 1.88), (0.06, 1.94), (0.0, 1.94)], segs=24) | move(lx, ly, 0),
+    torus(0.32, 0.016, segs=28, rings=10, at=(lx, ly, 1.86)),
+    torus(0.14, 0.014, segs=24, rings=10, at=(lx, ly, 2.22)),
+  ]
+
+lamp_brass = join(lamp_stand(-1.68, 2.75) + lamp_stand(1.68, 2.75))
+  | mat("brass", color="#d2a544", metallic=0.86, roughness=0.28)
+
+_sh_l = cone(0.32, 0.14, 0.36, at=(-1.68, 2.75, 2.04), segs=24) | shell(0.014, open_top=true)
+_sh_r = cone(0.32, 0.14, 0.36, at=(1.68, 2.75, 2.04), segs=24) | shell(0.014, open_top=true)
+glow_amber = join([_sh_l, _sh_r]) | mat("glow_amber", color="#ffd06e", emissive="#ffbe44", emission=4.6)
+
+# ── Coffered Ceiling Beams & Suspended Brass Chandelier ─────────────────────
+_beam_x = [box(13.2, 0.36, 0.42, at=(0, by, 8.22)) for by in (-2.0, 0.5, 2.8)]
+_beam_y = [box(0.32, 10.6, 0.36, at=(bx, -0.5, 8.24)) for bx in (-3.6, 0.0, 3.6)]
+_ceil = box(14.0, 12.0, 0.16, at=(0, -0.5, 8.48))
+ceiling_beams = join(_beam_x + _beam_y + [_ceil]) | flat() | mat("dark_walnut", color="#3a2416", roughness=0.68)
+
+_ch_sw = sin(t * 1.6) * 2.2
+_ch_rod = cyl(0.032, 1.35, at=(0, 1.85, 7.68), segs=12) | rot(0, _ch_sw, 0, origin=(0, 1.85, 8.35))
+_ch_ring = torus(0.92, 0.042, segs=36, rings=12, at=(0, 1.85, 7.00)) | rot(0, _ch_sw, 0, origin=(0, 1.85, 8.35))
+_ch_spokes = [box(0.032, 1.80, 0.032, at=(0, 1.85, 7.00), rot=(0, 0, i * 60)) | rot(0, _ch_sw, 0, origin=(0, 1.85, 8.35)) for i in range(3)]
+chandelier_brass = join([_ch_rod, _ch_ring] + _ch_spokes) | mat("brass", color="#cfa042", metallic=0.86, roughness=0.30)
+
+_ch_bulbs = [sphere(0.075, at=(0.92 * cos(radians(i * 60)), 1.85 + 0.92 * sin(radians(i * 60)), 7.10), segs=14, rings=10) | rot(0, _ch_sw, 0, origin=(0, 1.85, 8.35)) for i in range(6)]
+glow_chandelier = join(_ch_bulbs) | mat("glow_amber", color="#ffd67e", emissive="#ffc44d", emission=5.0)
+
+# ── Lighting & Preview Camera (front looking into +Y) ───────────────────────
+wr_window_bg = load("episodes/nightcrawler-plothole/bob_sets/unit_quad.obj") | scale(10.000, 1.0, 14.000) | move(0, 5.400, 3.600) | mat("wr_window_bg_m", texture="episodes/nightcrawler-plothole/assets/backdrops/war_room_window.png", emissive="#ffffff", emission=1.15, roughness=1.0)
+
+# --- Animated Anti-Matter Bomb ---
+_ab_pos = (0.0000, 1.8500, 0.8400)
+_ab_sc = 0.780
+_ab_rot = t * 72
+_ab_tilt = 0
+_ab_body_cyl = cyl(0.24, 0.42, at=(0, 0, 0.34), segs=24)
+_ab_cap_bot = cone(0.28, 0.24, 0.14, at=(0, 0, 0.08), segs=24)
+_ab_cap_top = cone(0.24, 0.14, 0.12, at=(0, 0, 0.60), segs=24)
+_ab_ring1 = torus(0.28, 0.032, segs=28, rings=10, at=(0, 0, 0.22))
+_ab_ring2 = torus(0.28, 0.032, segs=28, rings=10, at=(0, 0, 0.46))
+_ab_fins = join([box(0.03, 0.14, 0.26, at=(0, 0.26, 0.16)) | rot(0, 0, i * 90) for i in range(4)])
+ab_casing = join([_ab_body_cyl, _ab_cap_bot, _ab_cap_top, _ab_fins]) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ab_steel", color="#2d3440", metallic=0.82, roughness=0.34, wear=0.3)
+ab_brass = join([_ab_ring1, _ab_ring2]) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ab_brass_m", color="#d2a442", metallic=0.88, roughness=0.26)
+ab_core = sphere(0.165, segs=20, rings=14, at=(0, 0, 0.34)) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ab_glow", color="#68ffbe", emissive="#22ff99", emission=6.5 + 2.5 * sin(t * 9.0))
+ab_handle = torus(0.09, 0.022, segs=18, rings=8, rot=(90, 0, 0), at=(0, 0, 0.71)) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ab_warn", color="#e04836", roughness=0.42)
+
+world(top="#5f86ad", horizon="#d9b98c", bottom="#2c241d", strength=0.65)
+light("area", at=(0, -2.2, 5.4), look=(0, 1.8, 1.8), color="#fff0d8", power=1800, size=(3.6, 2.4))
+light("area", at=(-2.35, 5.1, 3.8), look=(-1.2, 1.0, 1.5), color="#ffdca8", power=1100, size=(1.6, 2.4))
+light("area", at=(2.35, 5.1, 3.8), look=(1.2, 1.0, 1.5), color="#ffdca8", power=1100, size=(1.6, 2.4))
+light("point", at=(0, 1.85, 1.38), color="#5ce8ff", power=90 + 25 * sin(t * 5.0))
+
+_cam_at = keys(t, [(0.0000, (0.0000, -5.2500, 1.4800)), (1.6000, (-0.1800, -4.7500, 1.4200), "out"), (3.2500, (0.0800, -5.5500, 1.4600), "smooth")], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.1000, 1.2500)), (1.6000, (0.0000, 0.1000, 1.2500), "out"), (3.2500, (0.0000, 0.1000, 1.2500), "smooth")], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 49.0000), (1.6000, 47.0000, "out"), (3.2500, 49.0000, "smooth")], ease="smooth")
+camera((_cam_at[0] + (((0.0700 * (1.0 - clamp((t - 0.1600) / 0.2000, 0, 1)) * sin((t - 0.1600) * 37.0 + 0.0)) if (t >= 0.1600 and t <= 0.3600) else 0)), _cam_at[1] + (((0.0315 * (1.0 - clamp((t - 0.1600) / 0.2000, 0, 1)) * sin((t - 0.1600) * 29.0 + 1.3)) if (t >= 0.1600 and t <= 0.3600) else 0)), _cam_at[2] + (((0.0700 * (1.0 - clamp((t - 0.1600) / 0.2000, 0, 1)) * sin((t - 0.1600) * 43.0 + 2.7)) if (t >= 0.1600 and t <= 0.3600) else 0))), (_cam_lk[0] + (((0.0700 * (1.0 - clamp((t - 0.1600) / 0.2000, 0, 1)) * sin((t - 0.1600) * 37.0 + 0.0)) if (t >= 0.1600 and t <= 0.3600) else 0)) * 0.6, _cam_lk[1], _cam_lk[2] + (((0.0700 * (1.0 - clamp((t - 0.1600) / 0.2000, 0, 1)) * sin((t - 0.1600) * 43.0 + 2.7)) if (t >= 0.1600 and t <= 0.3600) else 0)) * 0.6), fov=_cam_fv)
+render(size=(540, 960), spp=12, bounces=3, frames=78, fps=24, shutter=0.28, ground=false, transparent=false, tonemap="aces")

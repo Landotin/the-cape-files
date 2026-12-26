@@ -1,0 +1,231 @@
+# Auto-generated pure Bob v1.3.1 shot: S09 (nyc_street)
+# Frames: 506..596 (90f @ 24fps)
+# Set 2: Raimi NYC Incursion Street (9:16 vertical, Bob Z-up -> Three.js Y-up)
+# Actors stand at z=0 facing -Y (Three.js y=0 facing +Z). Center street x in [-2.4, 2.4], y in [-1, 3.5] wide open!
+
+# ---------- Ground: cracked asphalt road 18m x 26m (runs past skyline), top flush at z=0 ----------
+ground_asphalt = box(18.0, 26.0, 0.12, at=(0, 3.5, 0), z0=-0.12)
+  | mat("nyc_asphalt", color="#3a3d44", color2="#292c32", shader="noise", scale=1.4, roughness=0.72, wear=0.45, dirt=0.4, bump=0.45)
+
+# Painted double-yellow center divider (stops cleanly before crosswalk at y=6.2!)
+_yline_l = [box(0.09, 1.45, 0.014, at=(-0.12, yy, 0), z0=0.001) for yy in [-3.2, -1.0, 1.2, 3.4, 8.8, 11.0]]
+_yline_r = [box(0.09, 1.45, 0.014, at=(0.12, yy, 0), z0=0.001) for yy in [-3.2, -1.0, 1.2, 3.4, 8.8, 11.0]]
+road_yellow_lines = join(_yline_l + _yline_r)
+  | mat("road_yellow_paint", color="#d6a738", roughness=0.68, wear=0.45)
+
+_xwalk = [box(0.42, 1.65, 0.014, at=(xx, 6.2, 0), z0=0.001) for xx in linspace(-2.8, 2.8, 7)]
+road_crosswalk = join(_xwalk)
+  | mat("road_white_paint", color="#c6c2b6", roughness=0.72, wear=0.5)
+
+# ---------- Raised Concrete Curbs & Sidewalks (inner curb edge x=+-3.8, top z=0.14) ----------
+_sw_l = box(5.2, 26.0, 0.16, at=(-6.4, 3.5, 0), z0=-0.02)
+_sw_r = box(5.2, 26.0, 0.16, at=(6.4, 3.5, 0), z0=-0.02)
+_curb_edge_l = box(0.24, 26.0, 0.17, at=(-3.82, 3.5, 0), z0=-0.02) | bevel(top_rim, 0.025, segs=1)
+_curb_edge_r = box(0.24, 26.0, 0.17, at=(3.82, 3.5, 0), z0=-0.02) | bevel(top_rim, 0.025, segs=1)
+sidewalks = join([_sw_l, _sw_r, _curb_edge_l, _curb_edge_r])
+  | mat("nyc_concrete", color="#7e7a72", color2="#65615b", shader="noise", scale=1.2, roughness=0.84, wear=0.4, dirt=0.4)
+
+# ---------- Flanking Manhattan Facades (front walls at x=+-5.0, h=10.2..11.2m) ----------
+# Left side: 3 distinct building blocks (red brick, warm brownstone, muted terracotta)
+_win_l_ys = [-3.4, -1.8, -0.2, 2.1, 3.7, 5.3, 7.6, 9.2, 10.8]
+_win_zs = [3.9, 6.2, 8.5]
+_l_cuts = join([box(0.45, 0.96, 1.48, at=(-5.05, wy, wz)) for wy in _win_l_ys for wz in _win_zs] +
+  [box(0.45, 1.45, 2.35, at=(-5.05, wy, 1.32)) for wy in [-2.6, -0.2, 2.9, 5.2, 8.4]])
+
+_b_l1 = box(3.2, 5.8, 10.8, at=(-6.6, -1.9, 0), z0=0) | cut(_l_cuts)
+_b_l2 = box(3.2, 5.5, 11.2, at=(-6.6, 3.75, 0), z0=0) | cut(_l_cuts)
+_b_l3 = box(3.2, 5.6, 10.4, at=(-6.6, 9.3, 0), z0=0) | cut(_l_cuts)
+facade_left_brick = join(_b_l1, _b_l3)
+  | mat("nyc_red_brick", color="#85453b", color2="#593530", shader="brick", scale=9.0, roughness=0.82, wear=0.35, dirt=0.38)
+facade_left_mid = _b_l2
+  | mat("nyc_brownstone", color="#725344", color2="#503a31", shader="brick", scale=8.5, roughness=0.84, wear=0.35, dirt=0.4)
+
+# Right side: 3 distinct building blocks (warm brownstone, red brick hero tower for water tower, ochre limestone)
+_r_cuts = join([box(0.45, 0.96, 1.48, at=(5.05, wy, wz)) for wy in _win_l_ys for wz in _win_zs] +
+  [box(0.45, 1.45, 2.35, at=(5.05, wy, 1.32)) for wy in [-2.6, -0.2, 2.9, 5.2, 8.4]])
+
+_b_r1 = box(3.2, 5.8, 11.0, at=(6.6, -1.9, 0), z0=0) | cut(_r_cuts)
+_b_r2 = box(3.2, 5.5, 10.2, at=(6.6, 3.75, 0), z0=0) | cut(_r_cuts)
+_b_r3 = box(3.2, 5.6, 11.3, at=(6.6, 9.3, 0), z0=0) | cut(_r_cuts)
+facade_right_brick = _b_r2
+  | mat("nyc_hero_brick", color="#8a473c", color2="#5b342d", shader="brick", scale=9.0, roughness=0.82, wear=0.35, dirt=0.35)
+facade_right_flank = join(_b_r1, _b_r3)
+  | mat("nyc_sandstone", color="#8a745f", color2="#655344", shader="brick", scale=8.0, roughness=0.82, wear=0.35, dirt=0.38)
+
+# Rooftop cornices, storefront cornice bands, window sills & lintels
+_trim_cornices = [
+  box(0.65, 5.9, 0.42, at=(-4.82, -1.9, 10.65)),
+  box(0.65, 5.6, 0.46, at=(-4.82, 3.75, 11.05)),
+  box(0.65, 5.7, 0.40, at=(-4.82, 9.3, 10.25)),
+  box(0.65, 5.9, 0.42, at=(4.82, -1.9, 10.85)),
+  box(0.65, 5.6, 0.36, at=(4.82, 3.75, 10.05)),
+  box(0.65, 5.7, 0.44, at=(4.82, 9.3, 11.15)),
+  box(0.55, 17.0, 0.30, at=(-4.82, 3.6, 2.75)),
+  box(0.55, 17.0, 0.30, at=(4.82, 3.6, 2.75))
+]
+_sills_l = [box(0.24, 1.18, 0.12, at=(-4.95, wy, wz - 0.80)) for wy in _win_l_ys for wz in _win_zs]
+_lintels_l = [box(0.26, 1.24, 0.20, at=(-4.94, wy, wz + 0.82)) for wy in _win_l_ys for wz in _win_zs]
+_sills_r = [box(0.24, 1.18, 0.12, at=(4.95, wy, wz - 0.80)) for wy in _win_l_ys for wz in _win_zs]
+_lintels_r = [box(0.26, 1.24, 0.20, at=(4.94, wy, wz + 0.82)) for wy in _win_l_ys for wz in _win_zs]
+nyc_stone_trim = join(_trim_cornices + _sills_l + _lintels_l + _sills_r + _lintels_r)
+  | mat("nyc_trim_stone", color="#a39b8d", roughness=0.78, wear=0.3, dirt=0.38)
+
+# Ground-floor fabric awnings (green/burgundy classic NYC bodega flavor)
+_awn_l = box(0.95, 2.4, 0.50) | rot(0, -18, 0) | move(-4.65, -1.4, 2.52)
+_awn_r = box(0.95, 2.4, 0.50) | rot(0, 18, 0) | move(4.65, 2.9, 2.52)
+store_awnings = join(_awn_l, _awn_r)
+  | mat("nyc_awning_green", color="#2d5242", roughness=0.88, wear=0.35)
+
+# Window panes: mix of dark reflective slate glass and glowing amber incursion-lit windows
+def _is_lit_l(wy, wz) = (wy == -1.8 and wz == 6.2) or (wy == 2.1 and wz == 3.9) or (wy == 3.7 and wz == 8.5) or (wy == 7.6 and wz == 6.2) or (wy == 9.2 and wz == 3.9)
+def _is_lit_r(wy, wz) = (wy == -3.4 and wz == 3.9) or (wy == -0.2 and wz == 8.5) or (wy == 2.1 and wz == 6.2) or (wy == 5.3 and wz == 3.9) or (wy == 10.8 and wz == 6.2)
+
+_dark_l = [box(0.08, 0.90, 1.40, at=(-5.15, wy, wz)) for wy in _win_l_ys for wz in _win_zs if not _is_lit_l(wy, wz)]
+_dark_r = [box(0.08, 0.90, 1.40, at=(5.15, wy, wz)) for wy in _win_l_ys for wz in _win_zs if not _is_lit_r(wy, wz)]
+_store_dark = [box(0.08, 1.38, 2.25, at=(-5.15, wy, 1.32)) for wy in [-2.6, -0.2, 2.9, 5.2, 8.4]] + [box(0.08, 1.38, 2.25, at=(5.15, wy, 1.32)) for wy in [-2.6, -0.2, 2.9, 5.2, 8.4]]
+nyc_windows_dark = join(_dark_l + _dark_r + _store_dark)
+  | mat("nyc_glass_dark", color="#253447", metallic=0.35, roughness=0.18)
+
+_glow_l = [box(0.08, 0.90, 1.40, at=(-5.15, wy, wz)) for wy in _win_l_ys for wz in _win_zs if _is_lit_l(wy, wz)]
+_glow_r = [box(0.08, 0.90, 1.40, at=(5.15, wy, wz)) for wy in _win_l_ys for wz in _win_zs if _is_lit_r(wy, wz)]
+glow_nyc_windows = join(_glow_l + _glow_r)
+  | mat("glow_nyc_win", color="#ffd082", emissive="#f49d3a", emission=2.1, roughness=0.2)
+
+# ---------- Zigzag Iron Fire Escapes (left & right middle facades, clean non-overlapping treads) ----------
+def _fire_escape_platform(sx, cy, cz, dir) = join([
+  box(0.90, 2.34, 0.08, at=(sx + dir * 0.45, cy, cz)),
+  box(0.05, 2.34, 0.05, at=(sx + dir * 0.88, cy, cz + 0.96)),
+  box(0.88, 0.05, 0.05, at=(sx + dir * 0.44, cy - 1.14, cz + 0.96)),
+  box(0.88, 0.05, 0.05, at=(sx + dir * 0.44, cy + 1.14, cz + 0.96))
+] + [cyl(0.018, 0.92, at=(sx + dir * 0.88, cy + py, cz + 0.48), segs=8) for py in linspace(-1.10, 1.10, 9)] +
+  [box(0.84, 0.07, 0.07) | rot(0, -dir * 32, 0) | move(sx + dir * 0.42, cy + 0.98, cz - 0.30),
+   box(0.84, 0.07, 0.07) | rot(0, -dir * 32, 0) | move(sx + dir * 0.42, cy - 0.98, cz - 0.30)])
+
+def _fire_stair(sx, cy, z0, z1, dir, flip) = join([
+  tube([(sx + dir * 0.62, cy - flip * 0.82, z0 + 0.08), (sx + dir * 0.62, cy + flip * 0.82, z1 + 0.08)], r=0.030, segs=8),
+  tube([(sx + dir * 0.28, cy - flip * 0.82, z0 + 0.08), (sx + dir * 0.28, cy + flip * 0.82, z1 + 0.08)], r=0.030, segs=8),
+  tube([(sx + dir * 0.62, cy - flip * 0.82, z0 + 0.72), (sx + dir * 0.62, cy + flip * 0.82, z1 + 0.72)], r=0.022, segs=8)
+] + [box(0.32, 0.16, 0.032, at=(sx + dir * 0.45, cy - flip * 0.76 + flip * 1.52 * (i / 6.0), z0 + 0.28 + (z1 - z0 - 0.52) * (i / 6.0))) for i in range(7)])
+
+_fe_l = join([
+  _fire_escape_platform(-5.0, 2.9, 3.05, 1),
+  _fire_escape_platform(-5.0, 2.9, 5.40, 1),
+  _fire_escape_platform(-5.0, 2.9, 7.75, 1),
+  _fire_stair(-5.0, 2.9, 3.05, 5.40, 1, 1),
+  _fire_stair(-5.0, 2.9, 5.40, 7.75, 1, -1)
+])
+_fe_r = join([
+  _fire_escape_platform(5.0, 2.9, 3.05, -1),
+  _fire_escape_platform(5.0, 2.9, 5.40, -1),
+  _fire_escape_platform(5.0, 2.9, 7.75, -1),
+  _fire_stair(5.0, 2.9, 3.05, 5.40, -1, -1),
+  _fire_stair(5.0, 2.9, 5.40, 7.75, -1, 1)
+])
+fire_escapes = join(_fe_l, _fe_r)
+  | mat("fire_escape_iron", color="#292e36", metallic=0.80, roughness=0.40)
+
+# ---------- Rooftop Cylindrical Wooden Water Tower (x=5.0, y=4.0, z=10.2..13.5) ----------
+_wt_x = 5.0
+_wt_y = 4.0
+_wt_base_z = 10.2
+_wt_legs = [
+  tube([(_wt_x + 0.72 * sx, _wt_y + 0.72 * sy, _wt_base_z - 0.10), (_wt_x + 0.56 * sx, _wt_y + 0.56 * sy, _wt_base_z + 1.15)], r=0.065, segs=8)
+  for sx in [-1, 1] for sy in [-1, 1]
+]
+_wt_braces = [
+  box(1.38, 0.08, 0.10, at=(_wt_x, _wt_y - 0.62, _wt_base_z + 0.52)),
+  box(1.38, 0.08, 0.10, at=(_wt_x, _wt_y + 0.62, _wt_base_z + 0.52)),
+  box(0.08, 1.38, 0.10, at=(_wt_x - 0.62, _wt_y, _wt_base_z + 0.52)),
+  box(0.08, 1.38, 0.10, at=(_wt_x + 0.62, _wt_y, _wt_base_z + 0.52)),
+  box(1.42, 1.42, 0.12, at=(_wt_x, _wt_y, _wt_base_z + 1.16))
+]
+water_tower_frame = join(_wt_legs + _wt_braces)
+  | mat("wt_steel_frame", color="#363b42", metallic=0.75, roughness=0.46)
+
+water_tower_tank = cyl(0.76, 1.42, at=(_wt_x, _wt_y, 0), z0=_wt_base_z + 1.20, segs=24)
+  | mat("wt_cedar_wood", color="#7e5b3f", color2="#5b412c", shader="wood", scale=2.2, roughness=0.82, wear=0.4)
+
+_wt_hoops = [torus(0.77, 0.025, segs=24, rings=8) | move(_wt_x, _wt_y, _wt_base_z + hz) for hz in [1.38, 1.72, 2.08, 2.42]]
+water_tower_hoops = join(_wt_hoops)
+  | mat("wt_iron_hoops", color="#2d3035", metallic=0.82, roughness=0.42)
+
+water_tower_roof = cone(0.88, 0.04, 0.72, at=(_wt_x, _wt_y, 0), z0=_wt_base_z + 2.60, segs=24)
+  | mat("wt_roof_slate", color="#484b52", roughness=0.76, wear=0.35)
+
+# ---------- Vintage NYC Green Lampposts along Curbs (x=+-3.55, y=-0.3, 3.4, 7.1) ----------
+def _mk_nyc_pole(lx, ly, dir) = join([
+  revolve([(0.0, 0.0), (0.20, 0.0), (0.18, 0.16), (0.13, 0.30), (0.11, 0.85), (0.08, 1.05), (0.06, 4.10), (0.09, 4.18), (0.055, 4.30), (0.0, 4.30)], segs=16) | move(lx, ly, 0),
+  tube([(lx, ly, 4.22), (lx + dir * 0.28, ly, 4.42), (lx + dir * 0.62, ly, 4.38), (lx + dir * 0.74, ly, 4.18)], r=0.042, segs=10),
+  cone(0.20, 0.05, 0.18, at=(lx + dir * 0.74, ly, 0), z0=4.06, segs=16)
+])
+_lamp_coords = [(-3.55, -0.3, 1), (-3.55, 3.4, 1), (-3.55, 7.1, 1), (3.55, -0.3, -1), (3.55, 3.4, -1), (3.55, 7.1, -1)]
+nyc_lampposts = join([_mk_nyc_pole(p[0], p[1], p[2]) for p in _lamp_coords])
+  | mat("nyc_lamp_green", color="#1e3c30", metallic=0.68, roughness=0.38)
+
+glow_nyc = join([sphere(0.12, segs=14, rings=10) | move(p[0] + p[2] * 0.74, p[1], 3.96) for p in _lamp_coords])
+  | mat("glow_nyc", color="#ffe4a4", emissive="#ffbe55", emission=4.5, roughness=0.15)
+
+# Classic red fire hydrant on left sidewalk
+_hx = -3.45
+_hy = 1.55
+fire_hydrant = revolve([(0.0, 0.0), (0.16, 0.0), (0.15, 0.10), (0.12, 0.16), (0.12, 0.56), (0.15, 0.62), (0.11, 0.74), (0.04, 0.80), (0.0, 0.80)], segs=14)
+  | add(cyl(0.055, 0.34, axis=x, at=(0, 0, 0.44), segs=12))
+  | add(cyl(0.065, 0.18, axis=y, at=(0, -0.09, 0.44), segs=12))
+  | move(_hx, _hy, 0)
+  | mat("hydrant_red", color="#b8342a", roughness=0.45, wear=0.35)
+
+# ---------- Distant Manhattan Skyline Canyon Framing the Rift Horizon (gap at x=-2.0..2.0!) ----------
+_sky_l1 = box(3.4, 2.2, 14.2, at=(-4.4, 13.5, 0), z0=0)
+_sky_l2 = box(2.8, 2.0, 10.6, at=(-3.1, 15.0, 0), z0=0)
+_sky_r1 = box(3.4, 2.2, 14.8, at=(4.4, 13.5, 0), z0=0)
+_sky_r2 = box(2.8, 2.0, 11.4, at=(3.1, 15.0, 0), z0=0)
+distant_skyline = join([_sky_l1, _sky_l2, _sky_r1, _sky_r2])
+  | mat("distant_nyc_brick", color="#2c242b", roughness=0.88, wear=0.25)
+
+_dist_wins = [box(0.45, 0.08, 0.62, at=(-3.1 + ox, 13.98, wz)) for ox in [-0.75, 0.0, 0.75] for wz in [2.6, 4.4, 6.2, 8.0, 9.6] if (ox != 0.0 or wz != 4.4)] + [box(0.45, 0.08, 0.62, at=(3.1 + ox, 13.98, wz)) for ox in [-0.75, 0.0, 0.75] for wz in [2.8, 4.6, 6.4, 8.2, 10.0] if (ox != -0.75 or wz != 6.4)]
+glow_distant_windows = join(_dist_wins)
+  | mat("glow_nyc_dist", color="#f5b35d", emissive="#ec8a32", emission=1.6, roughness=0.25)
+
+# ---------- Low Side Rubble Debris (STRICTLY outside center street x in [-2.4, 2.4]!) ----------
+def _mk_chunk(p) = box(p[2], p[3], p[4]) | bevel(all, 0.03, segs=1) | rot(p[5], p[6], p[7]) | align_z0(-0.01) | move(p[0], p[1], 0)
+_deb_pts = [
+  (-3.20, 0.65, 0.46, 0.34, 0.22, 8, -12, 24),
+  (-2.82, 0.95, 0.32, 0.26, 0.16, -6, 14, -18),
+  (-3.35, 2.20, 0.50, 0.38, 0.24, 10, 8, 42),
+  (-2.90, 2.60, 0.30, 0.24, 0.14, -5, -10, 12),
+  (3.15, 0.45, 0.44, 0.36, 0.22, -9, 11, -30),
+  (2.80, 0.85, 0.30, 0.24, 0.15, 6, -12, 20),
+  (3.28, 2.45, 0.48, 0.34, 0.23, 8, 9, 55),
+  (2.88, 2.85, 0.32, 0.25, 0.14, -7, -8, -15)
+]
+street_rubble = join([_mk_chunk(p) for p in _deb_pts])
+  | mat("rubble_concrete", color="#6a6760", roughness=0.92, dirt=0.55)
+
+# ---------- Mood lighting & preview camera ----------
+nyc_sky_bg = load("episodes/nightcrawler-plothole/bob_sets/unit_quad.obj") | scale(26.000, 1.0, 34.000) | move(0, 14.800, 9.800) | mat("nyc_sky_bg_m", texture="episodes/nightcrawler-plothole/assets/backdrops/nyc_incursion_sky.png", emissive="#ffffff", emission=1.18, roughness=1.0)
+
+# --- Animated Anti-Matter Bomb ---
+_ab_pos = (0.5600, 0.3200, 0.0000)
+_ab_sc = 0.920
+_ab_rot = t * 90
+_ab_tilt = 0
+_ab_body_cyl = cyl(0.24, 0.42, at=(0, 0, 0.34), segs=24)
+_ab_cap_bot = cone(0.28, 0.24, 0.14, at=(0, 0, 0.08), segs=24)
+_ab_cap_top = cone(0.24, 0.14, 0.12, at=(0, 0, 0.60), segs=24)
+_ab_ring1 = torus(0.28, 0.032, segs=28, rings=10, at=(0, 0, 0.22))
+_ab_ring2 = torus(0.28, 0.032, segs=28, rings=10, at=(0, 0, 0.46))
+_ab_fins = join([box(0.03, 0.14, 0.26, at=(0, 0.26, 0.16)) | rot(0, 0, i * 90) for i in range(4)])
+ny_casing = join([_ab_body_cyl, _ab_cap_bot, _ab_cap_top, _ab_fins]) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ny_steel", color="#2d3440", metallic=0.82, roughness=0.34, wear=0.3)
+ny_brass = join([_ab_ring1, _ab_ring2]) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ny_brass_m", color="#d2a442", metallic=0.88, roughness=0.26)
+ny_core = sphere(0.165, segs=20, rings=14, at=(0, 0, 0.34)) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ny_glow", color="#68ffbe", emissive="#22ff99", emission=6.5 + 2.5 * sin(t * 9.0))
+ny_handle = torus(0.09, 0.022, segs=18, rings=8, rot=(90, 0, 0), at=(0, 0, 0.71)) | rot(0, _ab_tilt, _ab_rot) | scale(_ab_sc) | move(_ab_pos[0], _ab_pos[1], _ab_pos[2]) | mat("ny_warn", color="#e04836", roughness=0.42)
+
+world(top="#2b1922", horizon="#d96b38", bottom="#181214", strength=0.65)
+light("area", at=(-3.2, -3.5, 6.2), look=(0.0, 1.0, 1.2), color="#ffad66", power=2100, size=(3.6, 3.2))
+light("area", at=(3.0, -2.5, 4.5), look=(0.0, 0.8, 1.0), color="#78a6ff", power=900, size=(2.8, 2.8))
+
+_cam_at = keys(t, [(0.0000, (-1.0500, -5.2500, 1.5800)), (1.9000, (0.0500, -4.6500, 1.4800), "smooth"), (3.7500, (0.7200, -4.2500, 1.4500), "out")], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.3500, 1.1500)), (1.9000, (0.0800, 0.3000, 1.1500), "smooth"), (3.7500, (0.1000, 0.3000, 1.1200), "out")], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 50.0000), (1.9000, 48.0000, "smooth"), (3.7500, 47.0000, "out")], ease="smooth")
+camera((_cam_at[0] + (((0.0800 * (1.0 - clamp((t - 1.3800) / 0.2200, 0, 1)) * sin((t - 1.3800) * 37.0 + 0.0)) if (t >= 1.3800 and t <= 1.6000) else 0)), _cam_at[1] + (((0.0360 * (1.0 - clamp((t - 1.3800) / 0.2200, 0, 1)) * sin((t - 1.3800) * 29.0 + 1.3)) if (t >= 1.3800 and t <= 1.6000) else 0)), _cam_at[2] + (((0.0800 * (1.0 - clamp((t - 1.3800) / 0.2200, 0, 1)) * sin((t - 1.3800) * 43.0 + 2.7)) if (t >= 1.3800 and t <= 1.6000) else 0))), (_cam_lk[0] + (((0.0800 * (1.0 - clamp((t - 1.3800) / 0.2200, 0, 1)) * sin((t - 1.3800) * 37.0 + 0.0)) if (t >= 1.3800 and t <= 1.6000) else 0)) * 0.6, _cam_lk[1], _cam_lk[2] + (((0.0800 * (1.0 - clamp((t - 1.3800) / 0.2200, 0, 1)) * sin((t - 1.3800) * 43.0 + 2.7)) if (t >= 1.3800 and t <= 1.6000) else 0)) * 0.6), fov=_cam_fv)
+render(size=(540, 960), spp=12, bounces=3, frames=90, fps=24, shutter=0.30, ground=false, transparent=false, tonemap="aces")
