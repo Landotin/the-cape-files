@@ -1,0 +1,3846 @@
+{
+  "episode": "geeked-dentist",
+  "title": "Lead Vest Hero",
+  "format": "vertical_9x16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "totalFrames": 1800,
+  "duration": 75.0,
+  "coordinateSystem": "Z-up, right-handed, metres, degrees; front cameras sit at negative Y looking +Y; characters face -Y",
+  "assetDirs": {
+    "textures": "episodes/geeked-dentist/assets/textures",
+    "meshes": "episodes/geeked-dentist/assets/meshes"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "act": 1,
+      "startFrame": 0,
+      "endFrame": 96,
+      "durationSec": 4.0,
+      "set": "dentist_office",
+      "lightingMood": "warm_teal_office",
+      "camera": {
+        "cameraStyle": "whip_zoom_in",
+        "aperture": 0.04,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.05,
+              -3.55,
+              1.38
+            ],
+            "out"
+          ],
+          [
+            0.65,
+            [
+              0.0,
+              -2.55,
+              1.24
+            ],
+            "smooth"
+          ],
+          [
+            4.0,
+            [
+              -0.08,
+              -2.18,
+              1.18
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.25,
+              1.18
+            ],
+            "out"
+          ],
+          [
+            0.65,
+            [
+              0.0,
+              0.15,
+              1.08
+            ],
+            "smooth"
+          ],
+          [
+            4.0,
+            [
+              0.0,
+              0.1,
+              1.06
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            50.0,
+            "out"
+          ],
+          [
+            0.65,
+            42.0,
+            "smooth"
+          ],
+          [
+            4.0,
+            38.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            0.15,
+            0.34
+          ],
+          "rot": [
+            0,
+            0,
+            -4
+          ],
+          "expr": "geeked",
+          "outfit": "hoodie_in_chair",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "slumped_in_red_chair_half_lidded"
+            },
+            {
+              "at": 1.6,
+              "beat": "slow_head_bob_dopey_grin"
+            },
+            {
+              "at": 3.0,
+              "beat": "eyes_drift_crossed_tiny_hiss"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            -0.72,
+            0.52,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -22
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "deadpan_hover_beside_chair"
+            },
+            {
+              "at": 1.8,
+              "beat": "adjust_round_glasses_holds_mask"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "dental_chair",
+          "motion": "static_reclined_slightly"
+        },
+        {
+          "id": "nitrous_mask",
+          "motion": "subtle_float_drift_from_nose"
+        },
+        {
+          "id": "sign_bright_bite",
+          "texture": "sign_bright_bite.png",
+          "motion": "static_wall"
+        },
+        {
+          "id": "poster_pain_scale",
+          "texture": "poster_pain_scale.png",
+          "motion": "static_wall"
+        },
+        {
+          "id": "poster_no_refunds",
+          "texture": "poster_no_refunds.png",
+          "motion": "static_wall"
+        },
+        {
+          "id": "ceiling_fan",
+          "motion": "slow_spin_z"
+        }
+      ],
+      "spokenText": "You're so blasted on laughing gas in this red chair right now,",
+      "sfxCues": [
+        {
+          "at": 0.02,
+          "sfx": "whip_zoom_whoosh",
+          "gain": 0.85,
+          "desc": "Punchy comic whip-zoom into dentist chair"
+        },
+        {
+          "at": 0.85,
+          "sfx": "nitrous_hiss",
+          "gain": 0.65,
+          "desc": "Soft laughing gas hiss and dreamy shimmer"
+        },
+        {
+          "at": 2.95,
+          "sfx": "chair_creak",
+          "gain": 0.5,
+          "desc": "Vinyl chair squeak as hero slumps"
+        }
+      ],
+      "musicState": "house_groove"
+    },
+    {
+      "id": "S02",
+      "act": 1,
+      "startFrame": 96,
+      "endFrame": 180,
+      "durationSec": 3.5,
+      "set": "dentist_office",
+      "lightingMood": "warm_teal_office",
+      "camera": {
+        "cameraStyle": "slow_push_ecu",
+        "aperture": 0.05,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.16,
+              -2.05,
+              1.15
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.02,
+              -1.62,
+              1.12
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.14,
+              1.06
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.0,
+              0.12,
+              1.04
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            39.0,
+            "smooth"
+          ],
+          [
+            3.5,
+            34.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            0.15,
+            0.34
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "expr": "geeked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "lead_vest_drops_onto_shoulders"
+            },
+            {
+              "at": 1.15,
+              "beat": "dark_shades_slide_on"
+            },
+            {
+              "at": 2.2,
+              "beat": "smirks_like_supersoldier"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            -0.66,
+            0.42,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -28
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "drapes_heavy_lead_apron"
+            },
+            {
+              "at": 1.6,
+              "beat": "steps_back_professionally"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "lead_apron",
+          "motion": "heavy_drop_settle"
+        },
+        {
+          "id": "dark_shades",
+          "motion": "snap_slide_onto_eyes"
+        },
+        {
+          "id": "bib_cape",
+          "motion": "gentle_drape_sway"
+        },
+        {
+          "id": "dental_chair",
+          "motion": "static"
+        }
+      ],
+      "spokenText": "he straps a heavy lead apron and shades on you—",
+      "sfxCues": [
+        {
+          "at": 0.35,
+          "sfx": "heavy_thud_vest",
+          "gain": 0.8,
+          "desc": "Heavy metallic thump as lead apron lands"
+        },
+        {
+          "at": 1.25,
+          "sfx": "shades_click_shimmer",
+          "gain": 0.72,
+          "desc": "Crisp cool-guy shades snap + tiny ping"
+        }
+      ],
+      "musicState": "house_groove"
+    },
+    {
+      "id": "S03",
+      "act": 1,
+      "startFrame": 180,
+      "endFrame": 264,
+      "durationSec": 3.5,
+      "set": "dentist_office",
+      "lightingMood": "warm_teal_office",
+      "camera": {
+        "cameraStyle": "shot_reverse_punch",
+        "aperture": 0.04,
+        "atKeys": [
+          [
+            0.0,
+            [
+              -0.35,
+              -2.52,
+              1.18
+            ],
+            "smooth"
+          ],
+          [
+            1.25,
+            [
+              -0.3,
+              -2.42,
+              1.18
+            ],
+            "snap"
+          ],
+          [
+            1.35,
+            [
+              0.22,
+              -2.25,
+              1.12
+            ],
+            "snap"
+          ],
+          [
+            2.45,
+            [
+              0.16,
+              -2.28,
+              1.12
+            ],
+            "snap"
+          ],
+          [
+            2.55,
+            [
+              -0.28,
+              -2.5,
+              1.18
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              -0.24,
+              -2.45,
+              1.18
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              -0.45,
+              0.25,
+              1.06
+            ],
+            "smooth"
+          ],
+          [
+            1.25,
+            [
+              -0.45,
+              0.25,
+              1.06
+            ],
+            "snap"
+          ],
+          [
+            1.35,
+            [
+              0.05,
+              0.14,
+              1.08
+            ],
+            "snap"
+          ],
+          [
+            2.45,
+            [
+              0.05,
+              0.14,
+              1.08
+            ],
+            "snap"
+          ],
+          [
+            2.55,
+            [
+              -0.45,
+              0.25,
+              1.06
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              -0.42,
+              0.25,
+              1.06
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            42.0,
+            "smooth"
+          ],
+          [
+            1.35,
+            39.0,
+            "snap"
+          ],
+          [
+            2.55,
+            42.0,
+            "snap"
+          ],
+          [
+            3.5,
+            41.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            -0.62,
+            0.28,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -16
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "polite_lean_clipboard_check"
+            },
+            {
+              "at": 2.55,
+              "beat": "deadpan_blink_okay_rinse"
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.12,
+            0.15,
+            0.34
+          ],
+          "rot": [
+            0,
+            0,
+            10
+          ],
+          "expr": "shocked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "stares_dramatically"
+            },
+            {
+              "at": 1.35,
+              "beat": "fist_pump_heroic_shout_saving_lives"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "dental_chair",
+          "motion": "static"
+        },
+        {
+          "id": "polisher_tool",
+          "motion": "held_by_dentist_idle_buzz"
+        },
+        {
+          "id": "sign_bright_bite",
+          "texture": "sign_bright_bite.png",
+          "motion": "static_wall"
+        }
+      ],
+      "spokenText": "So how's the flossing? SAVING LIVES! Okay, rinse.",
+      "sfxCues": [
+        {
+          "at": 1.32,
+          "sfx": "comic_punch_boom",
+          "gain": 0.78,
+          "desc": "Dramatic bass punch on SAVING LIVES"
+        },
+        {
+          "at": 2.55,
+          "sfx": "polisher_blip",
+          "gain": 0.45,
+          "desc": "Tiny polite dental tool chirp"
+        }
+      ],
+      "musicState": "house_groove"
+    },
+    {
+      "id": "S04",
+      "act": 1,
+      "startFrame": 264,
+      "endFrame": 336,
+      "durationSec": 3.0,
+      "set": "dentist_office",
+      "lightingMood": "warm_teal_office",
+      "camera": {
+        "cameraStyle": "low_angle_strut",
+        "aperture": 0.03,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.42,
+              -3.15,
+              0.78
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              0.58,
+              -2.55,
+              0.84
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.05,
+              0.1,
+              0.92
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              0.42,
+              -0.35,
+              0.95
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            48.0,
+            "smooth"
+          ],
+          [
+            3.0,
+            46.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -28
+          ],
+          "expr": "happy",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "power_strut_toward_exit_door"
+            },
+            {
+              "at": 0.5,
+              "beat": "bib_cape_billows_heroically"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            -0.85,
+            0.75,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -28
+          ],
+          "expr": "wide",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "brisk_trot_following_with_buzzing_polisher"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "bib_cape",
+          "motion": "heroic_billow_wave"
+        },
+        {
+          "id": "polisher_tool",
+          "motion": "active_buzz_spin"
+        },
+        {
+          "id": "poster_no_refunds",
+          "texture": "poster_no_refunds.png",
+          "motion": "static_wall"
+        }
+      ],
+      "spokenText": "You strut straight out, lead vest billowing like a real cape.",
+      "sfxCues": [
+        {
+          "at": 0.1,
+          "sfx": "cape_flap_whoosh",
+          "gain": 0.72,
+          "desc": "Snappy fabric whoosh as vest billows"
+        },
+        {
+          "at": 0.65,
+          "sfx": "polisher_buzz",
+          "gain": 0.6,
+          "desc": "Dr. Rinse buzzing polisher trailing behind"
+        },
+        {
+          "at": 2.45,
+          "sfx": "door_bell_jingle",
+          "gain": 0.55,
+          "desc": "Clinic exit door chime"
+        }
+      ],
+      "musicState": "house_groove"
+    },
+    {
+      "id": "S05",
+      "act": 2,
+      "startFrame": 336,
+      "endFrame": 408,
+      "durationSec": 3.0,
+      "set": "city_street",
+      "lightingMood": "sunny_pastel_street",
+      "camera": {
+        "cameraStyle": "hero_low_angle",
+        "aperture": 0.02,
+        "atKeys": [
+          [
+            0.0,
+            [
+              -1.05,
+              -3.65,
+              0.78
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              -0.65,
+              -3.25,
+              0.92
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.35,
+              2.25,
+              1.85
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              0.55,
+              2.95,
+              2.65
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            52.0,
+            "smooth"
+          ],
+          [
+            3.0,
+            48.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -0.32,
+            -0.35,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -145
+          ],
+          "expr": "happy",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "dramatic_point_up_at_treehouse"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.42,
+            -0.18,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -162
+          ],
+          "expr": "wide",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "squinting_up_holding_polisher"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "park_treehouse",
+          "motion": "static_high_in_canopy"
+        },
+        {
+          "id": "sign_taco_bout_it",
+          "texture": "sign_taco_bout_it.png",
+          "motion": "static_storefront"
+        },
+        {
+          "id": "sign_gym_closed",
+          "texture": "sign_gym_closed.png",
+          "motion": "static_storefront"
+        }
+      ],
+      "spokenText": "First mission: a ticking bomb inside that park treehouse.",
+      "sfxCues": [
+        {
+          "at": 0.05,
+          "sfx": "scene_pop_whoosh",
+          "gain": 0.72,
+          "desc": "Bright street cut whoosh"
+        },
+        {
+          "at": 1.15,
+          "sfx": "comic_tick_tock",
+          "gain": 0.6,
+          "desc": "Exaggerated fake bomb ticking cue"
+        }
+      ],
+      "musicState": "house_groove"
+    },
+    {
+      "id": "S06",
+      "act": 2,
+      "startFrame": 408,
+      "endFrame": 492,
+      "durationSec": 3.5,
+      "set": "park_gazebo",
+      "lightingMood": "cozy_gazebo",
+      "camera": {
+        "cameraStyle": "snap_reveal_pan",
+        "aperture": 0.035,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.45,
+              -3.15,
+              1.12
+            ],
+            "smooth"
+          ],
+          [
+            0.9,
+            [
+              0.18,
+              -2.55,
+              1.06
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              -0.08,
+              -2.35,
+              1.04
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.15,
+              0.35,
+              0.92
+            ],
+            "smooth"
+          ],
+          [
+            0.9,
+            [
+              -0.18,
+              0.45,
+              0.88
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              -0.24,
+              0.48,
+              0.88
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            46.0,
+            "smooth"
+          ],
+          [
+            3.5,
+            40.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "grumpy_cat",
+          "role": "CAT",
+          "pos": [
+            -0.36,
+            0.45,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -10
+          ],
+          "expr": "angry",
+          "outfit": "blue_pjs",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "sleepy_glare_holding_mug"
+            },
+            {
+              "at": 1.9,
+              "beat": "microwave_dings_slow_sip"
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.78,
+            -0.45,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            42
+          ],
+          "expr": "wide",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.2,
+              "beat": "freezes_sheepishly_in_kitchen"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            1.22,
+            0.12,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            52
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.4,
+              "beat": "inspects_lasagna_politely"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "microwave",
+          "motion": "spinning_lasagna_plate_warm_glow"
+        },
+        {
+          "id": "mug_no1_dad",
+          "texture": "mug_no1_dad.png",
+          "motion": "held_by_cat"
+        },
+        {
+          "id": "poster_live_laugh",
+          "texture": "poster_live_laugh.png",
+          "motion": "static_wall"
+        },
+        {
+          "id": "mat_wipe_paws",
+          "texture": "mat_wipe_paws.png",
+          "motion": "floor_flat"
+        }
+      ],
+      "spokenText": "You climb up— it's a grumpy cat's microwave lasagna.",
+      "sfxCues": [
+        {
+          "at": 0.15,
+          "sfx": "wood_ladder_clunk",
+          "gain": 0.6,
+          "desc": "Clambering into treehouse"
+        },
+        {
+          "at": 1.55,
+          "sfx": "microwave_ding",
+          "gain": 0.85,
+          "desc": "Crisp microwave DING revealing lasagna"
+        }
+      ],
+      "musicState": "house_groove"
+    },
+    {
+      "id": "S07",
+      "act": 2,
+      "startFrame": 492,
+      "endFrame": 564,
+      "durationSec": 3.0,
+      "set": "park_gazebo",
+      "lightingMood": "cozy_gazebo",
+      "camera": {
+        "cameraStyle": "deadpan_hold",
+        "aperture": 0.045,
+        "atKeys": [
+          [
+            0.0,
+            [
+              -0.18,
+              -2.05,
+              0.98
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              -0.24,
+              -1.82,
+              0.96
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              -0.22,
+              0.42,
+              0.88
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              -0.28,
+              0.45,
+              0.88
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            38.0,
+            "smooth"
+          ],
+          [
+            3.0,
+            35.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "grumpy_cat",
+          "role": "CAT",
+          "pos": [
+            -0.36,
+            0.45,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -6
+          ],
+          "expr": "angry",
+          "outfit": "blue_pjs",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "deadpan_stare_into_camera"
+            },
+            {
+              "at": 1.4,
+              "beat": "slow_unimpressed_blink"
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.58,
+            -0.35,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            58
+          ],
+          "expr": "shocked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "awkward_frozen_tiptoe"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "mug_no1_dad",
+          "texture": "mug_no1_dad.png",
+          "motion": "subtle_sip_tilt"
+        },
+        {
+          "id": "poster_live_laugh",
+          "texture": "poster_live_laugh.png",
+          "motion": "static_wall"
+        }
+      ],
+      "spokenText": "He's in pajamas, staring dead inside his own kitchen.",
+      "sfxCues": [
+        {
+          "at": 0.65,
+          "sfx": "awkward_cricket_chirp",
+          "gain": 0.55,
+          "desc": "Brief comedic awkward beat"
+        },
+        {
+          "at": 1.9,
+          "sfx": "mug_slurp",
+          "gain": 0.65,
+          "desc": "Grumpy cat coffee sip"
+        }
+      ],
+      "musicState": "house_groove"
+    },
+    {
+      "id": "S08",
+      "act": 2,
+      "startFrame": 564,
+      "endFrame": 648,
+      "durationSec": 3.5,
+      "set": "city_street",
+      "lightingMood": "sunny_pastel_street",
+      "camera": {
+        "cameraStyle": "street_dolly",
+        "aperture": 0.025,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.35,
+              -4.4,
+              0.95
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.15,
+              -3.15,
+              0.85
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              7.5,
+              1.45
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.0,
+              2.2,
+              1.15
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            48.0,
+            "smooth"
+          ],
+          [
+            3.5,
+            44.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -1.25,
+            -1.1,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -140
+          ],
+          "expr": "shocked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "turns_head_spots_van"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "yellow_van",
+          "motion": "races_down_hill_negative_y_with_bounce"
+        },
+        {
+          "id": "sign_bus_9nowhere",
+          "texture": "sign_bus_9nowhere.png",
+          "motion": "attached_to_van_front"
+        },
+        {
+          "id": "sign_taco_bout_it",
+          "texture": "sign_taco_bout_it.png",
+          "motion": "static_storefront"
+        },
+        {
+          "id": "sign_gym_closed",
+          "texture": "sign_gym_closed.png",
+          "motion": "static_storefront"
+        }
+      ],
+      "spokenText": "Second mission: a runaway yellow van blasting down the hill.",
+      "sfxCues": [
+        {
+          "at": 0.25,
+          "sfx": "van_engine_roar",
+          "gain": 0.82,
+          "desc": "Barrelling van engine approaching"
+        },
+        {
+          "at": 1.6,
+          "sfx": "comic_horn_double",
+          "gain": 0.72,
+          "desc": "Loud doppler double honk"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S09",
+      "act": 2,
+      "startFrame": 648,
+      "endFrame": 720,
+      "durationSec": 3.0,
+      "set": "city_street",
+      "lightingMood": "sunny_pastel_street",
+      "camera": {
+        "cameraStyle": "freeze_frame_punch",
+        "aperture": 0.03,
+        "atKeys": [
+          [
+            0.0,
+            [
+              1.85,
+              -2.55,
+              0.92
+            ],
+            "out"
+          ],
+          [
+            0.55,
+            [
+              1.55,
+              -2.18,
+              0.88
+            ],
+            "snap"
+          ],
+          [
+            3.0,
+            [
+              1.72,
+              -2.35,
+              1.05
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.45,
+              0.88
+            ],
+            "out"
+          ],
+          [
+            0.55,
+            [
+              0.0,
+              0.35,
+              0.84
+            ],
+            "snap"
+          ],
+          [
+            3.0,
+            [
+              0.0,
+              0.15,
+              0.65
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            48.0,
+            "out"
+          ],
+          [
+            0.55,
+            42.0,
+            "snap"
+          ],
+          [
+            3.0,
+            46.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -180
+          ],
+          "expr": "happy",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "leaps_onto_crosswalk_one_palm_out"
+            },
+            {
+              "at": 0.55,
+              "beat": "cool_freeze_smirk_cape_snap"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "yellow_van",
+          "motion": "screeches_to_dead_stop_inches_from_palm"
+        },
+        {
+          "id": "sign_bus_9nowhere",
+          "texture": "sign_bus_9nowhere.png",
+          "motion": "attached_to_van_front"
+        },
+        {
+          "id": "crosswalk_stripes",
+          "motion": "static_ground_reveal"
+        }
+      ],
+      "spokenText": "One palm out— it stops. Bro, that's a crosswalk.",
+      "sfxCues": [
+        {
+          "at": 0.35,
+          "sfx": "tire_screech_halt",
+          "gain": 0.9,
+          "desc": "Dramatic screeching brakes stopping right at crosswalk"
+        },
+        {
+          "at": 1.65,
+          "sfx": "deadpan_vine_thud",
+          "gain": 0.68,
+          "desc": "Subtle punch thud on 'crosswalk'"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S10",
+      "act": 2,
+      "startFrame": 720,
+      "endFrame": 792,
+      "durationSec": 3.0,
+      "set": "city_street",
+      "lightingMood": "sunset_crowd",
+      "camera": {
+        "cameraStyle": "golden_crowd_orbit",
+        "aperture": 0.035,
+        "atKeys": [
+          [
+            0.0,
+            [
+              -1.65,
+              -3.55,
+              1.05
+            ],
+            "smooth"
+          ],
+          [
+            1.6,
+            [
+              0.35,
+              -3.25,
+              0.98
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              0.52,
+              -2.35,
+              1.08
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.15,
+              0.96
+            ],
+            "smooth"
+          ],
+          [
+            1.6,
+            [
+              0.05,
+              0.1,
+              0.98
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              0.15,
+              0.08,
+              1.02
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            48.0,
+            "smooth"
+          ],
+          [
+            3.0,
+            40.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -10
+          ],
+          "expr": "happy",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "arms_raised_soaking_in_cheers"
+            },
+            {
+              "at": 1.85,
+              "beat": "glances_sideways_as_dentist_leans_in"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.68,
+            0.08,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            45
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 1.5,
+              "beat": "leans_in_holding_polisher_open_wide"
+            }
+          ]
+        },
+        {
+          "id": "crowd_1",
+          "role": "CROWD",
+          "pos": [
+            -1.45,
+            0.95,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -25
+          ],
+          "expr": "happy",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "cheering_bounce"
+            }
+          ]
+        },
+        {
+          "id": "crowd_2",
+          "role": "CROWD",
+          "pos": [
+            -0.88,
+            1.45,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -12
+          ],
+          "expr": "happy",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "cheering_bounce"
+            }
+          ]
+        },
+        {
+          "id": "crowd_3",
+          "role": "CROWD",
+          "pos": [
+            1.35,
+            1.15,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            22
+          ],
+          "expr": "happy",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "cheering_bounce"
+            }
+          ]
+        },
+        {
+          "id": "pink_dog",
+          "role": "DOG",
+          "pos": [
+            -0.72,
+            -0.58,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -40
+          ],
+          "expr": "happy",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "happy_hop"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "polisher_tool",
+          "motion": "active_buzz_near_hero"
+        },
+        {
+          "id": "sign_bright_bite",
+          "texture": "sign_bright_bite.png",
+          "motion": "static_bg_storefront"
+        }
+      ],
+      "spokenText": "The crowd goes wild! Open wide for me.",
+      "sfxCues": [
+        {
+          "at": 0.08,
+          "sfx": "crowd_cheer_swell",
+          "gain": 0.88,
+          "desc": "Golden sunset crowd cheering wildly"
+        },
+        {
+          "at": 1.85,
+          "sfx": "polisher_buzz",
+          "gain": 0.62,
+          "desc": "Calm dentist polisher cuts under cheer"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S11",
+      "act": 3,
+      "startFrame": 792,
+      "endFrame": 864,
+      "durationSec": 3.0,
+      "set": "skyscraper_fly",
+      "lightingMood": "sky_high_day",
+      "camera": {
+        "cameraStyle": "rooftop_drop",
+        "aperture": 0.02,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.95,
+              -4.15,
+              2.25
+            ],
+            "smooth"
+          ],
+          [
+            1.6,
+            [
+              0.65,
+              -3.55,
+              1.35
+            ],
+            "in"
+          ],
+          [
+            3.0,
+            [
+              0.35,
+              -3.25,
+              -0.55
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.65,
+              2.05
+            ],
+            "smooth"
+          ],
+          [
+            1.6,
+            [
+              0.0,
+              0.25,
+              0.95
+            ],
+            "in"
+          ],
+          [
+            3.0,
+            [
+              0.0,
+              -0.15,
+              -0.85
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            50.0,
+            "smooth"
+          ],
+          [
+            3.0,
+            56.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            -0.25,
+            1.85
+          ],
+          "rot": [
+            -25,
+            0,
+            -15
+          ],
+          "expr": "happy",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "dramatic_vault_off_rooftop_edge"
+            },
+            {
+              "at": 1.4,
+              "beat": "superman_pose_arms_forward"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            -0.75,
+            0.35,
+            2.15
+          ],
+          "rot": [
+            -18,
+            0,
+            -10
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.2,
+              "beat": "steps_calmly_off_edge_following"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "sign_very_tall",
+          "texture": "sign_very_tall.png",
+          "motion": "static_rooftop_billboard"
+        },
+        {
+          "id": "bib_cape",
+          "motion": "wild_vertical_flap"
+        }
+      ],
+      "spokenText": "Next, you launch off a very, very tall building.",
+      "sfxCues": [
+        {
+          "at": 0.5,
+          "sfx": "jump_launch_whoosh",
+          "gain": 0.85,
+          "desc": "Big comic leap whoosh off skyscraper"
+        },
+        {
+          "at": 1.35,
+          "sfx": "wind_rush_high",
+          "gain": 0.72,
+          "desc": "High-altitude rushing wind"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S12",
+      "act": 3,
+      "startFrame": 864,
+      "endFrame": 948,
+      "durationSec": 3.5,
+      "set": "skyscraper_fly",
+      "lightingMood": "sky_high_day",
+      "camera": {
+        "cameraStyle": "parallax_fly",
+        "aperture": 0.025,
+        "atKeys": [
+          [
+            0.0,
+            [
+              -0.55,
+              -3.55,
+              0.35
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.45,
+              -3.15,
+              0.25
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.55,
+              0.35
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.15,
+              0.45,
+              0.28
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            52.0,
+            "smooth"
+          ],
+          [
+            3.5,
+            48.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -0.15,
+            0.0,
+            0.22
+          ],
+          "rot": [
+            -15,
+            72,
+            -10
+          ],
+          "expr": "happy",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "gliding_horizontally_superman_pose"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.68,
+            -0.18,
+            0.55
+          ],
+          "rot": [
+            -12,
+            68,
+            -8
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "midair_calm_polishing_hero_left_cheek"
+            }
+          ]
+        },
+        {
+          "id": "pigeon",
+          "role": "PIGEON",
+          "pos": [
+            -1.05,
+            -0.35,
+            0.72
+          ],
+          "rot": [
+            0,
+            0,
+            -45
+          ],
+          "expr": "shocked",
+          "actionBeats": [
+            {
+              "at": 0.85,
+              "beat": "double_take_spirals_past_wide_eyes"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "grid_skyscraper",
+          "motion": "fast_scroll_diagonal_parallax"
+        },
+        {
+          "id": "polisher_tool",
+          "motion": "midair_buzz_sparkle"
+        }
+      ],
+      "spokenText": "Flying past floor forty— even a pigeon stares in shock.",
+      "sfxCues": [
+        {
+          "at": 0.0,
+          "sfx": "wind_rush_high",
+          "gain": 0.7,
+          "desc": "Continuous rushing sky wind"
+        },
+        {
+          "at": 1.65,
+          "sfx": "pigeon_coo_shock",
+          "gain": 0.75,
+          "desc": "Surprised cartoon pigeon chirp/coo"
+        },
+        {
+          "at": 2.4,
+          "sfx": "polisher_buzz",
+          "gain": 0.55,
+          "desc": "Mid-air dental polishing buzz"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S13",
+      "act": 3,
+      "startFrame": 948,
+      "endFrame": 1032,
+      "durationSec": 3.5,
+      "set": "animator_studio",
+      "lightingMood": "neon_studio",
+      "camera": {
+        "cameraStyle": "window_peek_dolly",
+        "aperture": 0.04,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.32,
+              -2.95,
+              1.38
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              -0.15,
+              -2.18,
+              1.24
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              -0.08,
+              0.35,
+              1.08
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              -0.12,
+              0.45,
+              1.08
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            46.0,
+            "smooth"
+          ],
+          [
+            3.5,
+            40.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "animator",
+          "role": "ANIMATOR",
+          "pos": [
+            0.46,
+            -0.18,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            125
+          ],
+          "expr": "wide",
+          "outfit": "headphones_gamer_chair",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "hunched_typing_furiously"
+            },
+            {
+              "at": 1.85,
+              "beat": "rubs_eyes_checks_render_progress"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "vertical_monitor",
+          "texture": "screen_bob_editor.png",
+          "motion": "glowing_emissive_screen"
+        },
+        {
+          "id": "poster_sleep_render",
+          "texture": "poster_sleep_render.png",
+          "motion": "static_wall"
+        },
+        {
+          "id": "poster_dnd_3pct",
+          "texture": "poster_dnd_3pct.png",
+          "motion": "static_wall"
+        },
+        {
+          "id": "rgb_keyboard",
+          "motion": "subtle_hue_pulse"
+        }
+      ],
+      "spokenText": "Past a studio literally animating this exact Bob video.",
+      "sfxCues": [
+        {
+          "at": 0.25,
+          "sfx": "keyboard_clack_rapid",
+          "gain": 0.65,
+          "desc": "Fast mechanical keyboard typing"
+        },
+        {
+          "at": 2.15,
+          "sfx": "meta_ding_sparkle",
+          "gain": 0.55,
+          "desc": "Cheeky meta fourth-wall chime"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S14",
+      "act": 3,
+      "startFrame": 1032,
+      "endFrame": 1092,
+      "durationSec": 2.5,
+      "set": "skyscraper_fly",
+      "lightingMood": "sky_high_day",
+      "camera": {
+        "cameraStyle": "dutch_panic",
+        "aperture": 0.025,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.42,
+              -2.55,
+              0.35
+            ],
+            "snap"
+          ],
+          [
+            2.5,
+            [
+              -0.55,
+              -2.95,
+              -0.45
+            ],
+            "in"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.0,
+              0.25
+            ],
+            "snap"
+          ],
+          [
+            2.5,
+            [
+              0.0,
+              0.0,
+              -0.65
+            ],
+            "in"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            48.0,
+            "snap"
+          ],
+          [
+            2.5,
+            60.0,
+            "in"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            0.0,
+            0.15
+          ],
+          "rot": [
+            32,
+            -22,
+            18
+          ],
+          "expr": "wide",
+          "outfit": "lead_vest_shades_slipping",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "shades_slip_down_reveals_terrified_wide_eyes"
+            },
+            {
+              "at": 0.55,
+              "beat": "frantic_windmill_arms_legs_flailing"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "grid_skyscraper",
+          "motion": "rapid_upward_rush_falling_illusion"
+        },
+        {
+          "id": "dark_shades",
+          "motion": "tilted_loose_down_nose"
+        }
+      ],
+      "spokenText": "Wait— that's not flying. That's FALLING.",
+      "sfxCues": [
+        {
+          "at": 0.08,
+          "sfx": "cartoon_slide_whistle_down",
+          "gain": 0.85,
+          "desc": "Classic downward falling whistle"
+        },
+        {
+          "at": 1.65,
+          "sfx": "panic_bass_drop",
+          "gain": 0.78,
+          "desc": "Sharp impact punch on FALLING"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S15",
+      "act": 3,
+      "startFrame": 1092,
+      "endFrame": 1188,
+      "durationSec": 4.0,
+      "set": "city_street",
+      "lightingMood": "sunny_pastel_street",
+      "camera": {
+        "cameraStyle": "bounce_recoil",
+        "aperture": 0.03,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.45,
+              -3.65,
+              1.38
+            ],
+            "out"
+          ],
+          [
+            0.45,
+            [
+              0.22,
+              -3.15,
+              1.05
+            ],
+            "bounce"
+          ],
+          [
+            1.6,
+            [
+              -0.15,
+              -2.75,
+              1.18
+            ],
+            "smooth"
+          ],
+          [
+            4.0,
+            [
+              -0.1,
+              -2.55,
+              1.15
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.25,
+              1.05
+            ],
+            "out"
+          ],
+          [
+            0.45,
+            [
+              0.0,
+              0.25,
+              0.92
+            ],
+            "bounce"
+          ],
+          [
+            4.0,
+            [
+              0.0,
+              0.15,
+              0.95
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            50.0,
+            "out"
+          ],
+          [
+            0.45,
+            45.0,
+            "bounce"
+          ],
+          [
+            4.0,
+            42.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -0.36,
+            0.05,
+            0.78
+          ],
+          "rot": [
+            0,
+            0,
+            -14
+          ],
+          "expr": "shocked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "slams_into_mattress_pile_big_recoil"
+            },
+            {
+              "at": 1.3,
+              "beat": "dazed_situp_sparkling_left_cheek"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.48,
+            0.08,
+            0.78
+          ],
+          "rot": [
+            0,
+            0,
+            22
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.15,
+              "beat": "lands_neatly_on_feet_wipes_polisher"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "bounce_truck",
+          "motion": "suspension_bounce_settle"
+        },
+        {
+          "id": "sign_bounce_mike",
+          "texture": "sign_bounce_mike.png",
+          "motion": "attached_to_truck_side"
+        },
+        {
+          "id": "sparkle_cheek",
+          "motion": "glint_star_flash_on_hero_left_side"
+        }
+      ],
+      "spokenText": "You slam onto Bounce Mike's mattresses— somehow your left side's sparkling clean.",
+      "sfxCues": [
+        {
+          "at": 0.18,
+          "sfx": "mattress_boing_thud",
+          "gain": 0.92,
+          "desc": "Huge bouncy spring boing + padded thud"
+        },
+        {
+          "at": 2.45,
+          "sfx": "sparkle_ding",
+          "gain": 0.78,
+          "desc": "Shining tooth sparkle ping on left side"
+        }
+      ],
+      "musicState": "house_build"
+    },
+    {
+      "id": "S16",
+      "act": 4,
+      "startFrame": 1188,
+      "endFrame": 1272,
+      "durationSec": 3.5,
+      "set": "city_street",
+      "lightingMood": "eclipse_dark_city",
+      "camera": {
+        "cameraStyle": "tilt_up_dread",
+        "aperture": 0.02,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.15,
+              -4.35,
+              0.85
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.05,
+              -4.55,
+              0.72
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              2.5,
+              1.45
+            ],
+            "smooth"
+          ],
+          [
+            1.6,
+            [
+              0.0,
+              4.2,
+              3.85
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.0,
+              4.2,
+              4.35
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            52.0,
+            "smooth"
+          ],
+          [
+            3.5,
+            58.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -0.55,
+            -0.85,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -160
+          ],
+          "expr": "shocked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "stares_up_in_awe_silhouette"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.62,
+            -0.75,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            162
+          ],
+          "expr": "wide",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "drops_jaw_adjusts_glasses"
+            }
+          ]
+        },
+        {
+          "id": "crowd_1",
+          "role": "CROWD",
+          "pos": [
+            -1.55,
+            0.95,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -170
+          ],
+          "expr": "shocked",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "points_skyward"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "giant_toothbrush",
+          "motion": "slow_menacing_descent_with_cyan_whitening_beams"
+        },
+        {
+          "id": "whitening_beam_cones",
+          "motion": "volumetric_sweep_over_street"
+        }
+      ],
+      "spokenText": "Then the sky turns dark. A giant toothbrush descends.",
+      "sfxCues": [
+        {
+          "at": 0.08,
+          "sfx": "eclipse_bass_drop",
+          "gain": 0.95,
+          "desc": "Ominous sky-darkening sub bass drop"
+        },
+        {
+          "at": 1.35,
+          "sfx": "mothership_brush_hum",
+          "gain": 0.8,
+          "desc": "Massive electric toothbrush sci-fi drone hum"
+        }
+      ],
+      "musicState": "eclipse_tension"
+    },
+    {
+      "id": "S17",
+      "act": 4,
+      "startFrame": 1272,
+      "endFrame": 1344,
+      "durationSec": 3.0,
+      "set": "city_street",
+      "lightingMood": "eclipse_dark_city",
+      "camera": {
+        "cameraStyle": "rapid_gag_snap",
+        "aperture": 0.04,
+        "atKeys": [
+          [
+            0.0,
+            [
+              -1.15,
+              -2.05,
+              0.98
+            ],
+            "snap"
+          ],
+          [
+            0.95,
+            [
+              -1.1,
+              -1.95,
+              0.98
+            ],
+            "snap"
+          ],
+          [
+            1.05,
+            [
+              0.05,
+              -1.85,
+              0.62
+            ],
+            "snap"
+          ],
+          [
+            1.95,
+            [
+              0.02,
+              -1.78,
+              0.62
+            ],
+            "snap"
+          ],
+          [
+            2.05,
+            [
+              1.15,
+              -2.15,
+              1.85
+            ],
+            "snap"
+          ],
+          [
+            3.0,
+            [
+              1.1,
+              -2.05,
+              1.85
+            ],
+            "snap"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              -1.15,
+              0.25,
+              0.96
+            ],
+            "snap"
+          ],
+          [
+            0.95,
+            [
+              -1.15,
+              0.25,
+              0.96
+            ],
+            "snap"
+          ],
+          [
+            1.05,
+            [
+              0.0,
+              0.15,
+              0.45
+            ],
+            "snap"
+          ],
+          [
+            1.95,
+            [
+              0.0,
+              0.15,
+              0.45
+            ],
+            "snap"
+          ],
+          [
+            2.05,
+            [
+              1.15,
+              0.25,
+              1.85
+            ],
+            "snap"
+          ],
+          [
+            3.0,
+            [
+              1.15,
+              0.25,
+              1.85
+            ],
+            "snap"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            38.0,
+            "snap"
+          ],
+          [
+            1.05,
+            36.0,
+            "snap"
+          ],
+          [
+            2.05,
+            36.0,
+            "snap"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "grandma",
+          "role": "GRANDMA",
+          "pos": [
+            -1.15,
+            0.25,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -5
+          ],
+          "expr": "happy",
+          "outfit": "blinding_veneers",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "blinding_white_denture_flash"
+            }
+          ]
+        },
+        {
+          "id": "pink_dog",
+          "role": "DOG",
+          "pos": [
+            0.0,
+            0.15,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "expr": "happy",
+          "outfit": "blinding_veneers",
+          "actionBeats": [
+            {
+              "at": 1.05,
+              "beat": "giant_glowing_hollywood_teeth_grin"
+            }
+          ]
+        },
+        {
+          "id": "pigeon",
+          "role": "PIGEON",
+          "pos": [
+            1.15,
+            0.25,
+            1.68
+          ],
+          "rot": [
+            0,
+            0,
+            12
+          ],
+          "expr": "happy",
+          "outfit": "blinding_veneers",
+          "actionBeats": [
+            {
+              "at": 2.05,
+              "beat": "perched_on_wire_sparkling_teeth"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "whitening_beam_cones",
+          "motion": "flash_pulses_on_each_cut"
+        },
+        {
+          "id": "sparkle_bursts",
+          "motion": "blinding_star_flashes"
+        }
+      ],
+      "spokenText": "Blinding veneers hit grandma, the dogs, even the pigeons.",
+      "sfxCues": [
+        {
+          "at": 0.18,
+          "sfx": "laser_sparkle_ding",
+          "gain": 0.8,
+          "desc": "Grandma blinding veneer ding"
+        },
+        {
+          "at": 1.08,
+          "sfx": "laser_sparkle_ding",
+          "gain": 0.82,
+          "desc": "Pink dog blinding veneer ding"
+        },
+        {
+          "at": 2.08,
+          "sfx": "laser_sparkle_ding",
+          "gain": 0.86,
+          "desc": "Pigeon blinding veneer ding + coo"
+        }
+      ],
+      "musicState": "eclipse_tension"
+    },
+    {
+      "id": "S18",
+      "act": 4,
+      "startFrame": 1344,
+      "endFrame": 1416,
+      "durationSec": 3.0,
+      "set": "space_flight",
+      "lightingMood": "deep_space_neon",
+      "camera": {
+        "cameraStyle": "bristle_rocket_chase",
+        "aperture": 0.025,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.95,
+              -3.55,
+              0.65
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              0.45,
+              -2.75,
+              0.35
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.85,
+              0.55
+            ],
+            "smooth"
+          ],
+          [
+            3.0,
+            [
+              0.0,
+              2.25,
+              0.65
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            54.0,
+            "smooth"
+          ],
+          [
+            3.0,
+            50.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -0.32,
+            0.12,
+            0.55
+          ],
+          "rot": [
+            -38,
+            12,
+            -12
+          ],
+          "expr": "shocked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "clinging_desperately_to_vibrating_bristles"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.38,
+            0.25,
+            0.42
+          ],
+          "rot": [
+            -34,
+            -8,
+            14
+          ],
+          "expr": "wide",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "one_hand_on_bristles_other_on_glasses"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "giant_toothbrush",
+          "motion": "rocket_ascent_vibrate_with_mint_foam_trail"
+        },
+        {
+          "id": "sign_exit_space",
+          "texture": "sign_exit_space.png",
+          "motion": "airlock_gate_approaching"
+        },
+        {
+          "id": "earth_sphere",
+          "texture": "earth_map.png",
+          "mesh": "unit_sphere_uv.obj",
+          "motion": "slow_rotation_below"
+        }
+      ],
+      "spokenText": "You grab the bristles and ride straight into deep space.",
+      "sfxCues": [
+        {
+          "at": 0.05,
+          "sfx": "rocket_bristle_whoosh",
+          "gain": 0.88,
+          "desc": "High-speed vibrating electric toothbrush rocket"
+        },
+        {
+          "at": 1.8,
+          "sfx": "sci_fi_airlock_beep",
+          "gain": 0.65,
+          "desc": "Airlock portal open chime"
+        }
+      ],
+      "musicState": "space_lair_synth"
+    },
+    {
+      "id": "S19",
+      "act": 4,
+      "startFrame": 1416,
+      "endFrame": 1512,
+      "durationSec": 4.0,
+      "set": "space_lair",
+      "lightingMood": "deep_space_neon",
+      "camera": {
+        "cameraStyle": "slow_villain_reveal",
+        "aperture": 0.035,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              -4.35,
+              1.45
+            ],
+            "smooth"
+          ],
+          [
+            1.85,
+            [
+              0.0,
+              -2.95,
+              1.25
+            ],
+            "smooth"
+          ],
+          [
+            2.0,
+            [
+              0.0,
+              -1.78,
+              1.22
+            ],
+            "snap"
+          ],
+          [
+            4.0,
+            [
+              0.0,
+              -1.56,
+              1.2
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              1.85,
+              1.25
+            ],
+            "smooth"
+          ],
+          [
+            1.85,
+            [
+              0.0,
+              1.25,
+              1.15
+            ],
+            "smooth"
+          ],
+          [
+            2.0,
+            [
+              0.0,
+              0.95,
+              1.15
+            ],
+            "snap"
+          ],
+          [
+            4.0,
+            [
+              0.0,
+              0.92,
+              1.14
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            50.0,
+            "smooth"
+          ],
+          [
+            1.85,
+            44.0,
+            "smooth"
+          ],
+          [
+            2.0,
+            38.0,
+            "snap"
+          ],
+          [
+            4.0,
+            35.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "villain",
+          "role": "VILLAIN",
+          "pos": [
+            0.0,
+            0.95,
+            0.35
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "expr": "angry",
+          "outfit": "purple_suit_visor_removable",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "purple_throne_spins_180_to_face_camera"
+            },
+            {
+              "at": 1.35,
+              "beat": "lifts_glowing_red_eye_visor_reveals_old_pediatric_dentist"
+            },
+            {
+              "at": 2.15,
+              "beat": "holds_up_gold_framed_no_cavities_2014_photo"
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -0.95,
+            -1.25,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -155
+          ],
+          "expr": "shocked",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "foreground_left_stunned"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.95,
+            -1.25,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            155
+          ],
+          "expr": "wide",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "foreground_right_gasp"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "villain_throne",
+          "motion": "slow_dramatic_spin_180"
+        },
+        {
+          "id": "neon_portal_ring",
+          "motion": "magenta_red_glow_pulse"
+        },
+        {
+          "id": "earth_sphere",
+          "texture": "earth_map.png",
+          "mesh": "unit_sphere_uv.obj",
+          "motion": "slow_spin_through_portal"
+        },
+        {
+          "id": "sign_space_motto",
+          "texture": "sign_space_motto.png",
+          "motion": "emissive_neon_above_portal"
+        },
+        {
+          "id": "photo_no_cavities",
+          "texture": "photo_no_cavities.png",
+          "motion": "raised_in_villain_hand"
+        }
+      ],
+      "spokenText": "There he is— your childhood dentist! Who's been scaling your plaque?",
+      "sfxCues": [
+        {
+          "at": 0.1,
+          "sfx": "throne_swivel_hum",
+          "gain": 0.72,
+          "desc": "Slow menacing swivel chair rotation"
+        },
+        {
+          "at": 1.38,
+          "sfx": "visor_lift_hiss",
+          "gain": 0.75,
+          "desc": "Metallic visor lift + dramatic synth sting"
+        },
+        {
+          "at": 2.0,
+          "sfx": "vine_boom_reveal",
+          "gain": 0.88,
+          "desc": "Big shock boom revealing childhood dentist"
+        }
+      ],
+      "musicState": "space_lair_synth"
+    },
+    {
+      "id": "S20",
+      "act": 4,
+      "startFrame": 1512,
+      "endFrame": 1608,
+      "durationSec": 4.0,
+      "set": "space_lair",
+      "lightingMood": "deep_space_neon",
+      "camera": {
+        "cameraStyle": "melodrama_trio_push",
+        "aperture": 0.03,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              -3.55,
+              1.18
+            ],
+            "smooth"
+          ],
+          [
+            2.1,
+            [
+              0.0,
+              -2.55,
+              1.12
+            ],
+            "smooth"
+          ],
+          [
+            2.75,
+            [
+              0.65,
+              -3.25,
+              1.25
+            ],
+            "snap"
+          ],
+          [
+            4.0,
+            [
+              0.22,
+              -4.15,
+              1.35
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.55,
+              1.05
+            ],
+            "smooth"
+          ],
+          [
+            2.1,
+            [
+              0.0,
+              0.55,
+              1.02
+            ],
+            "smooth"
+          ],
+          [
+            2.75,
+            [
+              0.0,
+              2.2,
+              1.15
+            ],
+            "snap"
+          ],
+          [
+            4.0,
+            [
+              0.0,
+              3.1,
+              1.25
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            46.0,
+            "smooth"
+          ],
+          [
+            2.1,
+            40.0,
+            "smooth"
+          ],
+          [
+            4.0,
+            52.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            -0.52,
+            0.25,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -22
+          ],
+          "expr": "crying",
+          "outfit": "lead_vest_shades_cape",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "confesses_sobbing_one_cleaning"
+            },
+            {
+              "at": 1.6,
+              "beat": "zero_g_three_way_hug"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            0.52,
+            0.25,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            22
+          ],
+          "expr": "crying",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.72,
+              "beat": "gasps_one_cleaning_then_sobs"
+            },
+            {
+              "at": 1.6,
+              "beat": "zero_g_three_way_hug"
+            }
+          ]
+        },
+        {
+          "id": "villain",
+          "role": "VILLAIN",
+          "pos": [
+            0.0,
+            0.58,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "expr": "crying",
+          "outfit": "purple_suit_no_visor",
+          "actionBeats": [
+            {
+              "at": 1.15,
+              "beat": "breaks_down_crying_joins_hug"
+            },
+            {
+              "at": 2.65,
+              "beat": "flips_wall_switch_to_unclean"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "floating_teardrops",
+          "motion": "zero_g_bob_upward_around_trio"
+        },
+        {
+          "id": "switch_clean_unclean",
+          "texture": "switch_clean_unclean.png",
+          "motion": "lever_flips_down_to_unclean"
+        },
+        {
+          "id": "earth_sphere",
+          "texture": "earth_map.png",
+          "mesh": "unit_sphere_uv.obj",
+          "motion": "giant_sparkling_braces_snap_on"
+        },
+        {
+          "id": "earth_braces",
+          "motion": "metallic_snap_clamp_sparkle"
+        },
+        {
+          "id": "sign_space_motto",
+          "texture": "sign_space_motto.png",
+          "motion": "emissive_neon"
+        }
+      ],
+      "spokenText": "One cleaning! ONE CLEANING?! Everyone cries. Earth gets braces.",
+      "sfxCues": [
+        {
+          "at": 0.78,
+          "sfx": "dramatic_gasp_boom",
+          "gain": 0.78,
+          "desc": "Soap-opera betrayal hit on ONE CLEANING"
+        },
+        {
+          "at": 1.45,
+          "sfx": "teardrop_bloop_trio",
+          "gain": 0.72,
+          "desc": "Bouncy zero-G cartoon teardrop bloops"
+        },
+        {
+          "at": 2.7,
+          "sfx": "heavy_switch_clunk",
+          "gain": 0.85,
+          "desc": "Clunky industrial switch flipped to UN-CLEAN"
+        },
+        {
+          "at": 3.15,
+          "sfx": "metal_braces_snap_ding",
+          "gain": 0.9,
+          "desc": "Giant cartoon braces clang + sparkle on Earth"
+        }
+      ],
+      "musicState": "space_lair_synth"
+    },
+    {
+      "id": "S21",
+      "act": 5,
+      "startFrame": 1608,
+      "endFrame": 1716,
+      "durationSec": 4.5,
+      "set": "dentist_office",
+      "lightingMood": "warm_teal_office",
+      "camera": {
+        "cameraStyle": "snap_back_ecu",
+        "aperture": 0.045,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.05,
+              -2.02,
+              1.15
+            ],
+            "snap"
+          ],
+          [
+            1.2,
+            [
+              0.14,
+              -2.35,
+              1.14
+            ],
+            "smooth"
+          ],
+          [
+            3.1,
+            [
+              0.08,
+              -2.08,
+              1.12
+            ],
+            "smooth"
+          ],
+          [
+            4.5,
+            [
+              0.12,
+              -2.28,
+              1.04
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.14,
+              1.08
+            ],
+            "snap"
+          ],
+          [
+            1.2,
+            [
+              -0.08,
+              0.12,
+              1.08
+            ],
+            "smooth"
+          ],
+          [
+            4.5,
+            [
+              0.05,
+              0.1,
+              0.92
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            40.0,
+            "snap"
+          ],
+          [
+            1.2,
+            42.0,
+            "smooth"
+          ],
+          [
+            3.1,
+            37.0,
+            "smooth"
+          ],
+          [
+            4.5,
+            40.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            0.15,
+            0.34
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "expr": "chipmunk",
+          "outfit": "lead_vest_no_shades_cotton_cheeks",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "blinks_awake_puffed_cotton_cheeks"
+            },
+            {
+              "at": 1.8,
+              "beat": "polite_thumbs_up_nod_muffled_smile"
+            },
+            {
+              "at": 3.45,
+              "beat": "sadly_hands_over_480_dollar_bill"
+            }
+          ]
+        },
+        {
+          "id": "dr_rinse",
+          "role": "DENTIST",
+          "pos": [
+            -0.62,
+            -0.35,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -28
+          ],
+          "expr": "happy",
+          "outfit": "white_coat_glasses",
+          "actionBeats": [
+            {
+              "at": 0.25,
+              "beat": "shoves_red_no_refunds_mirror_into_foreground"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "mirror_no_refunds",
+          "texture": "mirror_no_refunds.png",
+          "motion": "held_prominently_foreground_frame"
+        },
+        {
+          "id": "cash_480",
+          "texture": "cash_480.png",
+          "motion": "handed_from_hero_to_dentist"
+        },
+        {
+          "id": "dental_chair",
+          "motion": "static"
+        },
+        {
+          "id": "sign_bright_bite",
+          "texture": "sign_bright_bite.png",
+          "motion": "static_wall"
+        }
+      ],
+      "spokenText": "Snap back. You like it? Mm-hmm, looks perfect! That's four eighty.",
+      "sfxCues": [
+        {
+          "at": 0.02,
+          "sfx": "record_scratch_stop",
+          "gain": 0.96,
+          "desc": "Hard vinyl record scratch snapping back to reality"
+        },
+        {
+          "at": 3.5,
+          "sfx": "cash_crisp_snap",
+          "gain": 0.85,
+          "desc": "Crisp paper banknote snap + register ka-ching"
+        }
+      ],
+      "musicState": "record_scratch_stop"
+    },
+    {
+      "id": "S22",
+      "act": 5,
+      "startFrame": 1716,
+      "endFrame": 1800,
+      "durationSec": 3.5,
+      "set": "dentist_exterior",
+      "lightingMood": "sunny_pastel_street",
+      "camera": {
+        "cameraStyle": "sad_pullback",
+        "aperture": 0.035,
+        "atKeys": [
+          [
+            0.0,
+            [
+              0.95,
+              -2.55,
+              1.05
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              1.85,
+              -4.35,
+              1.48
+            ],
+            "smooth"
+          ]
+        ],
+        "lookKeys": [
+          [
+            0.0,
+            [
+              0.0,
+              0.15,
+              0.78
+            ],
+            "smooth"
+          ],
+          [
+            3.5,
+            [
+              0.0,
+              0.65,
+              1.15
+            ],
+            "smooth"
+          ]
+        ],
+        "fovKeys": [
+          [
+            0.0,
+            40.0,
+            "smooth"
+          ],
+          [
+            3.5,
+            48.0,
+            "smooth"
+          ]
+        ]
+      },
+      "characters": [
+        {
+          "id": "hero",
+          "role": "HERO",
+          "pos": [
+            0.0,
+            0.15,
+            0.24
+          ],
+          "rot": [
+            0,
+            0,
+            -32
+          ],
+          "expr": "crying",
+          "outfit": "hoodie_puffy_cheeks",
+          "actionBeats": [
+            {
+              "at": 0.0,
+              "beat": "curled_in_tiny_red_convertible_sobbing"
+            },
+            {
+              "at": 1.6,
+              "beat": "gentle_steering_wheel_slump_tears_stream"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "red_convertible",
+          "motion": "parked_idle_subtle_engine_shudder"
+        },
+        {
+          "id": "floating_teardrops",
+          "motion": "cartoon_cry_arcs"
+        },
+        {
+          "id": "sign_bright_bite",
+          "texture": "sign_bright_bite.png",
+          "motion": "static_exterior_facade"
+        }
+      ],
+      "spokenText": "And now you're sobbing in a tiny red convertible outside.",
+      "sfxCues": [
+        {
+          "at": 0.35,
+          "sfx": "teardrop_bloop_soft",
+          "gain": 0.6,
+          "desc": "Soft lonely teardrop bloop"
+        },
+        {
+          "at": 2.3,
+          "sfx": "sad_car_horn",
+          "gain": 0.78,
+          "desc": "Pathetic tiny beep-beep car horn button tag"
+        }
+      ],
+      "musicState": "sad_outro"
+    }
+  ]
+}

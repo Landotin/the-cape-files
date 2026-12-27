@@ -1,0 +1,1270 @@
+{
+  "episode": "geeked-dentist",
+  "style": "fried_gary_kinetic_lower_third",
+  "fps": 24,
+  "duration": 75.0,
+  "palette": {
+    "white": "#FFFFFF",
+    "yellow": "#FFE033",
+    "red": "#FF2A2A",
+    "outline": "#0B0B0F"
+  },
+  "cues": [
+    {
+      "shotId": "S01",
+      "start": 0.0,
+      "end": 1.35,
+      "words": [
+        {
+          "text": "you're",
+          "color": "white"
+        },
+        {
+          "text": "so",
+          "color": "white"
+        },
+        {
+          "text": "BLASTED",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S01",
+      "start": 1.35,
+      "end": 2.75,
+      "words": [
+        {
+          "text": "on",
+          "color": "white"
+        },
+        {
+          "text": "laughing",
+          "color": "yellow"
+        },
+        {
+          "text": "gas",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S01",
+      "start": 2.75,
+      "end": 4.0,
+      "words": [
+        {
+          "text": "in",
+          "color": "white"
+        },
+        {
+          "text": "this",
+          "color": "white"
+        },
+        {
+          "text": "red",
+          "color": "white"
+        },
+        {
+          "text": "chair",
+          "color": "white"
+        },
+        {
+          "text": "right",
+          "color": "white"
+        },
+        {
+          "text": "now,",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S02",
+      "start": 4.0,
+      "end": 5.3,
+      "words": [
+        {
+          "text": "he",
+          "color": "white"
+        },
+        {
+          "text": "straps",
+          "color": "white"
+        },
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "HEAVY",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S02",
+      "start": 5.3,
+      "end": 6.45,
+      "words": [
+        {
+          "text": "lead",
+          "color": "yellow"
+        },
+        {
+          "text": "apron",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S02",
+      "start": 6.45,
+      "end": 7.5,
+      "words": [
+        {
+          "text": "and",
+          "color": "white"
+        },
+        {
+          "text": "shades",
+          "color": "yellow"
+        },
+        {
+          "text": "on",
+          "color": "yellow"
+        },
+        {
+          "text": "you—",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S03",
+      "start": 7.5,
+      "end": 8.85,
+      "words": [
+        {
+          "text": "so",
+          "color": "yellow"
+        },
+        {
+          "text": "how's",
+          "color": "yellow"
+        },
+        {
+          "text": "the",
+          "color": "yellow"
+        },
+        {
+          "text": "flossing?",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S03",
+      "start": 8.85,
+      "end": 10.05,
+      "words": [
+        {
+          "text": "SAVING",
+          "color": "red"
+        },
+        {
+          "text": "LIVES!",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S03",
+      "start": 10.05,
+      "end": 11.0,
+      "words": [
+        {
+          "text": "okay,",
+          "color": "yellow"
+        },
+        {
+          "text": "rinse.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S04",
+      "start": 11.0,
+      "end": 12.1,
+      "words": [
+        {
+          "text": "you",
+          "color": "white"
+        },
+        {
+          "text": "STRUT",
+          "color": "red"
+        },
+        {
+          "text": "straight",
+          "color": "white"
+        },
+        {
+          "text": "out,",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S04",
+      "start": 12.1,
+      "end": 13.1,
+      "words": [
+        {
+          "text": "lead",
+          "color": "yellow"
+        },
+        {
+          "text": "vest",
+          "color": "yellow"
+        },
+        {
+          "text": "billowing",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S04",
+      "start": 13.1,
+      "end": 14.0,
+      "words": [
+        {
+          "text": "like",
+          "color": "white"
+        },
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "real",
+          "color": "white"
+        },
+        {
+          "text": "CAPE.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S05",
+      "start": 14.0,
+      "end": 15.05,
+      "words": [
+        {
+          "text": "FIRST",
+          "color": "yellow"
+        },
+        {
+          "text": "mission:",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S05",
+      "start": 15.05,
+      "end": 16.1,
+      "words": [
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "TICKING",
+          "color": "red"
+        },
+        {
+          "text": "bomb",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S05",
+      "start": 16.1,
+      "end": 17.0,
+      "words": [
+        {
+          "text": "in",
+          "color": "white"
+        },
+        {
+          "text": "that",
+          "color": "white"
+        },
+        {
+          "text": "treehouse.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S06",
+      "start": 17.0,
+      "end": 18.25,
+      "words": [
+        {
+          "text": "you",
+          "color": "white"
+        },
+        {
+          "text": "climb",
+          "color": "white"
+        },
+        {
+          "text": "up—",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S06",
+      "start": 18.25,
+      "end": 19.45,
+      "words": [
+        {
+          "text": "it's",
+          "color": "white"
+        },
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "grumpy",
+          "color": "yellow"
+        },
+        {
+          "text": "cat's",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S06",
+      "start": 19.45,
+      "end": 20.5,
+      "words": [
+        {
+          "text": "microwave",
+          "color": "white"
+        },
+        {
+          "text": "LASAGNA.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S07",
+      "start": 20.5,
+      "end": 21.65,
+      "words": [
+        {
+          "text": "he's",
+          "color": "white"
+        },
+        {
+          "text": "in",
+          "color": "white"
+        },
+        {
+          "text": "pajamas,",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S07",
+      "start": 21.65,
+      "end": 22.6,
+      "words": [
+        {
+          "text": "staring",
+          "color": "white"
+        },
+        {
+          "text": "DEAD",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S07",
+      "start": 22.6,
+      "end": 23.5,
+      "words": [
+        {
+          "text": "inside",
+          "color": "white"
+        },
+        {
+          "text": "his",
+          "color": "white"
+        },
+        {
+          "text": "kitchen.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S08",
+      "start": 23.5,
+      "end": 24.6,
+      "words": [
+        {
+          "text": "SECOND",
+          "color": "yellow"
+        },
+        {
+          "text": "mission:",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S08",
+      "start": 24.6,
+      "end": 25.85,
+      "words": [
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "RUNAWAY",
+          "color": "red"
+        },
+        {
+          "text": "yellow",
+          "color": "yellow"
+        },
+        {
+          "text": "van",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S08",
+      "start": 25.85,
+      "end": 27.0,
+      "words": [
+        {
+          "text": "down",
+          "color": "white"
+        },
+        {
+          "text": "the",
+          "color": "white"
+        },
+        {
+          "text": "hill.",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S09",
+      "start": 27.0,
+      "end": 28.05,
+      "words": [
+        {
+          "text": "one",
+          "color": "white"
+        },
+        {
+          "text": "palm",
+          "color": "yellow"
+        },
+        {
+          "text": "out—",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S09",
+      "start": 28.05,
+      "end": 28.9,
+      "words": [
+        {
+          "text": "it",
+          "color": "white"
+        },
+        {
+          "text": "STOPS.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S09",
+      "start": 28.9,
+      "end": 30.0,
+      "words": [
+        {
+          "text": "bro,",
+          "color": "white"
+        },
+        {
+          "text": "that's",
+          "color": "white"
+        },
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "crosswalk.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S10",
+      "start": 30.0,
+      "end": 31.35,
+      "words": [
+        {
+          "text": "the",
+          "color": "white"
+        },
+        {
+          "text": "crowd",
+          "color": "white"
+        },
+        {
+          "text": "goes",
+          "color": "white"
+        },
+        {
+          "text": "WILD!",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S10",
+      "start": 31.35,
+      "end": 33.0,
+      "words": [
+        {
+          "text": "open",
+          "color": "yellow"
+        },
+        {
+          "text": "wide",
+          "color": "yellow"
+        },
+        {
+          "text": "for",
+          "color": "yellow"
+        },
+        {
+          "text": "me.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S11",
+      "start": 33.0,
+      "end": 34.25,
+      "words": [
+        {
+          "text": "next,",
+          "color": "white"
+        },
+        {
+          "text": "you",
+          "color": "white"
+        },
+        {
+          "text": "LAUNCH",
+          "color": "red"
+        },
+        {
+          "text": "off",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S11",
+      "start": 34.25,
+      "end": 36.0,
+      "words": [
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "very,",
+          "color": "white"
+        },
+        {
+          "text": "very",
+          "color": "white"
+        },
+        {
+          "text": "tall",
+          "color": "yellow"
+        },
+        {
+          "text": "building.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S12",
+      "start": 36.0,
+      "end": 37.35,
+      "words": [
+        {
+          "text": "past",
+          "color": "white"
+        },
+        {
+          "text": "floor",
+          "color": "white"
+        },
+        {
+          "text": "FORTY—",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S12",
+      "start": 37.35,
+      "end": 38.45,
+      "words": [
+        {
+          "text": "even",
+          "color": "white"
+        },
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "pigeon",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S12",
+      "start": 38.45,
+      "end": 39.5,
+      "words": [
+        {
+          "text": "stares",
+          "color": "white"
+        },
+        {
+          "text": "in",
+          "color": "white"
+        },
+        {
+          "text": "SHOCK.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S13",
+      "start": 39.5,
+      "end": 40.75,
+      "words": [
+        {
+          "text": "past",
+          "color": "white"
+        },
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "studio",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S13",
+      "start": 40.75,
+      "end": 41.9,
+      "words": [
+        {
+          "text": "literally",
+          "color": "white"
+        },
+        {
+          "text": "animating",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S13",
+      "start": 41.9,
+      "end": 43.0,
+      "words": [
+        {
+          "text": "THIS",
+          "color": "yellow"
+        },
+        {
+          "text": "exact",
+          "color": "white"
+        },
+        {
+          "text": "video.",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S14",
+      "start": 43.0,
+      "end": 43.8,
+      "words": [
+        {
+          "text": "WAIT—",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S14",
+      "start": 43.8,
+      "end": 44.7,
+      "words": [
+        {
+          "text": "that's",
+          "color": "white"
+        },
+        {
+          "text": "not",
+          "color": "white"
+        },
+        {
+          "text": "flying.",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S14",
+      "start": 44.7,
+      "end": 45.5,
+      "words": [
+        {
+          "text": "that's",
+          "color": "white"
+        },
+        {
+          "text": "FALLING.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S15",
+      "start": 45.5,
+      "end": 47.05,
+      "words": [
+        {
+          "text": "you",
+          "color": "white"
+        },
+        {
+          "text": "slam",
+          "color": "white"
+        },
+        {
+          "text": "onto",
+          "color": "white"
+        },
+        {
+          "text": "Bounce",
+          "color": "yellow"
+        },
+        {
+          "text": "Mike's—",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S15",
+      "start": 47.05,
+      "end": 48.25,
+      "words": [
+        {
+          "text": "somehow",
+          "color": "white"
+        },
+        {
+          "text": "your",
+          "color": "white"
+        },
+        {
+          "text": "left",
+          "color": "white"
+        },
+        {
+          "text": "side's",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S15",
+      "start": 48.25,
+      "end": 49.5,
+      "words": [
+        {
+          "text": "SPARKLING",
+          "color": "yellow"
+        },
+        {
+          "text": "clean.",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S16",
+      "start": 49.5,
+      "end": 50.95,
+      "words": [
+        {
+          "text": "then",
+          "color": "white"
+        },
+        {
+          "text": "the",
+          "color": "white"
+        },
+        {
+          "text": "sky",
+          "color": "white"
+        },
+        {
+          "text": "turns",
+          "color": "white"
+        },
+        {
+          "text": "DARK.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S16",
+      "start": 50.95,
+      "end": 52.0,
+      "words": [
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "GIANT",
+          "color": "yellow"
+        },
+        {
+          "text": "toothbrush",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S16",
+      "start": 52.0,
+      "end": 53.0,
+      "words": [
+        {
+          "text": "DESCENDS.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S17",
+      "start": 53.0,
+      "end": 54.05,
+      "words": [
+        {
+          "text": "blinding",
+          "color": "yellow"
+        },
+        {
+          "text": "veneers",
+          "color": "white"
+        },
+        {
+          "text": "hit",
+          "color": "white"
+        },
+        {
+          "text": "grandma,",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S17",
+      "start": 54.05,
+      "end": 55.0,
+      "words": [
+        {
+          "text": "the",
+          "color": "white"
+        },
+        {
+          "text": "DOGS,",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S17",
+      "start": 55.0,
+      "end": 56.0,
+      "words": [
+        {
+          "text": "even",
+          "color": "white"
+        },
+        {
+          "text": "the",
+          "color": "white"
+        },
+        {
+          "text": "PIGEONS.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S18",
+      "start": 56.0,
+      "end": 57.3,
+      "words": [
+        {
+          "text": "you",
+          "color": "white"
+        },
+        {
+          "text": "grab",
+          "color": "white"
+        },
+        {
+          "text": "the",
+          "color": "white"
+        },
+        {
+          "text": "bristles",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S18",
+      "start": 57.3,
+      "end": 59.0,
+      "words": [
+        {
+          "text": "straight",
+          "color": "white"
+        },
+        {
+          "text": "into",
+          "color": "white"
+        },
+        {
+          "text": "DEEP",
+          "color": "red"
+        },
+        {
+          "text": "SPACE.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S19",
+      "start": 59.0,
+      "end": 60.2,
+      "words": [
+        {
+          "text": "and",
+          "color": "white"
+        },
+        {
+          "text": "there",
+          "color": "white"
+        },
+        {
+          "text": "he",
+          "color": "white"
+        },
+        {
+          "text": "is—",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S19",
+      "start": 60.2,
+      "end": 61.55,
+      "words": [
+        {
+          "text": "your",
+          "color": "white"
+        },
+        {
+          "text": "CHILDHOOD",
+          "color": "yellow"
+        },
+        {
+          "text": "dentist!",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S19",
+      "start": 61.55,
+      "end": 63.0,
+      "words": [
+        {
+          "text": "who's",
+          "color": "yellow"
+        },
+        {
+          "text": "scaling",
+          "color": "yellow"
+        },
+        {
+          "text": "your",
+          "color": "red"
+        },
+        {
+          "text": "PLAQUE?",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S20",
+      "start": 63.0,
+      "end": 63.95,
+      "words": [
+        {
+          "text": "one",
+          "color": "yellow"
+        },
+        {
+          "text": "cleaning!",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S20",
+      "start": 63.95,
+      "end": 65.05,
+      "words": [
+        {
+          "text": "ONE",
+          "color": "red"
+        },
+        {
+          "text": "CLEANING?!",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S20",
+      "start": 65.05,
+      "end": 66.05,
+      "words": [
+        {
+          "text": "everyone",
+          "color": "white"
+        },
+        {
+          "text": "cries.",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S20",
+      "start": 66.05,
+      "end": 67.0,
+      "words": [
+        {
+          "text": "Earth",
+          "color": "white"
+        },
+        {
+          "text": "gets",
+          "color": "white"
+        },
+        {
+          "text": "BRACES.",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S21",
+      "start": 67.0,
+      "end": 67.9,
+      "words": [
+        {
+          "text": "SNAP",
+          "color": "red"
+        },
+        {
+          "text": "back.",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S21",
+      "start": 67.9,
+      "end": 68.9,
+      "words": [
+        {
+          "text": "you",
+          "color": "yellow"
+        },
+        {
+          "text": "like",
+          "color": "yellow"
+        },
+        {
+          "text": "it?",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S21",
+      "start": 68.9,
+      "end": 70.35,
+      "words": [
+        {
+          "text": "mm-hmm,",
+          "color": "yellow"
+        },
+        {
+          "text": "looks",
+          "color": "yellow"
+        },
+        {
+          "text": "perfect!",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S21",
+      "start": 70.35,
+      "end": 71.5,
+      "words": [
+        {
+          "text": "that's",
+          "color": "white"
+        },
+        {
+          "text": "FOUR",
+          "color": "red"
+        },
+        {
+          "text": "EIGHTY.",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S22",
+      "start": 71.5,
+      "end": 73.1,
+      "words": [
+        {
+          "text": "and",
+          "color": "white"
+        },
+        {
+          "text": "now",
+          "color": "white"
+        },
+        {
+          "text": "you're",
+          "color": "white"
+        },
+        {
+          "text": "sobbing",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S22",
+      "start": 73.1,
+      "end": 75.0,
+      "words": [
+        {
+          "text": "in",
+          "color": "white"
+        },
+        {
+          "text": "a",
+          "color": "white"
+        },
+        {
+          "text": "tiny",
+          "color": "white"
+        },
+        {
+          "text": "red",
+          "color": "red"
+        },
+        {
+          "text": "convertible",
+          "color": "red"
+        },
+        {
+          "text": "outside.",
+          "color": "white"
+        }
+      ]
+    }
+  ]
+}
