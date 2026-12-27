@@ -257,6 +257,8 @@ def _emit_face(
     skin_subsurface: float = 0.18,
     brow_y_shift: float = -0.008,
     mouth_z_off: float = -0.145,
+    bloodshot_eyes: bool = False,
+    dental_guard: bool = False,
 ) -> None:
     preset = EXPRESSION_PRESETS.get(expr, EXPRESSION_PRESETS["neutral"])
     hx, hy, hz = head_center
@@ -297,6 +299,8 @@ def _emit_face(
         pupil_list = []
         catch_list = []
         lid_list = []
+        vein_list = []
+        sore_rim_list = []
 
         for sgn, tag in ((-1, "r"), (1, "l")):
             ex = sgn * eye_dx
@@ -327,6 +331,41 @@ def _emit_face(
                 f"sphere({_fmt(catch_r)}, segs=10, rings=6) | scale(1,0.45,1) | move({_fmt(_add(ix, eye_r*0.20))},{_fmt(iy-0.009)},{_fmt(_add(iz, eye_r*0.24))})"
             )
 
+            # Bloodshot red sore-eyes veins, crimson corner blotches, and inflamed eyelid waterlines
+            if bloodshot_eyes and expr != "crying":
+                rv = eye_r + 0.0022
+
+                def _eye_pt(az_deg: float, el_deg: float) -> str:
+                    az = math.radians(az_deg)
+                    el = math.radians(el_deg)
+                    vx = ex + rv * math.cos(el) * math.sin(az)
+                    vy = ey - rv * math.cos(el) * math.cos(az)
+                    vz = ez + rv * math.sin(el)
+                    return f"({_fmt(vx)},{_fmt(vy)},{_fmt(vz)})"
+
+                # Outer & inner crimson inflamed bloodshot corner veins snaking toward iris
+                for side_sgn in (-1, 1):
+                    # Upper-side jagged capillary
+                    vein_list.append(
+                        f"tube([{_eye_pt(side_sgn*56, -4)},{_eye_pt(side_sgn*44, -10)},{_eye_pt(side_sgn*33, -4)},{_eye_pt(side_sgn*23, -8)}], [0.0062,0.0046,0.0036,0.0022], segs=7)"
+                    )
+                    # Lower-side jagged capillary
+                    vein_list.append(
+                        f"tube([{_eye_pt(side_sgn*52, -22)},{_eye_pt(side_sgn*38, -28)},{_eye_pt(side_sgn*26, -20)},{_eye_pt(side_sgn*18, -24)}], [0.0055,0.0042,0.0032,0.0020], segs=7)"
+                    )
+                    # Swollen crimson inner/outer corner patch
+                    vein_list.append(
+                        f"sphere(0.018, segs=10, rings=8) | scale(1.1,0.55,1.25) | move{_eye_pt(side_sgn*52, -12)}"
+                    )
+                # Bottom-center bloodshot streak
+                vein_list.append(
+                    f"tube([{_eye_pt(-12, -38)},{_eye_pt(-3, -28)},{_eye_pt(6, -34)},{_eye_pt(14, -26)}], [0.0040,0.0032,0.0030,0.0022], segs=7)"
+                )
+                # Inflamed sore-eye red waterline rims right around the eye opening
+                sore_rim_list.append(
+                    f"torus({_fmt(eye_r + 0.005)}, 0.0085, segs=22, rings=8) | rot(90,0,0) | scale(1.02,0.85,0.88) | move({_fmt(ex)},{_fmt(ey - eye_r*0.28)},{_fmt(ez - 0.006)})"
+                )
+
             # Heavy curved skin eyelid shells wrapping tightly around sclera!
             r_in = eye_r + 0.0025
             r_out = eye_r + 0.0155
@@ -346,7 +385,12 @@ def _emit_face(
             lid_list.append(ul)
             lid_list.append(ll)
 
-        _emit_part(lines, f"{prefix}_sclera", f"join({', '.join(sclera_list)})", _mat_vinyl("#f9fafc", roughness=0.05, clearcoat=0.92), head_xform)
+        sclera_col = "#f59ca4" if bloodshot_eyes else "#f9fafc"
+        _emit_part(lines, f"{prefix}_sclera", f"join({', '.join(sclera_list)})", _mat_vinyl(sclera_col, roughness=0.05, clearcoat=0.95), head_xform)
+        if vein_list:
+            _emit_part(lines, f"{prefix}_bloodshot", f"join({', '.join(vein_list)})", _mat_vinyl("#d61526", roughness=0.08, clearcoat=0.92), head_xform)
+        if sore_rim_list:
+            _emit_part(lines, f"{prefix}_sore_rims", f"join({', '.join(sore_rim_list)})", _mat_vinyl("#b82c3a", roughness=0.28, clearcoat=0.55), head_xform)
         if expr != "crying":
             _emit_part(lines, f"{prefix}_iris", f"join({', '.join(iris_list)})", _mat_vinyl(iris_color, roughness=0.05, clearcoat=0.95), head_xform)
             _emit_part(lines, f"{prefix}_pupil", f"join({', '.join(pupil_list)})", _mat_vinyl("#09090c", roughness=0.04, clearcoat=0.98), head_xform)
@@ -375,10 +419,54 @@ def _emit_face(
         _emit_part(lines, f"{prefix}_mustache", f"join({stache_l},{stache_r}) | move(0,{_fmt(my)},{_fmt(mz)})", _mat_vinyl(mustache_color, roughness=0.58), head_xform)
 
     # Mouths
-    mouth_kind = "grin" if blinding_teeth else preset["mouth"]
+    mouth_kind = "dental_guard" if dental_guard else ("grin" if blinding_teeth else preset["mouth"])
     my_base = hy - ry + 0.016
     mz_base = hz + mouth_z_off
-    if blinding_teeth:
+    if mouth_kind == "dental_guard":
+        # Dental cheek retractor / lip expander guard (photo-1.jpg!) stretching lips wide over upper+lower teeth
+        mc_y = my_base - 0.012
+        mc_z = mz_base + 0.006
+        # Wide-open dark oral cavity
+        cavity = f"sphere(0.088, segs=20, rings=12) | scale(1.26, 0.42, 0.88) | move(0,{_fmt(mc_y+0.006)},{_fmt(mc_z)})"
+        _emit_part(lines, f"{prefix}_guard_cavity", cavity, _mat_vinyl("#420e16", roughness=0.52), head_xform)
+        # Pink arched upper & lower gums + visible stretched inner lip ring
+        gums = (
+            f"join("
+            f"torus(0.082, 0.017, segs=22, rings=10) | rot(90,0,0) | scale(1.18, 0.65, 0.80) | move(0,{_fmt(mc_y-0.010)},{_fmt(mc_z)}), "
+            f"sphere(0.042, segs=14, rings=10) | scale(1.25, 0.55, 0.52) | move(0,{_fmt(mc_y-0.010)},{_fmt(mc_z-0.028)})"
+            f")"
+        )
+        _emit_part(lines, f"{prefix}_guard_gums_tongue", gums, _mat_vinyl("#e8758a", roughness=0.28, clearcoat=0.45), head_xform)
+        # Full curved upper (7) and lower (6) rows of glossy sculpted 3D white teeth!
+        teeth_parts = []
+        for tx in (-0.069, -0.046, -0.023, 0.0, 0.023, 0.046, 0.069):
+            ty_off = (tx * tx) * 4.5
+            yaw_t = -tx * 220.0
+            teeth_parts.append(
+                f"box(0.0205, 0.024, 0.028, at=(0,0,0)) | bevel(all, 0.0055, segs=2) "
+                f"| rot(0,0,{_fmt(yaw_t)}) | move({_fmt(tx)},{_fmt(mc_y-0.026+ty_off)},{_fmt(mc_z+0.030)})"
+            )
+        for tx in (-0.056, -0.034, -0.011, 0.011, 0.034, 0.056):
+            ty_off = (tx * tx) * 4.5
+            yaw_t = -tx * 220.0
+            teeth_parts.append(
+                f"box(0.0195, 0.022, 0.024, at=(0,0,0)) | bevel(all, 0.0052, segs=2) "
+                f"| rot(0,0,{_fmt(yaw_t)}) | move({_fmt(tx)},{_fmt(mc_y-0.024+ty_off)},{_fmt(mc_z-0.028)})"
+            )
+        _emit_part(lines, f"{prefix}_guard_teeth", f"join({', '.join(teeth_parts)})", _mat_vinyl("#fbfdff", roughness=0.09, clearcoat=0.88), head_xform)
+        # Iconic frosted-white plastic dental cheek retractor / lip expander flange (OptraGate style)
+        outer_ring = f"torus(0.106, 0.021, segs=28, rings=12) | rot(90,0,0) | scale(1.22, 0.58, 0.84) | move(0,{_fmt(mc_y-0.028)},{_fmt(mc_z)})"
+        inner_cuff = f"torus(0.092, 0.013, segs=24, rings=10) | rot(90,0,0) | scale(1.20, 0.88, 0.82) | move(0,{_fmt(mc_y-0.016)},{_fmt(mc_z)})"
+        wing_l = f"sphere(0.044, segs=14, rings=10) | scale(0.75, 0.34, 1.38) | rot(0,0,-24) | move(0.132,{_fmt(mc_y-0.014)},{_fmt(mc_z)})"
+        wing_r = f"sphere(0.044, segs=14, rings=10) | scale(0.75, 0.34, 1.38) | rot(0,0,24) | move(-0.132,{_fmt(mc_y-0.014)},{_fmt(mc_z)})"
+        _emit_part(
+            lines,
+            f"{prefix}_dental_guard",
+            f"join({outer_ring}, {inner_cuff}, {wing_l}, {wing_r})",
+            _mat_vinyl("#edf4fa", roughness=0.18, clearcoat=0.85),
+            head_xform,
+        )
+    elif blinding_teeth:
         # Curved 6-tooth piano-key blinding Hollywood veneer grin!
         backing = f"box(0.174, 0.026, 0.052, at=(0,{_fmt(my_base-0.016)},{_fmt(mz_base+0.004)})) | bevel(all, 0.012, segs=2)"
         _emit_part(lines, f"{prefix}_mouth_blind", backing, _mat_vinyl("#2c0f14", roughness=0.45), head_xform)
@@ -673,6 +761,8 @@ def emit_hero(
     cape_billow: Num = 0,
     tears_float: Num = 0,
     blinding_teeth: bool = False,
+    bloodshot_eyes: bool = True,
+    dental_guard: bool = False,
 ) -> str:
     """Emit the chibi-vinyl Hero character (~1.28m tall, facing -Y)."""
     lines = [f"# --- Hero ({prefix}) expr={expr} ---"]
@@ -824,6 +914,8 @@ def emit_hero(
         ear_stud_color="#f0c84b",
         tears_float=tears_float,
         blinding_teeth=blinding_teeth,
+        bloodshot_eyes=bloodshot_eyes,
+        dental_guard=dental_guard,
     )
 
     # Optional sleek dark charcoal protective X-ray shades

@@ -1,6 +1,6 @@
 {
   "episode": "geeked-dentist",
-  "style": "fried_gary_kinetic_lower_third",
+  "style": "gobas_fried_gary_allcaps_kinetic",
   "fps": 24,
   "duration": 75.0,
   "palette": {
@@ -13,182 +13,232 @@
     {
       "shotId": "S01",
       "start": 0.0,
-      "end": 1.35,
+      "end": 1.143,
       "words": [
         {
-          "text": "you're",
-          "color": "white"
-        },
-        {
-          "text": "so",
-          "color": "white"
-        },
-        {
-          "text": "BLASTED",
+          "text": "GOBAS",
           "color": "red"
+        },
+        {
+          "text": "NANAMAN,",
+          "color": "yellow"
+        },
+        {
+          "text": "PUTANGINA!",
+          "color": "red"
+        },
+        {
+          "text": "PULANG-PULA",
+          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S01",
-      "start": 1.35,
-      "end": 2.75,
+      "start": 1.143,
+      "end": 2.286,
       "words": [
         {
-          "text": "on",
+          "text": "MATA",
           "color": "white"
         },
         {
-          "text": "laughing",
-          "color": "yellow"
+          "text": "MO",
+          "color": "white"
         },
         {
-          "text": "gas",
-          "color": "yellow"
+          "text": "SA",
+          "color": "white"
+        },
+        {
+          "text": "DENTISTA,",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S01",
-      "start": 2.75,
+      "start": 2.286,
+      "end": 3.143,
+      "words": [
+        {
+          "text": "NAKANGANGA",
+          "color": "white"
+        },
+        {
+          "text": "KA",
+          "color": "white"
+        },
+        {
+          "text": "PA",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S01",
+      "start": 3.143,
       "end": 4.0,
       "words": [
         {
-          "text": "in",
+          "text": "SA",
           "color": "white"
         },
         {
-          "text": "this",
-          "color": "white"
+          "text": "MOUTH",
+          "color": "yellow"
         },
         {
-          "text": "red",
-          "color": "white"
-        },
-        {
-          "text": "chair",
-          "color": "white"
-        },
-        {
-          "text": "right",
-          "color": "white"
-        },
-        {
-          "text": "now,",
-          "color": "white"
+          "text": "GUARD!",
+          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S02",
       "start": 4.0,
-      "end": 5.3,
+      "end": 4.933,
       "words": [
         {
-          "text": "he",
+          "text": "NILAGYAN",
           "color": "white"
         },
         {
-          "text": "straps",
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "a",
+          "text": "LANG",
           "color": "white"
         },
         {
-          "text": "HEAVY",
-          "color": "red"
-        }
-      ]
-    },
-    {
-      "shotId": "S02",
-      "start": 5.3,
-      "end": 6.45,
-      "words": [
-        {
-          "text": "lead",
-          "color": "yellow"
-        },
-        {
-          "text": "apron",
+          "text": "NG",
           "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S02",
-      "start": 6.45,
+      "start": 4.933,
+      "end": 5.866,
+      "words": [
+        {
+          "text": "LEAD",
+          "color": "yellow"
+        },
+        {
+          "text": "VEST",
+          "color": "yellow"
+        },
+        {
+          "text": "AT",
+          "color": "white"
+        },
+        {
+          "text": "SHADES",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S02",
+      "start": 5.866,
+      "end": 6.799,
+      "words": [
+        {
+          "text": "NI",
+          "color": "white"
+        },
+        {
+          "text": "DOC,",
+          "color": "white"
+        },
+        {
+          "text": "FEELING",
+          "color": "white"
+        },
+        {
+          "text": "MO",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S02",
+      "start": 6.799,
       "end": 7.5,
       "words": [
         {
-          "text": "and",
+          "text": "SUPERHERO",
+          "color": "yellow"
+        },
+        {
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "shades",
-          "color": "yellow"
-        },
-        {
-          "text": "on",
-          "color": "yellow"
-        },
-        {
-          "text": "you—",
-          "color": "yellow"
+          "text": "NA!",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S03",
       "start": 7.5,
-      "end": 8.85,
+      "end": 8.9,
       "words": [
         {
-          "text": "so",
+          "text": "BOSS,",
           "color": "yellow"
         },
         {
-          "text": "how's",
+          "text": "NAGFO-FLOSS",
           "color": "yellow"
         },
         {
-          "text": "the",
+          "text": "KA",
           "color": "yellow"
         },
         {
-          "text": "flossing?",
+          "text": "BA?",
           "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S03",
-      "start": 8.85,
-      "end": 10.05,
+      "start": 8.9,
+      "end": 9.95,
       "words": [
         {
-          "text": "SAVING",
-          "color": "red"
+          "text": "NAGLILIGTAS",
+          "color": "yellow"
         },
         {
-          "text": "LIVES!",
-          "color": "red"
+          "text": "NG",
+          "color": "yellow"
+        },
+        {
+          "text": "BUHAY!",
+          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S03",
-      "start": 10.05,
+      "start": 9.95,
       "end": 11.0,
       "words": [
         {
-          "text": "okay,",
+          "text": "OKAY,",
           "color": "yellow"
         },
         {
-          "text": "rinse.",
+          "text": "MUMOG",
+          "color": "yellow"
+        },
+        {
+          "text": "MUNA.",
           "color": "yellow"
         }
       ]
@@ -196,64 +246,91 @@
     {
       "shotId": "S04",
       "start": 11.0,
-      "end": 12.1,
+      "end": 11.75,
       "words": [
         {
-          "text": "you",
+          "text": "LUMABAS",
           "color": "white"
         },
         {
-          "text": "STRUT",
-          "color": "red"
-        },
-        {
-          "text": "straight",
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "out,",
+          "text": "NG",
+          "color": "yellow"
+        },
+        {
+          "text": "CLINIC",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S04",
-      "start": 12.1,
-      "end": 13.1,
+      "start": 11.75,
+      "end": 12.5,
       "words": [
         {
-          "text": "lead",
-          "color": "yellow"
+          "text": "NA",
+          "color": "white"
         },
         {
-          "text": "vest",
-          "color": "yellow"
+          "text": "PARANG",
+          "color": "white"
         },
         {
-          "text": "billowing",
+          "text": "MAY",
+          "color": "white"
+        },
+        {
+          "text": "KAPA!",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S04",
-      "start": 13.1,
+      "start": 12.5,
+      "end": 13.25,
+      "words": [
+        {
+          "text": "PERO",
+          "color": "white"
+        },
+        {
+          "text": "SINUNDAN",
+          "color": "white"
+        },
+        {
+          "text": "KA",
+          "color": "white"
+        },
+        {
+          "text": "NI",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S04",
+      "start": 13.25,
       "end": 14.0,
       "words": [
         {
-          "text": "like",
+          "text": "DOC,",
           "color": "white"
         },
         {
-          "text": "a",
+          "text": "HAWAK",
           "color": "white"
         },
         {
-          "text": "real",
+          "text": "PA",
           "color": "white"
         },
         {
-          "text": "CAPE.",
+          "text": "DRILL!",
           "color": "yellow"
         }
       ]
@@ -261,219 +338,274 @@
     {
       "shotId": "S05",
       "start": 14.0,
-      "end": 15.05,
+      "end": 15.091,
       "words": [
         {
-          "text": "FIRST",
-          "color": "yellow"
+          "text": "UNANG",
+          "color": "white"
         },
         {
-          "text": "mission:",
+          "text": "MISYON:",
+          "color": "white"
+        },
+        {
+          "text": "MAY",
+          "color": "white"
+        },
+        {
+          "text": "TUMUTUNOG",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S05",
-      "start": 15.05,
-      "end": 16.1,
+      "start": 15.091,
+      "end": 16.182,
       "words": [
         {
-          "text": "a",
+          "text": "DAW",
           "color": "white"
         },
         {
-          "text": "TICKING",
+          "text": "NA",
+          "color": "white"
+        },
+        {
+          "text": "BOMBA",
           "color": "red"
         },
         {
-          "text": "bomb",
-          "color": "red"
+          "text": "SA",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S05",
-      "start": 16.1,
+      "start": 16.182,
       "end": 17.0,
       "words": [
         {
-          "text": "in",
+          "text": "ITAAS",
           "color": "white"
         },
         {
-          "text": "that",
-          "color": "white"
-        },
-        {
-          "text": "treehouse.",
+          "text": "NG",
           "color": "yellow"
+        },
+        {
+          "text": "PUNO!",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S06",
       "start": 17.0,
-      "end": 18.25,
+      "end": 18.077,
       "words": [
         {
-          "text": "you",
+          "text": "UMAKYAT",
           "color": "white"
         },
         {
-          "text": "climb",
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "up—",
+          "text": "AGAD!",
+          "color": "white"
+        },
+        {
+          "text": "GAGO,",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S06",
+      "start": 18.077,
+      "end": 18.885,
+      "words": [
+        {
+          "text": "MICROWAVE",
+          "color": "yellow"
+        },
+        {
+          "text": "LANG",
+          "color": "white"
+        },
+        {
+          "text": "YAN",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S06",
-      "start": 18.25,
-      "end": 19.45,
+      "start": 18.885,
+      "end": 19.693,
       "words": [
         {
-          "text": "it's",
-          "color": "white"
-        },
-        {
-          "text": "a",
-          "color": "white"
-        },
-        {
-          "text": "grumpy",
+          "text": "NG",
           "color": "yellow"
         },
         {
-          "text": "cat's",
-          "color": "yellow"
+          "text": "PUSA",
+          "color": "white"
+        },
+        {
+          "text": "—",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S06",
-      "start": 19.45,
+      "start": 19.693,
       "end": 20.5,
       "words": [
         {
-          "text": "microwave",
+          "text": "NAG-IINIT",
           "color": "white"
         },
         {
-          "text": "LASAGNA.",
-          "color": "red"
+          "text": "NG",
+          "color": "yellow"
+        },
+        {
+          "text": "LASAGNA!",
+          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S07",
       "start": 20.5,
-      "end": 21.65,
+      "end": 21.591,
       "words": [
         {
-          "text": "he's",
+          "text": "BAHAY",
           "color": "white"
         },
         {
-          "text": "in",
+          "text": "NIYA",
           "color": "white"
         },
         {
-          "text": "pajamas,",
+          "text": "'YAN,",
+          "color": "white"
+        },
+        {
+          "text": "PRE!",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S07",
+      "start": 21.591,
+      "end": 22.682,
+      "words": [
+        {
+          "text": "NAKATAYO",
+          "color": "white"
+        },
+        {
+          "text": "KAYO",
+          "color": "white"
+        },
+        {
+          "text": "SA",
+          "color": "white"
+        },
+        {
+          "text": "KUSINA",
           "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S07",
-      "start": 21.65,
-      "end": 22.6,
-      "words": [
-        {
-          "text": "staring",
-          "color": "white"
-        },
-        {
-          "text": "DEAD",
-          "color": "red"
-        }
-      ]
-    },
-    {
-      "shotId": "S07",
-      "start": 22.6,
+      "start": 22.682,
       "end": 23.5,
       "words": [
         {
-          "text": "inside",
-          "color": "white"
-        },
-        {
-          "text": "his",
-          "color": "white"
-        },
-        {
-          "text": "kitchen.",
+          "text": "NG",
           "color": "yellow"
+        },
+        {
+          "text": "IBANG",
+          "color": "white"
+        },
+        {
+          "text": "TAO!",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S08",
       "start": 23.5,
-      "end": 24.6,
+      "end": 24.773,
       "words": [
         {
-          "text": "SECOND",
-          "color": "yellow"
+          "text": "PANGALAWANG",
+          "color": "white"
         },
         {
-          "text": "mission:",
+          "text": "MISYON:",
+          "color": "white"
+        },
+        {
+          "text": "MAY",
+          "color": "white"
+        },
+        {
+          "text": "HUMAHARUROT",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S08",
-      "start": 24.6,
-      "end": 25.85,
+      "start": 24.773,
+      "end": 26.046,
       "words": [
         {
-          "text": "a",
+          "text": "NA",
           "color": "white"
         },
         {
-          "text": "RUNAWAY",
-          "color": "red"
+          "text": "DILAW",
+          "color": "white"
         },
         {
-          "text": "yellow",
-          "color": "yellow"
+          "text": "NA",
+          "color": "white"
         },
         {
-          "text": "van",
-          "color": "yellow"
+          "text": "VAN",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S08",
-      "start": 25.85,
+      "start": 26.046,
       "end": 27.0,
       "words": [
         {
-          "text": "down",
+          "text": "PABABA",
           "color": "white"
         },
         {
-          "text": "the",
-          "color": "white"
+          "text": "NG",
+          "color": "yellow"
         },
         {
-          "text": "hill.",
+          "text": "KALSADA!",
           "color": "white"
         }
       ]
@@ -481,56 +613,60 @@
     {
       "shotId": "S09",
       "start": 27.0,
-      "end": 28.05,
+      "end": 28.2,
       "words": [
         {
-          "text": "one",
+          "text": "HINARANG",
           "color": "white"
         },
         {
-          "text": "palm",
+          "text": "MO",
+          "color": "white"
+        },
+        {
+          "text": "NG",
           "color": "yellow"
         },
         {
-          "text": "out—",
-          "color": "yellow"
+          "text": "ISANG",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S09",
-      "start": 28.05,
-      "end": 28.9,
+      "start": 28.2,
+      "end": 29.1,
       "words": [
         {
-          "text": "it",
+          "text": "KAMAY!",
           "color": "white"
         },
         {
-          "text": "STOPS.",
-          "color": "red"
+          "text": "TUMIGIL!",
+          "color": "white"
+        },
+        {
+          "text": "PRE,",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S09",
-      "start": 28.9,
+      "start": 29.1,
       "end": 30.0,
       "words": [
         {
-          "text": "bro,",
-          "color": "white"
+          "text": "PEDESTRIAN",
+          "color": "yellow"
         },
         {
-          "text": "that's",
-          "color": "white"
+          "text": "LANE",
+          "color": "yellow"
         },
         {
-          "text": "a",
-          "color": "white"
-        },
-        {
-          "text": "crosswalk.",
+          "text": "'YAN!",
           "color": "yellow"
         }
       ]
@@ -538,45 +674,56 @@
     {
       "shotId": "S10",
       "start": 30.0,
-      "end": 31.35,
+      "end": 31.0,
       "words": [
         {
-          "text": "the",
+          "text": "NAGHIYAWAN",
           "color": "white"
         },
         {
-          "text": "crowd",
+          "text": "PA",
           "color": "white"
         },
         {
-          "text": "goes",
+          "text": "RIN",
           "color": "white"
-        },
-        {
-          "text": "WILD!",
-          "color": "red"
         }
       ]
     },
     {
       "shotId": "S10",
-      "start": 31.35,
+      "start": 31.0,
+      "end": 32.0,
+      "words": [
+        {
+          "text": "BUONG",
+          "color": "white"
+        },
+        {
+          "text": "BARANGAY!",
+          "color": "yellow"
+        },
+        {
+          "text": "NGANGA",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S10",
+      "start": 32.0,
       "end": 33.0,
       "words": [
         {
-          "text": "open",
+          "text": "PA",
           "color": "yellow"
         },
         {
-          "text": "wide",
+          "text": "KONTI,",
           "color": "yellow"
         },
         {
-          "text": "for",
-          "color": "yellow"
-        },
-        {
-          "text": "me.",
+          "text": "BOSS.",
           "color": "yellow"
         }
       ]
@@ -584,88 +731,122 @@
     {
       "shotId": "S11",
       "start": 33.0,
-      "end": 34.25,
+      "end": 33.923,
       "words": [
         {
-          "text": "next,",
+          "text": "DAHIL",
           "color": "white"
         },
         {
-          "text": "you",
+          "text": "SABOG",
           "color": "white"
         },
         {
-          "text": "LAUNCH",
-          "color": "red"
+          "text": "KA",
+          "color": "white"
         },
         {
-          "text": "off",
+          "text": "PA",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S11",
-      "start": 34.25,
+      "start": 33.923,
+      "end": 34.615,
+      "words": [
+        {
+          "text": "RIN,",
+          "color": "white"
+        },
+        {
+          "text": "TUMALON",
+          "color": "white"
+        },
+        {
+          "text": "KA",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S11",
+      "start": 34.615,
+      "end": 35.307,
+      "words": [
+        {
+          "text": "SA",
+          "color": "white"
+        },
+        {
+          "text": "TUKTOK",
+          "color": "white"
+        },
+        {
+          "text": "NG",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "shotId": "S11",
+      "start": 35.307,
       "end": 36.0,
       "words": [
         {
-          "text": "a",
+          "text": "NAPAKATAAS",
           "color": "white"
         },
         {
-          "text": "very,",
+          "text": "NA",
           "color": "white"
         },
         {
-          "text": "very",
+          "text": "BUILDING!",
           "color": "white"
-        },
-        {
-          "text": "tall",
-          "color": "yellow"
-        },
-        {
-          "text": "building.",
-          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S12",
       "start": 36.0,
-      "end": 37.35,
+      "end": 37.4,
       "words": [
         {
-          "text": "past",
+          "text": "LUMILIPAD",
           "color": "white"
         },
         {
-          "text": "floor",
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "FORTY—",
-          "color": "yellow"
+          "text": "KUNO",
+          "color": "white"
+        },
+        {
+          "text": "SA",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S12",
-      "start": 37.35,
+      "start": 37.4,
       "end": 38.45,
       "words": [
         {
-          "text": "even",
-          "color": "white"
-        },
-        {
-          "text": "a",
-          "color": "white"
-        },
-        {
-          "text": "pigeon",
+          "text": "FORTIETH",
           "color": "yellow"
+        },
+        {
+          "text": "FLOOR!",
+          "color": "yellow"
+        },
+        {
+          "text": "PATI",
+          "color": "white"
         }
       ]
     },
@@ -675,68 +856,95 @@
       "end": 39.5,
       "words": [
         {
-          "text": "stares",
+          "text": "KALAPATI",
           "color": "white"
         },
         {
-          "text": "in",
+          "text": "NAGULAT",
           "color": "white"
         },
         {
-          "text": "SHOCK.",
-          "color": "red"
+          "text": "SA'YO!",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S13",
       "start": 39.5,
-      "end": 40.75,
+      "end": 40.577,
       "words": [
         {
-          "text": "past",
+          "text": "NADAANAN",
           "color": "white"
         },
         {
-          "text": "a",
+          "text": "MO",
           "color": "white"
         },
         {
-          "text": "studio",
+          "text": "PA",
+          "color": "white"
+        },
+        {
+          "text": "YUNG",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S13",
-      "start": 40.75,
-      "end": 41.9,
+      "start": 40.577,
+      "end": 41.385,
       "words": [
         {
-          "text": "literally",
-          "color": "white"
-        },
-        {
-          "text": "animating",
-          "color": "white"
-        }
-      ]
-    },
-    {
-      "shotId": "S13",
-      "start": 41.9,
-      "end": 43.0,
-      "words": [
-        {
-          "text": "THIS",
+          "text": "ANIMATOR",
           "color": "yellow"
         },
         {
-          "text": "exact",
+          "text": "—",
           "color": "white"
         },
         {
-          "text": "video.",
+          "text": "GINAGAWA",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S13",
+      "start": 41.385,
+      "end": 42.193,
+      "words": [
+        {
+          "text": "NIYA",
+          "color": "white"
+        },
+        {
+          "text": "MISMO",
+          "color": "white"
+        },
+        {
+          "text": "'TONG",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S13",
+      "start": 42.193,
+      "end": 43.0,
+      "words": [
+        {
+          "text": "VIDEO",
+          "color": "yellow"
+        },
+        {
+          "text": "NA",
+          "color": "white"
+        },
+        {
+          "text": "'TO!",
           "color": "white"
         }
       ]
@@ -744,44 +952,52 @@
     {
       "shotId": "S14",
       "start": 43.0,
-      "end": 43.8,
+      "end": 43.938,
       "words": [
         {
-          "text": "WAIT—",
-          "color": "yellow"
-        }
-      ]
-    },
-    {
-      "shotId": "S14",
-      "start": 43.8,
-      "end": 44.7,
-      "words": [
+          "text": "TANGINA,",
+          "color": "red"
+        },
         {
-          "text": "that's",
+          "text": "HINDI",
           "color": "white"
         },
         {
-          "text": "not",
-          "color": "white"
-        },
-        {
-          "text": "flying.",
+          "text": "KA",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S14",
-      "start": 44.7,
+      "start": 43.938,
+      "end": 44.876,
+      "words": [
+        {
+          "text": "LUMILIPAD!",
+          "color": "white"
+        },
+        {
+          "text": "MAHULOG",
+          "color": "red"
+        },
+        {
+          "text": "KA",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S14",
+      "start": 44.876,
       "end": 45.5,
       "words": [
         {
-          "text": "that's",
-          "color": "white"
+          "text": "NA,",
+          "color": "red"
         },
         {
-          "text": "FALLING.",
+          "text": "GAGO!",
           "color": "red"
         }
       ]
@@ -789,64 +1005,87 @@
     {
       "shotId": "S15",
       "start": 45.5,
-      "end": 47.05,
+      "end": 46.567,
       "words": [
         {
-          "text": "you",
+          "text": "BUTI",
           "color": "white"
         },
         {
-          "text": "slam",
+          "text": "BUMAGSAK",
           "color": "white"
         },
         {
-          "text": "onto",
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "Bounce",
-          "color": "yellow"
-        },
-        {
-          "text": "Mike's—",
-          "color": "yellow"
-        }
-      ]
-    },
-    {
-      "shotId": "S15",
-      "start": 47.05,
-      "end": 48.25,
-      "words": [
-        {
-          "text": "somehow",
-          "color": "white"
-        },
-        {
-          "text": "your",
-          "color": "white"
-        },
-        {
-          "text": "left",
-          "color": "white"
-        },
-        {
-          "text": "side's",
+          "text": "SA",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S15",
-      "start": 48.25,
+      "start": 46.567,
+      "end": 47.634,
+      "words": [
+        {
+          "text": "TRUCK",
+          "color": "white"
+        },
+        {
+          "text": "NG",
+          "color": "yellow"
+        },
+        {
+          "text": "KUTSON!",
+          "color": "yellow"
+        },
+        {
+          "text": "TAPOS",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S15",
+      "start": 47.634,
+      "end": 48.701,
+      "words": [
+        {
+          "text": "NA",
+          "color": "white"
+        },
+        {
+          "text": "PALA",
+          "color": "white"
+        },
+        {
+          "text": "NI",
+          "color": "white"
+        },
+        {
+          "text": "DOC",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S15",
+      "start": 48.701,
       "end": 49.5,
       "words": [
         {
-          "text": "SPARKLING",
-          "color": "yellow"
+          "text": "KALIWANG",
+          "color": "white"
         },
         {
-          "text": "clean.",
+          "text": "NGIPIN",
+          "color": "white"
+        },
+        {
+          "text": "MO!",
           "color": "white"
         }
       ]
@@ -854,159 +1093,178 @@
     {
       "shotId": "S16",
       "start": 49.5,
-      "end": 50.95,
+      "end": 50.9,
       "words": [
         {
-          "text": "then",
+          "text": "BIGLANG",
           "color": "white"
         },
         {
-          "text": "the",
+          "text": "DUMILIM",
           "color": "white"
         },
         {
-          "text": "sky",
+          "text": "YUNG",
           "color": "white"
         },
         {
-          "text": "turns",
+          "text": "LANGIT!",
           "color": "white"
-        },
-        {
-          "text": "DARK.",
-          "color": "red"
         }
       ]
     },
     {
       "shotId": "S16",
-      "start": 50.95,
-      "end": 52.0,
+      "start": 50.9,
+      "end": 51.95,
       "words": [
         {
-          "text": "a",
+          "text": "MAY",
           "color": "white"
         },
         {
-          "text": "GIANT",
-          "color": "yellow"
+          "text": "DAMBUHALANG",
+          "color": "white"
         },
         {
-          "text": "toothbrush",
+          "text": "ELECTRIC",
           "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S16",
-      "start": 52.0,
+      "start": 51.95,
       "end": 53.0,
       "words": [
         {
-          "text": "DESCENDS.",
-          "color": "red"
+          "text": "TOOTHBRUSH",
+          "color": "yellow"
+        },
+        {
+          "text": "SA",
+          "color": "white"
+        },
+        {
+          "text": "TAAS!",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S17",
       "start": 53.0,
-      "end": 54.05,
+      "end": 54.2,
       "words": [
         {
-          "text": "blinding",
-          "color": "yellow"
-        },
-        {
-          "text": "veneers",
+          "text": "NAG-VENEERS",
           "color": "white"
         },
         {
-          "text": "hit",
+          "text": "BUONG",
           "color": "white"
         },
         {
-          "text": "grandma,",
+          "text": "SIYUDAD!",
+          "color": "white"
+        },
+        {
+          "text": "SI",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S17",
-      "start": 54.05,
-      "end": 55.0,
+      "start": 54.2,
+      "end": 55.1,
       "words": [
         {
-          "text": "the",
+          "text": "LOLA,",
           "color": "white"
         },
         {
-          "text": "DOGS,",
-          "color": "yellow"
+          "text": "YUNG",
+          "color": "white"
+        },
+        {
+          "text": "ASO,",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S17",
-      "start": 55.0,
+      "start": 55.1,
       "end": 56.0,
       "words": [
         {
-          "text": "even",
+          "text": "PATI",
           "color": "white"
         },
         {
-          "text": "the",
+          "text": "KALAPATI",
           "color": "white"
         },
         {
-          "text": "PIGEONS.",
-          "color": "red"
+          "text": "NAKAKASILAW!",
+          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S18",
       "start": 56.0,
-      "end": 57.3,
+      "end": 57.0,
       "words": [
         {
-          "text": "you",
+          "text": "KUMAPIT",
           "color": "white"
         },
         {
-          "text": "grab",
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "the",
+          "text": "SA",
           "color": "white"
-        },
-        {
-          "text": "bristles",
-          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S18",
-      "start": 57.3,
+      "start": 57.0,
+      "end": 58.0,
+      "words": [
+        {
+          "text": "BRISTLES",
+          "color": "white"
+        },
+        {
+          "text": "AT",
+          "color": "white"
+        },
+        {
+          "text": "SINAKYAN",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S18",
+      "start": 58.0,
       "end": 59.0,
       "words": [
         {
-          "text": "straight",
+          "text": "MO",
           "color": "white"
         },
         {
-          "text": "into",
+          "text": "HANGGANG",
           "color": "white"
         },
         {
-          "text": "DEEP",
-          "color": "red"
-        },
-        {
-          "text": "SPACE.",
+          "text": "OUTERSPACE!",
           "color": "red"
         }
       ]
@@ -1014,200 +1272,255 @@
     {
       "shotId": "S19",
       "start": 59.0,
-      "end": 60.2,
+      "end": 60.231,
       "words": [
         {
-          "text": "and",
+          "text": "TINANGGAL",
           "color": "white"
         },
         {
-          "text": "there",
+          "text": "NG",
+          "color": "yellow"
+        },
+        {
+          "text": "KONTRABIDA",
           "color": "white"
         },
         {
-          "text": "he",
-          "color": "white"
-        },
-        {
-          "text": "is—",
+          "text": "YUNG",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S19",
-      "start": 60.2,
-      "end": 61.55,
+      "start": 60.231,
+      "end": 61.154,
       "words": [
         {
-          "text": "your",
+          "text": "VISOR",
           "color": "white"
         },
         {
-          "text": "CHILDHOOD",
+          "text": "—",
+          "color": "white"
+        },
+        {
+          "text": "PUTA,",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "shotId": "S19",
+      "start": 61.154,
+      "end": 62.077,
+      "words": [
+        {
+          "text": "DATI",
           "color": "yellow"
         },
         {
-          "text": "dentist!",
+          "text": "MONG",
+          "color": "yellow"
+        },
+        {
+          "text": "DENTISTA!",
           "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S19",
-      "start": 61.55,
+      "start": 62.077,
       "end": 63.0,
       "words": [
         {
-          "text": "who's",
+          "text": "SINO",
           "color": "yellow"
         },
         {
-          "text": "scaling",
+          "text": "NAGPAPA-PASTA",
           "color": "yellow"
         },
         {
-          "text": "your",
-          "color": "red"
-        },
-        {
-          "text": "PLAQUE?",
-          "color": "red"
+          "text": "SA'YO?!",
+          "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S20",
       "start": 63.0,
-      "end": 63.95,
+      "end": 64.143,
       "words": [
         {
-          "text": "one",
+          "text": "ISANG",
           "color": "yellow"
         },
         {
-          "text": "cleaning!",
+          "text": "CLEANING",
+          "color": "red"
+        },
+        {
+          "text": "LANG",
+          "color": "yellow"
+        },
+        {
+          "text": "NAMAN!",
           "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S20",
-      "start": 63.95,
-      "end": 65.05,
+      "start": 64.143,
+      "end": 65.286,
       "words": [
         {
-          "text": "ONE",
-          "color": "red"
+          "text": "ISANG",
+          "color": "yellow"
         },
         {
           "text": "CLEANING?!",
           "color": "red"
-        }
-      ]
-    },
-    {
-      "shotId": "S20",
-      "start": 65.05,
-      "end": 66.05,
-      "words": [
+        },
         {
-          "text": "everyone",
+          "text": "NAG-IYAKAN",
           "color": "white"
         },
         {
-          "text": "cries.",
+          "text": "KAYO",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S20",
-      "start": 66.05,
+      "start": 65.286,
+      "end": 66.143,
+      "words": [
+        {
+          "text": "SA",
+          "color": "white"
+        },
+        {
+          "text": "SPACE",
+          "color": "white"
+        },
+        {
+          "text": "—",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S20",
+      "start": 66.143,
       "end": 67.0,
       "words": [
         {
-          "text": "Earth",
+          "text": "PATI",
           "color": "white"
         },
         {
-          "text": "gets",
+          "text": "EARTH",
           "color": "white"
         },
         {
-          "text": "BRACES.",
-          "color": "yellow"
+          "text": "NAGKA-BRACES!",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S21",
       "start": 67.0,
-      "end": 67.9,
+      "end": 68.125,
       "words": [
         {
-          "text": "SNAP",
-          "color": "red"
+          "text": "BALIK",
+          "color": "white"
         },
         {
-          "text": "back.",
+          "text": "SA",
+          "color": "white"
+        },
+        {
+          "text": "UPUAN!",
+          "color": "white"
+        },
+        {
+          "text": "PARANG",
           "color": "white"
         }
       ]
     },
     {
       "shotId": "S21",
-      "start": 67.9,
-      "end": 68.9,
+      "start": 68.125,
+      "end": 69.25,
       "words": [
         {
-          "text": "you",
+          "text": "HAMSTER",
           "color": "yellow"
         },
         {
-          "text": "like",
-          "color": "yellow"
+          "text": "PISNGI",
+          "color": "white"
         },
         {
-          "text": "it?",
-          "color": "yellow"
+          "text": "MO",
+          "color": "white"
+        },
+        {
+          "text": "SA",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S21",
-      "start": 68.9,
-      "end": 70.35,
+      "start": 69.25,
+      "end": 70.375,
       "words": [
         {
-          "text": "mm-hmm,",
+          "text": "BULAK!",
           "color": "yellow"
         },
         {
-          "text": "looks",
+          "text": "GANDA,",
           "color": "yellow"
         },
         {
-          "text": "perfect!",
+          "text": "DOC!",
           "color": "yellow"
+        },
+        {
+          "text": "NAGBAYAD",
+          "color": "white"
         }
       ]
     },
     {
       "shotId": "S21",
-      "start": 70.35,
+      "start": 70.375,
       "end": 71.5,
       "words": [
         {
-          "text": "that's",
+          "text": "KA",
           "color": "white"
         },
         {
-          "text": "FOUR",
-          "color": "red"
+          "text": "PA",
+          "color": "white"
         },
         {
-          "text": "EIGHTY.",
+          "text": "NG",
+          "color": "yellow"
+        },
+        {
+          "text": "480!",
           "color": "red"
         }
       ]
@@ -1215,54 +1528,76 @@
     {
       "shotId": "S22",
       "start": 71.5,
-      "end": 73.1,
+      "end": 72.375,
       "words": [
         {
-          "text": "and",
+          "text": "TAPOS",
           "color": "white"
         },
         {
-          "text": "now",
+          "text": "DIRETSONG",
           "color": "white"
         },
         {
-          "text": "you're",
-          "color": "white"
-        },
-        {
-          "text": "sobbing",
+          "text": "IYAK",
           "color": "yellow"
         }
       ]
     },
     {
       "shotId": "S22",
-      "start": 73.1,
+      "start": 72.375,
+      "end": 73.25,
+      "words": [
+        {
+          "text": "KA",
+          "color": "white"
+        },
+        {
+          "text": "NA",
+          "color": "white"
+        },
+        {
+          "text": "LANG",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S22",
+      "start": 73.25,
+      "end": 74.125,
+      "words": [
+        {
+          "text": "SA",
+          "color": "white"
+        },
+        {
+          "text": "KOTSE",
+          "color": "white"
+        },
+        {
+          "text": "MO!",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "shotId": "S22",
+      "start": 74.125,
       "end": 75.0,
       "words": [
         {
-          "text": "in",
-          "color": "white"
-        },
-        {
-          "text": "a",
-          "color": "white"
-        },
-        {
-          "text": "tiny",
-          "color": "white"
-        },
-        {
-          "text": "red",
+          "text": "GOBAS",
           "color": "red"
         },
         {
-          "text": "convertible",
-          "color": "red"
+          "text": "NANAMAN,",
+          "color": "yellow"
         },
         {
-          "text": "outside.",
-          "color": "white"
+          "text": "PUTANGINA!",
+          "color": "red"
         }
       ]
     }

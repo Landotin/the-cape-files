@@ -187,7 +187,7 @@
           "motion": "slow_spin_z"
         }
       ],
-      "spokenText": "You're so blasted on laughing gas in this red chair right now,",
+      "spokenText": "Gobas nanaman, putangina! Pulang-pula mata mo sa dentista, nakanganga ka pa sa mouth guard!",
       "sfxCues": [
         {
           "at": 0.02,
@@ -350,7 +350,7 @@
           "motion": "static"
         }
       ],
-      "spokenText": "he straps a heavy lead apron and shades on you—",
+      "spokenText": "Nilagyan ka lang ng lead vest at shades ni doc, feeling mo superhero ka na!",
       "sfxCues": [
         {
           "at": 0.35,
@@ -582,7 +582,7 @@
           "motion": "static_wall"
         }
       ],
-      "spokenText": "So how's the flossing? SAVING LIVES! Okay, rinse.",
+      "spokenText": "Boss, nagfo-floss ka ba? NAGLILIGTAS NG BUHAY! Okay, mumog muna.",
       "sfxCues": [
         {
           "at": 1.32,
@@ -728,7 +728,7 @@
           "motion": "static_wall"
         }
       ],
-      "spokenText": "You strut straight out, lead vest billowing like a real cape.",
+      "spokenText": "Lumabas ka ng clinic na parang may kapa! Pero sinundan ka ni doc, hawak pa drill!",
       "sfxCues": [
         {
           "at": 0.1,
@@ -877,7 +877,7 @@
           "motion": "static_storefront"
         }
       ],
-      "spokenText": "First mission: a ticking bomb inside that park treehouse.",
+      "spokenText": "Unang misyon: may tumutunog daw na bomba sa itaas ng puno!",
       "sfxCues": [
         {
           "at": 0.05,
@@ -1069,7 +1069,7 @@
           "motion": "floor_flat"
         }
       ],
-      "spokenText": "You climb up— it's a grumpy cat's microwave lasagna.",
+      "spokenText": "Umakyat ka agad! Gago, microwave lang yan ng pusa — nag-iinit ng lasagna!",
       "sfxCues": [
         {
           "at": 0.15,
@@ -1212,7 +1212,7 @@
           "motion": "static_wall"
         }
       ],
-      "spokenText": "He's in pajamas, staring dead inside his own kitchen.",
+      "spokenText": "Bahay niya 'yan, pre! Nakatayo kayo sa kusina ng ibang tao!",
       "sfxCues": [
         {
           "at": 0.65,
@@ -1338,7 +1338,7 @@
           "motion": "static_storefront"
         }
       ],
-      "spokenText": "Second mission: a runaway yellow van blasting down the hill.",
+      "spokenText": "Pangalawang misyon: may humaharurot na dilaw na van pababa ng kalsada!",
       "sfxCues": [
         {
           "at": 0.25,
@@ -1485,7 +1485,7 @@
           "motion": "static_ground_reveal"
         }
       ],
-      "spokenText": "One palm out— it stops. Bro, that's a crosswalk.",
+      "spokenText": "Hinarang mo ng isang kamay! Tumigil! Pre, pedestrian lane 'yan!",
       "sfxCues": [
         {
           "at": 0.35,
@@ -1729,7 +1729,7 @@
           "motion": "static_bg_storefront"
         }
       ],
-      "spokenText": "The crowd goes wild! Open wide for me.",
+      "spokenText": "Naghiyawan pa rin buong barangay! Nganga pa konti, boss.",
       "sfxCues": [
         {
           "at": 0.08,
@@ -1889,7 +1889,7 @@
           "motion": "wild_vertical_flap"
         }
       ],
-      "spokenText": "Next, you launch off a very, very tall building.",
+      "spokenText": "Dahil sabog ka pa rin, tumalon ka sa tuktok ng napakataas na building!",
       "sfxCues": [
         {
           "at": 0.5,
@@ -2047,7 +2047,7 @@
           "motion": "midair_buzz_sparkle"
         }
       ],
-      "spokenText": "Flying past floor forty— even a pigeon stares in shock.",
+      "spokenText": "Lumilipad ka kuno sa fortieth floor! Pati kalapati nagulat sa'yo!",
       "sfxCues": [
         {
           "at": 0.0,
@@ -2183,7 +2183,7 @@
           "motion": "subtle_hue_pulse"
         }
       ],
-      "spokenText": "Past a studio literally animating this exact Bob video.",
+      "spokenText": "Nadaanan mo pa yung animator — ginagawa niya mismo 'tong video na 'to!",
       "sfxCues": [
         {
           "at": 0.25,
@@ -2302,7 +2302,7 @@
           "motion": "tilted_loose_down_nose"
         }
       ],
-      "spokenText": "Wait— that's not flying. That's FALLING.",
+      "spokenText": "Tangina, hindi ka lumilipad! MAHULOG KA NA, GAGO!",
       "sfxCues": [
         {
           "at": 0.08,
@@ -2480,7 +2480,7 @@
           "motion": "glint_star_flash_on_hero_left_side"
         }
       ],
-      "spokenText": "You slam onto Bounce Mike's mattresses— somehow your left side's sparkling clean.",
+      "spokenText": "Buti bumagsak ka sa truck ng kutson! Tapos na pala ni doc kaliwang ngipin mo!",
       "sfxCues": [
         {
           "at": 0.18,
@@ -2647,7 +2647,7 @@
           "motion": "volumetric_sweep_over_street"
         }
       ],
-      "spokenText": "Then the sky turns dark. A giant toothbrush descends.",
+      "spokenText": "Biglang dumilim yung langit! May dambuhalang electric toothbrush sa taas!",
       "sfxCues": [
         {
           "at": 0.08,
@@ -2883,7 +2883,7 @@
           "motion": "blinding_star_flashes"
         }
       ],
-      "spokenText": "Blinding veneers hit grandma, the dogs, even the pigeons.",
+      "spokenText": "Nag-veneers buong siyudad! Si lola, yung aso, pati kalapati nakakasilaw!",
       "sfxCues": [
         {
           "at": 0.18,
@@ -3033,7 +3033,7 @@
           "motion": "slow_rotation_below"
         }
       ],
-      "spokenText": "You grab the bristles and ride straight into deep space.",
+      "spokenText": "Kumapit ka sa bristles at sinakyan mo hanggang OUTERSPACE!",
       "sfxCues": [
         {
           "at": 0.05,
@@ -3262,7 +3262,7 @@
           "motion": "raised_in_villain_hand"
         }
       ],
-      "spokenText": "There he is— your childhood dentist! Who's been scaling your plaque?",
+      "spokenText": "Tinanggal ng kontrabida yung visor — PUTA, DATI MONG DENTISTA! Sino nagpapa-pasta sa'yo?!",
       "sfxCues": [
         {
           "at": 0.1,
@@ -3496,7 +3496,7 @@
           "motion": "emissive_neon"
         }
       ],
-      "spokenText": "One cleaning! ONE CLEANING?! Everyone cries. Earth gets braces.",
+      "spokenText": "Isang cleaning lang naman! ISANG CLEANING?! Nag-iyakan kayo sa space — pati Earth nagka-braces!",
       "sfxCues": [
         {
           "at": 0.78,
@@ -3701,7 +3701,7 @@
           "motion": "static_wall"
         }
       ],
-      "spokenText": "Snap back. You like it? Mm-hmm, looks perfect! That's four eighty.",
+      "spokenText": "Balik sa upuan! Parang hamster pisngi mo sa bulak! Ganda, doc! Nagbayad ka pa ng 480!",
       "sfxCues": [
         {
           "at": 0.02,
@@ -3825,7 +3825,7 @@
           "motion": "static_exterior_facade"
         }
       ],
-      "spokenText": "And now you're sobbing in a tiny red convertible outside.",
+      "spokenText": "Tapos diretsong iyak ka na lang sa kotse mo! Gobas nanaman, putangina!",
       "sfxCues": [
         {
           "at": 0.35,
