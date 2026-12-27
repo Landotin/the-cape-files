@@ -63,4 +63,9 @@ render(size=(800,800), spp=64)
   - `box | unwrap()` rotates textures 90° and `tscale` tiles from origin. For upright, seamless image backdrops, load a 4-vertex `1×1` UV-mapped vertical quad OBJ (`kit/models/unit_quad.obj`).
   - Render exact-`t` keyframes by setting `t = <sec>` at the top with `frames=1`.
   - Multi-frame `render(frames=N, fps=24)` with `-o dir/shot.png` outputs `shot_0000.png ... shot_{N-1}.png`.
+  - **Scale before move:** `sphere(r, at=(x,y,z)) | scale(sx,sy,sz)` scales the position `(x,y,z)` too (e.g. dropping sky clouds into street level). Always build centered at origin, apply `scale(...)`, then `move(x,y,z)` last.
+  - **FPS-aware frame counts:** Always compute `frames = max(1, int(round(duration_sec * fps)))` when changing FPS (e.g. 24 -> 30 fps). Never hardcode `endFrame - startFrame` from a 24 fps manifest or 30 fps renders will play 25% too fast.
+  - **Bright stylized daylight & matte roads:** `world(physical=2.2)` can look overcast/slate-grey on stylized cartoons; use explicit gradient `world(top="#2578e0", horizon="#9dd6ff", bottom="#d4ecff", strength=1.35)` + `light("sun", ...)` and use `mat("concrete", ...)` (not `"plastic"`) for asphalt/sidewalks to avoid wet-ice floor reflections.
+  - **CPU preview vs. Colab `bob-gpu`:** On CPU-only VMs, render low-res animated previews (`270x480 @ 8fps, spp=4`) for rapid visual approval, and run full `1080x1920 @ 30fps, spp=32, bounces=6` on Google Colab T4 GPU using official `bob-gpu-linux-x86_64`.
+
 
