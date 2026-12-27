@@ -56,3 +56,11 @@ render(size=(800,800), spp=64)
   `scenes.md`, in this folder, first.
 - three.js and Blender read the GLB directly (Y-up). `tools/blender/bob_import.py` imports a `--scene`
   GLB or a `.pipe` with Bob's shaders rebuilt as node materials.
+- **`v1.3.1` / `bob-gpu` rules:**
+  - `fog`, `rain`, and `fur` are CPU-only; omit them in `bob-gpu` scripts.
+  - No `enumerate()` in script expressions — use `range(len(...))`.
+  - `mirror(x)` keeps the original geometry; do not join the original a second time.
+  - `box | unwrap()` rotates textures 90° and `tscale` tiles from origin. For upright, seamless image backdrops, load a 4-vertex `1×1` UV-mapped vertical quad OBJ (`kit/models/unit_quad.obj`).
+  - Render exact-`t` keyframes by setting `t = <sec>` at the top with `frames=1`.
+  - Multi-frame `render(frames=N, fps=24)` with `-o dir/shot.png` outputs `shot_0000.png ... shot_{N-1}.png`.
+

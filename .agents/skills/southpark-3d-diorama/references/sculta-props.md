@@ -1,17 +1,17 @@
 # Bob (Primary) & Sculta (Fallback) 3D Sets, Props & Hero Objects (`.pipe`/`.sculta` → `.glb`)
 
-**Prioritize Bob (`/home/jed/.local/bin/bob`, `.pipe` → `.glb`) as the primary 3D environment & prop builder**—all backgrounds, floors, walls, pods, furniture, trees, ships, and hero objects rendered in 3D by Bob (+ Bob path-traced `world(...)` sky/space PNG backdrops), with **Three.js** handling live lighting/camera/VFX and **Canvas2D (`CutoutCharacter`)** handling **100% of characters** and crisp `vfx_2d.js` cards. Keep **Sculta** (`npx -y sculta-3d`) below as an optional fallback.
+**Prioritize Bob (`tools/bin/bob` `v1.3.1`, `.pipe` → `.glb`) as the primary 3D environment & prop builder**—all backgrounds, floors, walls, pods, furniture, trees, ships, and hero objects rendered in 3D by Bob (+ Bob path-traced `world(...)` sky/space PNG backdrops), keeping **characters as lineless 2D `CutoutCharacter` rigs**. For **zero-Sculta / zero-Three.js full path-traced animation** (highest quality, real GI/reflections, shutter motion blur, transparent FG occlusion passes on Colab `bob-gpu`), follow **[bob-pure-path-tracing.md](./bob-pure-path-tracing.md)**. Keep **Sculta** (`npx -y sculta-3d`) below as an optional fallback.
 
-## 0. Bob Full-Environment Hybrid (Primary / Preferred)
+## 0. Bob Full-Environment Hybrid (Fast Live Three.js Alternative)
 
 - Author watertight Z-up `.pipe` scripts under `episodes/<slug>/assets/models/` and **always pass `--scene`** so every named part exports with its own PBR material into one GLB (without `--scene`, Bob silently omits most parts!):
   ```bash
-  /home/jed/.local/bin/bob eval --json --scene \
+  tools/bin/bob eval --json --scene \
     --out episodes/<slug>/assets/models/<name>.glb \
     episodes/<slug>/assets/models/<name>.pipe
   ```
 - Verify `ok: true`, `watertight: true`, and `warnings: []`, then visually inspect rendered preview PNGs via `read_file` before bundling.
-- Prefer this **live Three.js GLB hybrid** (`hemi/key <= 0.26`, `RoomEnvironment` `environmentIntensity = 0.18`, `glow_*` materials auto-mapped to unlit `MeshBasicMaterial`) over static baked path-traced `pt_plates/` overlays—it preserves crisp lighting control, parallax, and live camera motion.
+- Prefer this **live Three.js GLB hybrid** (`hemi/key <= 0.26`, `RoomEnvironment` `environmentIntensity = 0.18`, `glow_*` materials auto-mapped to unlit `MeshBasicMaterial`) over static baked path-traced `pt_plates/` overlays when fast local WebGL iteration is preferred over `bob-gpu` path tracing.
 - Use Bob path-traced `world(...)` sky/space PNGs under `assets/backdrops/` as distant backdrop planes (`loadBackdropPlane`). Coordinate mapping is identical to Sculta: `(x, y, z)_Bob -> (x, z, -y)_Three`, front `-Y` faces camera `+Z`.
 - Load Bob `.glb` files identically through `loadScultaAsset()` (no Monte Carlo fireflies).
 
@@ -90,6 +90,6 @@ const { crate, barrel, bollard, sack } = extractScultaParts(propsScene, {
 
 ## 6. Bob Alternative (`.pipe` → `.glb`)
 
-When **Bob** (`/home/jed/.local/bin/bob`) is preferred or explicitly requested over Sculta for hero 3D props:
+When **Bob** (`tools/bin/bob` `v1.3.1`) is preferred or explicitly requested over Sculta for hero 3D props:
 - Author watertight Z-up `.pipe` scripts under `episodes/<slug>/assets/models/`, run `bob eval --scene --out <name>.glb <name>.pipe` (verify `watertight: true`, `components: 1`, `NM=0`, `B=0`, `0` warnings), and visually inspect the preview PNGs with `read_file` before bundling.
 - Load the resulting `.glb` files identically through `loadScultaAsset()` (no Three.js Monte Carlo fireflies; `glow_*` material names auto-map to unlit `MeshBasicMaterial`).

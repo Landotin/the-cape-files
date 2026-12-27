@@ -22,3 +22,18 @@ This repo is configured to work seamlessly across **3 accounts** with zero local
    python3 scripts/sync_media_drive.py download --episode reed-richards-fraud
    ```
 3. Open `colab/render_episode.ipynb` on Google Colab, set `EPISODE`, and **Run all** to align/render and save the finished `.mp4` straight to Google Drive.
+
+## Pure Bob `v1.3.1` GPU Path Tracing (`google-colab-cli`)
+For zero-Sculta / zero-Three.js full path-traced Shorts (`episodes/<slug>/bob_shots/*.pipe` + `scripts/composite_pure_bob.mjs`):
+1. Allocate a GPU runtime: `colab new -s bob-full --gpu T4` (fallback if `A100`/`L4` returns HTTP 503).
+2. Install `bob-gpu` `v1.3.1` from `Bndrwe/bob` releases, upload `bob_sets/`, `bob_shots/`, and `assets/backdrops/`, plus `scripts/render_bob_colab.py`.
+3. Launch **detached** (because `colab exec` websocket times out around ~10 min while the kernel keeps running):
+   ```bash
+   nohup python3 -u /tmp/render_bob_colab.py --base /content/nc_bob --episode <slug> --size 720x1280 --spp 12 --bounces 3 > /tmp/render.log 2>&1 &
+   ```
+4. Monitor via REST `colab ls` (no busy-kernel timeout), pull `batchN.tar.gz` with `colab download`, and **always terminate** when finished:
+   ```bash
+   colab stop -s bob-full && colab usage   # confirm Active assignments: 0
+   ```
+5. Composite locally with `node scripts/composite_pure_bob.mjs --mode video ...` and verify with `python3 scripts/verify_render.py --video <mp4> --acting-window <s,d> --check-floor <s,d>`.
+
