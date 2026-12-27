@@ -1,6 +1,6 @@
 # geeked-dentist S22 (Act 5, set=dentist_exterior, mood=sunny_pastel_street)
 # Spoken: Tapos diretsong iyak ka na lang sa kotse mo! Gobas nanaman, putangina!
-render(size=(1080,1920), spp=32, bounces=6, frames=84, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=105, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: City Street (street) mood=sunny_pastel_street ===
 world(top="#2578e0", horizon="#9dd6ff", bottom="#d4ecff", strength=1.35)

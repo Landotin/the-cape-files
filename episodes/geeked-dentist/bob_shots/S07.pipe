@@ -1,6 +1,6 @@
 # geeked-dentist S07 (Act 2, set=park_gazebo, mood=cozy_gazebo)
 # Spoken: Bahay niya 'yan, pre! Nakatayo kayo sa kusina ng ibang tao!
-render(size=(1080,1920), spp=32, bounces=6, frames=72, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=90, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: Park Gazebo Kitchen (gazebo) ===
 world(color="#88c2f2", strength=0.75)

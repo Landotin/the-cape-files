@@ -1145,7 +1145,8 @@ def build_shot_pipe(
     """Return complete Bob v1.3.1 `.pipe` script text for `shot_id`."""
     if shot_id not in SHOT_BUILDERS:
         raise KeyError(f"Unknown shot id: {shot_id}")
-    frames = frames_override if frames_override is not None else int(shot_meta["endFrame"] - shot_meta["startFrame"])
+    dur_sec = float(shot_meta.get("durationSec") or ((shot_meta["endFrame"] - shot_meta["startFrame"]) / 24.0))
+    frames = frames_override if frames_override is not None else max(1, int(round(dur_sec * fps)))
     bloom = 0.24 if shot_meta["lightingMood"] in ("deep_space_neon", "neon_studio", "eclipse_dark_city") else 0.14
     header = _emit_header(shot_meta, size=size, spp=spp, bounces=bounces, frames=frames, fps=fps, bloom=bloom)
     body = SHOT_BUILDERS[shot_id](shot_meta)

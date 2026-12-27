@@ -1,6 +1,6 @@
 # geeked-dentist S10 (Act 2, set=city_street, mood=sunset_crowd)
-# Spoken: Naghiyawan pa rin buong barangay! Nganga pa konti, boss. ## Act 3 — Building, Animator & Truck ng Kutson (33.00s–49.50s | S11–S15)
-render(size=(1080,1920), spp=32, bounces=6, frames=72, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+# Spoken: Naghiyawan pa rin buong barangay! Nganga pa konti, boss.
+render(size=(1080,1920), spp=32, bounces=6, frames=90, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: City Street (street) mood=sunset_crowd ===
 world(top="#243f82", horizon="#ff925c", bottom="#ffd0a0", strength=1.28)

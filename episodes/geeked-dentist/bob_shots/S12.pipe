@@ -1,6 +1,6 @@
 # geeked-dentist S12 (Act 3, set=skyscraper_fly, mood=sky_high_day)
 # Spoken: Lumilipad ka kuno sa fortieth floor! Pati kalapati nagulat sa'yo!
-render(size=(1080,1920), spp=32, bounces=6, frames=84, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=105, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: Skyscraper Fly (sky) rooftop=False ===
 world(top="#2578e0", horizon="#9dd6ff", bottom="#d4ecff", strength=1.35)

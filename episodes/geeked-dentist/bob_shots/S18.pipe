@@ -1,6 +1,6 @@
 # geeked-dentist S18 (Act 4, set=space_flight, mood=deep_space_neon)
 # Spoken: Kumapit ka sa bristles at sinakyan mo hanggang OUTERSPACE!
-render(size=(1080,1920), spp=32, bounces=6, frames=72, fps=24, denoise=true, tonemap="agx", bloom=0.24, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=90, fps=30, denoise=true, tonemap="agx", bloom=0.24, ground=false)
 
 # === SET: Deep Space Flight (spflight) ===
 world(top="#040614", horizon="#120b2e", bottom="#04040e", strength=0.90)

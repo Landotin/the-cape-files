@@ -33,7 +33,7 @@ def main() -> int:
     parser.add_argument("--size", type=_parse_size, default=(1080, 1920), help="Render resolution WxH (default 1080x1920)")
     parser.add_argument("--spp", type=int, default=32, help="Samples per pixel (default 32)")
     parser.add_argument("--bounces", type=int, default=6, help="Path-trace bounces (default 6)")
-    parser.add_argument("--fps", type=int, default=24, help="Frames per second (default 24)")
+    parser.add_argument("--fps", type=int, default=30, help="Frames per second (default 30)")
     parser.add_argument("--only", type=str, default=None, help="Comma-separated shot IDs to generate (e.g. S01,S02)")
     parser.add_argument("--frames", type=int, default=None, help="Override frame count for every generated shot")
     parser.add_argument("--preview-frames", action="store_true", help="Emit 3-keyframe preview mode per shot (sets frames=3)")
@@ -63,7 +63,8 @@ def main() -> int:
         out_path = args.out_dir / f"{sid}.pipe"
         out_path.write_text(pipe_src, encoding="utf-8")
         written += 1
-        eff_frames = frames_override if frames_override is not None else (shot["endFrame"] - shot["startFrame"])
+        dur_sec = float(shot.get("durationSec") or ((shot["endFrame"] - shot["startFrame"]) / 24.0))
+        eff_frames = frames_override if frames_override is not None else max(1, int(round(dur_sec * args.fps)))
         print(f"Wrote {out_path.relative_to(REPO_ROOT)} ({eff_frames} frames @ {args.fps}fps, {args.size[0]}x{args.size[1]}, spp={args.spp})")
 
     print(f"Done: generated {written} .pipe files in {args.out_dir.relative_to(REPO_ROOT) if args.out_dir.is_relative_to(REPO_ROOT) else args.out_dir}")

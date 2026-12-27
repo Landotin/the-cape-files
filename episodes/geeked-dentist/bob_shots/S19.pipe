@@ -1,6 +1,6 @@
 # geeked-dentist S19 (Act 4, set=space_lair, mood=deep_space_neon)
 # Spoken: Tinanggal ng kontrabida yung visor — PUTA, DATI MONG DENTISTA! Sino nagpapa-pasta sa'yo?!
-render(size=(1080,1920), spp=32, bounces=6, frames=96, fps=24, denoise=true, tonemap="agx", bloom=0.24, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=120, fps=30, denoise=true, tonemap="agx", bloom=0.24, ground=false)
 
 # === SET: Space Lair (lair) braces=False ===
 world(top="#070618", horizon="#180b32", bottom="#05040f", strength=0.80)

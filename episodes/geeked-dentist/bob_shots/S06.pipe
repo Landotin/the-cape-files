@@ -1,6 +1,6 @@
 # geeked-dentist S06 (Act 2, set=park_gazebo, mood=cozy_gazebo)
 # Spoken: Umakyat ka agad! Gago, microwave lang yan ng pusa — nag-iinit ng lasagna!
-render(size=(1080,1920), spp=32, bounces=6, frames=84, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=105, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: Park Gazebo Kitchen (gazebo) ===
 world(color="#88c2f2", strength=0.75)

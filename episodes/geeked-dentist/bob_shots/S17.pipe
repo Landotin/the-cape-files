@@ -1,6 +1,6 @@
 # geeked-dentist S17 (Act 4, set=city_street, mood=eclipse_dark_city)
 # Spoken: Nag-veneers buong siyudad! Si lola, yung aso, pati kalapati nakakasilaw!
-render(size=(1080,1920), spp=32, bounces=6, frames=72, fps=24, denoise=true, tonemap="agx", bloom=0.24, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=90, fps=30, denoise=true, tonemap="agx", bloom=0.24, ground=false)
 
 # === SET: City Street (street) mood=eclipse_dark_city ===
 world(top="#091024", horizon="#1a2c4f", bottom="#070a14", strength=0.85, glow=(0.14,0.34,0.58), glow_height=0.22)

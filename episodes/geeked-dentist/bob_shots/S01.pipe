@@ -1,6 +1,6 @@
 # geeked-dentist S01 (Act 1, set=dentist_office, mood=warm_teal_office)
 # Spoken: Gobas nanaman, putangina! Pulang-pula mata mo sa dentista, nakanganga ka pa sa mouth guard!
-render(size=(1080,1920), spp=32, bounces=6, frames=96, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=120, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: Dentist Office (office) ===
 world(color="#203b3e", strength=0.30)

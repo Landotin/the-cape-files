@@ -1,6 +1,6 @@
 # geeked-dentist S04 (Act 1, set=dentist_office, mood=warm_teal_office)
-# Spoken: Lumabas ka ng clinic na parang may kapa! Pero sinundan ka ni doc, hawak pa drill! ## Act 2 — Dalawang Sabog na Misyon (14.00s–33.00s | S05–S10)
-render(size=(1080,1920), spp=32, bounces=6, frames=72, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+# Spoken: Lumabas ka ng clinic na parang may kapa! Pero sinundan ka ni doc, hawak pa drill!
+render(size=(1080,1920), spp=32, bounces=6, frames=90, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: Dentist Office (office) ===
 world(color="#203b3e", strength=0.30)

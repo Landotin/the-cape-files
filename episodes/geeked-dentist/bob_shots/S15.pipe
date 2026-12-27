@@ -1,6 +1,6 @@
 # geeked-dentist S15 (Act 3, set=city_street, mood=sunny_pastel_street)
-# Spoken: Buti bumagsak ka sa truck ng kutson! Tapos na pala ni doc kaliwang ngipin mo! ## Act 4 — Dambuhalang Toothbrush & Space Lair (49.50s–67.00s | S16–S20)
-render(size=(1080,1920), spp=32, bounces=6, frames=96, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+# Spoken: Buti bumagsak ka sa truck ng kutson! Tapos na pala ni doc kaliwang ngipin mo!
+render(size=(1080,1920), spp=32, bounces=6, frames=120, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: City Street (street) mood=sunny_pastel_street ===
 world(top="#2578e0", horizon="#9dd6ff", bottom="#d4ecff", strength=1.35)

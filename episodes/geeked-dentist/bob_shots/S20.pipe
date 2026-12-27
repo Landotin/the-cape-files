@@ -1,6 +1,6 @@
 # geeked-dentist S20 (Act 4, set=space_lair, mood=deep_space_neon)
-# Spoken: Isang cleaning lang naman! ISANG CLEANING?! Nag-iyakan kayo sa space — pati Earth nagka-braces! ## Act 5 — Balik sa Realidad & Iyak sa Kotse (67.00s–75.00s | S21–S22)
-render(size=(1080,1920), spp=32, bounces=6, frames=96, fps=24, denoise=true, tonemap="agx", bloom=0.24, ground=false)
+# Spoken: Isang cleaning lang naman! ISANG CLEANING?! Nag-iyakan kayo sa space — pati Earth nagka-braces!
+render(size=(1080,1920), spp=32, bounces=6, frames=120, fps=30, denoise=true, tonemap="agx", bloom=0.24, ground=false)
 
 # === SET: Space Lair (lair) braces=True ===
 world(top="#070618", horizon="#180b32", bottom="#05040f", strength=0.80)

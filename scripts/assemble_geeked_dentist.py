@@ -198,12 +198,14 @@ def _draw_chunk_strip(
     img = Image.new("RGBA", (strip_w, strip_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
 
-    font_size = max(18, int(round(base_font_size * scale_factor)))
+    is_single_word = len(chunk["words"]) == 1
+    eff_base = int(round(base_font_size * 1.38)) if is_single_word else base_font_size
+    font_size = max(20, int(round(eff_base * scale_factor)))
     font = load_font(font_path, font_size)
     stroke_w = max(3, int(round(font_size * 0.13)))
     shadow_dx = max(2, int(round(font_size * 0.06)))
     shadow_dy = max(3, int(round(font_size * 0.08)))
-    max_line_w = int(strip_w * 0.88)
+    max_line_w = int(strip_w * 0.90)
 
     space_bbox = draw.textbbox((0, 0), " ", font=font)
     space_w = max(8, space_bbox[2] - space_bbox[0])

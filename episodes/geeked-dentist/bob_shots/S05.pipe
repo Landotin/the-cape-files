@@ -1,6 +1,6 @@
 # geeked-dentist S05 (Act 2, set=city_street, mood=sunny_pastel_street)
 # Spoken: Unang misyon: may tumutunog daw na bomba sa itaas ng puno!
-render(size=(1080,1920), spp=32, bounces=6, frames=72, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=90, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: City Street (street) mood=sunny_pastel_street ===
 world(top="#2578e0", horizon="#9dd6ff", bottom="#d4ecff", strength=1.35)

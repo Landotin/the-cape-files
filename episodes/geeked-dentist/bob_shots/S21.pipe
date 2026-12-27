@@ -1,6 +1,6 @@
 # geeked-dentist S21 (Act 5, set=dentist_office, mood=warm_teal_office)
 # Spoken: Balik sa upuan! Parang hamster pisngi mo sa bulak! Ganda, doc! Nagbayad ka pa ng 480!
-render(size=(1080,1920), spp=32, bounces=6, frames=108, fps=24, denoise=true, tonemap="agx", bloom=0.14, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=135, fps=30, denoise=true, tonemap="agx", bloom=0.14, ground=false)
 
 # === SET: Dentist Office (office) ===
 world(color="#203b3e", strength=0.30)

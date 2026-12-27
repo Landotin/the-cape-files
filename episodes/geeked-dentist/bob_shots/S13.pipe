@@ -1,6 +1,6 @@
 # geeked-dentist S13 (Act 3, set=animator_studio, mood=neon_studio)
 # Spoken: Nadaanan mo pa yung animator — ginagawa niya mismo 'tong video na 'to!
-render(size=(1080,1920), spp=32, bounces=6, frames=84, fps=24, denoise=true, tonemap="agx", bloom=0.24, ground=false)
+render(size=(1080,1920), spp=32, bounces=6, frames=105, fps=30, denoise=true, tonemap="agx", bloom=0.24, ground=false)
 
 # === SET: Animator Studio (studio) ===
 world(color="#1a1f36", strength=0.45)
