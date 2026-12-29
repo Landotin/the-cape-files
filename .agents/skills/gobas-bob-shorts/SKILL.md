@@ -1,11 +1,9 @@
 ---
 name: gobas-bob-shorts
 description: >-
-  Create Atoy Gobas x @fried.gary style 3D chibi-vinyl Taglish comedy shorts in
-  Pure Bob v1.3.1 with red bloodshot sore-eyes rigs, 5-batch Gemini TTS,
-  multilingual Whisper word-for-word captions, Neon/Helium QA swarm loops, and
-  Google Colab T4 bob-gpu 30fps rendering. Use when creating or iterating on
-  Gobas-style 3D viral vertical comedy reels.
+  Create Atoy Gobas x @fried.gary style 3D chibi-vinyl Taglish comedy Shorts in
+  Pure Bob v1.3.1 with sore-eyes rigs, 5-batch TTS, multilingual Whisper
+  word-for-word captions, Neon/Helium QA, and bob-gpu rendering.
 ---
 
 # Gobas × Chibi-Vinyl Pure Bob Shorts Workflow

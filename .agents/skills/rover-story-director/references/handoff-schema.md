@@ -102,7 +102,7 @@ Everything produced by `rover-story-director` lives in `episodes/<slug>/directio
 
 ## 3. `audio_cues.json` Contract (Direct Match for `southpark-3d-diorama`)
 
-Matches `/home/jed/.agents/skills/southpark-3d-diorama/scripts/synthesize_audio.py` and `generate_tts.mjs --reactions` verbatim:
+Matches `.agents/skills/southpark-3d-diorama/scripts/synthesize_audio.py` and `generate_tts.mjs --reactions` verbatim:
 
 ```json
 {

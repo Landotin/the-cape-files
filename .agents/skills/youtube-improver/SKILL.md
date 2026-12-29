@@ -1,14 +1,9 @@
 ---
 name: youtube-improver
 description: >-
-  Run The Cape Files' automated self-improving YouTube Shorts feedback loop:
-  pull fresh YouTube Studio CSV exports via persistent Chrome profile (`Profile 6` / Trev Trex,
-  zero OAuth), diagnose the 2-Gate matrix (Stayed to watch % vs. Engaged APV %), catch
-  same-day upload cannibalization and retention cliffs mapped to `episodes/<slug>/direction/script.txt`,
-  and update `analytics/LEARNINGS.md` so `rover-story-director` improves every future episode.
-  Use whenever the user asks to analyze channel performance, break out of view jail, pull
-  YouTube analytics, check why a Short flopped or popped, update channel learnings, or plan
-  the next batch experiment.
+  Run The Cape Files' automated YouTube Shorts analytics loop: pull Studio CSVs
+  via Chrome Profile 6 (Trev Trex), diagnose the 2-Gate retention matrix and
+  script cliffs, and update analytics/LEARNINGS.md.
 ---
 
 # YouTube Improver (`youtube-improver`)
