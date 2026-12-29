@@ -1,0 +1,41 @@
+# Auto-generated pure Bob v1.3.1 shot: S14 (ben_apartment FG OCCLUSION)
+# Frames: 883..962 (79f @ 24fps)
+
+# --- White-Cloth Dinner Table + Brass Candlesticks ---
+_tx = 0.22
+_ty = 0.12
+_tbl_base = cyl(0.28, 0.06, at=(_tx, _ty, 0.03), segs=18)
+_tbl_ped = cyl(0.065, 0.72, at=(_tx, _ty, 0.39), segs=14)
+table_stand = join([_tbl_base, _tbl_ped]) | mat("ap_tb_st", color="#3a2315", roughness=0.56)
+table_cloth = join([
+  cyl(0.56, 0.05, at=(_tx, _ty, 0.76), segs=28),
+  pipe(0.58, 0.54, 0.24, at=(_tx, _ty, 0.64), segs=28),
+]) | mat("ap_cloth", color="#efe9dc", roughness=0.86)
+table_plate = cyl(0.22, 0.03, at=(_tx, _ty, 0.80), segs=24) | mat("ap_plate", color="#fbfbfd", roughness=0.22)
+table_pasta = sphere(0.14, segs=16, rings=10) | scale(1.15, 1.0, 0.45) | move(_tx, _ty, 0.83) | mat("ap_pasta", color="#e09a3c", roughness=0.65)
+_c_l = cyl(0.045, 0.24, at=(_tx - 0.34, _ty + 0.12, 0.90), segs=12)
+_c_r = cyl(0.045, 0.24, at=(_tx + 0.34, _ty + 0.12, 0.90), segs=12)
+candlesticks = join([_c_l, _c_r]) | mat("ap_brass", color="#d8a83e", metallic=0.88, roughness=0.24)
+candle_flames = join([
+  sphere(0.028, at=(_tx - 0.34, _ty + 0.12, 1.068), segs=10, rings=8),
+  sphere(0.028, at=(_tx + 0.34, _ty + 0.12, 1.068), segs=10, rings=8),
+]) | mat("ap_cfl", color="#ffe896", emissive="#ffaa22", emission=7.5 + 1.5 * sin(t * 15.0))
+
+# --- S14 Sculpted Gleaming 3D Silver Serving Cloche Levitated Cleanly Right Over Table by Doom's Raised Left Hand ---
+_cl_dx = keys(t, [(0.0, 0.0), (0.45, 0.03), (1.50, 0.08, "out"), (3.292, 0.10, "smooth")])
+_cl_dz = keys(t, [(0.0, 0.02), (0.45, 0.08), (1.50, 0.22, "out"), (3.292, 0.24, "smooth")])
+_cl_ry = keys(t, [(0.0, 0.0), (0.45, -3.0), (1.50, -8.0, "out"), (3.292, -10.0, "smooth")])
+_cl_dome = sphere(0.20, segs=28, rings=14) | cut(box(0.56, 0.56, 0.30, at=(0, 0, -0.15)))
+_cl_rim = pipe(0.225, 0.185, 0.024, at=(0, 0, 0.012), segs=28)
+_cl_stem = cyl(0.016, 0.044, at=(0, 0, 0.212), segs=12)
+_cl_knob = sphere(0.034, at=(0, 0, 0.246), segs=14, rings=10)
+silver_cloche = join([_cl_dome, _cl_rim, _cl_stem, _cl_knob]) | rot(0, _cl_ry, 0) | move(_tx + _cl_dx, _ty, 0.82 + _cl_dz) | mat("ap_cloche", color="#dfe6ee", metallic=0.92, roughness=0.14)
+cloche_magic_ring = torus(0.265, 0.012, segs=28, rings=10) | rot(0, _cl_ry, 0) | move(_tx + _cl_dx, _ty, 0.825 + _cl_dz) | mat("ap_cloche_mg", color="#68ffbe", emissive="#22ff88", emission=4.2 + 1.4 * sin(t * 7.0))
+
+world(top="#40241c", horizon="#a85c3a", bottom="#1c120d", strength=0.6)
+light("area", at=(0.85, 3.6, 2.85), look=(-0.2, 0.2, 1.0), color="#ffb878", power=2100, size=(2.4, 2.8))
+light("area", at=(-0.4, -3.4, 3.4), look=(0.0, 0.2, 1.0), color="#ffead0", power=1250, size=(3.0, 2.4))
+light("point", at=(0.22, 0.24, 1.25), color="#ffc866", power=125 + 25 * sin(t * 14.0))
+
+camera(keys(t, [(0.0000, (-0.6600, -4.3000, 1.4600)), (1.6500, (-0.6400, -3.9800, 1.4400), "smooth"), (3.2920, (-0.6200, -3.6800, 1.4200), "out")], ease="smooth"), keys(t, [(0.0000, (0.2000, 0.3800, 1.2200)), (1.6500, (0.2200, 0.3800, 1.2100), "smooth"), (3.2920, (0.2400, 0.3800, 1.2000), "out")], ease="smooth"), fov=keys(t, [(0.0000, 48.0000), (1.6500, 46.5000, "smooth"), (3.2920, 45.0000, "out")], ease="smooth"))
+render(size=(720, 1280), spp=12, bounces=3, frames=79, fps=24, shutter=0.00, ground=false, transparent=true, tonemap="aces")

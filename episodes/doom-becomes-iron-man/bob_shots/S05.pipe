@@ -1,0 +1,106 @@
+# Auto-generated pure Bob v1.3.1 shot: S05 (stark_lab)
+# Frames: 295..335 (40f @ 24fps)
+
+# --- Stark Lab Floor (strict Z separation: sub -0.138..-0.018, tiles -0.018..0, trim 0..+0.012) ---
+floor_sub = box(14.0, 14.0, 0.12, z0=-0.138) | mat("st_sub", color="#18202c", roughness=0.86)
+_tile_a = [box(0.94, 0.94, 0.018, at=(-4.5 + ci * 1.0, -3.5 + ri * 1.0, -0.009)) for ri in range(10) for ci in range(10) if (ri + ci) % 2 == 0]
+_tile_b = [box(0.94, 0.94, 0.018, at=(-4.5 + ci * 1.0, -3.5 + ri * 1.0, -0.009)) for ri in range(10) for ci in range(10) if (ri + ci) % 2 == 1]
+floor_a = join(_tile_a) | flat() | mat("st_conc_a", color="#3a4554", roughness=0.52, wear=0.22)
+floor_b = join(_tile_b) | flat() | mat("st_conc_b", color="#2f3947", roughness=0.56, wear=0.25)
+_trim_strips = [
+  box(0.06, 9.6, 0.012, z0=0.0) | move(-1.52, 0.8, 0.0),
+  box(0.06, 9.6, 0.012, z0=0.0) | move(1.52, 0.8, 0.0),
+  box(8.8, 0.06, 0.012, z0=0.0) | move(0.0, 1.85, 0.0),
+]
+_pad_ring = pipe(1.14, 1.06, 0.012, at=(0, 0.14, 0.006), segs=48)
+floor_steel_trim = join(_trim_strips + [_pad_ring]) | mat("st_trim", color="#9aaab8", metallic=0.84, roughness=0.28)
+_pad_led = pipe(1.06, 1.02, 0.010, at=(0, 0.14, 0.005), segs=48)
+floor_arc_led = _pad_led | mat("st_led_c", color="#8ef6ff", emissive="#2ae0ff", emission=3.6 + 1.0 * sin(t * 3.0))
+
+# --- Rear Window Wall + Side Walls ---
+_win_cut = box(6.8, 1.2, 5.8, at=(0, 4.9, 3.8))
+wall_rear = box(13.6, 0.44, 7.6, z0=0.0) | move(0, 4.9, 0.0) | cut(_win_cut) | flat() | mat("st_wall", color="#2b3442", roughness=0.58)
+wall_side_l = box(0.42, 11.4, 7.6, z0=0.0) | move(-4.6, 0.0, 0.0) | flat() | mat("st_wall_l", color="#252e3a", roughness=0.62)
+wall_side_r = box(0.42, 11.4, 7.6, z0=0.0) | move(4.6, 0.0, 0.0) | flat() | mat("st_wall_r", color="#252e3a", roughness=0.62)
+ceiling_slab = box(10.0, 11.4, 0.36, z0=6.3) | move(0, 0.2, 0.0) | flat() | mat("st_ceil", color="#1e2530", roughness=0.68)
+
+# Window mullions
+_mull = [
+  box(0.14, 0.24, 5.9, z0=0.85) | move(-3.4, 4.82, 0.0),
+  box(0.14, 0.24, 5.9, z0=0.85) | move(-1.7, 4.82, 0.0),
+  box(0.14, 0.24, 5.9, z0=0.85) | move(0.0, 4.82, 0.0),
+  box(0.14, 0.24, 5.9, z0=0.85) | move(1.7, 4.82, 0.0),
+  box(0.14, 0.24, 5.9, z0=0.85) | move(3.4, 4.82, 0.0),
+  box(7.0, 0.26, 0.16, z0=0.85) | move(0.0, 4.82, 0.0),
+  box(7.0, 0.22, 0.12, z0=3.55) | move(0.0, 4.82, 0.0),
+  box(7.0, 0.26, 0.16, z0=6.12) | move(0.0, 4.82, 0.0),
+]
+win_mullions = join(_mull) | mat("st_mull", color="#1c232d", metallic=0.76, roughness=0.34)
+
+# --- Recessed Illuminated Vertical Armor Alcoves (left & right flanking) ---
+def _armor_bay(bx) = join([
+  box(1.18, 0.64, 3.65, z0=0.0) | move(bx, 3.65, 0.0) | cut(box(0.86, 0.56, 3.12, z0=0.28) | move(bx, 3.45, 0.0)),
+  cyl(0.42, 0.24, segs=24, at=(bx, 3.56, 0.14)),
+])
+armor_bays = join([_armor_bay(-2.22), _armor_bay(2.22)]) | mat("st_bay", color="#333f4f", metallic=0.68, roughness=0.36)
+_bay_leds = [
+  box(0.04, 0.04, 3.12, z0=0.28) | move(-2.65, 3.32, 0.0),
+  box(0.04, 0.04, 3.12, z0=0.28) | move(-1.79, 3.32, 0.0),
+  box(0.04, 0.04, 3.12, z0=0.28) | move(1.79, 3.32, 0.0),
+  box(0.04, 0.04, 3.12, z0=0.28) | move(2.65, 3.32, 0.0),
+  box(0.86, 0.06, 0.05, z0=3.36) | move(-2.22, 3.40, 0.0),
+  box(0.86, 0.06, 0.05, z0=3.36) | move(2.22, 3.40, 0.0),
+]
+armor_bay_leds = join(_bay_leds) | mat("st_bay_led", color="#a6f7ff", emissive="#2bdcff", emission=4.2)
+
+# Standby Iron Man silhouette bust in right alcove (left alcove empty!)
+_bust_ped = cyl(0.18, 0.72, segs=16, at=(2.22, 3.56, 0.62))
+_bust_torso = box(0.48, 0.26, 0.62) | bevel(all, 0.06, segs=1) | move(2.22, 3.56, 1.32)
+_bust_head = cyl(0.15, 0.28, segs=16, at=(2.22, 3.56, 1.82))
+_bust_arms = join([box(0.14, 0.16, 0.56) | move(1.88, 3.56, 1.32), box(0.14, 0.16, 0.56) | move(2.56, 3.56, 1.32)])
+standby_suit = join([_bust_ped, _bust_torso, _bust_head, _bust_arms]) | mat("st_suit", color="#687a8d", metallic=0.86, roughness=0.26)
+standby_arc = cyl(0.075, 0.06, axis=y, at=(2.22, 3.41, 1.40), segs=16) | mat("st_suit_arc", color="#b8f8ff", emissive="#3ee8ff", emission=5.5)
+
+# Overhead structural ceiling light truss
+_ceil_truss = [
+  box(7.8, 0.24, 0.22, z0=5.35) | move(0, 1.2, 0.0),
+  box(7.8, 0.24, 0.22, z0=5.35) | move(0, 2.8, 0.0),
+  box(0.18, 6.2, 0.18, z0=5.42) | move(-2.4, 2.0, 0.0),
+  box(0.18, 6.2, 0.18, z0=5.42) | move(2.4, 2.0, 0.0),
+]
+ceiling_truss = join(_ceil_truss) | mat("st_truss", color="#232b36", metallic=0.72, roughness=0.38)
+ceiling_light_bars = join([
+  box(2.2, 0.14, 0.05, z0=5.30) | move(-1.5, 1.2, 0.0),
+  box(2.2, 0.14, 0.05, z0=5.30) | move(1.5, 1.2, 0.0),
+]) | mat("st_clight", color="#e6f7ff", emissive="#8ee8ff", emission=3.6)
+
+# --- Articulated Suspended Gantry Robot Arms (mathematically connected elbows!) ---
+_g_ang1 = 8 + 4 * sin(t * 0.9)
+_g_ang2 = 22 + 5 * cos(t * 1.1)
+_el_dx = 1.62 * sin(radians(_g_ang1))
+_el_dz = 1.62 * cos(radians(_g_ang1))
+_el_lx = -1.45 + _el_dx
+_el_rx = 1.45 - _el_dx
+_el_z = 5.25 - _el_dz
+_arm_l_u = box(0.14, 0.14, 1.65) | move(0, 0, -0.825) | rot(0, -_g_ang1, 0) | move(-1.45, 0.72, 5.25)
+_arm_l_l = box(0.10, 0.10, 1.25) | move(0, 0, -0.625) | rot(0, _g_ang2, 0) | move(_el_lx, 0.72, _el_z)
+_arm_r_u = box(0.14, 0.14, 1.65) | move(0, 0, -0.825) | rot(0, _g_ang1, 0) | move(1.45, 0.72, 5.25)
+_arm_r_l = box(0.10, 0.10, 1.25) | move(0, 0, -0.625) | rot(0, -_g_ang2, 0) | move(_el_rx, 0.72, _el_z)
+gantry_arms = join([_arm_l_u, _arm_l_l, _arm_r_u, _arm_r_l]) | mat("st_gantry", color="#4e5c6e", metallic=0.84, roughness=0.28)
+gantry_joints = join([
+  sphere(0.13, at=(-1.45, 0.72, 5.25), segs=12, rings=8),
+  sphere(0.13, at=(1.45, 0.72, 5.25), segs=12, rings=8),
+  sphere(0.11, at=(_el_lx, 0.72, _el_z), segs=12, rings=8),
+  sphere(0.11, at=(_el_rx, 0.72, _el_z), segs=12, rings=8),
+]) | mat("st_gold_j", color="#d1a648", metallic=0.88, roughness=0.25)
+
+stark_sky_bg = load("episodes/doom-becomes-iron-man/bob_sets/unit_quad.obj") | scale(12.800, 1.0, 14.000) | move(0, 6.200, 3.400) | mat("stark_sky_bg_m", texture="episodes/doom-becomes-iron-man/assets/backdrops/stark_skyline_dusk.png", emissive="#ffffff", emission=1.20, roughness=1.0)
+
+world(top="#102446", horizon="#2a5788", bottom="#0f1722", strength=0.60)
+light("area", at=(0.0, -2.4, 4.6), look=(0.0, 0.3, 1.3), color="#dff7ff", power=1700, size=(3.4, 2.4))
+light("area", at=(-2.6, -1.6, 3.2), look=(0.0, 0.2, 1.2), color="#58dcff", power=1150, size=(2.2, 2.4))
+light("area", at=(2.6, -1.6, 3.2), look=(0.0, 0.2, 1.2), color="#ffcf99", power=980, size=(2.2, 2.4))
+light("point", at=(0.0, 0.14, 0.65), color="#3ae6ff", power=220 + 80 * sin(t * 4.5))
+
+camera(keys(t, [(0.0000, (0.1200, -3.0200, 1.4400)), (1.6670, (0.0000, -2.4400, 1.3800), "out")], ease="smooth"), keys(t, [(0.0000, (0.0000, 0.0000, 1.3200)), (1.6670, (0.0000, 0.0000, 1.3000), "out")], ease="smooth"), fov=keys(t, [(0.0000, 42.0000), (1.6670, 39.0000, "out")], ease="smooth"))
+render(size=(720, 1280), spp=12, bounces=3, frames=40, fps=24, shutter=0.20, ground=false, transparent=false, tonemap="aces")

@@ -1,0 +1,1027 @@
+{
+  "meta": {
+    "title": "DOOM BECOMES IRON MAN!",
+    "slug": "doom-becomes-iron-man",
+    "format": "short_doc",
+    "target_duration_sec": 62.917,
+    "target_wpm": 236,
+    "central_paradox": "Doctor Doom steals Tony Stark's Iron Man job while Tony is in a coma—and fights the literal devil to prove he does it better.",
+    "renderer_target": "pure_bob_v1.3.1",
+    "aspect_ratio": "9:16",
+    "fps": 24,
+    "total_frames": 1510,
+    "voice_preset": "cartman_rvc_v2"
+  },
+  "cast": [
+    {
+      "id": "infamous_doom",
+      "display_name": "Infamous Iron Man (Doctor Doom)",
+      "callout_label": "doctor doom",
+      "role": "lead",
+      "visual_design": {
+        "height": 1.82,
+        "skinColor": "#D4DCE4",
+        "eyeColor": "#47E6FF",
+        "hair": { "style": "hooded_iron_mask", "color": "#1B6B3A" },
+        "palette_notes": "Silver-chrome sculpted Iron Man armor (#D4DCE4/#8A96A3), glowing cyan triangular arc reactor and faceplate eye slits (#47E6FF), emerald green hooded cape (#1B6B3A) with twin gold clasps."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "tony_ai",
+      "display_name": "Tony Stark / Stark A.I.",
+      "callout_label": "tony stark",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.76,
+        "skinColor": "#E6B290",
+        "eyeColor": "#4CE2FF",
+        "hair": { "style": "short_goatee", "color": "#241E1C" },
+        "palette_notes": "Signature goatee and dark swept hair; appears in medical coma gown inside glass pod (S01/S24) and as translucent glowing cyan hologram with scanlines (S04)."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "maria_hill",
+      "display_name": "Maria Hill",
+      "callout_label": "maria hill",
+      "role": "mentor",
+      "visual_design": {
+        "height": 1.70,
+        "skinColor": "#E5B49A",
+        "eyeColor": "#3C5E73",
+        "hair": { "style": "short_bob", "color": "#261E1A" },
+        "palette_notes": "Dark navy S.H.I.E.L.D. tactical jumpsuit (#1E2B3D) with silver eagle emblem, leather harness, short cropped dark hair."
+      },
+      "reaction_voice": "Aoede"
+    },
+    {
+      "id": "diablo",
+      "display_name": "Diablo",
+      "callout_label": "diablo",
+      "role": "antagonist",
+      "visual_design": {
+        "height": 1.78,
+        "skinColor": "#DEB08E",
+        "eyeColor": "#3B4A2E",
+        "hair": { "style": "slick_goatee", "color": "#1E1A18" },
+        "palette_notes": "Classic alchemist villain in dark emerald & plum high-collared robe (#2A5936/#592A5E), utility bandolier of glowing green glass potion vials, pointed goatee."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "the_thing",
+      "display_name": "Ben Grimm (The Thing)",
+      "callout_label": "the thing",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.88,
+        "skinColor": "#D97828",
+        "eyeColor": "#3FA4E8",
+        "hair": { "style": "rocky_brow", "color": "#B55D1B" },
+        "palette_notes": "Wide cracked orange-stone body plates (#D97828/#A64E15), heavy craggy brow, bright blue eyes, cobalt blue trunks with black belt."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "the_hood",
+      "display_name": "The Hood",
+      "callout_label": "supervillains",
+      "role": "antagonist",
+      "visual_design": {
+        "height": 1.74,
+        "skinColor": "#E0AE8E",
+        "eyeColor": "#3D2B22",
+        "hair": { "style": "crimson_hood", "color": "#A61C24" },
+        "palette_notes": "Crimson mystical hooded cloak (#A61C24) over dark charcoal street jacket, twin silver pistols; flanked by bar villains."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "wrecker",
+      "display_name": "The Wrecker",
+      "callout_label": "the wrecker",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.86,
+        "skinColor": "#D9A482",
+        "eyeColor": "#2E3A2A",
+        "hair": { "style": "green_mask", "color": "#27823B" },
+        "palette_notes": "Green full-face villain mask with yellow eye cutouts, purple/green armored sleeveless vest, enchanted silver crowbar."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "cynthia_doom",
+      "display_name": "Cynthia von Doom (Illusion)",
+      "callout_label": "cynthia doom",
+      "role": "mentor",
+      "visual_design": {
+        "height": 1.68,
+        "skinColor": "#CBE0D4",
+        "eyeColor": "#63FFAF",
+        "hair": { "style": "shawl_hood", "color": "#234C38" },
+        "palette_notes": "Spectral pale-emerald hooded cloak and Romani gold earrings with faint ghostly rim glow, hinting at Mephisto's mystic construct."
+      },
+      "reaction_voice": "Aoede"
+    },
+    {
+      "id": "fake_reed",
+      "display_name": "Fake Reed Richards",
+      "callout_label": "reed richards",
+      "role": "antagonist",
+      "visual_design": {
+        "height": 1.80,
+        "skinColor": "#E5B293",
+        "eyeColor": "#4A617A",
+        "hair": { "style": "white_temples", "color": "#4A3528" },
+        "palette_notes": "Classic blue Fantastic Four uniform (#2B6CB0) with black collar and white circle '4' badge, white-streaked brown hair."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "mephisto",
+      "display_name": "Mephisto",
+      "callout_label": "mephisto",
+      "role": "antagonist",
+      "visual_design": {
+        "height": 2.02,
+        "skinColor": "#B81D24",
+        "eyeColor": "#FFE14D",
+        "hair": { "style": "wild_spikes", "color": "#161215" },
+        "palette_notes": "Towering crimson demon (#B81D24), jagged black hair, glowing yellow eyes, tattered blood-red cape, black clawed gauntlets."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "doctor_strange",
+      "display_name": "Doctor Strange",
+      "callout_label": "doctor strange",
+      "role": "mentor",
+      "visual_design": {
+        "height": 1.78,
+        "skinColor": "#E2AE8E",
+        "eyeColor": "#4D6D82",
+        "hair": { "style": "white_temples_goatee", "color": "#1E1A18" },
+        "palette_notes": "High-collared scarlet Cloak of Levitation (#B82328) with gold trim, navy sorcerer tunic, gold Eye of Agamotto, glowing orange eldritch spell rings."
+      },
+      "reaction_voice": "Fenrir"
+    }
+  ],
+  "sets": [
+    {
+      "id": "stark_lab",
+      "reuse_builtin": false,
+      "lighting_variants": ["stark_lab_coma", "stark_lab_blue"],
+      "architectural_notes": "Pure Bob v1.3.1 9:16 Stark Tower workshop: physically Z-separated matte concrete floor + raised brushed-steel trim strips (zero coplanar flicker), illuminated vertical armor bays, curved glass coma med-pod (FG occlusion pass ready), robotic gantry arms, and upright unit_quad.obj Manhattan dusk skyline."
+    },
+    {
+      "id": "warehouse_alley",
+      "reuse_builtin": false,
+      "lighting_variants": ["alley_amber_night"],
+      "architectural_notes": "Pure Bob v1.3.1 9:16 gritty Manhattan dock warehouse & brick alley: dual-height physical brick pavers over mortar, weathered masonry arches, hanging industrial amber lamps, stacked wooden crates, shattered glowing green Diablo alchemy vials, and upright rain-night skyline backdrop."
+    },
+    {
+      "id": "herbies_pub",
+      "reuse_builtin": false,
+      "lighting_variants": ["pub_warm_dim", "pub_breach_flash"],
+      "architectural_notes": "Pure Bob v1.3.1 9:16 underworld dive bar ('HERBIE'S' red neon window sign): recessed plank wood floor, dark booths, FG barstool occlusion pass, hanging green pool lamps, wall chalkboard diagram; breach variant explodes ceiling rafters with animated tumbling 3D bricks and cyan light shaft."
+    },
+    {
+      "id": "shield_facility",
+      "reuse_builtin": false,
+      "lighting_variants": ["shield_cold_steel", "shield_red_alert"],
+      "architectural_notes": "Pure Bob v1.3.1 9:16 Project P.E.G.A.S.U.S. / S.H.I.E.L.D. steel security hall: Z-separated gunmetal floor tiles + raised yellow-black hazard trim, glowing cyan force-field cell bars (FG pass), intake steel desk, catwalk rafters, and spinning crimson alert beacons."
+    },
+    {
+      "id": "ben_apartment",
+      "reuse_builtin": false,
+      "lighting_variants": ["apartment_warm_lamp"],
+      "architectural_notes": "Pure Bob v1.3.1 9:16 Brooklyn brick apartment: warm wood planks + raised woven rug, terracotta brick wall, framed FF plaque, FG doorway jamb occlusion pass, tall window onto sunset Manhattan water towers, and white-cloth dinner table with 3D brass candlesticks and silver cloche."
+    },
+    {
+      "id": "pegasus_courtyard",
+      "reuse_builtin": false,
+      "lighting_variants": ["hellfire_clash_night", "tribeam_white_flash"],
+      "architectural_notes": "Pure Bob v1.3.1 9:16 Project P.E.G.A.S.U.S. concrete exterior plaza: Z-separated concrete slabs + raised curb/barricades (FG pass), perimeter fence & radar towers, upright unit_quad.obj stormy night sky split vertically by a glowing crimson hellfire rift and drifting embers."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "Cold Open",
+      "est_start": 0.0,
+      "est_end": 2.25,
+      "clause": "Are you kidding me? Tony Stark is stuck in a coma,",
+      "archetype": "character_callout",
+      "set": "stark_lab",
+      "lighting": "stark_lab_coma",
+      "framing": "medium_two_shot",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Frame-1 instant Marvel recognition in 9:16: Comatose Tony Stark lies asleep inside a glowing cyan glass medical pod (with pulsing EKG monitor) while Infamous Iron Man's gleaming silver-and-green hooded silhouette steps menacingly across the foreground toward Tony's empty armor bay.",
+      "interactive_prop": { "type": "gauge", "detail": "Glowing cyan EKG wave monitor pulses steadily beside sleeping Tony's glass coma pod" },
+      "actors": [
+        {
+          "id": "tony_ai",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sleep", "mouth": "baby_sleep", "hand": "open", "action": "Fast asleep inside glass medical coma pod" },
+            { "at_pct": 0.6, "expression": "sleep", "mouth": "baby_sleep", "hand": "open", "action": "Slow chest rise completely oblivious" }
+          ]
+        },
+        {
+          "id": "infamous_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "neutral", "hand": "fist", "action": "Steps in from right checking Tony's vacant armor stand" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "beard_pinch", "action": "Slow sly nod sizing up the free Iron Man gig" }
+          ]
+        }
+      ],
+      "callout": { "text": "tony stark", "trigger_word": "Tony Stark", "placement": "upper_left", "arrow_target": "tony_ai" },
+      "audio_cue": "ekg_beeps + low_boom opener"
+    },
+    {
+      "id": "S02",
+      "chapter": "Cold Open",
+      "est_start": 2.25,
+      "est_end": 6.083,
+      "clause": "so Doctor Doom builds his own Iron Man suit and straight up steals the nigga's job.",
+      "archetype": "character_callout",
+      "set": "stark_lab",
+      "lighting": "stark_lab_blue",
+      "framing": "low_angle_hero",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hero low-angle reveal: mechanical gantry arms bolt gleaming silver-chrome Iron Man armor plates around Victor as his emerald green hood sweeps down, glowing cyan triangular arc reactor ignites bright, and he hovers smoothly off the lab floor.",
+      "interactive_prop": { "type": "sign_slam", "detail": "Glowing holographic Stark badge slams down flipping from 'IRON MAN: STARK' to 'IRON MAN: DOOM'" },
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "levitating_center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "fist", "action": "Silver Iron Man helmet clamps shut with cyan visor flash" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "smug", "hand": "cup_palm", "action": "Levitates upward igniting twin cyan palm repulsors" }
+          ]
+        }
+      ],
+      "callout": { "text": "doctor doom", "trigger_word": "Doctor Doom", "placement": "upper_right", "arrow_target": "infamous_doom" },
+      "audio_cue": "shimmer suit-up + low_boom + Orus smug scoff"
+    },
+    {
+      "id": "S03",
+      "chapter": "Day One",
+      "est_start": 6.083,
+      "est_end": 8.542,
+      "clause": "Day one on the clock, he rescues Maria Hill from Diablo,",
+      "archetype": "character_callout",
+      "set": "warehouse_alley",
+      "lighting": "alley_amber_night",
+      "framing": "wide_establishing",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Literal canon rescue in the amber dock warehouse: Infamous Iron Man blasts green-robed alchemist Diablo flying backward into wooden crates in a burst of shattered green vials while stepping smoothly in front of relieved S.H.I.E.L.D. Director Maria Hill.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "cup_palm", "action": "Fires right-hand cyan repulsor blast straight into Diablo" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "hip", "action": "Lowers smoking gauntlet casually protecting Maria" }
+          ]
+        },
+        {
+          "id": "diablo",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "hold", "action": "Brandishes glowing green alchemy vial (propHand: right)" },
+            { "at_pct": 0.45, "expression": "shocked", "mouth": "shock_o", "hand": "panic", "action": "Blasted backward tumbling into shattered wooden crates" }
+          ]
+        },
+        {
+          "id": "maria_hill",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "scared", "mouth": "shock_o", "hand": "panic", "action": "Flinches from Diablo's green smoke" },
+            { "at_pct": 0.6, "expression": "curious", "mouth": "frown", "hand": "open", "action": "Squints baffled at Doom's green cape over Iron Man armor" }
+          ]
+        }
+      ],
+      "callout": { "text": "maria hill", "trigger_word": "Maria Hill", "placement": "upper_left", "arrow_target": "maria_hill" },
+      "audio_cue": "explosion repulsor hit + Aoede gasp"
+    },
+    {
+      "id": "S04",
+      "chapter": "Day One",
+      "est_start": 8.542,
+      "est_end": 12.292,
+      "clause": "flies right into Tony's lab, and tells his AI, \"I'm Iron Man now.\"",
+      "archetype": "ots_reverse",
+      "set": "stark_lab",
+      "lighting": "stark_lab_blue",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder reverse from behind Doom's emerald hooded shoulder framing the flickering cyan holographic Tony Stark A.I. floating above the console, jaw dropping in outrage as Doom declares himself Iron Man.",
+      "interactive_prop": { "type": "sign_slam", "detail": "Console display flashes 'ADMIN OVERRIDE: VICTOR VON DOOM' with green checkmark" },
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "neutral", "hand": "point", "action": "Points firmly at the console hologram (back-shoulder view)" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "hip", "action": "Confident royal nod claiming the lab" }
+          ]
+        },
+        {
+          "id": "tony_ai",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "o_small", "hand": "open", "action": "Blinks through cyan hologram scanlines" },
+            { "at_pct": 0.5, "expression": "shocked", "mouth": "shock_o", "hand": "panic", "action": "Flails holographic arms screaming silently in disbelief" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh fly-in + pop + Puck startled yelp"
+    },
+    {
+      "id": "S05",
+      "chapter": "Day One",
+      "est_start": 12.292,
+      "est_end": 13.958,
+      "clause": "Bro didn't even turn in a resume.",
+      "archetype": "tight_dof_portrait",
+      "set": "stark_lab",
+      "lighting": "stark_lab_blue",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Deadpan close-up on Infamous Iron Man's gleaming silver faceplate as he casually flicks a glowing holographic 'RESUME' clipboard offscreen with his left gauntlet, completely unbothered.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Flat unbothered stare past camera" },
+            { "at_pct": 0.5, "expression": "smug", "mouth": "smug", "hand": "wave", "action": "Dismissive backhand wave tossing resume aside" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "checkmark_ding + smug Orus scoff"
+    },
+    {
+      "id": "S06",
+      "chapter": "The Thing Arrest",
+      "est_start": 13.958,
+      "est_end": 16.542,
+      "clause": "Shield loses their minds and sends the Thing to arrest him,",
+      "archetype": "character_callout",
+      "set": "warehouse_alley",
+      "lighting": "alley_amber_night",
+      "framing": "medium_two_shot",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Massive orange rocky Ben Grimm (The Thing) bursts into frame cracking the alley pavers beneath his boots, winding up a colossal stone haymaker straight at calm Doom's head under the amber lamp.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "the_thing",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Charges forward winding up giant rocky fist" },
+            { "at_pct": 0.65, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Launches full-force punch toward right third" }
+          ]
+        },
+        {
+          "id": "infamous_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Stands calm hands-at-sides as punch approaches" },
+            { "at_pct": 0.65, "expression": "smug", "mouth": "smug", "hand": "cup_palm", "action": "Snaps fingers sparking bright green teleport magic" }
+          ]
+        }
+      ],
+      "callout": { "text": "the thing", "trigger_word": "Thing", "placement": "upper_left", "arrow_target": "the_thing" },
+      "audio_cue": "low_boom stomp + Fenrir angry growl"
+    },
+    {
+      "id": "S07",
+      "chapter": "The Thing Arrest",
+      "est_start": 16.542,
+      "est_end": 19.0,
+      "clause": "and my goat just teleports away mid-punch.",
+      "archetype": "contrast_cut",
+      "set": "warehouse_alley",
+      "lighting": "alley_amber_night",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Ben's colossal orange fist smashes cleanly through an empty swirling emerald-and-cyan teleportation sparkle ring where Doom vanished half a second earlier; Ben stumbles forward staring bewildered at his own empty knuckles.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "the_thing",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Punches straight through empty glowing green smoke" },
+            { "at_pct": 0.55, "expression": "shocked", "mouth": "o_small", "hand": "open", "action": "Stumbles off-balance staring down at his empty fist" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "shimmer teleport pop + whoosh"
+    },
+    {
+      "id": "S08",
+      "chapter": "Herbie's Pub",
+      "est_start": 19.0,
+      "est_end": 22.583,
+      "clause": "Meanwhile, a whole bar full of supervillains calls an emergency meeting,",
+      "archetype": "diegetic_explainer",
+      "set": "herbies_pub",
+      "lighting": "pub_warm_dim",
+      "framing": "wide_establishing",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Inside smoky Herbie's pub framed by FG barstool occlusion pass, The Hood jabs frantically at a wall chalkboard labeled 'DOOM = HERO?' with a spiking red threat meter while The Wrecker and villain silhouettes huddle nervously in staggered depth.",
+      "interactive_prop": { "type": "chalkboard", "detail": "Chalkboard sketch of hooded Iron Man circled in red with 'THREAT: 100%' gauge spiking" },
+      "actors": [
+        {
+          "id": "the_hood",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "frown", "hand": "point", "action": "Jabs pointer frantically at chalkboard (propHand: right)" },
+            { "at_pct": 0.6, "expression": "scared", "mouth": "wavy_nervous", "hand": "panic", "action": "Sweats profusely waving to the panicked room" }
+          ]
+        },
+        {
+          "id": "wrecker",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "frown", "hand": "grip", "action": "Clutches steel crowbar white-knuckled (propHand: right)" },
+            { "at_pct": 0.6, "expression": "scared", "mouth": "wavy_nervous", "hand": "grip", "action": "Shivers at 12 fps glancing nervously at the ceiling" }
+          ]
+        }
+      ],
+      "callout": { "text": "supervillains", "trigger_word": "supervillains", "placement": "upper_right", "arrow_target": "the_hood" },
+      "audio_cue": "scribble chalkboard + nervous Puck stammer"
+    },
+    {
+      "id": "S09",
+      "chapter": "Herbie's Pub",
+      "est_start": 22.583,
+      "est_end": 25.25,
+      "clause": "panicking that Doom turning hero means THEY ARE ALL FINISHED!",
+      "archetype": "tight_dof_portrait",
+      "set": "herbies_pub",
+      "lighting": "pub_warm_dim",
+      "framing": "tight_closeup_dof",
+      "camera_move": "impact_shake",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Foreground neon bottle silhouettes frame a frantic zoom-in on The Hood gripping his crimson hood with both hands screaming in pure underworld terror on 'they are all finished'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "the_hood",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "scared", "mouth": "wavy_nervous", "hand": "panic", "action": "Eyes darting wildly side to side" },
+            { "at_pct": 0.55, "expression": "shocked", "mouth": "shout", "hand": "panic", "action": "Throws both hands up melting down" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "low_boom + Puck panicked shriek"
+    },
+    {
+      "id": "S10",
+      "chapter": "Herbie's Pub",
+      "est_start": 25.25,
+      "est_end": 27.375,
+      "clause": "So these idiots vote to jump him together,",
+      "archetype": "contrast_cut",
+      "set": "herbies_pub",
+      "lighting": "pub_warm_dim",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "The Hood raises both pistols and Wrecker hoists his steel crowbar in a hype-up unanimous villain vote—just as dust and splinter cracks suddenly start raining down from the rafters right above their heads.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "the_hood",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "grin_teeth", "hand": "fist", "action": "Pumps fist rallying the room to jump Doom" },
+            { "at_pct": 0.7, "expression": "curious", "mouth": "o_small", "hand": "open", "action": "Looks straight up as ceiling plaster flakes onto his nose" }
+          ]
+        },
+        {
+          "id": "wrecker",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "grip", "action": "Raises crowbar high voting yes (propHand: right)" },
+            { "at_pct": 0.7, "expression": "shocked", "mouth": "shock_o", "hand": "panic", "action": "Freezes staring up at cracking ceiling beams" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "lever_clunk ceiling crack + ominous whoosh"
+    },
+    {
+      "id": "S11",
+      "chapter": "Herbie's Pub",
+      "est_start": 27.375,
+      "est_end": 31.083,
+      "clause": "and Doom crashes straight through the roof and folds the entire room in seconds.",
+      "archetype": "prop_slam",
+      "set": "herbies_pub",
+      "lighting": "pub_breach_flash",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Pure Bob kinetic destruction: timber ceiling beams explode downward in tumbling 3D wood splinters and bricks as Infamous Iron Man slams into a three-point landing, unleashing a cyan repulsor shockwave that blasts Hood, Wrecker, and bar tables airborne.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "fist", "action": "Smashes through roof into cratered floor landing" },
+            { "at_pct": 0.45, "expression": "smug", "mouth": "smug", "hand": "cup_palm", "action": "Blasts twin cyan shockwaves folding every villain in frame" }
+          ]
+        },
+        {
+          "id": "the_hood",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shocked", "mouth": "shock_o", "hand": "panic", "action": "Sent flying backward through splintered bar chairs" },
+            { "at_pct": 0.6, "expression": "scared", "mouth": "sad_deep", "hand": "panic", "action": "Crashes face-first behind overturned booth" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "explosion roof smash + whoosh shockwave"
+    },
+    {
+      "id": "S12",
+      "chapter": "Herbie's Pub",
+      "est_start": 31.083,
+      "est_end": 34.417,
+      "clause": "The Wrecker literally turns himself in to Shield just to hide from him.",
+      "archetype": "prop_slam",
+      "set": "shield_facility",
+      "lighting": "shield_cold_steel",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hard cut to bright cold S.H.I.E.L.D. intake counter: terrified Wrecker drops his crowbar, slams a 'VOLUNTARY JAIL' clipboard onto the steel desk (propHand: right), and thrusts both wrists together begging deadpan Maria Hill for handcuffs.",
+      "interactive_prop": { "type": "sign_slam", "detail": "Clipboard labeled 'PLEASE LOCK ME UP' slams onto steel counter with cartoon dust puffs" },
+      "actors": [
+        {
+          "id": "wrecker",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "scared", "mouth": "wavy_nervous", "hand": "hold", "action": "Slams surrender clipboard down (propHand: right)" },
+            { "at_pct": 0.55, "expression": "sad", "mouth": "sad_deep", "hand": "panic", "action": "Shivers holding both wrists out begging for a safe cell" }
+          ]
+        },
+        {
+          "id": "maria_hill",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "hip", "action": "Deadpan slow blink at the crying supervillain" },
+            { "at_pct": 0.6, "expression": "annoyed", "mouth": "frown", "hand": "open", "action": "Sighs and slides cell keys across the desk" }
+          ]
+        }
+      ],
+      "callout": { "text": "the wrecker", "trigger_word": "Wrecker", "placement": "upper_left", "arrow_target": "wrecker" },
+      "audio_cue": "door_slam clipboard thud + Fenrir terrified whimper"
+    },
+    {
+      "id": "S13",
+      "chapter": "Dinner Apology",
+      "est_start": 34.417,
+      "est_end": 36.792,
+      "clause": "Then this sweet angel breaks into Ben Grimm's apartment,",
+      "archetype": "contrast_cut",
+      "set": "ben_apartment",
+      "lighting": "apartment_warm_lamp",
+      "framing": "wide_establishing",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Warm sunset Brooklyn contrast cut: Ben Grimm swings open his apartment door (FG door-jamb occlusion pass) and freezes dead in his tracks seeing armored Infamous Iron Man calmly seated at a tiny candlelit linen dinner table inside his living room.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "the_thing",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "neutral", "mouth": "neutral", "hand": "open", "action": "Steps inside apartment after a long day" },
+            { "at_pct": 0.5, "expression": "shocked", "mouth": "shock_o", "hand": "panic", "action": "Freezes jaw-dropped seeing Doom dining in his living room" }
+          ]
+        },
+        {
+          "id": "infamous_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "smile", "hand": "hold", "action": "Politely lifts silver fork at candlelit table (propHand: right)" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "smug", "hand": "wave", "action": "Gives Ben a courteous little polite wave" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "door_slam open + cozy chime shimmer"
+    },
+    {
+      "id": "S14",
+      "chapter": "Dinner Apology",
+      "est_start": 36.792,
+      "est_end": 40.083,
+      "clause": "sets a neat little dinner table, and politely apologizes for the punching.",
+      "archetype": "ots_reverse",
+      "set": "ben_apartment",
+      "lighting": "apartment_warm_lamp",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder past Ben's tense orange rocky shoulder as Doom gracefully lifts a gleaming 3D silver cloche off warm pasta with brass candlesticks and gives a courteous royal apology bow.",
+      "interactive_prop": { "type": "sign_slam", "detail": "Silver serving cloche lifts revealing warm steam curls and neatly set silverware" },
+      "actors": [
+        {
+          "id": "the_thing",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "gritted", "hand": "fist", "action": "Rocky shoulders tense up in pure disbelief" },
+            { "at_pct": 0.6, "expression": "bored", "mouth": "frown", "hand": "hip", "action": "Drops fists slowly wondering if he is losing his mind" }
+          ]
+        },
+        {
+          "id": "infamous_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "smile", "hand": "grip", "action": "Lifts silver dome cloche smoothly (propHand: right)" },
+            { "at_pct": 0.6, "expression": "neutral", "mouth": "smile", "hand": "open", "action": "Places gauntlet over glowing chest arc reactor in polite bow" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "checkmark_ding cloche clink + polite Orus chuckle"
+    },
+    {
+      "id": "S15",
+      "chapter": "Conspiracy",
+      "est_start": 40.083,
+      "est_end": 41.75,
+      "clause": "And still nobody buys it.",
+      "archetype": "contrast_cut",
+      "set": "shield_facility",
+      "lighting": "shield_cold_steel",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Sharp cold-steel cut: Maria Hill and Ben Grimm glare deadpan side-by-side as a giant red 'REJECTED' stamp slams onto Doom's 'REFORMED HERO' S.H.I.E.L.D. dossier.",
+      "interactive_prop": { "type": "sign_slam", "detail": "Red 'DENIED' ink stamp slams across Doom's S.H.I.E.L.D. file folder" },
+      "actors": [
+        {
+          "id": "maria_hill",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "frown", "hand": "hip", "action": "Narrowed suspicious glare" },
+            { "at_pct": 0.55, "expression": "annoyed", "mouth": "frown", "hand": "point", "action": "Shakes head sharply rejecting Doom's apology" }
+          ]
+        },
+        {
+          "id": "the_thing",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "frown", "hand": "fist", "action": "Folds massive orange arms skeptically" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Scowls refusing to trust Victor" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "door_slam stamp thud + pop"
+    },
+    {
+      "id": "S16",
+      "chapter": "Conspiracy",
+      "est_start": 41.75,
+      "est_end": 43.542,
+      "clause": "Shield agents try to kill him in his cell,",
+      "archetype": "contrast_cut",
+      "set": "shield_facility",
+      "lighting": "shield_red_alert",
+      "framing": "high_angle_dread",
+      "camera_move": "crane_drop",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "High-angle security-cam drop into red-flashing S.H.I.E.L.D. containment cell (FG laser bar occlusion pass): Doom sits motionless on a steel chair as rogue agents' rifle barrels poke through the slot painting red targeting lasers onto his chest.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "neutral", "hand": "hip", "action": "Sits unmoved inside cyan barrier under red laser dots" },
+            { "at_pct": 0.55, "expression": "annoyed", "mouth": "frown", "hand": "fist", "action": "Tilts armored head up staring straight into security cam" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "lever_clunk cell lock + low_boom red alert"
+    },
+    {
+      "id": "S17",
+      "chapter": "Conspiracy",
+      "est_start": 43.542,
+      "est_end": 45.083,
+      "clause": "his dead mom walks back in,",
+      "archetype": "character_callout",
+      "set": "shield_facility",
+      "lighting": "shield_cold_steel",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Eerie emerald mist rolls across the steel floor as ghostly hooded Cynthia von Doom physically steps out of the haze reaching toward stunned Infamous Iron Man, cracking his stoic composure.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "cynthia_doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "neutral", "hand": "open", "action": "Steps smoothly out of swirling emerald mist" },
+            { "at_pct": 0.55, "expression": "cold", "mouth": "smile", "hand": "cup_palm", "action": "Reaches ghostly hand toward Victor with eerie smile" }
+          ]
+        },
+        {
+          "id": "infamous_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "open", "action": "Freezes staring through cyan visor slits" },
+            { "at_pct": 0.55, "expression": "shocked", "mouth": "o_small", "hand": "panic", "action": "Takes a stunned step backward, rare emotional crack" }
+          ]
+        }
+      ],
+      "callout": { "text": "cynthia doom", "trigger_word": "mom", "placement": "upper_left", "arrow_target": "cynthia_doom" },
+      "audio_cue": "shimmer eerie ghost chord + Aoede whisper"
+    },
+    {
+      "id": "S18",
+      "chapter": "Conspiracy",
+      "est_start": 45.083,
+      "est_end": 47.417,
+      "clause": "and Reed Fraudchards tells Ben to finish him off.",
+      "archetype": "character_callout",
+      "set": "ben_apartment",
+      "lighting": "apartment_warm_lamp",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Back in Ben's dim apartment, sinister Fake Reed Richards leans close to Ben Grimm, laying a manipulating hand on Ben's rocky shoulder and pointing sharply at a Doom dossier while hiding a wicked smirk.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "fake_reed",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "point", "action": "Leans in whispering urgently into Ben's ear" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "fist", "action": "Flashes sly dark smirk out of Ben's sightline" }
+          ]
+        },
+        {
+          "id": "the_thing",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "frown", "hand": "open", "action": "Listens conflicted to his old best friend" },
+            { "at_pct": 0.6, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Clenches giant rocky fists ready to hunt Doom" }
+          ]
+        }
+      ],
+      "callout": { "text": "reed richards", "trigger_word": "Reed", "placement": "upper_left", "arrow_target": "fake_reed" },
+      "audio_cue": "pop callout + tense Orus mutter"
+    },
+    {
+      "id": "S19",
+      "chapter": "Mephisto Reveal",
+      "est_start": 47.417,
+      "est_end": 49.625,
+      "clause": "Except it was never his mom, and it was never Reed.",
+      "archetype": "tight_dof_portrait",
+      "set": "pegasus_courtyard",
+      "lighting": "hellfire_clash_night",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Centered portrait in stormy Project P.E.G.A.S.U.S. courtyard: spectral Cynthia dissolves into red ash behind Fake Reed while crimson embers whip upward across Reed's blue collar and his eyes ignite demonic yellow.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "fake_reed",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "neutral", "hand": "open", "action": "Stares dead into camera as blue suit glitches red" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "grin_teeth", "hand": "cup_palm", "action": "Widens sinister grin as hellfire consumes illusion" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh rising hellfire swell"
+    },
+    {
+      "id": "S20",
+      "chapter": "Mephisto Reveal",
+      "est_start": 49.625,
+      "est_end": 51.125,
+      "clause": "IT WAS MEPHISTO!",
+      "archetype": "aligned_dissolve",
+      "set": "pegasus_courtyard",
+      "lighting": "hellfire_clash_night",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "aligned_dissolve",
+      "visual_concept": "Seamless aligned dissolve on identical center axis: Fake Reed burns away completely in hellfire to reveal towering crimson Mephisto tearing open a blood-red sky rift behind him.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "mephisto",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "grin_teeth", "hand": "cup_palm", "action": "Erupts out of Reed's burned silhouette in crimson flames" },
+            { "at_pct": 0.5, "expression": "angry", "mouth": "shout", "hand": "panic", "action": "Spreads towering clawed arms laughing maniacally" }
+          ]
+        }
+      ],
+      "callout": { "text": "mephisto", "trigger_word": "MEPHISTO", "placement": "upper_right", "arrow_target": "mephisto" },
+      "audio_cue": "explosion hellfire crack + wicked Orus laugh"
+    },
+    {
+      "id": "S21",
+      "chapter": "Mephisto Reveal",
+      "est_start": 51.125,
+      "est_end": 54.625,
+      "clause": "The devil wore Reed's face the whole time just to drag Doom back to being evil.",
+      "archetype": "ots_reverse",
+      "set": "pegasus_courtyard",
+      "lighting": "hellfire_clash_night",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_pull_out",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder past Infamous Iron Man's gleaming silver shoulder as gigantic Mephisto dangles a glowing puppet-mask of Reed Richards in his clawed right hand (propHand: right), taunting Doom beneath hellfire clouds.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "fist", "action": "Clenches gauntlets staring straight up at the demon" },
+            { "at_pct": 0.6, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Cyan chest arc reactor surges bright in refusal" }
+          ]
+        },
+        {
+          "id": "mephisto",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "grin_teeth", "hand": "hold", "action": "Dangles Reed illusion mask mockingly (propHand: right)" },
+            { "at_pct": 0.6, "expression": "happy", "mouth": "open_happy", "hand": "point", "action": "Points clawed finger gloating down at Doom" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "campfire_wind hellfire roar + Orus taunt chuckle"
+    },
+    {
+      "id": "S22",
+      "chapter": "Climax",
+      "est_start": 54.625,
+      "est_end": 56.333,
+      "clause": "So Doom teams up with Doctor Strange",
+      "archetype": "character_callout",
+      "set": "pegasus_courtyard",
+      "lighting": "hellfire_clash_night",
+      "framing": "medium_two_shot",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Heroic crane-rise in the courtyard framed by FG concrete barricade occlusion pass: Doctor Strange levitates smoothly beside Infamous Iron Man, spinning glowing orange eldritch spell shields while Doom's emerald cape snaps in the storm.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "cup_palm", "action": "Charges blinding cyan repulsors in both gauntlets" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "smug", "hand": "cup_palm", "action": "Locks battle stance beside Strange, chest tri-beam roaring" }
+          ]
+        },
+        {
+          "id": "doctor_strange",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "cup_palm", "action": "Conjures spinning orange eldritch mandalas" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "gritted", "hand": "point", "action": "Thrusts mystic binding seal forward locking Mephisto" }
+          ]
+        }
+      ],
+      "callout": { "text": "doctor strange", "trigger_word": "Doctor Strange", "placement": "upper_right", "arrow_target": "doctor_strange" },
+      "audio_cue": "shimmer eldritch hum + pop"
+    },
+    {
+      "id": "S23",
+      "chapter": "Climax",
+      "est_start": 56.333,
+      "est_end": 59.042,
+      "clause": "and blasts Satan straight back to hell ON TONY'S SHIFT!",
+      "archetype": "prop_slam",
+      "set": "pegasus_courtyard",
+      "lighting": "tribeam_white_flash",
+      "framing": "wide_establishing",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Blinding white-cyan chest tri-beam + Strange's orange eldritch blast collide dead-center into towering Mephisto, blowing the devil backward into the collapsing crimson rift until his living body dissolves completely into sparks and the portal snaps shut.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "infamous_doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "cup_palm", "action": "Unleashes colossal chest tri-beam + twin palm blasts" },
+            { "at_pct": 0.6, "expression": "stern", "mouth": "gritted", "hand": "cup_palm", "action": "Holds beam steady until hellfire rift seals completely" }
+          ]
+        },
+        {
+          "id": "mephisto",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shocked", "mouth": "shout", "hand": "panic", "action": "Takes direct chest tri-beam reeling backward" },
+            { "at_pct": 0.65, "expression": "scared", "mouth": "shock_o", "hand": "panic", "action": "Vaporized backward into closing crimson rift (removed cleanly)" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "explosion tri-beam blast + whoosh portal slam + low_boom"
+    },
+    {
+      "id": "S24",
+      "chapter": "Kicker",
+      "est_start": 59.042,
+      "est_end": 62.917,
+      "clause": "Tony Stank slept through twelve issues, and my goat still did his job better.",
+      "archetype": "contrast_cut",
+      "set": "stark_lab",
+      "lighting": "stark_lab_coma",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Seamless loop callback back to Shot 1's Stark workshop: comatose Tony Stark is STILL fast asleep in his glowing glass coma pod on the left while Infamous Iron Man kicks back in Tony's leather swivel chair beneath a glowing green 'EMPLOYEE OF THE MONTH: DOOM' plaque.",
+      "interactive_prop": { "type": "gauge", "detail": "EKG monitor gently pulses beside sleeping Tony while a green checkmark glows over 'EMPLOYEE OF THE MONTH: DOOM'" },
+      "actors": [
+        {
+          "id": "tony_ai",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sleep", "mouth": "baby_sleep", "hand": "open", "action": "Still fast asleep in the exact same coma pod from S01" },
+            { "at_pct": 0.6, "expression": "sleep", "mouth": "baby_sleep", "hand": "open", "action": "Peacefully snoring unaware Doom outperformed him" }
+          ]
+        },
+        {
+          "id": "infamous_doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smug", "hand": "beard_pinch", "action": "Leans back comfortably in Tony's swivel chair" },
+            { "at_pct": 0.55, "expression": "happy_closed", "mouth": "smug", "hand": "hip", "action": "Satisfied victorious nod seamlessly looping to S01" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "ekg_beeps + checkmark_ding + dry Orus chuckle"
+    }
+  ]
+}

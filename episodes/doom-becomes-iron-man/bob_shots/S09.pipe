@@ -1,0 +1,118 @@
+# Auto-generated pure Bob v1.3.1 shot: S09 (herbies_pub)
+# Frames: 542..606 (64f @ 24fps)
+
+# --- Herbie's Pub Floor (strict Z separation: sub -0.138..-0.018, planks -0.018..0, trim 0..+0.012) ---
+floor_sub = box(14.0, 14.0, 0.12, z0=-0.138) | mat("pb_sub", color="#20140e", roughness=0.88)
+_pl_a = [box(0.54, 12.0, 0.018, at=(-5.6 + i * 1.12, 0.4, -0.009)) for i in range(11)]
+_pl_b = [box(0.54, 12.0, 0.018, at=(-5.04 + i * 1.12, 0.4, -0.009)) for i in range(10)]
+planks_a = join(_pl_a) | flat() | mat("pb_wood_a", color="#5b3a24", roughness=0.60, plank=0.54)
+planks_b = join(_pl_b) | flat() | mat("pb_wood_b", color="#482c1b", roughness=0.64, plank=0.54)
+brass_rail = join([
+  box(7.8, 0.06, 0.012, z0=0.0) | move(0, 2.55, 0.0),
+  box(0.06, 6.2, 0.012, z0=0.0) | move(-2.05, 0.5, 0.0),
+  box(0.06, 6.2, 0.012, z0=0.0) | move(2.05, 0.5, 0.0),
+]) | mat("pb_brass", color="#c6963e", metallic=0.84, roughness=0.30)
+
+# --- Dive Bar Walls & Wainscot ---
+wall_back = box(11.0, 0.45, 6.8, z0=0.0) | move(0, 4.15, 0.0) | flat() | mat("pb_brick", color="#4a2822", color2="#321a16", shader="brick", scale=9.5, roughness=0.86, grime=0.5)
+wall_wain = box(10.8, 0.08, 1.35, z0=0.0) | move(0, 3.88, 0.0) | flat() | mat("pb_wain", color="#3a2316", roughness=0.66)
+wall_left = box(0.45, 11.0, 6.8, z0=0.0) | move(-3.45, 0.2, 0.0) | flat() | mat("pb_side_l", color="#3d2218", roughness=0.72)
+wall_right = box(0.45, 11.0, 6.8, z0=0.0) | move(3.45, 0.2, 0.0) | flat() | mat("pb_side_r", color="#3d2218", roughness=0.72)
+
+# --- Back Bar & Bottle Silhouettes ---
+bar_counter = box(4.6, 0.62, 1.08, z0=0.0) | move(0, 3.35, 0.0) | mat("pb_bar", color="#3f2416", roughness=0.52)
+bar_top = box(4.8, 0.74, 0.06, z0=1.08) | bevel(all, 0.015, segs=1) | move(0, 3.35, 0.0) | mat("pb_bartop", color="#52301e", roughness=0.36)
+_bottles = [cyl(0.042, 0.24 + 0.05 * (i % 3), at=(-1.65 + i * 0.24, 3.55, 1.30 + 0.025 * (i % 3)), segs=10) for i in range(15)]
+bottles_amber = join(_bottles) | mat("pb_bot", color="#b86b24", emissive="#662208", emission=0.4, roughness=0.18)
+
+# --- Glowing Red "HERBIE'S" Neon Sign ---
+neon_frame = box(3.05, 0.10, 0.72) | move(-0.10, 3.74, 3.36) | mat("pb_nframe", color="#110e10", metallic=0.45, roughness=0.65)
+neon_tubes = join([
+  cyl(0.019, 0.4000, segs=8) | rot(0, 0.00, 0) | move(-1.4200, 3.60, 3.3600),
+  cyl(0.019, 0.4000, segs=8) | rot(0, 0.00, 0) | move(-1.1800, 3.60, 3.3600),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(-1.3000, 3.60, 3.3600),
+  cyl(0.019, 0.4000, segs=8) | rot(0, 0.00, 0) | move(-1.0200, 3.60, 3.3600),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(-0.9000, 3.60, 3.5600),
+  cyl(0.019, 0.1800, segs=8) | rot(0, 90.00, 0) | move(-0.9300, 3.60, 3.3600),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(-0.9000, 3.60, 3.1600),
+  cyl(0.019, 0.4000, segs=8) | rot(0, 0.00, 0) | move(-0.6200, 3.60, 3.3600),
+  cyl(0.019, 0.2200, segs=8) | rot(0, 90.00, 0) | move(-0.5100, 3.60, 3.5600),
+  cyl(0.019, 0.2000, segs=8) | rot(0, 180.00, 0) | move(-0.4000, 3.60, 3.4600),
+  cyl(0.019, 0.2200, segs=8) | rot(0, 90.00, 0) | move(-0.5100, 3.60, 3.3600),
+  cyl(0.019, 0.2441, segs=8) | rot(0, 145.01, 0) | move(-0.4500, 3.60, 3.2600),
+  cyl(0.019, 0.4000, segs=8) | rot(0, 0.00, 0) | move(-0.2200, 3.60, 3.3600),
+  cyl(0.019, 0.2200, segs=8) | rot(0, 90.00, 0) | move(-0.1100, 3.60, 3.5600),
+  cyl(0.019, 0.4000, segs=8) | rot(0, 180.00, 0) | move(0.0000, 3.60, 3.3600),
+  cyl(0.019, 0.2200, segs=8) | rot(0, 90.00, 0) | move(-0.1100, 3.60, 3.3600),
+  cyl(0.019, 0.2200, segs=8) | rot(0, 90.00, 0) | move(-0.1100, 3.60, 3.1600),
+  cyl(0.019, 0.4000, segs=8) | rot(0, 0.00, 0) | move(0.1800, 3.60, 3.3600),
+  cyl(0.019, 0.1200, segs=8) | rot(0, 90.00, 0) | move(0.1800, 3.60, 3.5600),
+  cyl(0.019, 0.1200, segs=8) | rot(0, 90.00, 0) | move(0.1800, 3.60, 3.1600),
+  cyl(0.019, 0.4000, segs=8) | rot(0, 0.00, 0) | move(0.4000, 3.60, 3.3600),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(0.5200, 3.60, 3.5600),
+  cyl(0.019, 0.1800, segs=8) | rot(0, 90.00, 0) | move(0.4900, 3.60, 3.3600),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(0.5200, 3.60, 3.1600),
+  cyl(0.019, 0.1315, segs=8) | rot(0, 8.75, 0) | move(0.7900, 3.60, 3.5050),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(1.0600, 3.60, 3.5600),
+  cyl(0.019, 0.2000, segs=8) | rot(0, 180.00, 0) | move(0.9400, 3.60, 3.4600),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(1.0600, 3.60, 3.3600),
+  cyl(0.019, 0.2000, segs=8) | rot(0, 180.00, 0) | move(1.1800, 3.60, 3.2600),
+  cyl(0.019, 0.2400, segs=8) | rot(0, 90.00, 0) | move(1.0600, 3.60, 3.1600)
+]) | mat("pb_neon_red", color="#ff7777", emissive="#ff141c", emission=8.0 + 1.0 * sin(t * 7.5))
+
+# --- Dark Wood Booths Flanking Left & Right ---
+def _booth(bx, rotz) = join([
+  box(1.15, 0.62, 0.44, z0=0.0) | move(0, -0.58, 0.0),
+  box(1.15, 0.18, 1.02, z0=0.0) | move(0, -0.82, 0.0),
+  box(1.15, 0.62, 0.44, z0=0.0) | move(0, 0.58, 0.0),
+  box(1.15, 0.18, 1.02, z0=0.0) | move(0, 0.82, 0.0),
+  box(1.06, 0.64, 0.06, z0=0.72),
+  cyl(0.055, 0.72, at=(0, 0, 0.36), segs=10),
+]) | rot(0, 0, rotz) | move(bx, 1.45, 0.0)
+booths_wood = join([_booth(-2.45, 90), _booth(2.45, -90)]) | mat("pb_booth", color="#3a2014", roughness=0.60)
+_cush = [
+  box(1.10, 0.56, 0.10, z0=0.44) | rot(0, 0, 90) | move(-1.87, 1.45, 0.0),
+  box(1.10, 0.56, 0.10, z0=0.44) | rot(0, 0, -90) | move(1.87, 1.45, 0.0),
+]
+booths_red = join(_cush) | mat("pb_bred", color="#6d1c22", roughness=0.52)
+
+# --- Green-Shaded Pool Lamps (widened clear of HERBIE'S neon!) ---
+_pl_sw = 2.0 * sin(t * 1.5)
+_p_rods = join([
+  cyl(0.02, 0.72) | move(0, 0, -0.36) | rot(0, _pl_sw, 0) | move(-1.58, 1.10, 4.45),
+  cyl(0.02, 0.72) | move(0, 0, -0.36) | rot(0, -_pl_sw, 0) | move(1.58, 1.10, 4.45),
+])
+_p_shades = join([
+  cone(0.36, 0.10, 0.22) | move(0, 0, -0.82) | rot(0, _pl_sw, 0) | move(-1.58, 1.10, 4.45),
+  cone(0.36, 0.10, 0.22) | move(0, 0, -0.82) | rot(0, -_pl_sw, 0) | move(1.58, 1.10, 4.45),
+])
+pool_lamp_rods = _p_rods | mat("pb_lrod", color="#b8923e", metallic=0.82, roughness=0.28)
+pool_lamp_shades = _p_shades | mat("pb_lgreen", color="#18683a", roughness=0.30, clearcoat=0.5)
+pool_lamp_bulbs = join([
+  sphere(0.08, segs=12, rings=8) | move(0, 0, -0.92) | rot(0, _pl_sw, 0) | move(-1.58, 1.10, 4.45),
+  sphere(0.08, segs=12, rings=8) | move(0, 0, -0.92) | rot(0, -_pl_sw, 0) | move(1.58, 1.10, 4.45),
+]) | mat("pb_lbulb", color="#fff1c4", emissive="#ffbe55", emission=6.5)
+
+# --- Wall Chalkboard Frame + Textured 3D Slate (S08-S11 continuous perspective) ---
+chalk_frame = box(2.12, 0.08, 1.38) | move(-0.18, 2.95, 2.15) | mat("pb_cf", color="#5a3822", roughness=0.62)
+chalk_slate = box(1.94, 0.04, 1.20) | move(-0.18, 2.91, 2.15) | mat("pb_cs", color="#1b2622", roughness=0.92)
+chalk_art = load("episodes/doom-becomes-iron-man/bob_sets/unit_quad.obj") | scale(1.90, 1.0, 1.16) | move(-0.18, 2.875, 2.15) | mat("pb_chalk_art", texture="episodes/doom-becomes-iron-man/assets/backdrops/pub_chalkboard.png", emissive="#ffffff", emission=0.72, roughness=1.0)
+
+# --- Intact Ceiling Rafters ---
+rafters = join([
+  box(7.2, 0.24, 0.24, z0=4.55) | move(0, 0.35, 0.0),
+  box(7.2, 0.24, 0.24, z0=4.55) | move(0, 1.65, 0.0),
+  box(7.2, 0.24, 0.24, z0=4.55) | move(0, 2.95, 0.0),
+]) | mat("pb_raf", color="#331e12", roughness=0.78)
+
+world(top="#1f1414", horizon="#3e241b", bottom="#120c0a", strength=0.58)
+light("point", at=(-1.05, 1.15, 3.05), color="#ffd288", power=1400)
+light("point", at=(1.05, 1.15, 3.05), color="#ffd288", power=1400)
+light("point", at=(0.0, 3.1, 3.35), color="#ff2a30", power=850)
+light("area", at=(0.0, -3.5, 3.8), look=(0.0, 0.5, 1.3), color="#ffdfc0", power=1050, size=(3.0, 2.2))
+
+_cam_at = keys(t, [(0.0000, (0.1400, -3.8000, 1.4600)), (1.3500, (0.0000, -3.5200, 1.4600), "in"), (2.6670, (-0.0500, -3.3000, 1.4600), "out")], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.2000, 1.5200)), (1.3500, (0.0000, 0.2000, 1.5200), "in"), (2.6670, (0.0000, 0.2000, 1.5200), "out")], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 48.0000), (1.3500, 47.0000, "in"), (2.6670, 46.0000, "out")], ease="smooth")
+camera((_cam_at[0] + (((0.1500 * (1.0 - clamp((t - 1.2200) / 0.4200, 0, 1)) * sin((t - 1.2200) * 37.0 + 0.0)) if (t >= 1.2200 and t <= 1.6400) else 0)), _cam_at[1] + (((0.0675 * (1.0 - clamp((t - 1.2200) / 0.4200, 0, 1)) * sin((t - 1.2200) * 29.0 + 1.3)) if (t >= 1.2200 and t <= 1.6400) else 0)), _cam_at[2] + (((0.1500 * (1.0 - clamp((t - 1.2200) / 0.4200, 0, 1)) * sin((t - 1.2200) * 43.0 + 2.7)) if (t >= 1.2200 and t <= 1.6400) else 0))), (_cam_lk[0] + (((0.1500 * (1.0 - clamp((t - 1.2200) / 0.4200, 0, 1)) * sin((t - 1.2200) * 37.0 + 0.0)) if (t >= 1.2200 and t <= 1.6400) else 0)) * 0.6, _cam_lk[1], _cam_lk[2] + (((0.1500 * (1.0 - clamp((t - 1.2200) / 0.4200, 0, 1)) * sin((t - 1.2200) * 43.0 + 2.7)) if (t >= 1.2200 and t <= 1.6400) else 0)) * 0.6), fov=_cam_fv)
+render(size=(720, 1280), spp=12, bounces=3, frames=64, fps=24, shutter=0.28, ground=false, transparent=false, tonemap="aces")

@@ -1,0 +1,26 @@
+# Auto-generated pure Bob v1.3.1 shot: S08 (herbies_pub FG OCCLUSION)
+# Frames: 456..542 (86f @ 24fps)
+
+# --- Transparent FG Wooden Barstool Backs (S08) ---
+def _fg_stool(sx, sy, rz) = join([
+  box(0.44, 0.06, 0.34) | bevel(all, 0.015, segs=1) | move(0, 0, 0.72),
+  cyl(0.022, 0.74, at=(-0.18, 0.0, 0.37), segs=10),
+  cyl(0.022, 0.74, at=(0.18, 0.0, 0.37), segs=10),
+  box(0.46, 0.08, 0.05, at=(0, 0, 0.52)),
+]) | rot(0, 0, rz) | move(sx, sy, 0.0)
+fg_stools_wood = join([
+  _fg_stool(-0.98, -1.85, 16),
+  _fg_stool(0.02, -1.96, -4),
+  _fg_stool(1.00, -1.82, -18),
+]) | mat("fg_st_wood", color="#3a2216", roughness=0.58)
+fg_stools_vinyl = join([
+  box(0.36, 0.075, 0.24) | bevel(all, 0.015, segs=1) | rot(0, 0, 16) | move(-0.98, -1.84, 0.72),
+  box(0.36, 0.075, 0.24) | bevel(all, 0.015, segs=1) | rot(0, 0, -4) | move(0.02, -1.95, 0.72),
+  box(0.36, 0.075, 0.24) | bevel(all, 0.015, segs=1) | rot(0, 0, -18) | move(1.00, -1.81, 0.72),
+]) | mat("fg_st_red", color="#6d1c22", roughness=0.45)
+world(top="#2b1616", horizon="#4a281d", bottom="#140c0a", strength=0.6)
+light("area", at=(0, -3.8, 3.0), look=(0, -1.8, 0.6), color="#ffca88", power=950, size=(3.0, 2.0))
+light("point", at=(0.0, 1.0, 3.2), color="#ff3b30", power=300)
+
+camera(keys(t, [(0.0000, (-0.3000, -5.5800, 1.5600)), (1.8000, (0.0000, -5.3200, 1.5200), "smooth"), (3.5830, (0.2600, -5.0600, 1.4800), "out")], ease="smooth"), keys(t, [(0.0000, (0.0000, 0.4500, 1.2400)), (1.8000, (0.0200, 0.4600, 1.2400), "smooth"), (3.5830, (0.0400, 0.4800, 1.2200), "out")], ease="smooth"), fov=keys(t, [(0.0000, 54.0000), (1.8000, 52.5000, "smooth"), (3.5830, 51.0000, "out")], ease="smooth"))
+render(size=(720, 1280), spp=12, bounces=3, frames=86, fps=24, shutter=0.00, ground=false, transparent=true, tonemap="aces")

@@ -1,0 +1,55 @@
+# Auto-generated pure Bob v1.3.1 shot: S13 (ben_apartment)
+# Frames: 826..883 (57f @ 24fps)
+
+# --- Brooklyn Apartment Floor (strict Z separation: sub -0.138..-0.018, oak -0.018..0, rug 0..+0.014) ---
+floor_sub = box(14.0, 14.0, 0.12, z0=-0.138) | mat("ap_sub", color="#2c1d12", roughness=0.88)
+_oak_a = [box(0.54, 12.0, 0.018, at=(-5.6 + i * 1.12, 0.4, -0.009)) for i in range(11)]
+_oak_b = [box(0.54, 12.0, 0.018, at=(-5.04 + i * 1.12, 0.4, -0.009)) for i in range(10)]
+oak_a = join(_oak_a) | flat() | mat("ap_oak_a", color="#9c6a3e", roughness=0.52, plank=0.54)
+oak_b = join(_oak_b) | flat() | mat("ap_oak_b", color="#855832", roughness=0.56, plank=0.54)
+rug_border = box(3.25, 2.45, 0.012, z0=0.0) | move(0.0, 0.42, 0.0) | mat("ap_rug_b", color="#5e2324", roughness=0.92)
+rug_center = box(2.85, 2.05, 0.014, z0=0.0) | move(0.0, 0.42, 0.0) | mat("ap_rug_c", color="#b88d5c", roughness=0.92)
+
+# --- Terracotta Brooklyn Brick Back Wall + Tall Sunset Window ---
+_win_cut = box(2.35, 1.2, 3.05, z0=0.95) | move(0.85, 4.15, 0.0)
+wall_back = box(10.8, 0.46, 6.8, z0=0.0) | move(0, 4.15, 0.0) | cut(_win_cut) | flat() | mat("ap_brick", color="#a34d36", color2="#7a3524", shader="brick", scale=9.0, roughness=0.84, grime=0.35)
+wall_left = box(0.45, 11.4, 6.8, z0=0.0) | move(-3.55, 0.2, 0.0) | flat() | mat("ap_side_l", color="#7e5b44", roughness=0.78)
+wall_right = box(0.45, 11.4, 6.8, z0=0.0) | move(3.55, 0.2, 0.0) | flat() | mat("ap_side_r", color="#7e5b44", roughness=0.78)
+_trim = [
+  box(10.4, 0.14, 0.24, z0=0.0) | move(0, 3.88, 0.0),
+  box(2.55, 0.56, 0.12, z0=0.90) | move(0.85, 4.10, 0.0),
+  box(2.55, 0.54, 0.12, z0=3.98) | move(0.85, 4.10, 0.0),
+  box(0.12, 0.54, 3.16, z0=0.92) | move(-0.36, 4.10, 0.0),
+  box(0.12, 0.54, 3.16, z0=0.92) | move(2.06, 4.10, 0.0),
+  box(0.05, 0.08, 3.04, z0=0.96) | move(0.85, 4.08, 0.0),
+  box(2.35, 0.08, 0.06, z0=2.48) | move(0.85, 4.08, 0.0),
+]
+ap_trim = join(_trim) | mat("ap_trim", color="#3a2315", roughness=0.58)
+
+# --- Framed Fantastic Four Wall Plaque ---
+ff_frame = box(1.10, 0.08, 1.10) | move(-1.25, 3.86, 2.52) | mat("ap_ff_fr", color="#3f2414", roughness=0.54)
+ff_field = box(0.92, 0.05, 0.92) | move(-1.25, 3.83, 2.52) | mat("ap_ff_bl", color="#2360a8", roughness=0.45)
+ff_ring = pipe(0.36, 0.28, 0.04, rot=(90, 0, 0), at=(-1.25, 3.80, 2.52), segs=28) | mat("ap_ff_w1", color="#f2f6fb", roughness=0.38)
+ff_four = join([
+  box(0.075, 0.04, 0.42) | move(-1.17, 3.80, 2.52),
+  box(0.28, 0.04, 0.075) | move(-1.24, 3.80, 2.48),
+  box(0.075, 0.04, 0.28) | rot(0, 24, 0) | move(-1.28, 3.80, 2.60),
+]) | mat("ap_ff_w2", color="#f2f6fb", roughness=0.38)
+
+# Cozy side bookshelf & lamp clutter
+bookshelf = box(0.46, 1.45, 2.25, z0=0.0) | move(-2.85, 2.45, 0.0) | mat("ap_bs", color="#4e2e1a", roughness=0.62)
+_books = [box(0.26, 0.14, 0.28 + 0.06 * (i % 3)) | move(-2.72, 1.95 + i * 0.18, 1.42) for i in range(6)]
+books_row = join(_books) | mat("ap_bks", color="#2e5266", roughness=0.72)
+
+bk_sunset_bg = load("episodes/doom-becomes-iron-man/bob_sets/unit_quad.obj") | scale(6.800, 1.0, 8.800) | move(0, 5.500, 2.700) | mat("bk_sunset_bg_m", texture="episodes/doom-becomes-iron-man/assets/backdrops/brooklyn_sunset.png", emissive="#ffffff", emission=1.18, roughness=1.0)
+
+world(top="#482838", horizon="#d97b4c", bottom="#241612", strength=0.62)
+light("area", at=(0.85, 3.6, 2.85), look=(-0.2, 0.2, 1.0), color="#ffb878", power=2200, size=(2.4, 2.8))
+light("area", at=(-0.4, -3.4, 3.6), look=(0.0, 0.3, 1.1), color="#ffead0", power=1250, size=(3.0, 2.4))
+light("point", at=(0.22, 0.24, 1.25), color="#ffc866", power=110 + 25 * sin(t * 14.0))
+
+_cam_at = keys(t, [(0.0000, (-0.2600, -5.3000, 1.5000)), (1.2000, (-0.0200, -5.0500, 1.4600), "smooth"), (2.3750, (0.1800, -4.8200, 1.4400), "out")], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.2800, 1.1800)), (1.2000, (0.0200, 0.2800, 1.1600), "smooth"), (2.3750, (0.0400, 0.2800, 1.1500), "out")], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 53.0000), (1.2000, 51.5000, "smooth"), (2.3750, 50.0000, "out")], ease="smooth")
+camera((_cam_at[0] + (((0.0500 * (1.0 - clamp((t - 0.4500) / 0.1400, 0, 1)) * sin((t - 0.4500) * 37.0 + 0.0)) if (t >= 0.4500 and t <= 0.5900) else 0)), _cam_at[1] + (((0.0225 * (1.0 - clamp((t - 0.4500) / 0.1400, 0, 1)) * sin((t - 0.4500) * 29.0 + 1.3)) if (t >= 0.4500 and t <= 0.5900) else 0)), _cam_at[2] + (((0.0500 * (1.0 - clamp((t - 0.4500) / 0.1400, 0, 1)) * sin((t - 0.4500) * 43.0 + 2.7)) if (t >= 0.4500 and t <= 0.5900) else 0))), (_cam_lk[0] + (((0.0500 * (1.0 - clamp((t - 0.4500) / 0.1400, 0, 1)) * sin((t - 0.4500) * 37.0 + 0.0)) if (t >= 0.4500 and t <= 0.5900) else 0)) * 0.6, _cam_lk[1], _cam_lk[2] + (((0.0500 * (1.0 - clamp((t - 0.4500) / 0.1400, 0, 1)) * sin((t - 0.4500) * 43.0 + 2.7)) if (t >= 0.4500 and t <= 0.5900) else 0)) * 0.6), fov=_cam_fv)
+render(size=(720, 1280), spp=12, bounces=3, frames=57, fps=24, shutter=0.24, ground=false, transparent=false, tonemap="aces")

@@ -1,0 +1,4471 @@
+{
+  "language": "en",
+  "duration": 62.917,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.86,
+      "text": "Are you kidding me? Tony Stark is stuck in a coma, so Dr. Doom builds his own Iron Man suit and straight up steals the nigga's job.",
+      "words": [
+        {
+          "word": "Are",
+          "start": 0.0,
+          "end": 0.1,
+          "score": 0.369
+        },
+        {
+          "word": "you",
+          "start": 0.1,
+          "end": 0.24,
+          "score": 0.992
+        },
+        {
+          "word": "kidding",
+          "start": 0.24,
+          "end": 0.4,
+          "score": 0.984
+        },
+        {
+          "word": "me?",
+          "start": 0.4,
+          "end": 0.72,
+          "score": 0.99
+        },
+        {
+          "word": "Tony",
+          "start": 0.98,
+          "end": 1.08,
+          "score": 0.969
+        },
+        {
+          "word": "Stark",
+          "start": 1.08,
+          "end": 1.3,
+          "score": 0.974
+        },
+        {
+          "word": "is",
+          "start": 1.3,
+          "end": 1.46,
+          "score": 0.99
+        },
+        {
+          "word": "stuck",
+          "start": 1.46,
+          "end": 1.6,
+          "score": 0.992
+        },
+        {
+          "word": "in",
+          "start": 1.6,
+          "end": 1.78,
+          "score": 0.992
+        },
+        {
+          "word": "a",
+          "start": 1.78,
+          "end": 1.84,
+          "score": 0.972
+        },
+        {
+          "word": "coma,",
+          "start": 1.84,
+          "end": 2.06,
+          "score": 0.682
+        },
+        {
+          "word": "so",
+          "start": 2.36,
+          "end": 2.46,
+          "score": 0.891
+        },
+        {
+          "word": "Dr.",
+          "start": 2.46,
+          "end": 2.76,
+          "score": 0.412
+        },
+        {
+          "word": "Doom",
+          "start": 2.92,
+          "end": 2.92,
+          "score": 0.932
+        },
+        {
+          "word": "builds",
+          "start": 2.92,
+          "end": 3.14,
+          "score": 0.93
+        },
+        {
+          "word": "his",
+          "start": 3.14,
+          "end": 3.32,
+          "score": 0.996
+        },
+        {
+          "word": "own",
+          "start": 3.32,
+          "end": 3.58,
+          "score": 0.994
+        },
+        {
+          "word": "Iron",
+          "start": 3.58,
+          "end": 3.86,
+          "score": 0.861
+        },
+        {
+          "word": "Man",
+          "start": 3.86,
+          "end": 4.06,
+          "score": 0.91
+        },
+        {
+          "word": "suit",
+          "start": 4.06,
+          "end": 4.28,
+          "score": 0.973
+        },
+        {
+          "word": "and",
+          "start": 4.28,
+          "end": 4.46,
+          "score": 0.802
+        },
+        {
+          "word": "straight",
+          "start": 4.46,
+          "end": 4.64,
+          "score": 0.992
+        },
+        {
+          "word": "up",
+          "start": 4.64,
+          "end": 4.76,
+          "score": 0.789
+        },
+        {
+          "word": "steals",
+          "start": 4.76,
+          "end": 5.1,
+          "score": 0.996
+        },
+        {
+          "word": "the",
+          "start": 5.1,
+          "end": 5.34,
+          "score": 0.987
+        },
+        {
+          "word": "nigga's",
+          "start": 5.34,
+          "end": 5.62,
+          "score": 0.867
+        },
+        {
+          "word": "job.",
+          "start": 5.62,
+          "end": 5.86,
+          "score": 0.997
+        }
+      ]
+    },
+    {
+      "start": 6.3,
+      "end": 10.98,
+      "text": "Day one on the clock, he rescues Maria Hill from Diablo, flies right into Tony's lab, and tells his AI,",
+      "words": [
+        {
+          "word": "Day",
+          "start": 6.3,
+          "end": 6.4,
+          "score": 0.976
+        },
+        {
+          "word": "one",
+          "start": 6.4,
+          "end": 6.56,
+          "score": 0.732
+        },
+        {
+          "word": "on",
+          "start": 6.56,
+          "end": 6.66,
+          "score": 0.985
+        },
+        {
+          "word": "the",
+          "start": 6.66,
+          "end": 6.88,
+          "score": 0.996
+        },
+        {
+          "word": "clock,",
+          "start": 6.88,
+          "end": 6.94,
+          "score": 0.999
+        },
+        {
+          "word": "he",
+          "start": 7.16,
+          "end": 7.2,
+          "score": 0.987
+        },
+        {
+          "word": "rescues",
+          "start": 7.2,
+          "end": 7.48,
+          "score": 0.999
+        },
+        {
+          "word": "Maria",
+          "start": 7.48,
+          "end": 7.76,
+          "score": 0.957
+        },
+        {
+          "word": "Hill",
+          "start": 7.76,
+          "end": 7.96,
+          "score": 0.968
+        },
+        {
+          "word": "from",
+          "start": 7.96,
+          "end": 8.12,
+          "score": 0.989
+        },
+        {
+          "word": "Diablo,",
+          "start": 8.12,
+          "end": 8.46,
+          "score": 0.923
+        },
+        {
+          "word": "flies",
+          "start": 8.68,
+          "end": 8.86,
+          "score": 0.991
+        },
+        {
+          "word": "right",
+          "start": 8.86,
+          "end": 9.18,
+          "score": 0.976
+        },
+        {
+          "word": "into",
+          "start": 9.18,
+          "end": 9.36,
+          "score": 0.941
+        },
+        {
+          "word": "Tony's",
+          "start": 9.36,
+          "end": 9.7,
+          "score": 0.994
+        },
+        {
+          "word": "lab,",
+          "start": 9.7,
+          "end": 9.8,
+          "score": 0.468
+        },
+        {
+          "word": "and",
+          "start": 9.92,
+          "end": 9.98,
+          "score": 0.991
+        },
+        {
+          "word": "tells",
+          "start": 9.98,
+          "end": 10.18,
+          "score": 0.996
+        },
+        {
+          "word": "his",
+          "start": 10.18,
+          "end": 10.38,
+          "score": 0.983
+        },
+        {
+          "word": "AI,",
+          "start": 10.38,
+          "end": 10.98,
+          "score": 0.532
+        }
+      ]
+    },
+    {
+      "start": 10.98,
+      "end": 13.64,
+      "text": "I'm Iron Man now. Bro didn't even turn in a resume.",
+      "words": [
+        {
+          "word": "I'm",
+          "start": 10.98,
+          "end": 11.34,
+          "score": 0.464
+        },
+        {
+          "word": "Iron",
+          "start": 11.34,
+          "end": 11.58,
+          "score": 0.986
+        },
+        {
+          "word": "Man",
+          "start": 11.58,
+          "end": 11.82,
+          "score": 0.993
+        },
+        {
+          "word": "now.",
+          "start": 11.82,
+          "end": 12.12,
+          "score": 0.961
+        },
+        {
+          "word": "Bro",
+          "start": 12.52,
+          "end": 12.58,
+          "score": 0.373
+        },
+        {
+          "word": "didn't",
+          "start": 12.58,
+          "end": 12.76,
+          "score": 0.987
+        },
+        {
+          "word": "even",
+          "start": 12.76,
+          "end": 12.96,
+          "score": 0.99
+        },
+        {
+          "word": "turn",
+          "start": 12.96,
+          "end": 13.08,
+          "score": 0.996
+        },
+        {
+          "word": "in",
+          "start": 13.08,
+          "end": 13.2,
+          "score": 0.863
+        },
+        {
+          "word": "a",
+          "start": 13.2,
+          "end": 13.36,
+          "score": 0.551
+        },
+        {
+          "word": "resume.",
+          "start": 13.36,
+          "end": 13.64,
+          "score": 0.877
+        }
+      ]
+    },
+    {
+      "start": 14.26,
+      "end": 18.64,
+      "text": "S.H.I.E.L.D. loses their minds and sends the Thing to arrest him, and my goat just teleports away mid-punch.",
+      "words": [
+        {
+          "word": "S.H.I.E.L.D.",
+          "start": 14.26,
+          "end": 14.48,
+          "score": 0.98
+        },
+        {
+          "word": "loses",
+          "start": 14.48,
+          "end": 14.7,
+          "score": 0.432
+        },
+        {
+          "word": "their",
+          "start": 14.7,
+          "end": 14.96,
+          "score": 0.98
+        },
+        {
+          "word": "minds",
+          "start": 14.96,
+          "end": 15.24,
+          "score": 0.99
+        },
+        {
+          "word": "and",
+          "start": 15.24,
+          "end": 15.48,
+          "score": 0.912
+        },
+        {
+          "word": "sends",
+          "start": 15.48,
+          "end": 15.62,
+          "score": 0.974
+        },
+        {
+          "word": "the",
+          "start": 15.62,
+          "end": 15.8,
+          "score": 0.901
+        },
+        {
+          "word": "Thing",
+          "start": 15.8,
+          "end": 15.92,
+          "score": 0.8
+        },
+        {
+          "word": "to",
+          "start": 15.92,
+          "end": 16.12,
+          "score": 0.994
+        },
+        {
+          "word": "arrest",
+          "start": 16.12,
+          "end": 16.34,
+          "score": 0.996
+        },
+        {
+          "word": "him,",
+          "start": 16.34,
+          "end": 16.5,
+          "score": 0.941
+        },
+        {
+          "word": "and",
+          "start": 16.6,
+          "end": 16.78,
+          "score": 0.985
+        },
+        {
+          "word": "my",
+          "start": 16.78,
+          "end": 16.94,
+          "score": 0.981
+        },
+        {
+          "word": "goat",
+          "start": 16.94,
+          "end": 17.1,
+          "score": 0.958
+        },
+        {
+          "word": "just",
+          "start": 17.1,
+          "end": 17.3,
+          "score": 0.985
+        },
+        {
+          "word": "teleports",
+          "start": 17.3,
+          "end": 17.76,
+          "score": 0.991
+        },
+        {
+          "word": "away",
+          "start": 17.76,
+          "end": 18.04,
+          "score": 0.996
+        },
+        {
+          "word": "mid-punch.",
+          "start": 18.04,
+          "end": 18.64,
+          "score": 0.946
+        }
+      ]
+    },
+    {
+      "start": 19.36,
+      "end": 22.44,
+      "text": "Meanwhile, a whole bar full of supervillains calls an emergency meeting,",
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start": 19.36,
+          "end": 19.6,
+          "score": 0.988
+        },
+        {
+          "word": "a",
+          "start": 19.92,
+          "end": 20.02,
+          "score": 0.994
+        },
+        {
+          "word": "whole",
+          "start": 20.02,
+          "end": 20.2,
+          "score": 0.996
+        },
+        {
+          "word": "bar",
+          "start": 20.2,
+          "end": 20.52,
+          "score": 0.995
+        },
+        {
+          "word": "full",
+          "start": 20.52,
+          "end": 20.68,
+          "score": 0.891
+        },
+        {
+          "word": "of",
+          "start": 20.68,
+          "end": 20.82,
+          "score": 0.998
+        },
+        {
+          "word": "supervillains",
+          "start": 20.82,
+          "end": 21.24,
+          "score": 0.799
+        },
+        {
+          "word": "calls",
+          "start": 21.24,
+          "end": 21.4,
+          "score": 0.956
+        },
+        {
+          "word": "an",
+          "start": 21.4,
+          "end": 21.54,
+          "score": 0.976
+        },
+        {
+          "word": "emergency",
+          "start": 21.54,
+          "end": 21.94,
+          "score": 0.984
+        },
+        {
+          "word": "meeting,",
+          "start": 21.94,
+          "end": 22.44,
+          "score": 0.999
+        }
+      ]
+    },
+    {
+      "start": 22.7,
+      "end": 24.9,
+      "text": "panicking that Doom turning hero means they are all finished.",
+      "words": [
+        {
+          "word": "panicking",
+          "start": 22.7,
+          "end": 22.98,
+          "score": 0.99
+        },
+        {
+          "word": "that",
+          "start": 22.98,
+          "end": 23.2,
+          "score": 0.97
+        },
+        {
+          "word": "Doom",
+          "start": 23.2,
+          "end": 23.38,
+          "score": 0.767
+        },
+        {
+          "word": "turning",
+          "start": 23.38,
+          "end": 23.76,
+          "score": 0.828
+        },
+        {
+          "word": "hero",
+          "start": 23.76,
+          "end": 23.92,
+          "score": 0.934
+        },
+        {
+          "word": "means",
+          "start": 23.92,
+          "end": 24.16,
+          "score": 0.991
+        },
+        {
+          "word": "they",
+          "start": 24.16,
+          "end": 24.34,
+          "score": 0.984
+        },
+        {
+          "word": "are",
+          "start": 24.34,
+          "end": 24.46,
+          "score": 0.89
+        },
+        {
+          "word": "all",
+          "start": 24.46,
+          "end": 24.62,
+          "score": 0.988
+        },
+        {
+          "word": "finished.",
+          "start": 24.62,
+          "end": 24.9,
+          "score": 0.996
+        }
+      ]
+    },
+    {
+      "start": 24.9,
+      "end": 30.88,
+      "text": "So these idiots vote to jump him together, and Doom crashes straight through the roof and folds the entire room in seconds.",
+      "words": [
+        {
+          "word": "So",
+          "start": 24.9,
+          "end": 25.52,
+          "score": 0.46
+        },
+        {
+          "word": "these",
+          "start": 25.52,
+          "end": 25.72,
+          "score": 0.91
+        },
+        {
+          "word": "idiots",
+          "start": 25.72,
+          "end": 26.06,
+          "score": 0.962
+        },
+        {
+          "word": "vote",
+          "start": 26.06,
+          "end": 26.38,
+          "score": 0.697
+        },
+        {
+          "word": "to",
+          "start": 26.38,
+          "end": 26.56,
+          "score": 0.994
+        },
+        {
+          "word": "jump",
+          "start": 26.56,
+          "end": 26.76,
+          "score": 0.98
+        },
+        {
+          "word": "him",
+          "start": 26.76,
+          "end": 26.9,
+          "score": 0.855
+        },
+        {
+          "word": "together,",
+          "start": 26.9,
+          "end": 27.2,
+          "score": 0.978
+        },
+        {
+          "word": "and",
+          "start": 27.52,
+          "end": 27.64,
+          "score": 0.895
+        },
+        {
+          "word": "Doom",
+          "start": 27.64,
+          "end": 27.82,
+          "score": 0.952
+        },
+        {
+          "word": "crashes",
+          "start": 27.82,
+          "end": 28.16,
+          "score": 0.989
+        },
+        {
+          "word": "straight",
+          "start": 28.16,
+          "end": 28.58,
+          "score": 0.956
+        },
+        {
+          "word": "through",
+          "start": 28.58,
+          "end": 28.78,
+          "score": 0.946
+        },
+        {
+          "word": "the",
+          "start": 28.78,
+          "end": 28.88,
+          "score": 0.99
+        },
+        {
+          "word": "roof",
+          "start": 28.88,
+          "end": 29.02,
+          "score": 0.996
+        },
+        {
+          "word": "and",
+          "start": 29.02,
+          "end": 29.24,
+          "score": 0.811
+        },
+        {
+          "word": "folds",
+          "start": 29.24,
+          "end": 29.44,
+          "score": 0.67
+        },
+        {
+          "word": "the",
+          "start": 29.44,
+          "end": 29.66,
+          "score": 0.979
+        },
+        {
+          "word": "entire",
+          "start": 29.66,
+          "end": 30.06,
+          "score": 0.957
+        },
+        {
+          "word": "room",
+          "start": 30.06,
+          "end": 30.34,
+          "score": 0.999
+        },
+        {
+          "word": "in",
+          "start": 30.34,
+          "end": 30.56,
+          "score": 0.984
+        },
+        {
+          "word": "seconds.",
+          "start": 30.56,
+          "end": 30.88,
+          "score": 0.994
+        }
+      ]
+    },
+    {
+      "start": 31.3,
+      "end": 34.2,
+      "text": "The Wrecker literally turns himself into S.H.I.E.L.D. just to hide from him.",
+      "words": [
+        {
+          "word": "The",
+          "start": 31.3,
+          "end": 31.42,
+          "score": 0.987
+        },
+        {
+          "word": "Wrecker",
+          "start": 31.42,
+          "end": 31.74,
+          "score": 0.769
+        },
+        {
+          "word": "literally",
+          "start": 31.74,
+          "end": 32.14,
+          "score": 0.884
+        },
+        {
+          "word": "turns",
+          "start": 32.14,
+          "end": 32.54,
+          "score": 0.989
+        },
+        {
+          "word": "himself",
+          "start": 32.54,
+          "end": 32.84,
+          "score": 0.985
+        },
+        {
+          "word": "into",
+          "start": 32.84,
+          "end": 33.04,
+          "score": 0.891
+        },
+        {
+          "word": "S.H.I.E.L.D.",
+          "start": 33.04,
+          "end": 33.36,
+          "score": 0.337
+        },
+        {
+          "word": "just",
+          "start": 33.38,
+          "end": 33.46,
+          "score": 0.726
+        },
+        {
+          "word": "to",
+          "start": 33.46,
+          "end": 33.64,
+          "score": 0.998
+        },
+        {
+          "word": "hide",
+          "start": 33.64,
+          "end": 33.8,
+          "score": 0.999
+        },
+        {
+          "word": "from",
+          "start": 33.8,
+          "end": 34.02,
+          "score": 0.991
+        },
+        {
+          "word": "him.",
+          "start": 34.02,
+          "end": 34.2,
+          "score": 0.995
+        }
+      ]
+    },
+    {
+      "start": 34.64,
+      "end": 39.8,
+      "text": "Then this sweet angel breaks into Ben Grimm's apartment, sets a neat little dinner table, and politely apologizes for the punching.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 34.64,
+          "end": 34.78,
+          "score": 0.973
+        },
+        {
+          "word": "this",
+          "start": 34.78,
+          "end": 34.92,
+          "score": 0.917
+        },
+        {
+          "word": "sweet",
+          "start": 34.92,
+          "end": 35.22,
+          "score": 0.958
+        },
+        {
+          "word": "angel",
+          "start": 35.22,
+          "end": 35.5,
+          "score": 0.99
+        },
+        {
+          "word": "breaks",
+          "start": 35.5,
+          "end": 35.76,
+          "score": 0.988
+        },
+        {
+          "word": "into",
+          "start": 35.76,
+          "end": 36.02,
+          "score": 0.935
+        },
+        {
+          "word": "Ben",
+          "start": 36.02,
+          "end": 36.18,
+          "score": 0.465
+        },
+        {
+          "word": "Grimm's",
+          "start": 36.18,
+          "end": 36.44,
+          "score": 0.731
+        },
+        {
+          "word": "apartment,",
+          "start": 36.44,
+          "end": 36.7,
+          "score": 0.989
+        },
+        {
+          "word": "sets",
+          "start": 36.92,
+          "end": 37.12,
+          "score": 0.993
+        },
+        {
+          "word": "a",
+          "start": 37.12,
+          "end": 37.3,
+          "score": 0.993
+        },
+        {
+          "word": "neat",
+          "start": 37.3,
+          "end": 37.44,
+          "score": 0.991
+        },
+        {
+          "word": "little",
+          "start": 37.44,
+          "end": 37.62,
+          "score": 0.969
+        },
+        {
+          "word": "dinner",
+          "start": 37.62,
+          "end": 37.78,
+          "score": 0.992
+        },
+        {
+          "word": "table,",
+          "start": 37.78,
+          "end": 38.02,
+          "score": 0.995
+        },
+        {
+          "word": "and",
+          "start": 38.12,
+          "end": 38.24,
+          "score": 0.996
+        },
+        {
+          "word": "politely",
+          "start": 38.24,
+          "end": 38.58,
+          "score": 0.994
+        },
+        {
+          "word": "apologizes",
+          "start": 38.58,
+          "end": 39.2,
+          "score": 0.994
+        },
+        {
+          "word": "for",
+          "start": 39.2,
+          "end": 39.4,
+          "score": 0.998
+        },
+        {
+          "word": "the",
+          "start": 39.4,
+          "end": 39.54,
+          "score": 0.991
+        },
+        {
+          "word": "punching.",
+          "start": 39.54,
+          "end": 39.8,
+          "score": 0.98
+        }
+      ]
+    },
+    {
+      "start": 40.4,
+      "end": 41.5,
+      "text": "And still nobody buys it.",
+      "words": [
+        {
+          "word": "And",
+          "start": 40.4,
+          "end": 40.54,
+          "score": 0.951
+        },
+        {
+          "word": "still",
+          "start": 40.54,
+          "end": 40.8,
+          "score": 0.96
+        },
+        {
+          "word": "nobody",
+          "start": 40.8,
+          "end": 41.02,
+          "score": 0.946
+        },
+        {
+          "word": "buys",
+          "start": 41.02,
+          "end": 41.28,
+          "score": 0.998
+        },
+        {
+          "word": "it.",
+          "start": 41.28,
+          "end": 41.5,
+          "score": 0.998
+        }
+      ]
+    },
+    {
+      "start": 41.94,
+      "end": 47.32,
+      "text": "S.H.I.E.L.D. agents try to kill him in his cell. His dead mom walks back in and Reed Fraudchards tells Ben to finish him off.",
+      "words": [
+        {
+          "word": "S.H.I.E.L.D.",
+          "start": 41.94,
+          "end": 42.26,
+          "score": 0.972
+        },
+        {
+          "word": "agents",
+          "start": 42.3,
+          "end": 42.42,
+          "score": 0.86
+        },
+        {
+          "word": "try",
+          "start": 42.42,
+          "end": 42.62,
+          "score": 0.947
+        },
+        {
+          "word": "to",
+          "start": 42.62,
+          "end": 42.74,
+          "score": 0.989
+        },
+        {
+          "word": "kill",
+          "start": 42.74,
+          "end": 42.9,
+          "score": 0.995
+        },
+        {
+          "word": "him",
+          "start": 42.9,
+          "end": 42.98,
+          "score": 0.994
+        },
+        {
+          "word": "in",
+          "start": 42.98,
+          "end": 43.04,
+          "score": 0.988
+        },
+        {
+          "word": "his",
+          "start": 43.04,
+          "end": 43.22,
+          "score": 0.98
+        },
+        {
+          "word": "cell.",
+          "start": 43.22,
+          "end": 43.42,
+          "score": 0.999
+        },
+        {
+          "word": "His",
+          "start": 43.66,
+          "end": 43.8,
+          "score": 0.992
+        },
+        {
+          "word": "dead",
+          "start": 43.8,
+          "end": 44.0,
+          "score": 0.968
+        },
+        {
+          "word": "mom",
+          "start": 44.0,
+          "end": 44.18,
+          "score": 0.901
+        },
+        {
+          "word": "walks",
+          "start": 44.18,
+          "end": 44.5,
+          "score": 0.996
+        },
+        {
+          "word": "back",
+          "start": 44.5,
+          "end": 44.74,
+          "score": 0.997
+        },
+        {
+          "word": "in",
+          "start": 44.74,
+          "end": 44.98,
+          "score": 0.985
+        },
+        {
+          "word": "and",
+          "start": 44.98,
+          "end": 45.18,
+          "score": 0.916
+        },
+        {
+          "word": "Reed",
+          "start": 45.18,
+          "end": 45.32,
+          "score": 0.662
+        },
+        {
+          "word": "Fraudchards",
+          "start": 45.32,
+          "end": 45.96,
+          "score": 0.596
+        },
+        {
+          "word": "tells",
+          "start": 46.04,
+          "end": 46.34,
+          "score": 0.98
+        },
+        {
+          "word": "Ben",
+          "start": 46.34,
+          "end": 46.58,
+          "score": 0.996
+        },
+        {
+          "word": "to",
+          "start": 46.58,
+          "end": 46.74,
+          "score": 0.998
+        },
+        {
+          "word": "finish",
+          "start": 46.74,
+          "end": 46.92,
+          "score": 0.996
+        },
+        {
+          "word": "him",
+          "start": 46.92,
+          "end": 47.08,
+          "score": 0.991
+        },
+        {
+          "word": "off.",
+          "start": 47.08,
+          "end": 47.32,
+          "score": 0.996
+        }
+      ]
+    },
+    {
+      "start": 47.56,
+      "end": 50.88,
+      "text": "Except it was never his mom, and it was never Reed. It was Mephisto.",
+      "words": [
+        {
+          "word": "Except",
+          "start": 47.56,
+          "end": 47.8,
+          "score": 0.987
+        },
+        {
+          "word": "it",
+          "start": 47.8,
+          "end": 47.96,
+          "score": 0.975
+        },
+        {
+          "word": "was",
+          "start": 47.96,
+          "end": 48.04,
+          "score": 0.995
+        },
+        {
+          "word": "never",
+          "start": 48.04,
+          "end": 48.3,
+          "score": 0.987
+        },
+        {
+          "word": "his",
+          "start": 48.3,
+          "end": 48.48,
+          "score": 0.994
+        },
+        {
+          "word": "mom,",
+          "start": 48.48,
+          "end": 48.66,
+          "score": 0.968
+        },
+        {
+          "word": "and",
+          "start": 48.86,
+          "end": 48.96,
+          "score": 0.982
+        },
+        {
+          "word": "it",
+          "start": 48.96,
+          "end": 49.02,
+          "score": 0.993
+        },
+        {
+          "word": "was",
+          "start": 49.02,
+          "end": 49.12,
+          "score": 0.995
+        },
+        {
+          "word": "never",
+          "start": 49.12,
+          "end": 49.36,
+          "score": 0.978
+        },
+        {
+          "word": "Reed.",
+          "start": 49.36,
+          "end": 49.62,
+          "score": 0.994
+        },
+        {
+          "word": "It",
+          "start": 49.9,
+          "end": 50.04,
+          "score": 0.988
+        },
+        {
+          "word": "was",
+          "start": 50.04,
+          "end": 50.22,
+          "score": 0.998
+        },
+        {
+          "word": "Mephisto.",
+          "start": 50.22,
+          "end": 50.88,
+          "score": 0.979
+        }
+      ]
+    },
+    {
+      "start": 51.16,
+      "end": 54.52,
+      "text": "The devil wore Reed's face the whole time just to drag Doom back to being evil.",
+      "words": [
+        {
+          "word": "The",
+          "start": 51.16,
+          "end": 51.38,
+          "score": 0.996
+        },
+        {
+          "word": "devil",
+          "start": 51.38,
+          "end": 51.62,
+          "score": 0.618
+        },
+        {
+          "word": "wore",
+          "start": 51.62,
+          "end": 51.94,
+          "score": 0.988
+        },
+        {
+          "word": "Reed's",
+          "start": 51.94,
+          "end": 52.24,
+          "score": 0.994
+        },
+        {
+          "word": "face",
+          "start": 52.24,
+          "end": 52.34,
+          "score": 0.999
+        },
+        {
+          "word": "the",
+          "start": 52.34,
+          "end": 52.52,
+          "score": 0.989
+        },
+        {
+          "word": "whole",
+          "start": 52.52,
+          "end": 52.66,
+          "score": 0.998
+        },
+        {
+          "word": "time",
+          "start": 52.66,
+          "end": 52.88,
+          "score": 0.998
+        },
+        {
+          "word": "just",
+          "start": 52.88,
+          "end": 53.16,
+          "score": 0.737
+        },
+        {
+          "word": "to",
+          "start": 53.16,
+          "end": 53.32,
+          "score": 0.996
+        },
+        {
+          "word": "drag",
+          "start": 53.32,
+          "end": 53.58,
+          "score": 0.999
+        },
+        {
+          "word": "Doom",
+          "start": 53.58,
+          "end": 53.76,
+          "score": 0.924
+        },
+        {
+          "word": "back",
+          "start": 53.76,
+          "end": 53.96,
+          "score": 0.993
+        },
+        {
+          "word": "to",
+          "start": 53.96,
+          "end": 54.08,
+          "score": 0.995
+        },
+        {
+          "word": "being",
+          "start": 54.08,
+          "end": 54.24,
+          "score": 0.998
+        },
+        {
+          "word": "evil.",
+          "start": 54.24,
+          "end": 54.52,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "start": 54.52,
+      "end": 58.66,
+      "text": "So Doom teams up with Dr. Strange and blasts Satan straight back to hell on Tony's shift.",
+      "words": [
+        {
+          "word": "So",
+          "start": 54.52,
+          "end": 55.12,
+          "score": 0.794
+        },
+        {
+          "word": "Doom",
+          "start": 55.12,
+          "end": 55.32,
+          "score": 0.829
+        },
+        {
+          "word": "teams",
+          "start": 55.32,
+          "end": 55.52,
+          "score": 0.837
+        },
+        {
+          "word": "up",
+          "start": 55.52,
+          "end": 55.66,
+          "score": 0.994
+        },
+        {
+          "word": "with",
+          "start": 55.66,
+          "end": 55.78,
+          "score": 0.993
+        },
+        {
+          "word": "Dr.",
+          "start": 55.78,
+          "end": 55.96,
+          "score": 0.399
+        },
+        {
+          "word": "Strange",
+          "start": 56.1,
+          "end": 56.22,
+          "score": 0.977
+        },
+        {
+          "word": "and",
+          "start": 56.22,
+          "end": 56.44,
+          "score": 0.877
+        },
+        {
+          "word": "blasts",
+          "start": 56.44,
+          "end": 56.72,
+          "score": 0.893
+        },
+        {
+          "word": "Satan",
+          "start": 56.72,
+          "end": 56.96,
+          "score": 0.965
+        },
+        {
+          "word": "straight",
+          "start": 56.96,
+          "end": 57.32,
+          "score": 0.936
+        },
+        {
+          "word": "back",
+          "start": 57.32,
+          "end": 57.52,
+          "score": 0.988
+        },
+        {
+          "word": "to",
+          "start": 57.52,
+          "end": 57.66,
+          "score": 0.987
+        },
+        {
+          "word": "hell",
+          "start": 57.66,
+          "end": 57.78,
+          "score": 0.622
+        },
+        {
+          "word": "on",
+          "start": 57.78,
+          "end": 58.02,
+          "score": 0.971
+        },
+        {
+          "word": "Tony's",
+          "start": 58.02,
+          "end": 58.52,
+          "score": 0.974
+        },
+        {
+          "word": "shift.",
+          "start": 58.52,
+          "end": 58.66,
+          "score": 0.974
+        }
+      ]
+    },
+    {
+      "start": 59.36,
+      "end": 62.44,
+      "text": "Tony Stank slept through 12 issues, and my goat still did his job better.",
+      "words": [
+        {
+          "word": "Tony",
+          "start": 59.36,
+          "end": 59.72,
+          "score": 0.746
+        },
+        {
+          "word": "Stank",
+          "start": 59.72,
+          "end": 59.88,
+          "score": 0.831
+        },
+        {
+          "word": "slept",
+          "start": 59.88,
+          "end": 60.06,
+          "score": 0.375
+        },
+        {
+          "word": "through",
+          "start": 60.06,
+          "end": 60.26,
+          "score": 0.983
+        },
+        {
+          "word": "12",
+          "start": 60.26,
+          "end": 60.52,
+          "score": 0.801
+        },
+        {
+          "word": "issues,",
+          "start": 60.52,
+          "end": 60.82,
+          "score": 0.997
+        },
+        {
+          "word": "and",
+          "start": 61.14,
+          "end": 61.16,
+          "score": 0.976
+        },
+        {
+          "word": "my",
+          "start": 61.16,
+          "end": 61.32,
+          "score": 0.996
+        },
+        {
+          "word": "goat",
+          "start": 61.32,
+          "end": 61.52,
+          "score": 0.908
+        },
+        {
+          "word": "still",
+          "start": 61.52,
+          "end": 61.82,
+          "score": 0.991
+        },
+        {
+          "word": "did",
+          "start": 61.82,
+          "end": 61.96,
+          "score": 0.995
+        },
+        {
+          "word": "his",
+          "start": 61.96,
+          "end": 62.1,
+          "score": 0.98
+        },
+        {
+          "word": "job",
+          "start": 62.1,
+          "end": 62.24,
+          "score": 0.999
+        },
+        {
+          "word": "better.",
+          "start": 62.24,
+          "end": 62.44,
+          "score": 0.996
+        }
+      ]
+    }
+  ],
+  "word_segments": [
+    {
+      "word": "Are",
+      "start": 0.0,
+      "end": 0.1,
+      "score": 0.369
+    },
+    {
+      "word": "you",
+      "start": 0.1,
+      "end": 0.24,
+      "score": 0.992
+    },
+    {
+      "word": "kidding",
+      "start": 0.24,
+      "end": 0.4,
+      "score": 0.984
+    },
+    {
+      "word": "me?",
+      "start": 0.4,
+      "end": 0.72,
+      "score": 0.99
+    },
+    {
+      "word": "Tony",
+      "start": 0.98,
+      "end": 1.08,
+      "score": 0.969
+    },
+    {
+      "word": "Stark",
+      "start": 1.08,
+      "end": 1.3,
+      "score": 0.974
+    },
+    {
+      "word": "is",
+      "start": 1.3,
+      "end": 1.46,
+      "score": 0.99
+    },
+    {
+      "word": "stuck",
+      "start": 1.46,
+      "end": 1.6,
+      "score": 0.992
+    },
+    {
+      "word": "in",
+      "start": 1.6,
+      "end": 1.78,
+      "score": 0.992
+    },
+    {
+      "word": "a",
+      "start": 1.78,
+      "end": 1.84,
+      "score": 0.972
+    },
+    {
+      "word": "coma,",
+      "start": 1.84,
+      "end": 2.06,
+      "score": 0.682
+    },
+    {
+      "word": "so",
+      "start": 2.36,
+      "end": 2.46,
+      "score": 0.891
+    },
+    {
+      "word": "Dr.",
+      "start": 2.46,
+      "end": 2.76,
+      "score": 0.412
+    },
+    {
+      "word": "Doom",
+      "start": 2.92,
+      "end": 2.92,
+      "score": 0.932
+    },
+    {
+      "word": "builds",
+      "start": 2.92,
+      "end": 3.14,
+      "score": 0.93
+    },
+    {
+      "word": "his",
+      "start": 3.14,
+      "end": 3.32,
+      "score": 0.996
+    },
+    {
+      "word": "own",
+      "start": 3.32,
+      "end": 3.58,
+      "score": 0.994
+    },
+    {
+      "word": "Iron",
+      "start": 3.58,
+      "end": 3.86,
+      "score": 0.861
+    },
+    {
+      "word": "Man",
+      "start": 3.86,
+      "end": 4.06,
+      "score": 0.91
+    },
+    {
+      "word": "suit",
+      "start": 4.06,
+      "end": 4.28,
+      "score": 0.973
+    },
+    {
+      "word": "and",
+      "start": 4.28,
+      "end": 4.46,
+      "score": 0.802
+    },
+    {
+      "word": "straight",
+      "start": 4.46,
+      "end": 4.64,
+      "score": 0.992
+    },
+    {
+      "word": "up",
+      "start": 4.64,
+      "end": 4.76,
+      "score": 0.789
+    },
+    {
+      "word": "steals",
+      "start": 4.76,
+      "end": 5.1,
+      "score": 0.996
+    },
+    {
+      "word": "the",
+      "start": 5.1,
+      "end": 5.34,
+      "score": 0.987
+    },
+    {
+      "word": "nigga's",
+      "start": 5.34,
+      "end": 5.62,
+      "score": 0.867
+    },
+    {
+      "word": "job.",
+      "start": 5.62,
+      "end": 5.86,
+      "score": 0.997
+    },
+    {
+      "word": "Day",
+      "start": 6.3,
+      "end": 6.4,
+      "score": 0.976
+    },
+    {
+      "word": "one",
+      "start": 6.4,
+      "end": 6.56,
+      "score": 0.732
+    },
+    {
+      "word": "on",
+      "start": 6.56,
+      "end": 6.66,
+      "score": 0.985
+    },
+    {
+      "word": "the",
+      "start": 6.66,
+      "end": 6.88,
+      "score": 0.996
+    },
+    {
+      "word": "clock,",
+      "start": 6.88,
+      "end": 6.94,
+      "score": 0.999
+    },
+    {
+      "word": "he",
+      "start": 7.16,
+      "end": 7.2,
+      "score": 0.987
+    },
+    {
+      "word": "rescues",
+      "start": 7.2,
+      "end": 7.48,
+      "score": 0.999
+    },
+    {
+      "word": "Maria",
+      "start": 7.48,
+      "end": 7.76,
+      "score": 0.957
+    },
+    {
+      "word": "Hill",
+      "start": 7.76,
+      "end": 7.96,
+      "score": 0.968
+    },
+    {
+      "word": "from",
+      "start": 7.96,
+      "end": 8.12,
+      "score": 0.989
+    },
+    {
+      "word": "Diablo,",
+      "start": 8.12,
+      "end": 8.46,
+      "score": 0.923
+    },
+    {
+      "word": "flies",
+      "start": 8.68,
+      "end": 8.86,
+      "score": 0.991
+    },
+    {
+      "word": "right",
+      "start": 8.86,
+      "end": 9.18,
+      "score": 0.976
+    },
+    {
+      "word": "into",
+      "start": 9.18,
+      "end": 9.36,
+      "score": 0.941
+    },
+    {
+      "word": "Tony's",
+      "start": 9.36,
+      "end": 9.7,
+      "score": 0.994
+    },
+    {
+      "word": "lab,",
+      "start": 9.7,
+      "end": 9.8,
+      "score": 0.468
+    },
+    {
+      "word": "and",
+      "start": 9.92,
+      "end": 9.98,
+      "score": 0.991
+    },
+    {
+      "word": "tells",
+      "start": 9.98,
+      "end": 10.18,
+      "score": 0.996
+    },
+    {
+      "word": "his",
+      "start": 10.18,
+      "end": 10.38,
+      "score": 0.983
+    },
+    {
+      "word": "AI,",
+      "start": 10.38,
+      "end": 10.98,
+      "score": 0.532
+    },
+    {
+      "word": "I'm",
+      "start": 10.98,
+      "end": 11.34,
+      "score": 0.464
+    },
+    {
+      "word": "Iron",
+      "start": 11.34,
+      "end": 11.58,
+      "score": 0.986
+    },
+    {
+      "word": "Man",
+      "start": 11.58,
+      "end": 11.82,
+      "score": 0.993
+    },
+    {
+      "word": "now.",
+      "start": 11.82,
+      "end": 12.12,
+      "score": 0.961
+    },
+    {
+      "word": "Bro",
+      "start": 12.52,
+      "end": 12.58,
+      "score": 0.373
+    },
+    {
+      "word": "didn't",
+      "start": 12.58,
+      "end": 12.76,
+      "score": 0.987
+    },
+    {
+      "word": "even",
+      "start": 12.76,
+      "end": 12.96,
+      "score": 0.99
+    },
+    {
+      "word": "turn",
+      "start": 12.96,
+      "end": 13.08,
+      "score": 0.996
+    },
+    {
+      "word": "in",
+      "start": 13.08,
+      "end": 13.2,
+      "score": 0.863
+    },
+    {
+      "word": "a",
+      "start": 13.2,
+      "end": 13.36,
+      "score": 0.551
+    },
+    {
+      "word": "resume.",
+      "start": 13.36,
+      "end": 13.64,
+      "score": 0.877
+    },
+    {
+      "word": "S.H.I.E.L.D.",
+      "start": 14.26,
+      "end": 14.48,
+      "score": 0.98
+    },
+    {
+      "word": "loses",
+      "start": 14.48,
+      "end": 14.7,
+      "score": 0.432
+    },
+    {
+      "word": "their",
+      "start": 14.7,
+      "end": 14.96,
+      "score": 0.98
+    },
+    {
+      "word": "minds",
+      "start": 14.96,
+      "end": 15.24,
+      "score": 0.99
+    },
+    {
+      "word": "and",
+      "start": 15.24,
+      "end": 15.48,
+      "score": 0.912
+    },
+    {
+      "word": "sends",
+      "start": 15.48,
+      "end": 15.62,
+      "score": 0.974
+    },
+    {
+      "word": "the",
+      "start": 15.62,
+      "end": 15.8,
+      "score": 0.901
+    },
+    {
+      "word": "Thing",
+      "start": 15.8,
+      "end": 15.92,
+      "score": 0.8
+    },
+    {
+      "word": "to",
+      "start": 15.92,
+      "end": 16.12,
+      "score": 0.994
+    },
+    {
+      "word": "arrest",
+      "start": 16.12,
+      "end": 16.34,
+      "score": 0.996
+    },
+    {
+      "word": "him,",
+      "start": 16.34,
+      "end": 16.5,
+      "score": 0.941
+    },
+    {
+      "word": "and",
+      "start": 16.6,
+      "end": 16.78,
+      "score": 0.985
+    },
+    {
+      "word": "my",
+      "start": 16.78,
+      "end": 16.94,
+      "score": 0.981
+    },
+    {
+      "word": "goat",
+      "start": 16.94,
+      "end": 17.1,
+      "score": 0.958
+    },
+    {
+      "word": "just",
+      "start": 17.1,
+      "end": 17.3,
+      "score": 0.985
+    },
+    {
+      "word": "teleports",
+      "start": 17.3,
+      "end": 17.76,
+      "score": 0.991
+    },
+    {
+      "word": "away",
+      "start": 17.76,
+      "end": 18.04,
+      "score": 0.996
+    },
+    {
+      "word": "mid-punch.",
+      "start": 18.04,
+      "end": 18.64,
+      "score": 0.946
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 19.36,
+      "end": 19.6,
+      "score": 0.988
+    },
+    {
+      "word": "a",
+      "start": 19.92,
+      "end": 20.02,
+      "score": 0.994
+    },
+    {
+      "word": "whole",
+      "start": 20.02,
+      "end": 20.2,
+      "score": 0.996
+    },
+    {
+      "word": "bar",
+      "start": 20.2,
+      "end": 20.52,
+      "score": 0.995
+    },
+    {
+      "word": "full",
+      "start": 20.52,
+      "end": 20.68,
+      "score": 0.891
+    },
+    {
+      "word": "of",
+      "start": 20.68,
+      "end": 20.82,
+      "score": 0.998
+    },
+    {
+      "word": "supervillains",
+      "start": 20.82,
+      "end": 21.24,
+      "score": 0.799
+    },
+    {
+      "word": "calls",
+      "start": 21.24,
+      "end": 21.4,
+      "score": 0.956
+    },
+    {
+      "word": "an",
+      "start": 21.4,
+      "end": 21.54,
+      "score": 0.976
+    },
+    {
+      "word": "emergency",
+      "start": 21.54,
+      "end": 21.94,
+      "score": 0.984
+    },
+    {
+      "word": "meeting,",
+      "start": 21.94,
+      "end": 22.44,
+      "score": 0.999
+    },
+    {
+      "word": "panicking",
+      "start": 22.7,
+      "end": 22.98,
+      "score": 0.99
+    },
+    {
+      "word": "that",
+      "start": 22.98,
+      "end": 23.2,
+      "score": 0.97
+    },
+    {
+      "word": "Doom",
+      "start": 23.2,
+      "end": 23.38,
+      "score": 0.767
+    },
+    {
+      "word": "turning",
+      "start": 23.38,
+      "end": 23.76,
+      "score": 0.828
+    },
+    {
+      "word": "hero",
+      "start": 23.76,
+      "end": 23.92,
+      "score": 0.934
+    },
+    {
+      "word": "means",
+      "start": 23.92,
+      "end": 24.16,
+      "score": 0.991
+    },
+    {
+      "word": "they",
+      "start": 24.16,
+      "end": 24.34,
+      "score": 0.984
+    },
+    {
+      "word": "are",
+      "start": 24.34,
+      "end": 24.46,
+      "score": 0.89
+    },
+    {
+      "word": "all",
+      "start": 24.46,
+      "end": 24.62,
+      "score": 0.988
+    },
+    {
+      "word": "finished.",
+      "start": 24.62,
+      "end": 24.9,
+      "score": 0.996
+    },
+    {
+      "word": "So",
+      "start": 24.9,
+      "end": 25.52,
+      "score": 0.46
+    },
+    {
+      "word": "these",
+      "start": 25.52,
+      "end": 25.72,
+      "score": 0.91
+    },
+    {
+      "word": "idiots",
+      "start": 25.72,
+      "end": 26.06,
+      "score": 0.962
+    },
+    {
+      "word": "vote",
+      "start": 26.06,
+      "end": 26.38,
+      "score": 0.697
+    },
+    {
+      "word": "to",
+      "start": 26.38,
+      "end": 26.56,
+      "score": 0.994
+    },
+    {
+      "word": "jump",
+      "start": 26.56,
+      "end": 26.76,
+      "score": 0.98
+    },
+    {
+      "word": "him",
+      "start": 26.76,
+      "end": 26.9,
+      "score": 0.855
+    },
+    {
+      "word": "together,",
+      "start": 26.9,
+      "end": 27.2,
+      "score": 0.978
+    },
+    {
+      "word": "and",
+      "start": 27.52,
+      "end": 27.64,
+      "score": 0.895
+    },
+    {
+      "word": "Doom",
+      "start": 27.64,
+      "end": 27.82,
+      "score": 0.952
+    },
+    {
+      "word": "crashes",
+      "start": 27.82,
+      "end": 28.16,
+      "score": 0.989
+    },
+    {
+      "word": "straight",
+      "start": 28.16,
+      "end": 28.58,
+      "score": 0.956
+    },
+    {
+      "word": "through",
+      "start": 28.58,
+      "end": 28.78,
+      "score": 0.946
+    },
+    {
+      "word": "the",
+      "start": 28.78,
+      "end": 28.88,
+      "score": 0.99
+    },
+    {
+      "word": "roof",
+      "start": 28.88,
+      "end": 29.02,
+      "score": 0.996
+    },
+    {
+      "word": "and",
+      "start": 29.02,
+      "end": 29.24,
+      "score": 0.811
+    },
+    {
+      "word": "folds",
+      "start": 29.24,
+      "end": 29.44,
+      "score": 0.67
+    },
+    {
+      "word": "the",
+      "start": 29.44,
+      "end": 29.66,
+      "score": 0.979
+    },
+    {
+      "word": "entire",
+      "start": 29.66,
+      "end": 30.06,
+      "score": 0.957
+    },
+    {
+      "word": "room",
+      "start": 30.06,
+      "end": 30.34,
+      "score": 0.999
+    },
+    {
+      "word": "in",
+      "start": 30.34,
+      "end": 30.56,
+      "score": 0.984
+    },
+    {
+      "word": "seconds.",
+      "start": 30.56,
+      "end": 30.88,
+      "score": 0.994
+    },
+    {
+      "word": "The",
+      "start": 31.3,
+      "end": 31.42,
+      "score": 0.987
+    },
+    {
+      "word": "Wrecker",
+      "start": 31.42,
+      "end": 31.74,
+      "score": 0.769
+    },
+    {
+      "word": "literally",
+      "start": 31.74,
+      "end": 32.14,
+      "score": 0.884
+    },
+    {
+      "word": "turns",
+      "start": 32.14,
+      "end": 32.54,
+      "score": 0.989
+    },
+    {
+      "word": "himself",
+      "start": 32.54,
+      "end": 32.84,
+      "score": 0.985
+    },
+    {
+      "word": "into",
+      "start": 32.84,
+      "end": 33.04,
+      "score": 0.891
+    },
+    {
+      "word": "S.H.I.E.L.D.",
+      "start": 33.04,
+      "end": 33.36,
+      "score": 0.337
+    },
+    {
+      "word": "just",
+      "start": 33.38,
+      "end": 33.46,
+      "score": 0.726
+    },
+    {
+      "word": "to",
+      "start": 33.46,
+      "end": 33.64,
+      "score": 0.998
+    },
+    {
+      "word": "hide",
+      "start": 33.64,
+      "end": 33.8,
+      "score": 0.999
+    },
+    {
+      "word": "from",
+      "start": 33.8,
+      "end": 34.02,
+      "score": 0.991
+    },
+    {
+      "word": "him.",
+      "start": 34.02,
+      "end": 34.2,
+      "score": 0.995
+    },
+    {
+      "word": "Then",
+      "start": 34.64,
+      "end": 34.78,
+      "score": 0.973
+    },
+    {
+      "word": "this",
+      "start": 34.78,
+      "end": 34.92,
+      "score": 0.917
+    },
+    {
+      "word": "sweet",
+      "start": 34.92,
+      "end": 35.22,
+      "score": 0.958
+    },
+    {
+      "word": "angel",
+      "start": 35.22,
+      "end": 35.5,
+      "score": 0.99
+    },
+    {
+      "word": "breaks",
+      "start": 35.5,
+      "end": 35.76,
+      "score": 0.988
+    },
+    {
+      "word": "into",
+      "start": 35.76,
+      "end": 36.02,
+      "score": 0.935
+    },
+    {
+      "word": "Ben",
+      "start": 36.02,
+      "end": 36.18,
+      "score": 0.465
+    },
+    {
+      "word": "Grimm's",
+      "start": 36.18,
+      "end": 36.44,
+      "score": 0.731
+    },
+    {
+      "word": "apartment,",
+      "start": 36.44,
+      "end": 36.7,
+      "score": 0.989
+    },
+    {
+      "word": "sets",
+      "start": 36.92,
+      "end": 37.12,
+      "score": 0.993
+    },
+    {
+      "word": "a",
+      "start": 37.12,
+      "end": 37.3,
+      "score": 0.993
+    },
+    {
+      "word": "neat",
+      "start": 37.3,
+      "end": 37.44,
+      "score": 0.991
+    },
+    {
+      "word": "little",
+      "start": 37.44,
+      "end": 37.62,
+      "score": 0.969
+    },
+    {
+      "word": "dinner",
+      "start": 37.62,
+      "end": 37.78,
+      "score": 0.992
+    },
+    {
+      "word": "table,",
+      "start": 37.78,
+      "end": 38.02,
+      "score": 0.995
+    },
+    {
+      "word": "and",
+      "start": 38.12,
+      "end": 38.24,
+      "score": 0.996
+    },
+    {
+      "word": "politely",
+      "start": 38.24,
+      "end": 38.58,
+      "score": 0.994
+    },
+    {
+      "word": "apologizes",
+      "start": 38.58,
+      "end": 39.2,
+      "score": 0.994
+    },
+    {
+      "word": "for",
+      "start": 39.2,
+      "end": 39.4,
+      "score": 0.998
+    },
+    {
+      "word": "the",
+      "start": 39.4,
+      "end": 39.54,
+      "score": 0.991
+    },
+    {
+      "word": "punching.",
+      "start": 39.54,
+      "end": 39.8,
+      "score": 0.98
+    },
+    {
+      "word": "And",
+      "start": 40.4,
+      "end": 40.54,
+      "score": 0.951
+    },
+    {
+      "word": "still",
+      "start": 40.54,
+      "end": 40.8,
+      "score": 0.96
+    },
+    {
+      "word": "nobody",
+      "start": 40.8,
+      "end": 41.02,
+      "score": 0.946
+    },
+    {
+      "word": "buys",
+      "start": 41.02,
+      "end": 41.28,
+      "score": 0.998
+    },
+    {
+      "word": "it.",
+      "start": 41.28,
+      "end": 41.5,
+      "score": 0.998
+    },
+    {
+      "word": "S.H.I.E.L.D.",
+      "start": 41.94,
+      "end": 42.26,
+      "score": 0.972
+    },
+    {
+      "word": "agents",
+      "start": 42.3,
+      "end": 42.42,
+      "score": 0.86
+    },
+    {
+      "word": "try",
+      "start": 42.42,
+      "end": 42.62,
+      "score": 0.947
+    },
+    {
+      "word": "to",
+      "start": 42.62,
+      "end": 42.74,
+      "score": 0.989
+    },
+    {
+      "word": "kill",
+      "start": 42.74,
+      "end": 42.9,
+      "score": 0.995
+    },
+    {
+      "word": "him",
+      "start": 42.9,
+      "end": 42.98,
+      "score": 0.994
+    },
+    {
+      "word": "in",
+      "start": 42.98,
+      "end": 43.04,
+      "score": 0.988
+    },
+    {
+      "word": "his",
+      "start": 43.04,
+      "end": 43.22,
+      "score": 0.98
+    },
+    {
+      "word": "cell.",
+      "start": 43.22,
+      "end": 43.42,
+      "score": 0.999
+    },
+    {
+      "word": "His",
+      "start": 43.66,
+      "end": 43.8,
+      "score": 0.992
+    },
+    {
+      "word": "dead",
+      "start": 43.8,
+      "end": 44.0,
+      "score": 0.968
+    },
+    {
+      "word": "mom",
+      "start": 44.0,
+      "end": 44.18,
+      "score": 0.901
+    },
+    {
+      "word": "walks",
+      "start": 44.18,
+      "end": 44.5,
+      "score": 0.996
+    },
+    {
+      "word": "back",
+      "start": 44.5,
+      "end": 44.74,
+      "score": 0.997
+    },
+    {
+      "word": "in",
+      "start": 44.74,
+      "end": 44.98,
+      "score": 0.985
+    },
+    {
+      "word": "and",
+      "start": 44.98,
+      "end": 45.18,
+      "score": 0.916
+    },
+    {
+      "word": "Reed",
+      "start": 45.18,
+      "end": 45.32,
+      "score": 0.662
+    },
+    {
+      "word": "Fraudchards",
+      "start": 45.32,
+      "end": 45.96,
+      "score": 0.596
+    },
+    {
+      "word": "tells",
+      "start": 46.04,
+      "end": 46.34,
+      "score": 0.98
+    },
+    {
+      "word": "Ben",
+      "start": 46.34,
+      "end": 46.58,
+      "score": 0.996
+    },
+    {
+      "word": "to",
+      "start": 46.58,
+      "end": 46.74,
+      "score": 0.998
+    },
+    {
+      "word": "finish",
+      "start": 46.74,
+      "end": 46.92,
+      "score": 0.996
+    },
+    {
+      "word": "him",
+      "start": 46.92,
+      "end": 47.08,
+      "score": 0.991
+    },
+    {
+      "word": "off.",
+      "start": 47.08,
+      "end": 47.32,
+      "score": 0.996
+    },
+    {
+      "word": "Except",
+      "start": 47.56,
+      "end": 47.8,
+      "score": 0.987
+    },
+    {
+      "word": "it",
+      "start": 47.8,
+      "end": 47.96,
+      "score": 0.975
+    },
+    {
+      "word": "was",
+      "start": 47.96,
+      "end": 48.04,
+      "score": 0.995
+    },
+    {
+      "word": "never",
+      "start": 48.04,
+      "end": 48.3,
+      "score": 0.987
+    },
+    {
+      "word": "his",
+      "start": 48.3,
+      "end": 48.48,
+      "score": 0.994
+    },
+    {
+      "word": "mom,",
+      "start": 48.48,
+      "end": 48.66,
+      "score": 0.968
+    },
+    {
+      "word": "and",
+      "start": 48.86,
+      "end": 48.96,
+      "score": 0.982
+    },
+    {
+      "word": "it",
+      "start": 48.96,
+      "end": 49.02,
+      "score": 0.993
+    },
+    {
+      "word": "was",
+      "start": 49.02,
+      "end": 49.12,
+      "score": 0.995
+    },
+    {
+      "word": "never",
+      "start": 49.12,
+      "end": 49.36,
+      "score": 0.978
+    },
+    {
+      "word": "Reed.",
+      "start": 49.36,
+      "end": 49.62,
+      "score": 0.994
+    },
+    {
+      "word": "It",
+      "start": 49.9,
+      "end": 50.04,
+      "score": 0.988
+    },
+    {
+      "word": "was",
+      "start": 50.04,
+      "end": 50.22,
+      "score": 0.998
+    },
+    {
+      "word": "Mephisto.",
+      "start": 50.22,
+      "end": 50.88,
+      "score": 0.979
+    },
+    {
+      "word": "The",
+      "start": 51.16,
+      "end": 51.38,
+      "score": 0.996
+    },
+    {
+      "word": "devil",
+      "start": 51.38,
+      "end": 51.62,
+      "score": 0.618
+    },
+    {
+      "word": "wore",
+      "start": 51.62,
+      "end": 51.94,
+      "score": 0.988
+    },
+    {
+      "word": "Reed's",
+      "start": 51.94,
+      "end": 52.24,
+      "score": 0.994
+    },
+    {
+      "word": "face",
+      "start": 52.24,
+      "end": 52.34,
+      "score": 0.999
+    },
+    {
+      "word": "the",
+      "start": 52.34,
+      "end": 52.52,
+      "score": 0.989
+    },
+    {
+      "word": "whole",
+      "start": 52.52,
+      "end": 52.66,
+      "score": 0.998
+    },
+    {
+      "word": "time",
+      "start": 52.66,
+      "end": 52.88,
+      "score": 0.998
+    },
+    {
+      "word": "just",
+      "start": 52.88,
+      "end": 53.16,
+      "score": 0.737
+    },
+    {
+      "word": "to",
+      "start": 53.16,
+      "end": 53.32,
+      "score": 0.996
+    },
+    {
+      "word": "drag",
+      "start": 53.32,
+      "end": 53.58,
+      "score": 0.999
+    },
+    {
+      "word": "Doom",
+      "start": 53.58,
+      "end": 53.76,
+      "score": 0.924
+    },
+    {
+      "word": "back",
+      "start": 53.76,
+      "end": 53.96,
+      "score": 0.993
+    },
+    {
+      "word": "to",
+      "start": 53.96,
+      "end": 54.08,
+      "score": 0.995
+    },
+    {
+      "word": "being",
+      "start": 54.08,
+      "end": 54.24,
+      "score": 0.998
+    },
+    {
+      "word": "evil.",
+      "start": 54.24,
+      "end": 54.52,
+      "score": 0.99
+    },
+    {
+      "word": "So",
+      "start": 54.52,
+      "end": 55.12,
+      "score": 0.794
+    },
+    {
+      "word": "Doom",
+      "start": 55.12,
+      "end": 55.32,
+      "score": 0.829
+    },
+    {
+      "word": "teams",
+      "start": 55.32,
+      "end": 55.52,
+      "score": 0.837
+    },
+    {
+      "word": "up",
+      "start": 55.52,
+      "end": 55.66,
+      "score": 0.994
+    },
+    {
+      "word": "with",
+      "start": 55.66,
+      "end": 55.78,
+      "score": 0.993
+    },
+    {
+      "word": "Dr.",
+      "start": 55.78,
+      "end": 55.96,
+      "score": 0.399
+    },
+    {
+      "word": "Strange",
+      "start": 56.1,
+      "end": 56.22,
+      "score": 0.977
+    },
+    {
+      "word": "and",
+      "start": 56.22,
+      "end": 56.44,
+      "score": 0.877
+    },
+    {
+      "word": "blasts",
+      "start": 56.44,
+      "end": 56.72,
+      "score": 0.893
+    },
+    {
+      "word": "Satan",
+      "start": 56.72,
+      "end": 56.96,
+      "score": 0.965
+    },
+    {
+      "word": "straight",
+      "start": 56.96,
+      "end": 57.32,
+      "score": 0.936
+    },
+    {
+      "word": "back",
+      "start": 57.32,
+      "end": 57.52,
+      "score": 0.988
+    },
+    {
+      "word": "to",
+      "start": 57.52,
+      "end": 57.66,
+      "score": 0.987
+    },
+    {
+      "word": "hell",
+      "start": 57.66,
+      "end": 57.78,
+      "score": 0.622
+    },
+    {
+      "word": "on",
+      "start": 57.78,
+      "end": 58.02,
+      "score": 0.971
+    },
+    {
+      "word": "Tony's",
+      "start": 58.02,
+      "end": 58.52,
+      "score": 0.974
+    },
+    {
+      "word": "shift.",
+      "start": 58.52,
+      "end": 58.66,
+      "score": 0.974
+    },
+    {
+      "word": "Tony",
+      "start": 59.36,
+      "end": 59.72,
+      "score": 0.746
+    },
+    {
+      "word": "Stank",
+      "start": 59.72,
+      "end": 59.88,
+      "score": 0.831
+    },
+    {
+      "word": "slept",
+      "start": 59.88,
+      "end": 60.06,
+      "score": 0.375
+    },
+    {
+      "word": "through",
+      "start": 60.06,
+      "end": 60.26,
+      "score": 0.983
+    },
+    {
+      "word": "12",
+      "start": 60.26,
+      "end": 60.52,
+      "score": 0.801
+    },
+    {
+      "word": "issues,",
+      "start": 60.52,
+      "end": 60.82,
+      "score": 0.997
+    },
+    {
+      "word": "and",
+      "start": 61.14,
+      "end": 61.16,
+      "score": 0.976
+    },
+    {
+      "word": "my",
+      "start": 61.16,
+      "end": 61.32,
+      "score": 0.996
+    },
+    {
+      "word": "goat",
+      "start": 61.32,
+      "end": 61.52,
+      "score": 0.908
+    },
+    {
+      "word": "still",
+      "start": 61.52,
+      "end": 61.82,
+      "score": 0.991
+    },
+    {
+      "word": "did",
+      "start": 61.82,
+      "end": 61.96,
+      "score": 0.995
+    },
+    {
+      "word": "his",
+      "start": 61.96,
+      "end": 62.1,
+      "score": 0.98
+    },
+    {
+      "word": "job",
+      "start": 62.1,
+      "end": 62.24,
+      "score": 0.999
+    },
+    {
+      "word": "better.",
+      "start": 62.24,
+      "end": 62.44,
+      "score": 0.996
+    }
+  ],
+  "words": [
+    {
+      "word": "Are",
+      "start": 0.0,
+      "end": 0.1,
+      "score": 0.369
+    },
+    {
+      "word": "you",
+      "start": 0.1,
+      "end": 0.24,
+      "score": 0.992
+    },
+    {
+      "word": "kidding",
+      "start": 0.24,
+      "end": 0.4,
+      "score": 0.984
+    },
+    {
+      "word": "me?",
+      "start": 0.4,
+      "end": 0.72,
+      "score": 0.99
+    },
+    {
+      "word": "Tony",
+      "start": 0.98,
+      "end": 1.08,
+      "score": 0.969
+    },
+    {
+      "word": "Stark",
+      "start": 1.08,
+      "end": 1.3,
+      "score": 0.974
+    },
+    {
+      "word": "is",
+      "start": 1.3,
+      "end": 1.46,
+      "score": 0.99
+    },
+    {
+      "word": "stuck",
+      "start": 1.46,
+      "end": 1.6,
+      "score": 0.992
+    },
+    {
+      "word": "in",
+      "start": 1.6,
+      "end": 1.78,
+      "score": 0.992
+    },
+    {
+      "word": "a",
+      "start": 1.78,
+      "end": 1.84,
+      "score": 0.972
+    },
+    {
+      "word": "coma,",
+      "start": 1.84,
+      "end": 2.06,
+      "score": 0.682
+    },
+    {
+      "word": "so",
+      "start": 2.36,
+      "end": 2.46,
+      "score": 0.891
+    },
+    {
+      "word": "Dr.",
+      "start": 2.46,
+      "end": 2.76,
+      "score": 0.412
+    },
+    {
+      "word": "Doom",
+      "start": 2.92,
+      "end": 2.92,
+      "score": 0.932
+    },
+    {
+      "word": "builds",
+      "start": 2.92,
+      "end": 3.14,
+      "score": 0.93
+    },
+    {
+      "word": "his",
+      "start": 3.14,
+      "end": 3.32,
+      "score": 0.996
+    },
+    {
+      "word": "own",
+      "start": 3.32,
+      "end": 3.58,
+      "score": 0.994
+    },
+    {
+      "word": "Iron",
+      "start": 3.58,
+      "end": 3.86,
+      "score": 0.861
+    },
+    {
+      "word": "Man",
+      "start": 3.86,
+      "end": 4.06,
+      "score": 0.91
+    },
+    {
+      "word": "suit",
+      "start": 4.06,
+      "end": 4.28,
+      "score": 0.973
+    },
+    {
+      "word": "and",
+      "start": 4.28,
+      "end": 4.46,
+      "score": 0.802
+    },
+    {
+      "word": "straight",
+      "start": 4.46,
+      "end": 4.64,
+      "score": 0.992
+    },
+    {
+      "word": "up",
+      "start": 4.64,
+      "end": 4.76,
+      "score": 0.789
+    },
+    {
+      "word": "steals",
+      "start": 4.76,
+      "end": 5.1,
+      "score": 0.996
+    },
+    {
+      "word": "the",
+      "start": 5.1,
+      "end": 5.34,
+      "score": 0.987
+    },
+    {
+      "word": "nigga's",
+      "start": 5.34,
+      "end": 5.62,
+      "score": 0.867
+    },
+    {
+      "word": "job.",
+      "start": 5.62,
+      "end": 5.86,
+      "score": 0.997
+    },
+    {
+      "word": "Day",
+      "start": 6.3,
+      "end": 6.4,
+      "score": 0.976
+    },
+    {
+      "word": "one",
+      "start": 6.4,
+      "end": 6.56,
+      "score": 0.732
+    },
+    {
+      "word": "on",
+      "start": 6.56,
+      "end": 6.66,
+      "score": 0.985
+    },
+    {
+      "word": "the",
+      "start": 6.66,
+      "end": 6.88,
+      "score": 0.996
+    },
+    {
+      "word": "clock,",
+      "start": 6.88,
+      "end": 6.94,
+      "score": 0.999
+    },
+    {
+      "word": "he",
+      "start": 7.16,
+      "end": 7.2,
+      "score": 0.987
+    },
+    {
+      "word": "rescues",
+      "start": 7.2,
+      "end": 7.48,
+      "score": 0.999
+    },
+    {
+      "word": "Maria",
+      "start": 7.48,
+      "end": 7.76,
+      "score": 0.957
+    },
+    {
+      "word": "Hill",
+      "start": 7.76,
+      "end": 7.96,
+      "score": 0.968
+    },
+    {
+      "word": "from",
+      "start": 7.96,
+      "end": 8.12,
+      "score": 0.989
+    },
+    {
+      "word": "Diablo,",
+      "start": 8.12,
+      "end": 8.46,
+      "score": 0.923
+    },
+    {
+      "word": "flies",
+      "start": 8.68,
+      "end": 8.86,
+      "score": 0.991
+    },
+    {
+      "word": "right",
+      "start": 8.86,
+      "end": 9.18,
+      "score": 0.976
+    },
+    {
+      "word": "into",
+      "start": 9.18,
+      "end": 9.36,
+      "score": 0.941
+    },
+    {
+      "word": "Tony's",
+      "start": 9.36,
+      "end": 9.7,
+      "score": 0.994
+    },
+    {
+      "word": "lab,",
+      "start": 9.7,
+      "end": 9.8,
+      "score": 0.468
+    },
+    {
+      "word": "and",
+      "start": 9.92,
+      "end": 9.98,
+      "score": 0.991
+    },
+    {
+      "word": "tells",
+      "start": 9.98,
+      "end": 10.18,
+      "score": 0.996
+    },
+    {
+      "word": "his",
+      "start": 10.18,
+      "end": 10.38,
+      "score": 0.983
+    },
+    {
+      "word": "AI,",
+      "start": 10.38,
+      "end": 10.98,
+      "score": 0.532
+    },
+    {
+      "word": "I'm",
+      "start": 10.98,
+      "end": 11.34,
+      "score": 0.464
+    },
+    {
+      "word": "Iron",
+      "start": 11.34,
+      "end": 11.58,
+      "score": 0.986
+    },
+    {
+      "word": "Man",
+      "start": 11.58,
+      "end": 11.82,
+      "score": 0.993
+    },
+    {
+      "word": "now.",
+      "start": 11.82,
+      "end": 12.12,
+      "score": 0.961
+    },
+    {
+      "word": "Bro",
+      "start": 12.52,
+      "end": 12.58,
+      "score": 0.373
+    },
+    {
+      "word": "didn't",
+      "start": 12.58,
+      "end": 12.76,
+      "score": 0.987
+    },
+    {
+      "word": "even",
+      "start": 12.76,
+      "end": 12.96,
+      "score": 0.99
+    },
+    {
+      "word": "turn",
+      "start": 12.96,
+      "end": 13.08,
+      "score": 0.996
+    },
+    {
+      "word": "in",
+      "start": 13.08,
+      "end": 13.2,
+      "score": 0.863
+    },
+    {
+      "word": "a",
+      "start": 13.2,
+      "end": 13.36,
+      "score": 0.551
+    },
+    {
+      "word": "resume.",
+      "start": 13.36,
+      "end": 13.64,
+      "score": 0.877
+    },
+    {
+      "word": "S.H.I.E.L.D.",
+      "start": 14.26,
+      "end": 14.48,
+      "score": 0.98
+    },
+    {
+      "word": "loses",
+      "start": 14.48,
+      "end": 14.7,
+      "score": 0.432
+    },
+    {
+      "word": "their",
+      "start": 14.7,
+      "end": 14.96,
+      "score": 0.98
+    },
+    {
+      "word": "minds",
+      "start": 14.96,
+      "end": 15.24,
+      "score": 0.99
+    },
+    {
+      "word": "and",
+      "start": 15.24,
+      "end": 15.48,
+      "score": 0.912
+    },
+    {
+      "word": "sends",
+      "start": 15.48,
+      "end": 15.62,
+      "score": 0.974
+    },
+    {
+      "word": "the",
+      "start": 15.62,
+      "end": 15.8,
+      "score": 0.901
+    },
+    {
+      "word": "Thing",
+      "start": 15.8,
+      "end": 15.92,
+      "score": 0.8
+    },
+    {
+      "word": "to",
+      "start": 15.92,
+      "end": 16.12,
+      "score": 0.994
+    },
+    {
+      "word": "arrest",
+      "start": 16.12,
+      "end": 16.34,
+      "score": 0.996
+    },
+    {
+      "word": "him,",
+      "start": 16.34,
+      "end": 16.5,
+      "score": 0.941
+    },
+    {
+      "word": "and",
+      "start": 16.6,
+      "end": 16.78,
+      "score": 0.985
+    },
+    {
+      "word": "my",
+      "start": 16.78,
+      "end": 16.94,
+      "score": 0.981
+    },
+    {
+      "word": "goat",
+      "start": 16.94,
+      "end": 17.1,
+      "score": 0.958
+    },
+    {
+      "word": "just",
+      "start": 17.1,
+      "end": 17.3,
+      "score": 0.985
+    },
+    {
+      "word": "teleports",
+      "start": 17.3,
+      "end": 17.76,
+      "score": 0.991
+    },
+    {
+      "word": "away",
+      "start": 17.76,
+      "end": 18.04,
+      "score": 0.996
+    },
+    {
+      "word": "mid-punch.",
+      "start": 18.04,
+      "end": 18.64,
+      "score": 0.946
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 19.36,
+      "end": 19.6,
+      "score": 0.988
+    },
+    {
+      "word": "a",
+      "start": 19.92,
+      "end": 20.02,
+      "score": 0.994
+    },
+    {
+      "word": "whole",
+      "start": 20.02,
+      "end": 20.2,
+      "score": 0.996
+    },
+    {
+      "word": "bar",
+      "start": 20.2,
+      "end": 20.52,
+      "score": 0.995
+    },
+    {
+      "word": "full",
+      "start": 20.52,
+      "end": 20.68,
+      "score": 0.891
+    },
+    {
+      "word": "of",
+      "start": 20.68,
+      "end": 20.82,
+      "score": 0.998
+    },
+    {
+      "word": "supervillains",
+      "start": 20.82,
+      "end": 21.24,
+      "score": 0.799
+    },
+    {
+      "word": "calls",
+      "start": 21.24,
+      "end": 21.4,
+      "score": 0.956
+    },
+    {
+      "word": "an",
+      "start": 21.4,
+      "end": 21.54,
+      "score": 0.976
+    },
+    {
+      "word": "emergency",
+      "start": 21.54,
+      "end": 21.94,
+      "score": 0.984
+    },
+    {
+      "word": "meeting,",
+      "start": 21.94,
+      "end": 22.44,
+      "score": 0.999
+    },
+    {
+      "word": "panicking",
+      "start": 22.7,
+      "end": 22.98,
+      "score": 0.99
+    },
+    {
+      "word": "that",
+      "start": 22.98,
+      "end": 23.2,
+      "score": 0.97
+    },
+    {
+      "word": "Doom",
+      "start": 23.2,
+      "end": 23.38,
+      "score": 0.767
+    },
+    {
+      "word": "turning",
+      "start": 23.38,
+      "end": 23.76,
+      "score": 0.828
+    },
+    {
+      "word": "hero",
+      "start": 23.76,
+      "end": 23.92,
+      "score": 0.934
+    },
+    {
+      "word": "means",
+      "start": 23.92,
+      "end": 24.16,
+      "score": 0.991
+    },
+    {
+      "word": "they",
+      "start": 24.16,
+      "end": 24.34,
+      "score": 0.984
+    },
+    {
+      "word": "are",
+      "start": 24.34,
+      "end": 24.46,
+      "score": 0.89
+    },
+    {
+      "word": "all",
+      "start": 24.46,
+      "end": 24.62,
+      "score": 0.988
+    },
+    {
+      "word": "finished.",
+      "start": 24.62,
+      "end": 24.9,
+      "score": 0.996
+    },
+    {
+      "word": "So",
+      "start": 24.9,
+      "end": 25.52,
+      "score": 0.46
+    },
+    {
+      "word": "these",
+      "start": 25.52,
+      "end": 25.72,
+      "score": 0.91
+    },
+    {
+      "word": "idiots",
+      "start": 25.72,
+      "end": 26.06,
+      "score": 0.962
+    },
+    {
+      "word": "vote",
+      "start": 26.06,
+      "end": 26.38,
+      "score": 0.697
+    },
+    {
+      "word": "to",
+      "start": 26.38,
+      "end": 26.56,
+      "score": 0.994
+    },
+    {
+      "word": "jump",
+      "start": 26.56,
+      "end": 26.76,
+      "score": 0.98
+    },
+    {
+      "word": "him",
+      "start": 26.76,
+      "end": 26.9,
+      "score": 0.855
+    },
+    {
+      "word": "together,",
+      "start": 26.9,
+      "end": 27.2,
+      "score": 0.978
+    },
+    {
+      "word": "and",
+      "start": 27.52,
+      "end": 27.64,
+      "score": 0.895
+    },
+    {
+      "word": "Doom",
+      "start": 27.64,
+      "end": 27.82,
+      "score": 0.952
+    },
+    {
+      "word": "crashes",
+      "start": 27.82,
+      "end": 28.16,
+      "score": 0.989
+    },
+    {
+      "word": "straight",
+      "start": 28.16,
+      "end": 28.58,
+      "score": 0.956
+    },
+    {
+      "word": "through",
+      "start": 28.58,
+      "end": 28.78,
+      "score": 0.946
+    },
+    {
+      "word": "the",
+      "start": 28.78,
+      "end": 28.88,
+      "score": 0.99
+    },
+    {
+      "word": "roof",
+      "start": 28.88,
+      "end": 29.02,
+      "score": 0.996
+    },
+    {
+      "word": "and",
+      "start": 29.02,
+      "end": 29.24,
+      "score": 0.811
+    },
+    {
+      "word": "folds",
+      "start": 29.24,
+      "end": 29.44,
+      "score": 0.67
+    },
+    {
+      "word": "the",
+      "start": 29.44,
+      "end": 29.66,
+      "score": 0.979
+    },
+    {
+      "word": "entire",
+      "start": 29.66,
+      "end": 30.06,
+      "score": 0.957
+    },
+    {
+      "word": "room",
+      "start": 30.06,
+      "end": 30.34,
+      "score": 0.999
+    },
+    {
+      "word": "in",
+      "start": 30.34,
+      "end": 30.56,
+      "score": 0.984
+    },
+    {
+      "word": "seconds.",
+      "start": 30.56,
+      "end": 30.88,
+      "score": 0.994
+    },
+    {
+      "word": "The",
+      "start": 31.3,
+      "end": 31.42,
+      "score": 0.987
+    },
+    {
+      "word": "Wrecker",
+      "start": 31.42,
+      "end": 31.74,
+      "score": 0.769
+    },
+    {
+      "word": "literally",
+      "start": 31.74,
+      "end": 32.14,
+      "score": 0.884
+    },
+    {
+      "word": "turns",
+      "start": 32.14,
+      "end": 32.54,
+      "score": 0.989
+    },
+    {
+      "word": "himself",
+      "start": 32.54,
+      "end": 32.84,
+      "score": 0.985
+    },
+    {
+      "word": "into",
+      "start": 32.84,
+      "end": 33.04,
+      "score": 0.891
+    },
+    {
+      "word": "S.H.I.E.L.D.",
+      "start": 33.04,
+      "end": 33.36,
+      "score": 0.337
+    },
+    {
+      "word": "just",
+      "start": 33.38,
+      "end": 33.46,
+      "score": 0.726
+    },
+    {
+      "word": "to",
+      "start": 33.46,
+      "end": 33.64,
+      "score": 0.998
+    },
+    {
+      "word": "hide",
+      "start": 33.64,
+      "end": 33.8,
+      "score": 0.999
+    },
+    {
+      "word": "from",
+      "start": 33.8,
+      "end": 34.02,
+      "score": 0.991
+    },
+    {
+      "word": "him.",
+      "start": 34.02,
+      "end": 34.2,
+      "score": 0.995
+    },
+    {
+      "word": "Then",
+      "start": 34.64,
+      "end": 34.78,
+      "score": 0.973
+    },
+    {
+      "word": "this",
+      "start": 34.78,
+      "end": 34.92,
+      "score": 0.917
+    },
+    {
+      "word": "sweet",
+      "start": 34.92,
+      "end": 35.22,
+      "score": 0.958
+    },
+    {
+      "word": "angel",
+      "start": 35.22,
+      "end": 35.5,
+      "score": 0.99
+    },
+    {
+      "word": "breaks",
+      "start": 35.5,
+      "end": 35.76,
+      "score": 0.988
+    },
+    {
+      "word": "into",
+      "start": 35.76,
+      "end": 36.02,
+      "score": 0.935
+    },
+    {
+      "word": "Ben",
+      "start": 36.02,
+      "end": 36.18,
+      "score": 0.465
+    },
+    {
+      "word": "Grimm's",
+      "start": 36.18,
+      "end": 36.44,
+      "score": 0.731
+    },
+    {
+      "word": "apartment,",
+      "start": 36.44,
+      "end": 36.7,
+      "score": 0.989
+    },
+    {
+      "word": "sets",
+      "start": 36.92,
+      "end": 37.12,
+      "score": 0.993
+    },
+    {
+      "word": "a",
+      "start": 37.12,
+      "end": 37.3,
+      "score": 0.993
+    },
+    {
+      "word": "neat",
+      "start": 37.3,
+      "end": 37.44,
+      "score": 0.991
+    },
+    {
+      "word": "little",
+      "start": 37.44,
+      "end": 37.62,
+      "score": 0.969
+    },
+    {
+      "word": "dinner",
+      "start": 37.62,
+      "end": 37.78,
+      "score": 0.992
+    },
+    {
+      "word": "table,",
+      "start": 37.78,
+      "end": 38.02,
+      "score": 0.995
+    },
+    {
+      "word": "and",
+      "start": 38.12,
+      "end": 38.24,
+      "score": 0.996
+    },
+    {
+      "word": "politely",
+      "start": 38.24,
+      "end": 38.58,
+      "score": 0.994
+    },
+    {
+      "word": "apologizes",
+      "start": 38.58,
+      "end": 39.2,
+      "score": 0.994
+    },
+    {
+      "word": "for",
+      "start": 39.2,
+      "end": 39.4,
+      "score": 0.998
+    },
+    {
+      "word": "the",
+      "start": 39.4,
+      "end": 39.54,
+      "score": 0.991
+    },
+    {
+      "word": "punching.",
+      "start": 39.54,
+      "end": 39.8,
+      "score": 0.98
+    },
+    {
+      "word": "And",
+      "start": 40.4,
+      "end": 40.54,
+      "score": 0.951
+    },
+    {
+      "word": "still",
+      "start": 40.54,
+      "end": 40.8,
+      "score": 0.96
+    },
+    {
+      "word": "nobody",
+      "start": 40.8,
+      "end": 41.02,
+      "score": 0.946
+    },
+    {
+      "word": "buys",
+      "start": 41.02,
+      "end": 41.28,
+      "score": 0.998
+    },
+    {
+      "word": "it.",
+      "start": 41.28,
+      "end": 41.5,
+      "score": 0.998
+    },
+    {
+      "word": "S.H.I.E.L.D.",
+      "start": 41.94,
+      "end": 42.26,
+      "score": 0.972
+    },
+    {
+      "word": "agents",
+      "start": 42.3,
+      "end": 42.42,
+      "score": 0.86
+    },
+    {
+      "word": "try",
+      "start": 42.42,
+      "end": 42.62,
+      "score": 0.947
+    },
+    {
+      "word": "to",
+      "start": 42.62,
+      "end": 42.74,
+      "score": 0.989
+    },
+    {
+      "word": "kill",
+      "start": 42.74,
+      "end": 42.9,
+      "score": 0.995
+    },
+    {
+      "word": "him",
+      "start": 42.9,
+      "end": 42.98,
+      "score": 0.994
+    },
+    {
+      "word": "in",
+      "start": 42.98,
+      "end": 43.04,
+      "score": 0.988
+    },
+    {
+      "word": "his",
+      "start": 43.04,
+      "end": 43.22,
+      "score": 0.98
+    },
+    {
+      "word": "cell.",
+      "start": 43.22,
+      "end": 43.42,
+      "score": 0.999
+    },
+    {
+      "word": "His",
+      "start": 43.66,
+      "end": 43.8,
+      "score": 0.992
+    },
+    {
+      "word": "dead",
+      "start": 43.8,
+      "end": 44.0,
+      "score": 0.968
+    },
+    {
+      "word": "mom",
+      "start": 44.0,
+      "end": 44.18,
+      "score": 0.901
+    },
+    {
+      "word": "walks",
+      "start": 44.18,
+      "end": 44.5,
+      "score": 0.996
+    },
+    {
+      "word": "back",
+      "start": 44.5,
+      "end": 44.74,
+      "score": 0.997
+    },
+    {
+      "word": "in",
+      "start": 44.74,
+      "end": 44.98,
+      "score": 0.985
+    },
+    {
+      "word": "and",
+      "start": 44.98,
+      "end": 45.18,
+      "score": 0.916
+    },
+    {
+      "word": "Reed",
+      "start": 45.18,
+      "end": 45.32,
+      "score": 0.662
+    },
+    {
+      "word": "Fraudchards",
+      "start": 45.32,
+      "end": 45.96,
+      "score": 0.596
+    },
+    {
+      "word": "tells",
+      "start": 46.04,
+      "end": 46.34,
+      "score": 0.98
+    },
+    {
+      "word": "Ben",
+      "start": 46.34,
+      "end": 46.58,
+      "score": 0.996
+    },
+    {
+      "word": "to",
+      "start": 46.58,
+      "end": 46.74,
+      "score": 0.998
+    },
+    {
+      "word": "finish",
+      "start": 46.74,
+      "end": 46.92,
+      "score": 0.996
+    },
+    {
+      "word": "him",
+      "start": 46.92,
+      "end": 47.08,
+      "score": 0.991
+    },
+    {
+      "word": "off.",
+      "start": 47.08,
+      "end": 47.32,
+      "score": 0.996
+    },
+    {
+      "word": "Except",
+      "start": 47.56,
+      "end": 47.8,
+      "score": 0.987
+    },
+    {
+      "word": "it",
+      "start": 47.8,
+      "end": 47.96,
+      "score": 0.975
+    },
+    {
+      "word": "was",
+      "start": 47.96,
+      "end": 48.04,
+      "score": 0.995
+    },
+    {
+      "word": "never",
+      "start": 48.04,
+      "end": 48.3,
+      "score": 0.987
+    },
+    {
+      "word": "his",
+      "start": 48.3,
+      "end": 48.48,
+      "score": 0.994
+    },
+    {
+      "word": "mom,",
+      "start": 48.48,
+      "end": 48.66,
+      "score": 0.968
+    },
+    {
+      "word": "and",
+      "start": 48.86,
+      "end": 48.96,
+      "score": 0.982
+    },
+    {
+      "word": "it",
+      "start": 48.96,
+      "end": 49.02,
+      "score": 0.993
+    },
+    {
+      "word": "was",
+      "start": 49.02,
+      "end": 49.12,
+      "score": 0.995
+    },
+    {
+      "word": "never",
+      "start": 49.12,
+      "end": 49.36,
+      "score": 0.978
+    },
+    {
+      "word": "Reed.",
+      "start": 49.36,
+      "end": 49.62,
+      "score": 0.994
+    },
+    {
+      "word": "It",
+      "start": 49.9,
+      "end": 50.04,
+      "score": 0.988
+    },
+    {
+      "word": "was",
+      "start": 50.04,
+      "end": 50.22,
+      "score": 0.998
+    },
+    {
+      "word": "Mephisto.",
+      "start": 50.22,
+      "end": 50.88,
+      "score": 0.979
+    },
+    {
+      "word": "The",
+      "start": 51.16,
+      "end": 51.38,
+      "score": 0.996
+    },
+    {
+      "word": "devil",
+      "start": 51.38,
+      "end": 51.62,
+      "score": 0.618
+    },
+    {
+      "word": "wore",
+      "start": 51.62,
+      "end": 51.94,
+      "score": 0.988
+    },
+    {
+      "word": "Reed's",
+      "start": 51.94,
+      "end": 52.24,
+      "score": 0.994
+    },
+    {
+      "word": "face",
+      "start": 52.24,
+      "end": 52.34,
+      "score": 0.999
+    },
+    {
+      "word": "the",
+      "start": 52.34,
+      "end": 52.52,
+      "score": 0.989
+    },
+    {
+      "word": "whole",
+      "start": 52.52,
+      "end": 52.66,
+      "score": 0.998
+    },
+    {
+      "word": "time",
+      "start": 52.66,
+      "end": 52.88,
+      "score": 0.998
+    },
+    {
+      "word": "just",
+      "start": 52.88,
+      "end": 53.16,
+      "score": 0.737
+    },
+    {
+      "word": "to",
+      "start": 53.16,
+      "end": 53.32,
+      "score": 0.996
+    },
+    {
+      "word": "drag",
+      "start": 53.32,
+      "end": 53.58,
+      "score": 0.999
+    },
+    {
+      "word": "Doom",
+      "start": 53.58,
+      "end": 53.76,
+      "score": 0.924
+    },
+    {
+      "word": "back",
+      "start": 53.76,
+      "end": 53.96,
+      "score": 0.993
+    },
+    {
+      "word": "to",
+      "start": 53.96,
+      "end": 54.08,
+      "score": 0.995
+    },
+    {
+      "word": "being",
+      "start": 54.08,
+      "end": 54.24,
+      "score": 0.998
+    },
+    {
+      "word": "evil.",
+      "start": 54.24,
+      "end": 54.52,
+      "score": 0.99
+    },
+    {
+      "word": "So",
+      "start": 54.52,
+      "end": 55.12,
+      "score": 0.794
+    },
+    {
+      "word": "Doom",
+      "start": 55.12,
+      "end": 55.32,
+      "score": 0.829
+    },
+    {
+      "word": "teams",
+      "start": 55.32,
+      "end": 55.52,
+      "score": 0.837
+    },
+    {
+      "word": "up",
+      "start": 55.52,
+      "end": 55.66,
+      "score": 0.994
+    },
+    {
+      "word": "with",
+      "start": 55.66,
+      "end": 55.78,
+      "score": 0.993
+    },
+    {
+      "word": "Dr.",
+      "start": 55.78,
+      "end": 55.96,
+      "score": 0.399
+    },
+    {
+      "word": "Strange",
+      "start": 56.1,
+      "end": 56.22,
+      "score": 0.977
+    },
+    {
+      "word": "and",
+      "start": 56.22,
+      "end": 56.44,
+      "score": 0.877
+    },
+    {
+      "word": "blasts",
+      "start": 56.44,
+      "end": 56.72,
+      "score": 0.893
+    },
+    {
+      "word": "Satan",
+      "start": 56.72,
+      "end": 56.96,
+      "score": 0.965
+    },
+    {
+      "word": "straight",
+      "start": 56.96,
+      "end": 57.32,
+      "score": 0.936
+    },
+    {
+      "word": "back",
+      "start": 57.32,
+      "end": 57.52,
+      "score": 0.988
+    },
+    {
+      "word": "to",
+      "start": 57.52,
+      "end": 57.66,
+      "score": 0.987
+    },
+    {
+      "word": "hell",
+      "start": 57.66,
+      "end": 57.78,
+      "score": 0.622
+    },
+    {
+      "word": "on",
+      "start": 57.78,
+      "end": 58.02,
+      "score": 0.971
+    },
+    {
+      "word": "Tony's",
+      "start": 58.02,
+      "end": 58.52,
+      "score": 0.974
+    },
+    {
+      "word": "shift.",
+      "start": 58.52,
+      "end": 58.66,
+      "score": 0.974
+    },
+    {
+      "word": "Tony",
+      "start": 59.36,
+      "end": 59.72,
+      "score": 0.746
+    },
+    {
+      "word": "Stank",
+      "start": 59.72,
+      "end": 59.88,
+      "score": 0.831
+    },
+    {
+      "word": "slept",
+      "start": 59.88,
+      "end": 60.06,
+      "score": 0.375
+    },
+    {
+      "word": "through",
+      "start": 60.06,
+      "end": 60.26,
+      "score": 0.983
+    },
+    {
+      "word": "12",
+      "start": 60.26,
+      "end": 60.52,
+      "score": 0.801
+    },
+    {
+      "word": "issues,",
+      "start": 60.52,
+      "end": 60.82,
+      "score": 0.997
+    },
+    {
+      "word": "and",
+      "start": 61.14,
+      "end": 61.16,
+      "score": 0.976
+    },
+    {
+      "word": "my",
+      "start": 61.16,
+      "end": 61.32,
+      "score": 0.996
+    },
+    {
+      "word": "goat",
+      "start": 61.32,
+      "end": 61.52,
+      "score": 0.908
+    },
+    {
+      "word": "still",
+      "start": 61.52,
+      "end": 61.82,
+      "score": 0.991
+    },
+    {
+      "word": "did",
+      "start": 61.82,
+      "end": 61.96,
+      "score": 0.995
+    },
+    {
+      "word": "his",
+      "start": 61.96,
+      "end": 62.1,
+      "score": 0.98
+    },
+    {
+      "word": "job",
+      "start": 62.1,
+      "end": 62.24,
+      "score": 0.999
+    },
+    {
+      "word": "better.",
+      "start": 62.24,
+      "end": 62.44,
+      "score": 0.996
+    }
+  ]
+}

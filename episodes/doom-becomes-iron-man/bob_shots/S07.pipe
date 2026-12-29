@@ -1,0 +1,79 @@
+# Auto-generated pure Bob v1.3.1 shot: S07 (warehouse_alley)
+# Frames: 397..456 (59f @ 24fps)
+
+# --- Warehouse Alley Dual-Height Physical 3D Cobblestones (zero coplanar flicker!) ---
+floor_mortar = box(16.0, 16.0, 0.12, z0=-0.138) | mat("wh_mortar", color="#1b1e24", roughness=0.92)
+_cob_a = [box(0.56, 0.38, 0.018, at=(-3.6 + ci * 0.62 + (0.31 if ri % 2 else 0), -3.8 + ri * 0.44, -0.009)) for ri in range(15) for ci in range(13) if (ri + ci) % 2 == 0]
+_cob_b = [box(0.56, 0.38, 0.016, at=(-3.6 + ci * 0.62 + (0.31 if ri % 2 else 0), -3.8 + ri * 0.44, -0.010)) for ri in range(15) for ci in range(13) if (ri + ci) % 2 == 1]
+cobbles_a = join(_cob_a) | flat() | mat("wh_cob_a", color="#3a414c", roughness=0.40, wear=0.35)
+cobbles_b = join(_cob_b) | flat() | mat("wh_cob_b", color="#2d333c", roughness=0.48, wear=0.40)
+_curbs = [
+  box(10.0, 0.64, 0.014, z0=0.0) | move(0, 2.55, 0.0),
+  box(0.42, 9.0, 0.014, z0=0.0) | move(-2.85, 0.2, 0.0),
+  box(0.42, 9.0, 0.014, z0=0.0) | move(2.85, 0.2, 0.0),
+]
+alley_curbs = join(_curbs) | flat() | mat("wh_curb", color="#50545e", roughness=0.78)
+
+# --- Brick Side Walls + Arched Warehouse Portal ---
+_arch_cut = box(3.4, 1.4, 3.6, z0=0.0) | add(cyl(1.7, 1.4, axis=y, at=(0, 0, 3.6), segs=28)) | move(0, 4.6, 0.0)
+wall_back = box(11.6, 0.68, 7.6, z0=0.0) | move(0, 4.6, 0.0) | cut(_arch_cut) | flat() | mat("wh_brick", color="#6d3b32", color2="#4d2a24", shader="brick", scale=9.0, roughness=0.84, grime=0.55)
+wall_left = box(0.55, 11.4, 7.6, z0=0.0) | move(-3.55, 0.2, 0.0) | flat() | mat("wh_brick_l", color="#62342c", color2="#46251f", shader="brick", scale=9.0, roughness=0.86, grime=0.60)
+wall_right = box(0.55, 11.4, 7.6, z0=0.0) | move(3.55, 0.2, 0.0) | flat() | mat("wh_brick_r", color="#62342c", color2="#46251f", shader="brick", scale=9.0, roughness=0.86, grime=0.60)
+
+# Arch voussoir rim & steel girders
+_arch_rim = arc_tube((0, 4.24, 3.6), 1.72, 1.72, start=0, end=180, r=0.14, segs=28)
+_girders = [
+  box(7.2, 0.28, 0.28, z0=4.65) | move(0, 1.5, 0.0),
+  box(7.2, 0.28, 0.28, z0=4.65) | move(0, 3.2, 0.0),
+  box(0.24, 0.24, 5.2, z0=0.0) | move(-2.45, 2.35, 0.0),
+  box(0.24, 0.24, 5.2, z0=0.0) | move(2.45, 2.35, 0.0),
+  cyl(0.055, 5.0, at=(-3.10, 1.15, 2.50), segs=10),
+  cyl(0.055, 5.0, at=(3.10, 1.15, 2.50), segs=10),
+]
+steel_girders = join(_girders + [_arch_rim]) | mat("wh_steel", color="#2c3138", metallic=0.78, roughness=0.46, dirt=0.45)
+
+# --- Overhead Amber Industrial Lamps with Warm Cones ---
+_l_sw = 2.4 * sin(t * 1.4)
+_lamp_l_rod = cyl(0.025, 1.15) | move(0, 0, -0.575) | rot(0, _l_sw, 0) | move(-1.35, 0.85, 4.65)
+_lamp_l_sh = cone(0.32, 0.10, 0.22) | move(0, 0, -1.16) | rot(0, _l_sw, 0) | move(-1.35, 0.85, 4.65)
+_lamp_r_rod = cyl(0.025, 1.15) | move(0, 0, -0.575) | rot(0, -_l_sw, 0) | move(1.35, 1.25, 4.65)
+_lamp_r_sh = cone(0.32, 0.10, 0.22) | move(0, 0, -1.16) | rot(0, -_l_sw, 0) | move(1.35, 1.25, 4.65)
+lamp_shades = join([_lamp_l_rod, _lamp_l_sh, _lamp_r_rod, _lamp_r_sh]) | mat("wh_lamp", color="#25282c", metallic=0.68, roughness=0.42)
+lamp_bulbs = join([
+  sphere(0.09, segs=12, rings=8) | move(0, 0, -1.26) | rot(0, _l_sw, 0) | move(-1.35, 0.85, 4.65),
+  sphere(0.09, segs=12, rings=8) | move(0, 0, -1.26) | rot(0, -_l_sw, 0) | move(1.35, 1.25, 4.65),
+]) | mat("wh_bulb", color="#ffe4a3", emissive="#ff9e2c", emission=8.5)
+
+# --- Stacked 3D Wooden Crates (left cluster grounded at z=0) ---
+def _crate(s, x, y, z0, rz=0) = box(s, s, s, z0=0.0) | bevel(all, 0.02, segs=1) | rot(0, 0, rz) | move(x, y, z0)
+crates_static = join([
+  _crate(0.76, -1.92, 1.75, 0.0, 12),
+  _crate(0.68, -1.95, 1.04, 0.0, -8),
+  _crate(0.56, -1.88, 1.62, 0.76, 22),
+  _crate(0.72, 2.02, 2.15, 0.0, -16),
+]) | mat("wh_wood", color="#7c5634", roughness=0.78, plank=0.18, dirt=0.35)
+
+# --- Scattered Glowing Green Alchemy Vials & Spilled Puddle ---
+_v_stat = [
+  cyl(0.036, 0.16, at=(1.08, 0.62, 0.08), segs=10),
+  cyl(0.036, 0.16, rot=(88, 0, 28), at=(1.22, 0.48, 0.036), segs=10),
+  cyl(0.032, 0.14, rot=(86, 0, -40), at=(0.92, 0.85, 0.032), segs=10),
+]
+alchemy_vials = join(_v_stat) | mat("wh_vial_s", color="#7cff9a", emissive="#22ff55", emission=5.2)
+vial_puddle = cyl(0.32, 0.009, at=(1.14, 0.56, 0.005), segs=20) | mat("wh_pud_s", color="#39ff6a", emissive="#12cc40", emission=2.0, roughness=0.16)
+
+_tp_r = 0.58 + 0.14 * sin(t * 9.0)
+tp_floor_ring = pipe(_tp_r, _tp_r - 0.07, 0.012, at=(0.48, 0.08, 0.007), segs=32) | mat("wh_tp_r", color="#9effdf", emissive="#28ffa8", emission=5.8)
+
+alley_sky_bg = load("episodes/doom-becomes-iron-man/bob_sets/unit_quad.obj") | scale(14.000, 1.0, 16.000) | move(0, 6.800, 4.000) | mat("alley_sky_bg_m", texture="episodes/doom-becomes-iron-man/assets/backdrops/alley_rain_night.png", emissive="#ffffff", emission=1.18, roughness=1.0)
+
+world(top="#0f182a", horizon="#263855", bottom="#0b0d12", strength=0.60)
+light("point", at=(-1.35, 0.85, 3.25), color="#ffaa48", power=2200)
+light("point", at=(1.35, 1.25, 3.25), color="#ffb65c", power=1900)
+light("area", at=(0.0, -3.6, 4.8), look=(0.0, 0.6, 1.1), color="#92baff", power=1150, size=(3.2, 2.6))
+
+_cam_at = keys(t, [(0.0000, (0.1600, -3.8500, 1.3400)), (0.9500, (0.0600, -4.0500, 1.3600), "out"), (2.4580, (0.0000, -4.3500, 1.3800), "smooth")], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0600, 0.0400, 1.1800)), (0.9500, (0.0400, 0.0400, 1.1600), "out"), (2.4580, (0.0200, 0.0200, 1.1400), "smooth")], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 48.0000), (0.9500, 49.0000, "out"), (2.4580, 50.0000, "smooth")], ease="smooth")
+camera((_cam_at[0] + (((0.1300 * (1.0 - clamp((t - 0.1800) / 0.2800, 0, 1)) * sin((t - 0.1800) * 37.0 + 0.0)) if (t >= 0.1800 and t <= 0.4600) else 0)), _cam_at[1] + (((0.0585 * (1.0 - clamp((t - 0.1800) / 0.2800, 0, 1)) * sin((t - 0.1800) * 29.0 + 1.3)) if (t >= 0.1800 and t <= 0.4600) else 0)), _cam_at[2] + (((0.1300 * (1.0 - clamp((t - 0.1800) / 0.2800, 0, 1)) * sin((t - 0.1800) * 43.0 + 2.7)) if (t >= 0.1800 and t <= 0.4600) else 0))), (_cam_lk[0] + (((0.1300 * (1.0 - clamp((t - 0.1800) / 0.2800, 0, 1)) * sin((t - 0.1800) * 37.0 + 0.0)) if (t >= 0.1800 and t <= 0.4600) else 0)) * 0.6, _cam_lk[1], _cam_lk[2] + (((0.1300 * (1.0 - clamp((t - 0.1800) / 0.2800, 0, 1)) * sin((t - 0.1800) * 43.0 + 2.7)) if (t >= 0.1800 and t <= 0.4600) else 0)) * 0.6), fov=_cam_fv)
+render(size=(720, 1280), spp=12, bounces=3, frames=59, fps=24, shutter=0.30, ground=false, transparent=false, tonemap="aces")
