@@ -1,0 +1,255 @@
+{
+  "episode": "thanos-yart-test",
+  "title": "What If Thanos Found a Yart?",
+  "ab_test_lines": ["L02", "L08"],
+  "voices": {
+    "NARRATOR": {
+      "voice_id": "kratod_narrator",
+      "language": "English",
+      "default_engine": "qwen_clone",
+      "design_instruct": "Brisk, lively, charismatic American male storyteller in his 30s with a crisp baritone voice. Energetic documentary-comedy cadence like Arrested Development—dryly amused, sharp timing, clear enunciation, never slow or sleepy.",
+      "ref_text": "Within seconds, the entire plan fell apart, and for the first time in twenty years, nobody in the room knew what to say next."
+    },
+    "THANOS": {
+      "voice_id": "thanos_deep",
+      "language": "English",
+      "default_engine": "qwen_clone",
+      "design_instruct": "Massive, ultra-deep resonant American bass male voice in his 50s with heavy gravel and calm gravitas. Speaks slowly, thoughtfully, and slightly spaced-out.",
+      "ref_text": "I have traveled across half the galaxy looking for balance, and yet I still cannot remember where I left my keys.",
+      "rvc": {
+        "model_dir": "thanos_mcu",
+        "pitch": -2,
+        "index_rate": 0.6,
+        "protect": 0.35,
+        "volume_envelope": 0.25,
+        "f0_method": "rmvpe"
+      }
+    },
+    "MAW": {
+      "voice_id": "ebony_maw",
+      "language": "English",
+      "default_engine": "qwen_clone",
+      "design_instruct": "Refined, articulate British male in his 40s with crisp Received Pronunciation, slightly nasal, formal, overly polite, and subtly terrified of his boss.",
+      "ref_text": "My liege, if I may speak freely for a moment, the entire crew has been quietly questioning this strategy since Tuesday.",
+      "rvc": {
+        "model_dir": "maw_check",
+        "pitch": 0,
+        "index_rate": 0.55,
+        "protect": 0.35,
+        "volume_envelope": 0.25,
+        "f0_method": "rmvpe"
+      }
+    },
+    "TONY": {
+      "voice_id": "tony_snark",
+      "language": "English",
+      "default_engine": "chatterbox_turbo",
+      "design_instruct": "Fast-talking, sharp, sarcastic American male in his late 30s with cocky New York energy, witty deadpan cadence, and bright clear articulation.",
+      "ref_text": "Look, I have built a dozen flying suits in a cave and even I can tell you this whole operation is a massive red flag.",
+      "rvc": {
+        "model_dir": "iron_man_mcu",
+        "pitch": 0,
+        "index_rate": 0.6,
+        "protect": 0.35,
+        "volume_envelope": 0.25,
+        "f0_method": "rmvpe"
+      }
+    },
+    "THOR": {
+      "voice_id": "thor_booming",
+      "language": "English",
+      "default_engine": "chatterbox_turbo",
+      "design_instruct": "Booming, rich, heroic baritone male voice with a light British-Australian theatrical accent. Sounds noble and loud when angry, hilarious when abruptly casual.",
+      "ref_text": "By the beard of Odin, I have fought frost giants across nine realms and not once have I seen anything quite this absurd.",
+      "rvc": {
+        "model_dir": "thor_mcu",
+        "pitch": 0,
+        "index_rate": 0.6,
+        "protect": 0.35,
+        "volume_envelope": 0.25,
+        "f0_method": "rmvpe"
+      }
+    }
+  },
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "NARRATOR",
+      "engine": "qwen_clone",
+      "text": "What if Thanos found a yart?",
+      "pause_after": 0.75
+    },
+    {
+      "id": "L02",
+      "speaker": "NARRATOR",
+      "engine": "qwen_clone",
+      "text": "Within seconds, the Mad Titan had completely lost interest in balancing the universe.",
+      "speed": 1.08,
+      "pause_after": 0.25
+    },
+    {
+      "id": "L03",
+      "speaker": "NARRATOR",
+      "engine": "qwen_clone",
+      "text": "For the first time in a thousand years, Thanos actually thought about his own plan.",
+      "speed": 1.08,
+      "pause_after": 0.35
+    },
+    {
+      "id": "L04",
+      "speaker": "THANOS",
+      "engine": "qwen_clone",
+      "text": "Maw... quick question.",
+      "pause_after": 0.12
+    },
+    {
+      "id": "L05",
+      "speaker": "MAW",
+      "engine": "qwen_clone",
+      "text": "Anything, my liege.",
+      "pause_after": 0.15
+    },
+    {
+      "id": "L06",
+      "speaker": "THANOS",
+      "engine": "qwen_clone",
+      "text": "If the stones can do anything... why am I deleting half the universe instead of just doubling the food?",
+      "speed": 1.05,
+      "pause_after": 0.35
+    },
+    {
+      "id": "L07",
+      "speaker": "MAW",
+      "engine": "chatterbox_turbo",
+      "text": "[sigh] Honestly, sire, I've been wondering that for ten years.",
+      "pause_after": 0.12
+    },
+    {
+      "id": "L08",
+      "speaker": "THANOS",
+      "engine": "chatterbox",
+      "exaggeration": 0.72,
+      "cfg_weight": 0.4,
+      "text": "And you didn't say anything?!",
+      "pause_after": 0.12
+    },
+    {
+      "id": "L09",
+      "speaker": "MAW",
+      "engine": "qwen_clone",
+      "text": "You threw a moon at the last guy who asked.",
+      "pause_after": 0.65
+    },
+    {
+      "id": "L10",
+      "speaker": "NARRATOR",
+      "engine": "qwen_clone",
+      "text": "By the time he reached Titan, the Avengers were ready for a war. Unfortunately, Thanos was having an existential crisis.",
+      "speed": 1.08,
+      "pause_after": 0.3
+    },
+    {
+      "id": "L11",
+      "speaker": "TONY",
+      "engine": "qwen_clone",
+      "text": "Alright, Grimace, hand over the stones before this gets ugly.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "L12",
+      "speaker": "THANOS",
+      "engine": "chatterbox_turbo",
+      "text": "Wait, hold on. [sigh] Do you think I'm a bad dad?",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L13",
+      "speaker": "TONY",
+      "engine": "qwen_clone",
+      "text": "What?",
+      "pause_after": 0.18
+    },
+    {
+      "id": "L14",
+      "speaker": "THANOS",
+      "engine": "qwen_clone",
+      "text": "I mean, I made my daughters fight each other, replaced one's parts with metal, and threw the favorite one off a cliff.",
+      "speed": 1.08,
+      "pause_after": 0.2
+    },
+    {
+      "id": "L15",
+      "speaker": "TONY",
+      "engine": "chatterbox_turbo",
+      "text": "[chuckle] Yeah, buddy, that's... that's pretty open and shut.",
+      "pause_after": 0.15
+    },
+    {
+      "id": "L16",
+      "speaker": "THANOS",
+      "engine": "chatterbox_turbo",
+      "text": "[groan] Man... I need a therapist.",
+      "pause_after": 0.12
+    },
+    {
+      "id": "L17",
+      "speaker": "TONY",
+      "engine": "qwen_clone",
+      "text": "You need a lawyer and a time machine.",
+      "pause_after": 0.6
+    },
+    {
+      "id": "L18",
+      "speaker": "NARRATOR",
+      "engine": "qwen_clone",
+      "text": "With all six Infinity Stones finally in place, Thanos raised his hand to snap.",
+      "speed": 1.08,
+      "pause_after": 0.28
+    },
+    {
+      "id": "L19",
+      "speaker": "THOR",
+      "engine": "chatterbox",
+      "exaggeration": 0.85,
+      "cfg_weight": 0.35,
+      "text": "I told you, you would die for that!",
+      "pause_after": 0.12
+    },
+    {
+      "id": "L20",
+      "speaker": "THANOS",
+      "engine": "chatterbox_turbo",
+      "text": "Bro, [cough] relax. I'm literally fixing the food thing right now.",
+      "pause_after": 1.65
+    },
+    {
+      "id": "L21",
+      "speaker": "THOR",
+      "engine": "chatterbox_turbo",
+      "text": "Wait... [gasp] did you just double all the food in the universe?",
+      "pause_after": 0.18
+    },
+    {
+      "id": "L22",
+      "speaker": "THANOS",
+      "engine": "chatterbox_turbo",
+      "text": "Yeah. [sigh] Extra garlic sauce too.",
+      "pause_after": 0.4
+    },
+    {
+      "id": "L23",
+      "speaker": "NARRATOR",
+      "engine": "qwen_clone",
+      "text": "Turns out, being way too high actually saved half the universe.",
+      "speed": 1.06,
+      "pause_after": 0.28
+    },
+    {
+      "id": "L24",
+      "speaker": "THOR",
+      "engine": "qwen_clone",
+      "text": "Honestly? Fair enough.",
+      "pause_after": 0.0
+    }
+  ]
+}

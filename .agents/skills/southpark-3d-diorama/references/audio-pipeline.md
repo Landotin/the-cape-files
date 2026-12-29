@@ -1,8 +1,58 @@
-# Audio Pipeline — 4-Mode Comic-Rant Narration, Alignment, Score & SFX
+# Audio Pipeline — Open-Source Cast TTS + Local RVC v2, Alignment, Score & SFX
 
 Every episode mounts **3 independent editable `<audio>` tracks** in HyperFrames (`narration`, `music`, `sfx`) so mix levels can be tuned without re-rendering visuals.
 
-## Option C: Hybrid Manual Google AI Studio → Agent Post-Processing (Default / Preferred Workflow)
+## Option E: Zero-AI-Studio Automated Open-Source Cast TTS + Local GPU RVC v2 (NEW DEFAULT)
+
+Replaces manual Google AI Studio copy-pasting and Gemini API daily rate limits with a **1-command, unlimited, zero-profanity-block pipeline** combining:
+1. **Qwen3-TTS 1.7B (`VoiceDesign` + `Base`) on Colab GPU** — invents reusable character reference clips once (cached permanently in gitignored `tools/rvc/voices/`) and generates crisp, brisk deadpan narration and clean cloned dialogue in native `float16` with per-speaker micro-batching.
+2. **Chatterbox Turbo & Standard on Colab GPU** (isolated Python 3.11 `uv` venv, `transformers==4.46.3`, `setuptools<81`) — clones those exact cached voice clips for expressive comedy acting: `[laugh]`, `[chuckle]`, `[sigh]`, `[cough]`, `[gasp]`, `[groan]` (`chatterbox_turbo`) and intense shouts (`chatterbox` with `exaggeration=0.70–0.85`).
+3. **Local RTX 3050 Ti Applio RVC v2 (`tools/rvc/models/`)** — layers iconic character `.pth`/`.index` voice presets directly onto individual `lines/L*.wav` stems *before* stitching (~2 s/line on local CUDA, 0 Colab compute units), keeping the Qwen3-TTS Narrator clean and artifact-free.
+4. **FFmpeg Mastering** — trims dead air, applies optional `fx` (`radio`, `phone`, `robot`), injects exact comedic silence holds (`pause_after`), pads to integer `24 fps`, masters to `-15 LUFS` (`alimiter=limit=-1.5dB:level=false`), and writes `narration.wav`, `narration.mp3`, and `narration_timeline.json`.
+
+### One-Command Execution (`scripts/run_cast_tts_colab.py`)
+
+```bash
+python3 scripts/run_cast_tts_colab.py \
+  --script "episodes/<slug>/direction/cast_script.json" \
+  --out-dir "episodes/<slug>/assets/audio" \
+  --out-name narration
+```
+
+**Speedup flags (how to make runs fast after the first cold VM):**
+- **`--keep-session`**: Keeps the Colab VM warm across a batch of 2–5 episodes — skips the one-time `~4.5 min` venv install and `~65 s` model download completely (**~60–90 s/episode** on T4, or **~30 s/episode** with `--gpu L4`). Always run `colab stop --all` when the batch finishes!
+- **Cached voices (`tools/rvc/voices/`)**: Auto-uploaded to Colab on every run so `Qwen3-TTS VoiceDesign` (**~3.5 min**) is completely skipped for returning characters.
+- **Only load engines used**: If a script is pure narration/clean dialogue (no `chatterbox` lines), the runner automatically skips installing and loading Chatterbox.
+- **Fast local-only RVC & timing tweaks (0 Colab units, ~2–50 s):** Edit `"rvc"` (`pitch`, `index_rate`, `protect`), `"speed"`, or `"pause_after"` in `cast_script.json` and rerun locally:
+```bash
+python3 scripts/generate_cast_tts.py \
+  --script "episodes/<slug>/direction/cast_script.json" \
+  --voices-dir "tools/rvc/voices" \
+  --out-dir "episodes/<slug>/assets/audio" \
+  --stage rvc --force-lines && \
+python3 scripts/generate_cast_tts.py \
+  --script "episodes/<slug>/direction/cast_script.json" \
+  --voices-dir "tools/rvc/voices" \
+  --out-dir "episodes/<slug>/assets/audio" \
+  --stage stitch --use-rvc --out-name narration
+```
+
+### Installed Shared Voice Refs (`tools/rvc/voices/`) & RVC v2 Presets (`tools/rvc/models/`)
+
+| Character / Role | Cached Voice Ref | Local RVC v2 Preset (`tools/rvc/models/`) | Recommended Settings |
+| --- | --- | --- | --- |
+| **Kratod Deadpan Narrator** | `kratod_narrator.wav` | *(None — keep pure Qwen3-TTS)* | `speed: 1.06–1.08` |
+| **Thanos (MCU)** | `thanos_deep.wav` | `thanos_mcu` (`Zeal-anton-ski/Sage` → `Thanos.zip`) | `pitch: -2, index_rate: 0.60, protect: 0.35` |
+| **Iron Man / Tony Stark** | `tony_snark.wav` | `iron_man_mcu` (`Iron Man.zip`) | `pitch: 0, index_rate: 0.60, protect: 0.35` |
+| **Thor (MCU)** | `thor_booming.wav` | `thor_mcu` (`Thor.zip`) | `pitch: 0, index_rate: 0.60, protect: 0.35` |
+| **Ebony Maw (MCU)** | `ebony_maw.wav` | `maw_check` (`Maw.zip`) | `pitch: 0, index_rate: 0.55, protect: 0.35` |
+| **Eric Cartman** | *(any clean read)* | `cartman_classico` (`CartmanClassico.zip`) | `pitch: +3, index_rate: 0.55, protect: 0.33` |
+
+Reference template: `episodes/thanos-yart-test/direction/cast_script.json`. Turnkey interactive notebook backup: `colab/generate_cast_tts.ipynb`.
+
+---
+
+## Option C: Hybrid Manual Google AI Studio → Agent Post-Processing (Legacy / Optional)
 
 Because free-tier automated Gemini API TTS frequently hits daily quotas (`3.1-flash-tts-preview`), `2.5-flash` sounds flatter, and `2.5-pro-tts` has free-tier `limit: 0`, the **preferred workflow** splits generation and post-processing cleanly:
 

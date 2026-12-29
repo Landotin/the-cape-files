@@ -14,7 +14,7 @@ description: >-
 
 # Rover Story Director (`rover-story-director`)
 
-Turns a raw topic (*"Doctor Doom vs Thanos"*, *"Magneto"*, *"Ultron"*, *"Julius Caesar"*) into a tight, fact-checked, cinema-paced storytelling and visual-direction package built around our **4-Mode Comic-Rant Narration Tone** (`[RANT]`, `[RAGE]`, `[ASIDE]`, `[SOFT]` — default Option C `orus_clean` Comic Flash velocity `~230–245 WPM`, or Option B `gemini-3.1-flash-tts-preview` / `Puck` fallback) — ready to hand off cleanly into [`southpark-3d-diorama`](../southpark-3d-diorama/SKILL.md) (or any other animation skill).
+Turns a raw topic (*"Doctor Doom vs Thanos"*, *"Magneto"*, *"Ultron"*, *"Julius Caesar"*) into a tight, fact-checked, cinema-paced storytelling and visual-direction package — supporting both our **Kratod-Style Multi-Character Comedy Engine** (`cast_script.json` → **Option E** zero-AI-Studio `Qwen3-TTS 1.7B` + `Chatterbox` + local GPU `Applio RVC v2`) and our **4-Mode Comic-Rant Narration Tone** (`[RANT]`, `[RAGE]`, `[ASIDE]`, `[SOFT]`) — ready to hand off cleanly into [`southpark-3d-diorama`](../southpark-3d-diorama/SKILL.md) (or any other animation skill).
 
 ## When to Read Reference Guides
 
@@ -104,9 +104,10 @@ Then present `STORYBOARD.md` + `script.txt` (for long films `> 3 min`, highlight
 
 ### Stage 5 — Seamless Production Handoff
 Once approved, hand the validated files directly to **`southpark-3d-diorama`** (or another visual skill if requested):
-- `script.txt` → `postprocess_aistudio_wav.py --voice-style orus_clean` (Option C default, `~230–245 WPM`) or `generate_tts.mjs` (Option B `Puck` fallback, `~165–185 WPM`) → `whisperx` exact word timestamps
+- **Option E (New Default — Zero Google AI Studio):** Author `direction/cast_script.json` (combining deadpan narrator bridges with character dialogue, `[sigh]`/`[chuckle]`/`[cough]`/`[gasp]` tags, comedic `pause_after` holds, and per-character `"rvc"` presets) → run `python3 scripts/run_cast_tts_colab.py --script episodes/<slug>/direction/cast_script.json --out-dir episodes/<slug>/assets/audio --out-name narration` → `whisperx` exact word timestamps.
+- **Legacy Single-Narrator Fallbacks:** `script.txt` → `postprocess_aistudio_wav.py --voice-style orus_analog` (Option C manual AI Studio) or `generate_tts.mjs` (Option B Gemini API fallback) → `whisperx` exact word timestamps.
 - `storyboard.json` (`cast`, `sets`, `shots`) → `manifest/cast.js`, `engine/sets/`, and `manifest/ch01_shots.js` (locking each shot's `clause` to exact WhisperX `F(frame)` boundaries!)
-- `audio_cues.json` → `generate_tts.mjs --reactions` + `synthesize_audio.py` (re-timed to WhisperX cut timestamps before final mix).
+- `audio_cues.json` → `sfx/` meme SFX + `bgm/` track (or **zero BGM + diegetic SFX + silence holds** for Kratod-style multi-character Shorts).
 
 ## Non-Negotiable Storytelling Laws
 
