@@ -11,6 +11,10 @@ tools/rvc/
 !.env.example
 .aws/
 .codex/
+analytics/inbox/
+analytics/api_snapshots/
+analytics/*secret*.json
+analytics/*token*.json
 
 # Scratch / temporary render outputs
 scratch/

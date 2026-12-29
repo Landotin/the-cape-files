@@ -155,10 +155,11 @@ def ensure_setup(cache_dir: Path, preset_name: str, extra_pkgs: Path | None):
         print(f"[SETUP] Cloning shallow Applio -> {applio_dir}", flush=True)
         subprocess.run(["git", "clone", "--depth", "1", APPLIO_REPO, str(applio_dir)], check=True)
 
-    # Download RVC base predictors & embedders
-    download_file(RMVPE_URL, applio_dir / "rvc" / "models" / "predictors" / "rmvpe.pt")
-    download_file(CONTENTVEC_BIN_URL, applio_dir / "rvc" / "models" / "embedders" / "contentvec" / "pytorch_model.bin")
-    download_file(CONTENTVEC_CFG_URL, applio_dir / "rvc" / "models" / "embedders" / "contentvec" / "config.json")
+    # Download RVC base predictors & embedders (support both new Applio models/ and legacy rvc/models/)
+    models_root = (applio_dir / "models") if (applio_dir / "backend").is_dir() else (applio_dir / "rvc" / "models")
+    download_file(RMVPE_URL, models_root / "predictors" / "rmvpe.pt")
+    download_file(CONTENTVEC_BIN_URL, models_root / "embedders" / "contentvec" / "pytorch_model.bin")
+    download_file(CONTENTVEC_CFG_URL, models_root / "embedders" / "contentvec" / "config.json")
 
     # Download character preset weights
     if not any(model_dir.rglob(preset["pth_glob"])):
@@ -283,15 +284,23 @@ def main():
     if not args.input and not args.alignment:
         raise SystemExit("[ERROR] Pass either --input <wav> or --alignment <json> --slices-dir <dir> (or --setup alone).")
 
+    # Resolve all caller-supplied paths BEFORE chdir(applio_dir) so relative CLI paths work reliably
+    out_dir = args.out_dir.resolve()
+    in_wav_resolved = args.input.resolve() if args.input else None
+    alignment_resolved = args.alignment.resolve() if args.alignment else None
+    slices_dir_resolved = args.slices_dir.resolve() if args.slices_dir else None
+
     os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
     inject_pythonpaths(extra_dir)
     os.chdir(applio_dir)
     sys.path.insert(0, str(applio_dir))
 
     import torch
-    from rvc.infer.infer import VoiceConverter
+    try:
+        from backend.infer.infer import VoiceConverter
+    except ModuleNotFoundError:
+        from rvc.infer.infer import VoiceConverter
 
-    out_dir = args.out_dir.resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
     out_wav = out_dir / f"{args.out_name}.wav"
     out_mp3 = out_dir / f"{args.out_name}.mp3"
@@ -309,9 +318,9 @@ def main():
     with tempfile.TemporaryDirectory(prefix="cape_rvc_") as td:
         tmp = Path(td)
         items = []
-        if args.alignment:
-            align = json.loads(args.alignment.resolve().read_text(encoding="utf-8"))
-            slices_dir = args.slices_dir.resolve()
+        if alignment_resolved:
+            align = json.loads(alignment_resolved.read_text(encoding="utf-8"))
+            slices_dir = slices_dir_resolved
             for i, line in enumerate(align["lines"]):
                 idx = line["index"]
                 tag = line["tag"].lower()
@@ -322,7 +331,7 @@ def main():
                 gap = 0.0 if base_gap <= 0.001 or i == len(align["lines"]) - 1 else round(min(args.gap_max, max(0.08, base_gap)), 3)
                 items.append((f"l{idx:02d}_{tag}", src, gap))
         else:
-            in_wav = args.input.resolve()
+            in_wav = in_wav_resolved
             # Ensure clean 44.1kHz mono PCM before slicing
             clean_in = tmp / "clean_in.wav"
             subprocess.run(

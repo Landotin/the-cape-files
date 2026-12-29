@@ -75,5 +75,11 @@ node episodes/<slug>/scripts/render_south.mjs \
 2. Check:
    - Eye glows sit dead-center on the mask/eye slits (no offset or double-eye bleed).
    - Split seam passes cleanly down the nose/chin centerline without mismatched head tilt.
-   - Word has `>= 10:1` contrast, doesn't clip off the right edge, and the arrow tip stops just outside the hood/head silhouette.
+   - Word has `>= 10:1` contrast, doesn't clip off the right edge, and the **curved white arrow tip stops cleanly outside the hero's hood/helmet silhouette** (never poking into the forehead, mask, or eyes).
 3. Save final PNGs to `episodes/<slug>/out/` and copy to the conversation artifacts directory for easy preview.
+
+### Pure Bob `v1.3.1` Thumbnail Mode (Zero Three.js)
+For Pure Bob episodes (`southpark-3d-diorama/references/bob-pure-path-tracing.md`), replace Steps 1–3 with:
+1. Render a high-quality `1080×1920, spp=24, bounces=4` Bob BG plate — plus an optional transparent `fgOcclusion` plate (e.g., frosted glass coma pod or tabletop sitting in front of an actor) — via `bob-gpu render --gpu`.
+2. Composite the real `manifest/cast.js` lineless rigs between the BG and FG plates using `pure_bob_stage.html` + `render_pure_bob_thumb.mjs` (reference: `episodes/doom-becomes-iron-man/scripts/render_pure_bob_thumb.mjs`, always using `fileURLToPath(import.meta.url)` so spaces in workspace paths never break HTTP asset mounts).
+3. Run the same Step 4 visual inspection (verifying arrow-tip clearance, face readability behind transparent FG glass, and mobile contrast).

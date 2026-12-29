@@ -2,7 +2,7 @@
 
 Use this mode when the user requests **pure Bob**, **path tracing**, **no Sculta**, or maximum GI/reflection/material quality — keeping **only characters as lineless 2.5D `CutoutCharacter` rigs** + crisp vector UI/VFX/captions composited over path-traced Bob frames.
 
-Verified in production on **`nightcrawler-plothole`** (`9.36/10` mean, `27/27 PASS` on Loop 3 of 6, `2,040` frames rendered on Colab Tesla T4 for **`1.70` compute units**, zero floor blinking).
+Verified in production on **`nightcrawler-plothole`** (`9.36/10` mean, `27/27 PASS` on Loop 3 of 6, `2,040` frames rendered on Colab Tesla T4 for **`1.70` compute units**, zero floor blinking) and **`doom-becomes-iron-man`** (`9.44/10` mean, `24/24 PASS` after 6 Neon QA loops, `2,043` frames rendered locally on RTX 3050 Ti in `47.7m`, `0` Colab compute units, `-14.9 LUFS`, `-1.2 dBFS` TP, cadence `1.07x`).
 
 ## 1. Division of Labor & Reference Implementation
 
@@ -49,9 +49,12 @@ When a 3D prop must visibly sit **in front of** a 2.5D character's face/hair/tor
 2. Emit `<sid>_fg.pipe` with `transparent=true, ground=false, shutter=0.00` containing only the occluding 3D prop locked to the exact same `camKeys` and animated transform.
 3. Composite `bgImg` → contact shadows → 2.5D `CutoutCharacter` → `fgImg` → front VFX → callouts → captions. Sparse FG passes render at **`~0.09–0.10 s/f`** on Tesla T4!
 
-### E. Canvas2D & Audio Mastering Gotchas
+### E. Canvas2D, Node ESM, NTFS Mount & Audio Mastering Gotchas
 - `drawCaptions(canvas, t, w, h)` **clears its target canvas**: always render onto an offscreen canvas and `drawImage` onto the stage canvas.
 - Avoid Unicode `"★"` glyphs in headless Chrome (missing font tofu boxes); draw vector 5-point Canvas2D stars.
+- **Paths with spaces (`Large Storage`):** Always resolve Node ESM script paths with `path.dirname(fileURLToPath(import.meta.url))` — NEVER `new URL(import.meta.url).pathname`, which leaves `%20` encoded and causes silent HTTP `404` / `null` canvas failures in headless Chrome.
+- **`esbuild` on NTFS `fuseblk` mounts (`EACCES`):** Binaries inside `node_modules/` cannot execute directly on NTFS `fuseblk`. Copy `node_modules/@esbuild/linux-x64/bin/esbuild` to `/tmp/esbuild_bin`, run `chmod +x /tmp/esbuild_bin`, and invoke bundlers with `ESBUILD_BINARY_PATH=/tmp/esbuild_bin`.
+- **Disk-space hygiene:** Store bulky intermediate Bob PNG sequences (`1–2 GB`) under `scratch/<slug>_bob_frames` on the Large Storage drive (NEVER `/tmp` on `/`), and delete the PNG folder only after `verify_render.py` + the 6-consecutive-frame MP4 strip audit pass.
 - Master audio with `aformat=sample_rates=48000:channel_layouts=stereo,loudnorm=I=-14.5:TP=-1.5:LRA=7.0` (plain `alimiter=0.89` peaked at `+0.3 dBFS`; `loudnorm` delivers **`-14.8 LUFS`, `-1.2 dBFS` TP**).
 
 ## 4. Bob `v1.3.1` & `bob-gpu` Pitfalls
@@ -66,7 +69,14 @@ When a 3D prop must visibly sit **in front of** a 2.5D character's face/hair/tor
 2. Composite via `scripts/composite_pure_bob.mjs --mode review` and pack strips with `scripts/make_motion_sheets.py`.
 3. Have **`neon`** (`gemini-4-neon-high`) critique all sheets (up to **6 loops**, early exit once **`>= 9.0/10` on all shots, `0 CRITICAL`, `0 MAJOR`**).
 
-## 6. Colab GPU Detached Batch Render (`google-colab-cli`)
+## 6A. Local RTX GPU Resumable Batch Render (`$0`, No Colab Needed)
+
+When a local CUDA GPU (`bob-gpu devices`) is available (e.g., NVIDIA GeForce RTX 3050 Ti Laptop GPU), render all BG + transparent FG occlusion passes locally using a per-shot resumable runner (reference: `episodes/doom-becomes-iron-man/scripts/render_full_local_gpu.py`):
+- **`720×1280, spp=12, bounces=3`** runs at `~0.9–3.1 s/f` (BG) and `~0.09–0.20 s/f` (FG) — ~45–50 min for a full 63s Short (`~2,040` frames), auto-skipping already-rendered shots on resume.
+- Pass `--bob-dir "<workspace>/scratch/<slug>_bob_frames"` so intermediate PNGs write to the large data mount instead of `/tmp`.
+- Chains `composite_episode.mjs --mode video`, `scripts/verify_render.py`, and 6-consecutive-frame MP4 strip extraction automatically, then delete the intermediate PNG folder once verified.
+
+## 6B. Colab GPU Detached Batch Render (`google-colab-cli`)
 
 1. **Recommended T4 setting:** **`720×1280`, `spp=12`, `bounces=3`** (`~0.6s/f` corkboard, `~1.2s/f` space, `~2.4s/f` street, `~2.9s/f` interiors, `~4.0s/f` chapel, `~0.1s/f` FG — same heavy-set speed as `540×960 spp=16 b=4` with `1.78×` more pixels), composited beneath crisp native `1080×1920` vector overlays.
 2. **Always run detached:** `colab exec` websocket times out around **~10 min (`exit -1`)**, even though the Colab kernel keeps running. Upload `scripts/render_bob_colab.py` + packed `.pipe`/backdrop tarball, launch detached:

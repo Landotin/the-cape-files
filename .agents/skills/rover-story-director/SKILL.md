@@ -38,6 +38,8 @@ Store each episode's pre-production package in `episodes/<slug>/direction/` (or 
 Starter templates live in `./resources/templates/`.
 
 ### Stage 1 — Deep Topic Research & Psychological Spine (`research_brief.md`)
+**Channel Self-Improvement Gate:** If `analytics/LEARNINGS.md` exists in the repo root, read it **before** choosing the premise, hook, or target duration so every new episode applies the channel's latest verified retention wins, banned patterns, and active experiment.
+
 Never invent canon, dates, names, or historical quotes from memory alone.
 1. Use `search_web` (and local lore/reference files if provided) to verify key chronology, primary events, relationships, powers/institutions, and recurring conflicts.
 2. Distill the research into **one central psychological paradox or irony** — not a Wikipedia biography summary. Every great episode opens on an impossible contradiction (*"Why would a man with the power of a god keep the one thing he hates the most?"*) that only makes sense once the whole life story has unfolded.
@@ -65,6 +67,7 @@ Read [storytelling-craft.md](./references/storytelling-craft.md) before drafting
    - **2 Script Modes (Scene-Driven, NOT Grievance Checklists):**
      - **Mode A — Agenda / Hot-Take (`~60s`, `225–255w`):** Concrete bold claim (`0–3s`) → natural varied debate pivot (`"before you call me crazy, hear me out"` — **BAN** the boilerplate *"watch the dickriders run to my comments"* line!) → `4–5` escalating physical scenes (`"and mind you"`, `"so naturally"`, `"meanwhile"`) → **deadpan twist kicker** (never restate the thesis or end on `[SOFT]`).
      - **Mode B — Pure Comic Recap (`~60s`, `220–265w`, `0–2` swears):** In-medias-res action hook → tight scene-by-scene retelling (`"except"`, `"only for"`, `"but when"`) glazing `"my goat"` → climax/ironic payoff image (no comment-section detour).
+   - **Title Discipline (Cold-Scroll Clarity):** Use blunt, instantly readable **3–5 word ALL-CAPS titles** naming the recognizable character + outrageous action (`DOOM BECOMES IRON MAN!`). Never pitch clever/abstract metaphors or niche comic-issue jargon that fails a 1-second 1 AM scroll test.
 4. Enforce clean spoken text: zero markdown headers, zero `**bold**`, zero non-tag brackets, and **zero** AI-slop / meta-intros (*"In this video..."*, *"Let's dive in..."*, *"buckle up"*).
 
 ### Stage 3 — Direct Visual Beats, Camera, Transitions, Acting & Sound (`storyboard.json`, `STORYBOARD.md`, `audio_cues.json`)

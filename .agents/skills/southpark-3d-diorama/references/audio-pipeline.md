@@ -80,6 +80,7 @@ python3 .agents/skills/southpark-3d-diorama/scripts/apply_rvc_voice.py \
 | **`cartman_high`** | `CartmanClassico` RVC v2 (HF) | `pitch +6`, `index_rate 0.72`, `protect 0.33`, `rmvpe` | Higher/squeakier Season 1 Cartman (may slightly slur hard shouts) |
 
 - Pass `--speed 1.12` (or `1.15–1.18`) for tighter `<65s` Short pacing, then re-run WhisperX on the converted `narration_cartman_rvc.wav` so shot cuts and word-synced subtitles lock accurately.
+- **Verified Short recipe (`CartmanClassico` + Google AI Studio):** Generate a clean ragebaited/ranting base read in Google AI Studio (zero distortion/bass-drop FX), then run `--preset cartman --speed 1.18` (`pitch +3`). `apply_rvc_voice.py` automatically supports both modern Applio (`backend/infer/infer.py` + `models/`) and legacy `rvc/` layouts and resolves relative CLI paths before `os.chdir(applio_dir)`.
 - Auto-reuses existing `Clipping/.venv/lib/python*/site-packages` when present so PyTorch/CUDA is never duplicated, and writes `loudnorm=I=-16.5:TP=-1.5:LRA=9` padded to an exact integer `24 fps` frame duration.
 
 ## Option B: Automated Gemini API Batch Audio (Fallback / Full-Auto)
