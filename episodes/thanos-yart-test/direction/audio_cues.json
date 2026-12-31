@@ -1,0 +1,103 @@
+{
+  "duration": 86.0,
+  "mix_note": "Kratod-style zero-BGM comedy mix: chords are ultra-subtle room-tone drones (mute or keep at -34 dBFS) so the Option E RVC voices, crisp diegetic SFX, and the 1.65s Infinity Snap dead-silence hold (73.12-74.77s) carry 100% of the punch.",
+  "chords": [
+    { "at": 0.0, "dur": 29.65, "freqs": [55.0, 110.0], "amp": 0.015, "label": "sanctuary_ii_ship_room_tone" },
+    { "at": 29.65, "dur": 31.58, "freqs": [65.41, 130.81], "amp": 0.012, "label": "titan_desert_air_tone" },
+    { "at": 61.23, "dur": 11.89, "freqs": [73.42, 146.83], "amp": 0.015, "label": "wakanda_forest_tension_tone" },
+    { "at": 74.77, "dur": 11.23, "freqs": [98.0, 196.0], "amp": 0.018, "label": "wakanda_golden_feast_warmth" }
+  ],
+  "silence_holds": [
+    { "start": 1.57, "end": 2.32, "reason": "Cold-open yart hit + red-eye snap beat" },
+    { "start": 29.0, "end": 29.65, "reason": "Maw deadpan blink after moon-throw cutaway" },
+    { "start": 60.63, "end": 61.23, "reason": "Tony finger-guns hold after lawyer/time-machine roast" },
+    { "start": 73.12, "end": 74.77, "reason": "MANDATORY 1.65s dead-silence Infinity Snap suspense hold before Thor's gasp" }
+  ],
+  "sfx": [
+    { "type": "whoosh", "at": 0.9, "dur": 0.65, "f0": 320, "f1": 900, "amp": 0.22, "label": "yart_inhale_pull" },
+    { "type": "low_boom", "at": 1.6, "dur": 0.55, "f0": 110, "f1": 42, "amp": 0.24, "label": "red_eyes_snap_hit" },
+    { "type": "pop", "at": 4.9, "dur": 0.14, "f0": 220, "f1": 580, "amp": 0.2, "label": "holo_burger_swap" },
+    { "type": "shimmer", "at": 5.05, "dur": 0.5, "f0": 620, "f1": 1240, "amp": 0.16, "label": "holo_console_flicker" },
+    { "type": "checkmark_ding", "at": 10.2, "dur": 0.35, "f0": 880, "f1": 1320, "amp": 0.22, "label": "epiphany_lightbulb_ping" },
+    { "type": "pop", "at": 13.0, "dur": 0.14, "f0": 200, "f1": 540, "amp": 0.18, "label": "ebony_maw_callout_pop" },
+    { "type": "shimmer", "at": 14.5, "dur": 0.9, "f0": 480, "f1": 960, "amp": 0.18, "label": "infinity_stones_pulse" },
+    { "type": "scribble", "at": 17.2, "dur": 0.45, "f0": 400, "f1": 750, "amp": 0.2, "label": "red_error_circle_draw" },
+    { "type": "pop", "at": 18.8, "dur": 0.12, "f0": 240, "f1": 620, "amp": 0.2, "label": "food_double_pop_1" },
+    { "type": "pop", "at": 19.2, "dur": 0.12, "f0": 280, "f1": 700, "amp": 0.2, "label": "food_double_pop_2" },
+    { "type": "checkmark_ding", "at": 19.65, "dur": 0.35, "f0": 880, "f1": 1320, "amp": 0.22, "label": "food_plan_checkmark" },
+    { "type": "door_slam", "at": 24.72, "dur": 0.3, "f0": 140, "f1": 48, "amp": 0.28, "label": "thanos_console_slam" },
+    { "type": "whoosh", "at": 26.7, "dur": 0.45, "f0": 720, "f1": 180, "amp": 0.24, "label": "moon_drop_fall" },
+    { "type": "explosion", "at": 27.18, "dur": 0.75, "f0": 130, "f1": 35, "amp": 0.3, "label": "moon_yeet_splat" },
+    { "type": "low_boom", "at": 29.85, "dur": 0.5, "f0": 120, "f1": 44, "amp": 0.24, "label": "iron_man_landing_thud" },
+    { "type": "shimmer", "at": 31.1, "dur": 0.85, "f0": 540, "f1": 1480, "amp": 0.2, "label": "repulsor_charge_whine" },
+    { "type": "campfire_wind", "at": 32.6, "dur": 2.8, "f0": 200, "f1": 340, "amp": 0.08, "label": "titan_awkward_desert_breeze" },
+    { "type": "pop", "at": 35.8, "dur": 0.14, "f0": 210, "f1": 560, "amp": 0.18, "label": "iron_man_callout_pop" },
+    { "type": "lever_clunk", "at": 42.7, "dur": 0.22, "f0": 620, "f1": 160, "amp": 0.22, "label": "repulsor_power_down" },
+    { "type": "whoosh", "at": 44.6, "dur": 0.35, "f0": 520, "f1": 1180, "amp": 0.2, "label": "gamora_nebula_blade_clash" },
+    { "type": "lever_clunk", "at": 46.85, "dur": 0.28, "f0": 380, "f1": 210, "amp": 0.24, "label": "nebula_metal_wrench_bolt" },
+    { "type": "whoosh", "at": 48.6, "dur": 0.9, "f0": 680, "f1": 140, "amp": 0.22, "label": "vormir_cliff_fall" },
+    { "type": "shimmer", "at": 61.5, "dur": 1.4, "f0": 420, "f1": 1100, "amp": 0.2, "label": "six_stones_surge" },
+    { "type": "explosion", "at": 66.32, "dur": 0.8, "f0": 160, "f1": 40, "amp": 0.3, "label": "thor_lightning_slam" },
+    { "type": "pop", "at": 66.55, "dur": 0.14, "f0": 200, "f1": 540, "amp": 0.18, "label": "thor_callout_pop" },
+    { "type": "lever_clunk", "at": 73.12, "dur": 0.18, "f0": 950, "f1": 280, "amp": 0.32, "label": "infinity_gauntlet_snap_crack" },
+    { "type": "shimmer", "at": 73.14, "dur": 0.42, "f0": 1200, "f1": 480, "amp": 0.24, "label": "snap_whiteout_ring_cut_to_silence" },
+    { "type": "pop", "at": 76.45, "dur": 0.12, "f0": 220, "f1": 580, "amp": 0.22, "label": "feast_pop_1" },
+    { "type": "pop", "at": 76.7, "dur": 0.12, "f0": 260, "f1": 660, "amp": 0.22, "label": "feast_pop_2" },
+    { "type": "pop", "at": 76.95, "dur": 0.12, "f0": 300, "f1": 740, "amp": 0.22, "label": "feast_pop_3" },
+    { "type": "shimmer", "at": 78.6, "dur": 0.9, "f0": 660, "f1": 1320, "amp": 0.2, "label": "heavenly_garlic_sauce_reveal" },
+    { "type": "pop", "at": 80.35, "dur": 0.16, "f0": 160, "f1": 420, "amp": 0.22, "label": "garlic_sauce_squirt" },
+    { "type": "checkmark_ding", "at": 82.8, "dur": 0.35, "f0": 880, "f1": 1320, "amp": 0.18, "label": "universe_saved_ding" }
+  ],
+  "vocalReactions": [
+    {
+      "id": "minion_moon_yelp",
+      "shot_id": "S14",
+      "at": 27.0,
+      "pan": 0.5,
+      "gain": 0.18,
+      "voice": "Puck",
+      "style": "Brief cartoon panic yelp cut off by impact, under 0.4 seconds.",
+      "text": "Whoa!"
+    },
+    {
+      "id": "tony_arrival_scoff",
+      "shot_id": "S18",
+      "at": 35.5,
+      "pan": 0.58,
+      "gain": 0.14,
+      "voice": "Puck",
+      "style": "Quick cocky amused scoff before speaking.",
+      "text": "Heh!"
+    },
+    {
+      "id": "gamora_cliff_gasp",
+      "shot_id": "S24",
+      "at": 48.8,
+      "pan": 0.72,
+      "gain": 0.16,
+      "voice": "Aoede",
+      "style": "Brief indignant startled yell trailing downward.",
+      "text": "Hey!"
+    },
+    {
+      "id": "wakanda_feast_awe",
+      "shot_id": "S36",
+      "at": 76.8,
+      "pan": 0.28,
+      "gain": 0.15,
+      "voice": "Fenrir",
+      "style": "Warm low amazed murmur under 0.6 seconds.",
+      "text": "Whoa..."
+    },
+    {
+      "id": "thanos_sauce_hmm",
+      "shot_id": "S38",
+      "at": 82.2,
+      "pan": 0.35,
+      "gain": 0.15,
+      "voice": "Fenrir",
+      "style": "Contented satisfied food hum while chewing.",
+      "text": "Mmm!"
+    }
+  ]
+}

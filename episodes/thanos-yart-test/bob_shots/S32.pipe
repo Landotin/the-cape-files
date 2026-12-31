@@ -1,0 +1,64 @@
+# Auto-generated Pure Bob v1.3.3 script for S32 (BG) — set=wakanda_snap_clearing
+
+# --- Wakanda Clearing Ground (Exact 9.4/10 Thumbnail Craft, Physical Z Separation) ---
+earth_base = box(40.0, 44.0, 0.26, at=(0, 8.0, -0.17)) | mat("concrete", color="#141e18", color2="#1d2b20", shader="noise", scale=2.2, roughness=0.96, dirt=0.45)
+clearing_slab = cyl(5.6, 0.04, z0=-0.04, segs=48, at=(0, 0.6, 0)) | bevel(top_rim, 0.015, segs=2) | mat("concrete", color="#222830", color2="#161b22", shader="noise", scale=1.5, roughness=0.70, wear=0.35, dirt=0.30)
+outer_ring = pipe(4.65, 4.30, 0.016, z0=0.0, segs=48, at=(0, 0.6, 0)) | mat("concrete", color="#2b323b", roughness=0.64, wear=0.28)
+inner_ring = pipe(2.45, 2.22, 0.014, z0=0.0, segs=48, at=(0, 0.6, 0)) | mat("concrete", color="#28303a", roughness=0.62, wear=0.25)
+vib_ring_cyan = pipe(4.52, 4.45, 0.012, z0=0.016, segs=48, at=(0, 0.6, 0)) | mat("neon", color="#6cf4ff", emissive="#40e0ff", emission=3.2)
+vib_ring_gold = pipe(2.36, 2.31, 0.012, z0=0.014, segs=48, at=(0, 0.6, 0)) | mat("neon", color="#ffe27a", emissive="#ffba3c", emission=2.6)
+
+def hill(sx, sy, sz, px, py, pz) = icosphere(1.0, 2) | scale(sx, sy, sz) | smooth() | move(px, py, pz)
+forest_ridge_near = join([
+    hill(3.2, 2.6, 0.95, -5.0, 2.2, 0.05), hill(3.4, 2.8, 1.05, 5.2, 2.4, 0.08),
+    hill(4.2, 2.5, 1.85, -5.8, 8.2, 0.45), hill(3.8, 2.4, 1.65, -2.6, 9.2, 0.38),
+    hill(4.4, 2.6, 1.55, 0.8, 9.6, 0.30), hill(4.0, 2.5, 1.78, 3.8, 9.0, 0.42),
+    hill(4.5, 2.8, 2.05, 6.8, 8.4, 0.55),
+]) | mat("leaf", color="#173424", color2="#0f221a", shader="noise", scale=1.8, roughness=0.94)
+
+forest_ridge_far = join([
+    hill(5.5, 2.4, 2.60, -8.5, 13.0, 0.65), hill(4.8, 2.2, 2.25, -4.4, 13.5, 0.55),
+    hill(5.2, 2.2, 2.10, -0.4, 13.8, 0.45), hill(4.8, 2.2, 2.35, 3.6, 13.4, 0.55),
+    hill(5.8, 2.4, 2.75, 8.2, 12.8, 0.70),
+]) | mat("leaf", color="#13252a", color2="#1a2436", shader="noise", scale=2.2, roughness=0.95)
+
+pillars_cfg = [(-3.05, 3.20, 0.0, 3.95, 18), (3.15, 3.25, 0.0, 4.10, -20)]
+pillar_shafts = join([box(0.72, 0.72, p[3], z0=0) | bevel(vertical, 0.10, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2]) for p in pillars_cfg]) | mat("concrete", color="#1e242e", roughness=0.50, wear=0.35)
+pillar_gold = join(
+    [box(0.92, 0.92, 0.22, z0=p[3]) | bevel(all, 0.04, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2]) for p in pillars_cfg] +
+    [box(0.79, 0.79, 0.13, z0=p[3] * 0.32) | bevel(vertical, 0.08, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2]) for p in pillars_cfg]
+) | mat("gold", color="#deb042", roughness=0.24, aniso=0.5)
+pillar_runes = join([box(0.76, 0.76, 0.08, z0=p[3] * 0.52) | bevel(vertical, 0.07, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2]) for p in pillars_cfg]) | mat("neon", color="#68f0ff", emissive="#42e4ff", emission=4.0)
+
+# Chamfered Wakandan Monolith Skyline Towers
+pylons_cfg = [(-3.35, 19.2, 0.0, 0.88, 5.2, 14), (-1.65, 21.0, 0.0, 1.02, 6.4, -8), (4.15, 19.8, 0.0, 0.90, 4.9, -14)]
+pylon_bodies = join(
+    [box(p[3] * 1.45, p[3] * 1.10, p[4] * 0.56, z0=0) | bevel(vertical, p[3] * 0.24, segs=2) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg] +
+    [box(p[3] * 1.08, p[3] * 0.86, p[4] * 0.34, z0=p[4] * 0.54) | bevel(all, p[3] * 0.14, segs=2) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg]
+) | mat("brushed_steel", color="#222a40", roughness=0.40, aniso=0.45)
+pylon_bronze = join([box(p[3] * 1.52, p[3] * 1.16, p[4] * 0.032, z0=p[4] * 0.53) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg]) | mat("gold", color="#c69838", roughness=0.28)
+pylon_slits = join([box(p[3] * 0.045, p[3] * 1.18, p[4] * 0.24, z0=p[4] * 0.58) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg]) | mat("neon", color="#ffcf6e", emissive="#e89428", emission=1.7)
+
+world(
+    top="#090e24",
+    horizon="#3c1c42",
+    bottom="#121422",
+    strength=1.14,
+    sun=(0.28, 0.96, 0.04),
+    sun_strength=2.2,
+    sun_color="#ffa852",
+    sun_size=2.0,
+    glow="#c65838",
+    glow_height=0.16,
+)
+light("area", at=(4.2, 2.4, 4.2), look=(0.0, 0.4, 1.0), color="#ffb868", power=1480, size=(2.6, 2.0))
+light("area", at=(-4.2, -1.0, 2.8), look=(-0.6, 0.6, 1.0), color="#68e2ff", power=860, size=(1.8, 1.8))
+light("area", at=(0.0, -5.0, 3.4), look=(0.0, 0.5, 0.4), color="#ffe4c4", power=320, size=(3.0, 1.6))
+
+_cam_at = keys(t, [(0.0000, (-0.5400, -3.6800, 1.5600)), (1.9583, (-0.3400, -3.3800, 1.5800))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.1600, 0.6500, 1.5000)), (1.9583, (0.1800, 0.6500, 1.5200))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 42.2000), (1.9583, 40.0000)], ease="smooth")
+_hh_x = (0.0220 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0187 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (0), _cam_at[1] + (0), _cam_at[2] + _hh_z + (0)), (_cam_lk[0] + _hh_x * 0.45 + (0) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (0) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=47, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.22)

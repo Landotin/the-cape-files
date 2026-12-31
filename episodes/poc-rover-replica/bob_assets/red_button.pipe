@@ -1,0 +1,4 @@
+# Bob v1.3.3 — Tactile Mid-Century Domed Crimson Intercom Push-Button Cap (origin at bottom center!)
+# Fits snugly inside `ic_bezel` (radius 0.056) on the retro desk intercom at (-0.175, +0.11, 0.946).
+btn_stem = cyl(0.044, 0.032, z0=0.0, segs=28) | mat("btn_crimson_stem", color="#b81f24", roughness=0.82)
+btn_dome = cyl(0.046, 0.022, z0=0.026, segs=28) | bevel(top, 0.012, segs=4) | mat("btn_crimson_cap", color="#df2b2f", roughness=0.75)

@@ -1,0 +1,36 @@
+# Bob v1.3.3 — Doctor Doom's Canon Time Platform Chamber (Fantastic Four #5, 1962)
+# Raised hexagonal steel Time Platform inlaid with brass & emerald coils + freestanding brass dial console!
+
+floor_tp = box(6.0, 5.0, 0.14, z0=-0.14) | mat("tp_floor", color="#3f454c", roughness=0.96)
+back_wall = box(6.0, 0.22, 4.8, z0=0.0) | move(0, 1.05, 0) | mat("tp_wall", color="#636b70", roughness=0.98)
+
+# Gothic stone pilasters & emerald power conduits
+tp_pil_l = box(0.24, 0.22, 3.8, z0=0.0) | bevel(all, 0.014, segs=2) | move(-1.05, 0.88, 0) | mat("tp_pil_l", color="#4b5258", roughness=0.95)
+tp_pil_r = box(0.24, 0.22, 3.8, z0=0.0) | bevel(all, 0.014, segs=2) | move( 1.05, 0.88, 0) | mat("tp_pil_r", color="#4b5258", roughness=0.95)
+tp_arch = box(2.6, 0.22, 0.22, z0=2.92) | bevel(all, 0.014, segs=2) | move(0.0, 0.86, 0) | mat("tp_arch", color="#3e444b", roughness=0.95)
+coil_l = cyl(0.042, 2.08, z0=0.08, segs=20) | move(-0.76, 0.72, 0) | mat("tp_coil_l", color="#1b7042", emissive="#22a85c", emission=0.42, roughness=0.60)
+coil_r = cyl(0.042, 2.08, z0=0.08, segs=20) | move( 0.76, 0.72, 0) | mat("tp_coil_r", color="#1b7042", emissive="#22a85c", emission=0.42, roughness=0.60)
+coil_base_l = cyl(0.072, 0.10, z0=0.0, segs=20) | move(-0.76, 0.72, 0) | mat("tp_cbase1", color="#8c6729", roughness=0.88)
+coil_base_r = cyl(0.072, 0.10, z0=0.0, segs=20) | move( 0.76, 0.72, 0) | mat("tp_cbase2", color="#8c6729", roughness=0.88)
+coil_cap_lt = cyl(0.068, 0.08, z0=2.14, segs=20) | move(-0.76, 0.72, 0) | mat("tp_cap1", color="#8c6729", roughness=0.88)
+coil_cap_rt = cyl(0.068, 0.08, z0=2.14, segs=20) | move( 0.76, 0.72, 0) | mat("tp_cap2", color="#8c6729", roughness=0.88)
+
+# Stepped matte steel/stone rear risers behind Time Platform (grounds all 6 clones cleanly in S36/S37!)
+tp_step_1 = box(2.10, 0.24, 0.44, z0=0.0) | bevel(all, 0.010, segs=2) | move(0.18, 0.50, 0) | mat("tp_step1", color="#3a4048", roughness=0.94)
+tp_step_2 = box(1.50, 0.22, 0.62, z0=0.0) | bevel(all, 0.010, segs=2) | move(0.18, 0.70, 0) | mat("tp_step2", color="#333940", roughness=0.94)
+
+# HERO HEXAGONAL STEEL TIME PLATFORM (Right-Center X = +0.18, Y = +0.26, top Z = 0.24!)
+pad_base = cyl(0.62, 0.14, z0=0.0, segs=6) | bevel(all, 0.012, segs=2) | move(0.18, 0.26, 0) | mat("tp_pad_base", color="#394048", roughness=0.92)
+pad_top  = cyl(0.54, 0.10, z0=0.14, segs=6) | bevel(all, 0.010, segs=2) | move(0.18, 0.26, 0) | mat("tp_pad_top", color="#505862", roughness=0.90)
+pad_ring_outer = (cyl(0.46, 0.018, z0=0.238, segs=6) | cut(cyl(0.39, 0.030, z0=0.234, segs=6))) | move(0.18, 0.26, 0) | mat("tp_ring_brass", color="#9c752b", roughness=0.86)
+pad_ring_glow  = (cyl(0.36, 0.016, z0=0.240, segs=24) | cut(cyl(0.28, 0.030, z0=0.234, segs=24))) | move(0.18, 0.26, 0) | mat("tp_ring_glow", color="#1f8c4e", emissive="#25d472", emission=0.72, roughness=0.50)
+
+# FREESTANDING BRASS COORDINATE PEDESTAL (Left X = -0.34, Y = -0.04, top Z = 0.96!)
+ped_foot = box(0.34, 0.30, 0.08, z0=0.0) | bevel(all, 0.010, segs=2) | move(-0.34, -0.04, 0) | mat("ped_foot", color="#323840", roughness=0.92)
+ped_col  = box(0.24, 0.22, 0.80, z0=0.08) | bevel(all, 0.010, segs=2) | move(-0.34, -0.04, 0) | mat("ped_col", color="#404750", roughness=0.92)
+ped_head = box(0.38, 0.28, 0.14, z0=0.86) | bevel(all, 0.012, segs=2) | move(-0.34, -0.04, 0) | mat("ped_head", color="#2d333b", roughness=0.88)
+ped_dial_bezel = cyl(0.088, 0.022, z0=0.995, segs=28) | move(-0.40, -0.04, 0) | mat("ped_bez", color="#9c752b", roughness=0.86)
+ped_btn_bezel  = cyl(0.056, 0.020, z0=0.995, segs=28) | move(-0.23, -0.04, 0) | mat("ped_btn_b", color="#9c752b", roughness=0.86)
+
+# Overhead Clone Counter Housing (Aligned 1:1 with Z_center=2.66 card -> ZERO stray box & ZERO head overlap!)
+cnt_box = box(0.88, 0.12, 0.24, z0=2.54) | bevel(all, 0.010, segs=2) | move(0.14, 0.78, 0) | mat("cnt_housing", color="#252930", roughness=0.90)

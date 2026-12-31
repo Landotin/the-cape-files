@@ -1,0 +1,25 @@
+{
+  "duration": 44.0,
+  "bgm": null,
+  "chords": [],
+  "room_tone_beds": [
+    { "set": "command_bridge", "start": 0.0, "end": 24.8, "bed": "warship_hum", "db": -35 },
+    { "set": "space_exterior", "start": 24.8, "end": 28.6, "bed": "deep_space_drone", "db": -36 },
+    { "set": "command_bridge", "start": 28.6, "end": 44.0, "bed": "warship_hum", "db": -35 }
+  ],
+  "voice_fx": [
+    { "speaker": "HERO", "filter": "subtle_bridge_hall_reverb" },
+    { "speaker": "FOIL", "filter": "subtle_bridge_hall_reverb" }
+  ],
+  "sfx": [
+    { "type": "yart_exhale", "at": 0.4, "dur": 0.9, "amp": 0.28 },
+    { "type": "metal_clank", "at": 2.4, "dur": 0.3, "amp": 0.22 },
+    { "type": "yart_inhale", "at": 5.9, "dur": 1.1, "amp": 0.30 },
+    { "type": "yart_exhale", "at": 7.5, "dur": 1.1, "amp": 0.30 },
+    { "type": "low_boom", "at": 8.0, "dur": 0.8, "amp": 0.26 },
+    { "type": "lever_clunk", "at": 14.3, "dur": 0.4, "amp": 0.28 },
+    { "type": "button_click", "at": 23.6, "dur": 0.2, "amp": 0.32 },
+    { "type": "whoosh", "at": 25.2, "dur": 1.2, "amp": 0.24 },
+    { "type": "yart_exhale", "at": 38.6, "dur": 1.0, "amp": 0.28 }
+  ]
+}

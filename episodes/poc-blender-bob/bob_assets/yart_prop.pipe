@@ -1,0 +1,14 @@
+# Bob v1.3.3 — Sleek Glowing Cyan-Tip Yart Prop (origin at grip center for clean Blender Child-Of hand lock!)
+# Vertical along Z (total length ~0.24m so it reads boldly in 9:16 vertical video!)
+
+# Sleek matte-black beveled battery body
+yart_body = box(0.052, 0.028, 0.155) | bevel(all, 0.008, segs=3) | mat("yart_black", color="#141820", roughness=0.28, metallic=0.55)
+
+# Gold tapered mouthpiece at top (+Z)
+yart_mouth = box(0.044, 0.022, 0.045, z0=0.076) | bevel(all, 0.006, segs=2) | mat("yart_gold", color="#e6b43c", roughness=0.22, metallic=0.85)
+
+# Amber oil viewing window band
+yart_oil = box(0.054, 0.020, 0.042, z0=0.018) | bevel(all, 0.004, segs=2) | mat("yart_amber", color="#f5a623", emissive="#e88a10", emission=1.4, roughness=0.15)
+
+# Glowing cyan LED indicator tip at bottom (-Z)
+yart_led = box(0.046, 0.024, 0.026, z0=-0.098) | bevel(all, 0.006, segs=2) | mat("yart_cyan_led", color="#5cf4ff", emissive="#00e5ff", emission=4.5, roughness=0.15)

@@ -1,0 +1,24 @@
+# Auto-generated Pure Bob v1.3.3 script for S02 (FG) — set=sanctuary_ii_bridge
+
+# --- Obsidian & Gold Holographic War-Table ---
+_ty = -0.850
+_fs_h = 1.000
+_fz_h = 0.000
+ht_base = box(1.90, 0.92, 0.56, z0=0.0) | bevel(vertical, 0.14, segs=2) | move(0, _ty, 0.0) | mat("ht_obs", color="#181c28", metallic=0.55, roughness=0.42, wear=0.25)
+ht_top = box(2.14, 1.08, 0.10, z0=0.56) | bevel(all, 0.025, segs=2) | move(0, _ty, 0.0) | mat("ht_top_m", color="#22283a", metallic=0.65, roughness=0.30)
+ht_gold = box(2.18, 1.12, 0.026, z0=0.61) | bevel(vertical, 0.02, segs=2) | move(0, _ty, 0.0) | mat("ht_gold_m", color="#deb042", roughness=0.24, aniso=0.5)
+ht_pad = box(1.72, 0.78, 0.018, z0=0.66) | move(0, _ty, 0.0) | mat("ht_glow_pad", color="#1b1438", emissive="#4c28b8", emission=0.65 + 0.15 * sin(t * 3.5))
+
+holo_ring = torus(0.32, 0.014, segs=36) | rot(18, t * 22, 0) | move(0, _ty, 0.78 + 0.02 * sin(t * 2.5)) | mat("hr_m", color="#b884ff", emissive="#8c48ff", emission=2.6, alpha=0.82)
+
+world(top="#100a24", horizon="#2a1448", bottom="#0b0816", strength=0.75)
+light("area", at=(0.0, -3.5, 2.8), look=(0.0, -0.85, 0.8), color="#d8b8ff", power=580, size=(2.4, 1.8))
+light("area", at=(2.6, -1.8, 2.2), look=(0.0, -0.85, 0.8), color="#ffc078", power=420, size=(1.8, 1.6))
+
+_cam_at = keys(t, [(0.0000, (0.0000, -4.5500, 2.1200)), (0.3500, (0.0000, -5.0500, 2.1600), "out"), (1.9583, (0.0000, -5.3800, 2.2000))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 1.8000, 1.5600)), (0.3500, (0.0000, 1.8000, 1.5400), "out"), (1.9583, (0.0000, 1.8000, 1.5200))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 44.0000), (0.3500, 46.0000, "out"), (1.9583, 47.0000)], ease="smooth")
+_hh_x = (0.0220 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0187 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (0), _cam_at[1] + (0), _cam_at[2] + _hh_z + (0)), (_cam_lk[0] + _hh_x * 0.45 + (0) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (0) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=47, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.00, transparent=true, ground=false)

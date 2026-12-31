@@ -1,6 +1,6 @@
-# Handoff Schema — `rover-story-director` → `southpark-3d-diorama`
+# Handoff Schema — `rover-story-director` → `rover-blender-bob` / `southpark-3d-diorama`
 
-Everything produced by `rover-story-director` lives in `episodes/<slug>/direction/` and feeds straight into `southpark-3d-diorama` with zero manual translation guesswork.
+Everything produced by `rover-story-director` lives in `episodes/<slug>/direction/` and feeds straight into `rover-blender-bob` (preferred default for 9.5+/10 Rover Explains & Mode C Interactive Yart) or `southpark-3d-diorama` (legacy Pure Bob Canvas2D) with zero manual translation guesswork.
 
 ## 1. Required Output Files
 
@@ -23,7 +23,7 @@ Everything produced by `rover-story-director` lives in `episodes/<slug>/directio
     "target_duration_sec": 60,
     "target_wpm": 168,
     "central_paradox": "One-sentence driving question from the cold open",
-    "renderer_target": "southpark-3d-diorama"
+    "renderer_target": "rover-blender-bob | southpark-3d-diorama | gobas-bob-shorts"
   },
   "cast": [
     {
@@ -94,11 +94,91 @@ Everything produced by `rover-story-director` lives in `episodes/<slug>/directio
 ```
 
 ### Field Notes
-- **`clause` verbatim rule:** Concatenating every shot's `clause` should cover `script.txt` in order so downstream `southpark-3d-diorama` can lock each shot's exact `F(frame)` boundary straight from `whisperx` JSON word timestamps!
-- **`est_start` / `est_end`:** Pre-TTS estimates (`~3.17 words/sec` + punctuation pauses). Always re-lock to exact WhisperX word timestamps once `narration.wav` is generated.
-- **`interactive_prop`:** Optional object when `archetype === "diegetic_explainer"` or `"prop_slam"`, e.g. `{ "type": "formula_sheet | spinning_globe | sign_slam | gauge | chalkboard | map_route", "detail": "Animated red circle snaps around faulty variable at 60% of shot" }`.
-- **`callout`:** Set to `null` on shots without a screen-space lowercase pointer label.
+- **`clause` verbatim rule:** Concatenating every shot's `clause` should cover `script.txt` in order so downstream `southpark-3d-diorama` can lock each shot's exact `F(frame)` boundary straight from `whisperx` JSON word timestamps! *(In Mode C silent beats — `SILENT_PAYOFF` / wordless `PROP_INSERT` — set `"clause": ""` and `"is_silent_beat": true`.)*
+- **`est_start` / `est_end`:** Pre-TTS estimates (`~3.17 words/sec` + punctuation pauses in Mode A/B; explicit silent-gag holds in Mode C). Always re-lock to exact WhisperX word timestamps once `narration.wav` is generated.
+- **`interactive_prop`:** Optional object when `archetype === "diegetic_explainer"` or `"prop_slam"` (or Mode C `PROP_INSERT`), e.g. `{ "type": "console_buttons | syringe_rig | breakable_wall | portal_loop | formula_sheet", "detail": "Hand enters from right and presses red HYPERDRIVE button", "persistent_state": "ship_warped_to_tatooine" }`.
+- **`callout`:** Set to `null` on shots without a screen-space lowercase pointer label (**MUST be `null` on 100% of Mode C shots**).
 - **`hold_reason`:** Optional string justifying an intentional shot `> 5.5 s` (e.g., slow multi-stage interactive prop reveal) so `validate_storyboard.py` does not flag it as an accidental static hold.
+
+## 2B. Mode C (`Chronos Interactive Yart / What-If`) Schema Extensions
+
+When `"script_mode": "C"` is set inside `meta`, `storyboard.json` adds a top-level **`loops[]`** registry and **4 mandatory visual-first fields per shot** (enforced automatically by `validate_storyboard.py --mode C`):
+
+```json
+{
+  "meta": {
+    "title": "What If <Character> Found a Yart?",
+    "slug": "character-yart",
+    "script_mode": "C",
+    "format": "vertical_slice",
+    "target_duration_sec": 85.0,
+    "target_wpm": 110,
+    "central_paradox": "Canon premise & comic irony in one line",
+    "renderer_target": "southpark-3d-diorama | gobas-bob-shorts"
+  },
+  "loops": [
+    {
+      "id": "LOOP_1",
+      "type": "cold_open_rewind",
+      "open_shot": "S01",
+      "close_shot": "S06",
+      "premise": "Flash-forward red-eyed hero hook -> rewind to origin/physical obstacle -> first hit"
+    },
+    {
+      "id": "LOOP_2",
+      "type": "suspended_callback",
+      "open_shot": "S18",
+      "close_shot": "S31",
+      "premise": "Foil/army left trapped in unresolved gag -> cutaway B-scene -> slammed callback payoff"
+    },
+    {
+      "id": "LOOP_3",
+      "type": "finale_callback",
+      "open_shot": "S02",
+      "close_shot": "S42",
+      "premise": "Full-circle return to opening claim/room or Rule-of-3 escalation button ending"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S04",
+      "chapter": "Cold Open Rewind",
+      "est_start": 5.2,
+      "est_end": 7.0,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Hand plugs yart straight into chest respirator port; valve clicks shut and white vapor shoots out side vents.",
+      "mute_test_5w": "Hand plugs yart into chest vent.",
+      "diegetic_text": "AUX INTAKE",
+      "archetype": "prop_slam",
+      "set": "bridge_deck",
+      "lighting": "imperial_cold",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-frame tight close-up on chest control panel; gloved fingers twist yart into port.",
+      "interactive_prop": {
+        "type": "respirator_port",
+        "detail": "Gloved hand clicks yart into port; indicator flips red -> green",
+        "persistent_state": "yart_plugged_into_chest"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "metallic click + pressurized hiss + vapor exhale (zero speech)"
+    }
+  ]
+}
+```
+
+### Mode C `audio_cues.json` Additions
+- Set `"bgm": null` and `"chords": []` (zero music bed).
+- Add **`room_tone_beds[]`**: `[{ "set": "bridge_deck", "start": 0.0, "end": 32.0, "bed": "warship_hum", "db": -35 }]` so silent visual-gag holds never drop to sterile `-inf dB`.
+- Add **`voice_fx[]`**: `[{ "speaker": "VADER", "filter": "helmet_metallic_reverb" }, { "speaker": "COMMS", "filter": "radio_bandpass" }]`.
 
 ## 3. `audio_cues.json` Contract (Direct Match for `southpark-3d-diorama`)
 

@@ -206,13 +206,19 @@ def run_stage_qwen(args: argparse.Namespace, spec: dict) -> None:
         for ln in design_lines:
             spk = ln["speaker"]
             vcfg = voices_cfg[spk]
-            txt = clean_tags_for_qwen(ln["text"])
+            raw_txt = ln.get("tts_text") or ln["text"]
+            txt = clean_tags_for_qwen(raw_txt)
             instruct = (ln.get("instruct") or vcfg["design_instruct"]).strip()
             lang = ln.get("language") or vcfg.get("language", "English")
             out_p = lines_dir / f"{ln['id']}.wav"
-            print(f"[qwen:design] {ln['id']} ({spk}): {txt[:70]}", flush=True)
-            wavs, sr = design_model.generate_voice_design(text=txt, language=lang, instruct=instruct)
-            sf.write(str(out_p), wavs[0], sr)
+            takes = max(1, int(ln.get("takes", 1)))
+            for tk in range(1, takes + 1):
+                print(f"[qwen:design] {ln['id']} t{tk}/{takes} ({spk}): {txt[:70]}", flush=True)
+                wavs, sr = design_model.generate_voice_design(text=txt, language=lang, instruct=instruct)
+                if takes > 1:
+                    sf.write(str(lines_dir / f"{ln['id']}_t{tk}.wav"), wavs[0], sr)
+                if tk == 1:
+                    sf.write(str(out_p), wavs[0], sr)
 
         print(f"[qwen:design] Finished in {time.time() - t0:.1f}s", flush=True)
         _free_gpu(design_model)
@@ -270,7 +276,7 @@ def run_stage_qwen(args: argparse.Namespace, spec: dict) -> None:
             # Run in micro-batches of 4 (safe on 15GB T4 VRAM) with per-line fallback
             for i in range(0, len(items), 4):
                 chunk = items[i : i + 4]
-                texts = [clean_tags_for_qwen(ln["text"]) for ln, _ in chunk]
+                texts = [clean_tags_for_qwen(ln.get("tts_text") or ln["text"]) for ln, _ in chunk]
                 ids_lbl = ",".join(ln["id"] for ln, _ in chunk)
                 try:
                     if len(chunk) > 1 and prompt_obj is not None:
@@ -361,25 +367,30 @@ def run_stage_chatterbox(args: argparse.Namespace, spec: dict) -> None:
         print(f"[chatterbox:turbo] Loading ChatterboxTurboTTS on {device}...", flush=True)
         turbo = ChatterboxTurboTTS.from_pretrained(device=device)
 
-        def _synth_turbo(ln: dict, out_p: Path) -> None:
+        def _synth_turbo(ln: dict, out_p: Path, allow_takes: bool = True) -> None:
             spk = ln["speaker"]
             vcfg = voices_cfg[spk]
             vslug = slug_voice(vcfg.get("voice_id", spk))
             ref_wav = voices_dir / f"{vslug}.wav"
-            txt = ln["text"].strip()
+            txt = (ln.get("tts_text") or ln["text"]).strip()
             temp = float(ln.get("temperature", 0.8))
-            print(f"[chatterbox:turbo] {ln['id']} ({spk}): {txt[:70]}", flush=True)
-            wav = turbo.generate(
-                txt,
-                audio_prompt_path=str(ref_wav) if ref_wav.exists() else None,
-                temperature=temp,
-            )
-            _save_tensor(wav, turbo.sr, out_p)
+            takes = max(1, int(ln.get("takes", 1))) if allow_takes else 1
+            for tk in range(1, takes + 1):
+                print(f"[chatterbox:turbo] {ln['id']} t{tk}/{takes} ({spk}): {txt[:70]}", flush=True)
+                wav = turbo.generate(
+                    txt,
+                    audio_prompt_path=str(ref_wav) if ref_wav.exists() else None,
+                    temperature=temp,
+                )
+                if takes > 1:
+                    _save_tensor(wav, turbo.sr, lines_dir / f"{ln['id']}_t{tk}.wav")
+                if tk == 1:
+                    _save_tensor(wav, turbo.sr, out_p)
 
         for ln in turbo_lines:
-            _synth_turbo(ln, lines_dir / f"{ln['id']}.wav")
+            _synth_turbo(ln, lines_dir / f"{ln['id']}.wav", allow_takes=True)
         for ln in ab_lines:
-            _synth_turbo(ln, ab_dir / f"{ln['id']}_chatterbox_turbo.wav")
+            _synth_turbo(ln, ab_dir / f"{ln['id']}_chatterbox_turbo.wav", allow_takes=False)
 
         print(f"[chatterbox:turbo] Finished in {time.time() - t0:.1f}s", flush=True)
         _free_gpu(turbo)
@@ -396,19 +407,24 @@ def run_stage_chatterbox(args: argparse.Namespace, spec: dict) -> None:
             vcfg = voices_cfg[spk]
             vslug = slug_voice(vcfg.get("voice_id", spk))
             ref_wav = voices_dir / f"{vslug}.wav"
-            txt = clean_tags_for_chatterbox_std(ln["text"])
+            txt = clean_tags_for_chatterbox_std(ln.get("tts_text") or ln["text"])
             exag = float(ln.get("exaggeration", 0.65))
             cfg_w = float(ln.get("cfg_weight", 0.45))
             temp = float(ln.get("temperature", 0.8))
-            print(f"[chatterbox:std] {ln['id']} ({spk}, exag={exag}): {txt[:70]}", flush=True)
-            wav = std_model.generate(
-                txt,
-                audio_prompt_path=str(ref_wav) if ref_wav.exists() else None,
-                exaggeration=exag,
-                cfg_weight=cfg_w,
-                temperature=temp,
-            )
-            _save_tensor(wav, std_model.sr, lines_dir / f"{ln['id']}.wav")
+            takes = max(1, int(ln.get("takes", 1)))
+            for tk in range(1, takes + 1):
+                print(f"[chatterbox:std] {ln['id']} t{tk}/{takes} ({spk}, exag={exag}): {txt[:70]}", flush=True)
+                wav = std_model.generate(
+                    txt,
+                    audio_prompt_path=str(ref_wav) if ref_wav.exists() else None,
+                    exaggeration=exag,
+                    cfg_weight=cfg_w,
+                    temperature=temp,
+                )
+                if takes > 1:
+                    _save_tensor(wav, std_model.sr, lines_dir / f"{ln['id']}_t{tk}.wav")
+                if tk == 1:
+                    _save_tensor(wav, std_model.sr, lines_dir / f"{ln['id']}.wav")
 
         print(f"[chatterbox:std] Finished in {time.time() - t0:.1f}s", flush=True)
         _free_gpu(std_model)

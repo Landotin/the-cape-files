@@ -1,0 +1,60 @@
+# Auto-generated Pure Bob v1.3.3 script for S19 (BG) — set=titan_ruins
+
+# --- Shattered Ochre Titan Surface (Strict Z separation) ---
+titan_sub = box(40.0, 44.0, 0.24, z0=-0.26) | mat("ti_sub", color="#582c1e", roughness=0.95)
+titan_ground = cyl(7.5, 0.02, z0=-0.02, segs=40, at=(0, 1.0, 0)) | mat("ti_gnd", color="#9c5634", color2="#6e3822", shader="noise", scale=1.8, roughness=0.90, dirt=0.40)
+
+# Distant rocky ochre mesas breaking horizon cleanly
+def mesa(sx, sy, sz, px, py, pz) = icosphere(1.0, 1) | scale(sx, sy, sz) | flat() | move(px, py, pz)
+mesas = join([
+    mesa(4.5, 2.8, 2.2, -6.5, 11.5, 0.4),
+    mesa(5.2, 2.6, 2.8, -1.2, 13.5, 0.6),
+    mesa(4.8, 2.8, 2.4, 4.5, 12.2, 0.5),
+    mesa(5.5, 3.0, 3.0, 8.8, 11.0, 0.7),
+    mesa(2.4, 1.8, 0.9, -4.2, 4.2, 0.1),
+    mesa(2.6, 1.9, 1.0, 4.4, 4.6, 0.15),
+]) | mat("ti_mesa", color="#783d26", color2="#4c231c", shader="noise", scale=2.0, roughness=0.92)
+
+# Iconic tilted gravity-warped Titan monolith pillars (outer thirds — ZERO head tangents!)
+tilted_pillars = join([
+    box(0.85, 0.85, 5.2, z0=0.0) | bevel(vertical, 0.12, segs=2) | rot(8, -22, 16) | move(-2.85, 3.8, -0.2),
+    box(0.92, 0.92, 5.8, z0=0.0) | bevel(vertical, 0.12, segs=2) | rot(-6, 19, -14) | move(3.05, 4.2, -0.2),
+    box(1.10, 0.72, 4.6, z0=0.0) | bevel(vertical, 0.10, segs=2) | rot(10, 24, 18) | move(-3.95, 8.8, -0.2),
+]) | mat("ti_pil", color="#4e302c", color2="#321e20", shader="noise", scale=1.5, roughness=0.84, wear=0.35, dirt=0.40)
+
+# Crashed Q-Ship ring hulk silhouetted on the distant Titan horizon
+qship_ring = torus(3.2, 0.36, segs=36) | rot(62, -18, 24) | move(2.2, 11.2, 1.35) | mat("ti_qship", color="#2d2430", metallic=0.55, roughness=0.48)
+
+# Gravity-floating tiny dust pebbles bobbing slowly!
+float_rocks = join([
+    icosphere(0.08, 1) | flat() | move(-1.8, 1.6, 1.6 + 0.14 * sin(t * 2.2)),
+    icosphere(0.06, 1) | flat() | move(1.9, 2.0, 2.2 + 0.12 * cos(t * 2.6)),
+    icosphere(0.07, 1) | flat() | move(0.3, 3.2, 2.6 + 0.16 * sin(t * 1.9 + 1.0)),
+]) | mat("ti_frock", color="#6a3a2a", roughness=0.88)
+
+# Substantial sculpted Titan therapy-couch boulder where Thanos sits hunched
+therapy_boulder = icosphere(1.0, 1) | scale(1.42, 0.88, 0.62) | flat() | move(0.16, 0.52, 0.32) | mat("ti_bld", color="#683b2a", color2="#4a281e", shader="noise", scale=1.0, roughness=0.88)
+
+world(
+    top="#1c122a",
+    horizon="#b85630",
+    bottom="#402018",
+    strength=1.18,
+    sun=(0.72, 0.65, 0.24),
+    sun_strength=1.4,
+    sun_color="#ffab58",
+    sun_size=1.2,
+    glow="#e67038",
+    glow_height=0.18,
+)
+light("area", at=(4.2, 1.8, 3.8), look=(0.0, 0.4, 1.0), color="#ffb868", power=1580, size=(2.6, 2.0))
+light("area", at=(-3.8, -1.6, 2.6), look=(0.0, 0.4, 1.0), color="#68d8ff", power=680, size=(1.8, 1.8))
+light("area", at=(0.0, -4.6, 3.0), look=(0.0, 0.4, 0.9), color="#ffdfc0", power=340, size=(2.6, 1.6))
+
+_cam_at = keys(t, [(0.0000, (-0.5500, -3.7200, 1.5000)), (2.1667, (-0.3600, -3.4200, 1.5200))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.2200, 0.6500, 1.2800)), (2.1667, (0.2400, 0.6500, 1.3000))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 42.0000), (2.1667, 40.0000)], ease="smooth")
+_hh_x = (0.0220 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0187 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (0), _cam_at[1] + (0), _cam_at[2] + _hh_z + (0)), (_cam_lk[0] + _hh_x * 0.45 + (0) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (0) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=52, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.22)

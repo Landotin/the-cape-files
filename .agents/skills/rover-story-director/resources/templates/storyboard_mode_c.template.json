@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "title": "What If the Captain Found a Yart?",
+    "slug": "sample-mode-c-yart",
+    "script_mode": "C",
+    "format": "vertical_slice",
+    "target_duration_sec": 44.0,
+    "target_wpm": 115,
+    "central_paradox": "A hyper-disciplined commander hits a confiscated yart and misuses every ship system with complete deadpan confidence.",
+    "renderer_target": "southpark-3d-diorama"
+  },
+  "loops": [
+    {
+      "id": "LOOP_1",
+      "type": "cold_open_rewind",
+      "open_shot": "S01",
+      "close_shot": "S05",
+      "premise": "Flash-forward red-eyed Captain hook -> rewinds to discovery & intake plug-in -> instant vapor blast."
+    },
+    {
+      "id": "LOOP_2",
+      "type": "suspended_callback",
+      "open_shot": "S07",
+      "close_shot": "S14",
+      "premise": "Captain tells Foil to hold the emergency lever -> cuts away to disastrous console launch -> slams back to Foil still straining."
+    },
+    {
+      "id": "LOOP_3",
+      "type": "finale_callback",
+      "open_shot": "S03",
+      "close_shot": "S18",
+      "premise": "Full-circle callback to the Captain's exact opening excuse ('Standard issue stimulant'), delivered back by red-eyed Foil."
+    }
+  ],
+  "cast": [
+    {
+      "id": "captain",
+      "display_name": "Captain",
+      "callout_label": null,
+      "role": "lead",
+      "visual_design": {
+        "height": 1.86,
+        "skinColor": "#E2AC88",
+        "eyeColor": "#3C5C78",
+        "hair": { "style": "short", "color": "#242428" },
+        "palette_notes": "Navy command armor, gold shoulder trim, oversized expressive eyes with red-vein fried state"
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "officer",
+      "display_name": "Officer",
+      "callout_label": null,
+      "role": "foil",
+      "visual_design": {
+        "height": 1.72,
+        "skinColor": "#DCB090",
+        "eyeColor": "#4E3828",
+        "hair": { "style": "neat", "color": "#554438" },
+        "palette_notes": "Slate uniform tunic, red collar stripes, clipboard"
+      },
+      "reaction_voice": "Orus"
+    }
+  ],
+  "sets": [
+    {
+      "id": "command_bridge",
+      "reuse_builtin": false,
+      "lighting_variants": ["bridge_cool", "bridge_alarm_red"],
+      "architectural_notes": "Tactile 3D bridge with giant physical THRUSTERS/EJECT button console and wall-mounted emergency lever."
+    },
+    {
+      "id": "space_exterior",
+      "reuse_builtin": true,
+      "lighting_variants": ["deep_space"],
+      "architectural_notes": "Starship exterior floating above planet horizon with detached escape pod drifting past."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "Cold Open Hook",
+      "est_start": 0.0,
+      "est_end": 2.2,
+      "line_id": "L01",
+      "speaker": "NARRATOR",
+      "clause": "What if the Captain found a yart?",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Flash-forward: red-eyed Captain exhales thick plume of white smoke across lens.",
+      "mute_test_5w": "Red-eyed Captain exhales thick smoke.",
+      "archetype": "tight_dof_portrait",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Flash-forward hook before rewinding to origin.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "o_small", "hand": "hold", "action": "Exhales thick cloud" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "neutral", "hand": "hold", "action": "Slow glassy blink" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "yart_exhale + bridge room tone"
+    },
+    {
+      "id": "S02",
+      "chapter": "Cold Open Rewind",
+      "est_start": 2.2,
+      "est_end": 4.0,
+      "line_id": "L02",
+      "speaker": "FOIL",
+      "clause": "Sir, what is that?",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Rewind to sober Captain lifting mystery yart off metal supply crate while Officer leans in.",
+      "mute_test_5w": "Sober Captain picks up yart.",
+      "archetype": "establishing_diorama",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "wide_establishing",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Wide two-shot establishing Left=Captain, Right=Officer, Center=crate.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "grip", "action": "Holds yart up to inspect" },
+            { "at_pct": 0.5, "expression": "stern", "mouth": "neutral", "hand": "grip", "action": "Squints at glowing tip" }
+          ]
+        },
+        {
+          "id": "officer",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "o_small", "hand": "point", "action": "Points at device" },
+            { "at_pct": 0.6, "expression": "worried", "mouth": "neutral", "hand": "open", "action": "Steps back slightly" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "footsteps + metal_clank"
+    },
+    {
+      "id": "S03",
+      "chapter": "Cold Open Rewind",
+      "est_start": 4.0,
+      "est_end": 5.8,
+      "line_id": "L03",
+      "speaker": "HERO",
+      "clause": "Standard issue stimulant.",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_actor_right",
+      "interactive_change": "Captain confidently raises yart to mouth while glancing over at Officer.",
+      "mute_test_5w": "Captain lifts yart to mouth.",
+      "archetype": "ots_reverse",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "OTS past Officer's shoulder onto confident Captain.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smile", "hand": "hold", "action": "Confident reassurance" },
+            { "at_pct": 0.65, "expression": "stern", "mouth": "o_small", "hand": "hold", "action": "Brings yart to lips" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean dialogue"
+    },
+    {
+      "id": "S04",
+      "chapter": "Cold Open Rewind",
+      "est_start": 5.8,
+      "est_end": 7.4,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Close-up of yart LED glowing blinding emerald as air whistles through intake.",
+      "mute_test_5w": "Yart LED glows bright green.",
+      "diegetic_text": "CAUTION: COSMIC",
+      "archetype": "prop_slam",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight full-frame prop insert with bold printed label.",
+      "interactive_prop": {
+        "type": "cosmic_yart",
+        "detail": "LED intensifies from dim cyan to blazing emerald",
+        "persistent_state": "yart_activated"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "yart_inhale + hydraulic_hiss"
+    },
+    {
+      "id": "S05",
+      "chapter": "Cold Open Rewind",
+      "est_start": 7.4,
+      "est_end": 9.4,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Massive smoke cloud bursts out; Captain's eyes snap crimson bloodshot in total silence.",
+      "mute_test_5w": "Smoke bursts; eyes snap red.",
+      "archetype": "tight_dof_portrait",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "tight_closeup_dof",
+      "camera_move": "impact_shake",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Wordless physical payoff closing Loop 1.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "o_small", "hand": "hold", "action": "Exhales massive cloud" },
+            { "at_pct": 0.5, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Eyes snap heavy-lidded red" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "yart_exhale + low_boom"
+    },
+    {
+      "id": "S06",
+      "chapter": "Loop 2 Open",
+      "est_start": 9.4,
+      "est_end": 12.2,
+      "line_id": "L04",
+      "speaker": "NARRATOR",
+      "clause": "Within seconds, the Captain was incredibly fried.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Captain stares fascinated at blinking red wall lever while Officer watches awkwardly.",
+      "mute_test_5w": "Captain stares at blinking lever.",
+      "archetype": "establishing_diorama",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Sets up wall lever prop for Loop 2.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Blank glassy stare at wall lever" },
+            { "at_pct": 0.6, "expression": "curious", "mouth": "o_small", "hand": "point", "action": "Slowly points at lever" }
+          ]
+        },
+        {
+          "id": "officer",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "neutral", "hand": "open", "action": "Eyes dart between Captain and lever" },
+            { "at_pct": 0.6, "expression": "scared", "mouth": "frown", "hand": "open", "action": "Nervous gulp" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "room tone"
+    },
+    {
+      "id": "S07",
+      "chapter": "Loop 2 Open",
+      "est_start": 12.2,
+      "est_end": 14.0,
+      "line_id": "L05",
+      "speaker": "HERO",
+      "clause": "Hold that lever.",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_actor_right",
+      "interactive_change": "Captain gestures solemnly to the giant red wall lever and begins walking off-frame.",
+      "mute_test_5w": "Captain orders Officer to hold lever.",
+      "archetype": "ots_reverse",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Opens Suspended Loop 2.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "point", "action": "Dead-serious point" },
+            { "at_pct": 0.6, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Turns casually away" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "footsteps"
+    },
+    {
+      "id": "S08",
+      "chapter": "Loop 2 Open",
+      "est_start": 14.0,
+      "est_end": 16.0,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Officer's two hands grip heavy spring-loaded lever pulled halfway down; metal creaks under tension.",
+      "mute_test_5w": "Hands strain holding heavy spring lever.",
+      "diegetic_text": "DO NOT RELEASE",
+      "archetype": "prop_slam",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "insert_prop",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Physical tension gag insert.",
+      "interactive_prop": {
+        "type": "spring_lever",
+        "detail": "Heavy wall lever vibrating under spring force",
+        "persistent_state": "officer_stuck_holding_lever"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "lever_clunk + metal_clank"
+    },
+    {
+      "id": "S09",
+      "chapter": "Loop 2 Open",
+      "est_start": 16.0,
+      "est_end": 18.0,
+      "line_id": "L06",
+      "speaker": "FOIL",
+      "clause": "Wait, how long?",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_actor_left",
+      "interactive_change": "Officer leans sideways straining on lever calling after empty doorway.",
+      "mute_test_5w": "Straining Officer calls toward empty door.",
+      "archetype": "tight_dof_portrait",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Leaves Officer stranded on lever as we cut away to B-scene.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "officer",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "o_small", "hand": "grip", "action": "Clings to lever looking left" },
+            { "at_pct": 0.6, "expression": "scared", "mouth": "wavy_nervous", "hand": "grip", "action": "Arms start trembling" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "door_slam offscreen"
+    },
+    {
+      "id": "S10",
+      "chapter": "B-Scene Cutaway",
+      "est_start": 18.0,
+      "est_end": 21.4,
+      "line_id": "L07",
+      "speaker": "NARRATOR",
+      "clause": "Unfortunately, the Captain had already forgotten the lever existed.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Captain stands alone in front of the glowing main flight console humming calmly.",
+      "mute_test_5w": "Captain walks up to flight console.",
+      "archetype": "establishing_diorama",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "wide_establishing",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "B-scene cutaway away from the lever.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy", "mouth": "smile", "hand": "open", "action": "Bobs happily at helm" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "open", "action": "Raises hand over console" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "comms_beep"
+    },
+    {
+      "id": "S11",
+      "chapter": "B-Scene Cutaway",
+      "est_start": 21.4,
+      "est_end": 23.0,
+      "line_id": "L08",
+      "speaker": "HERO",
+      "clause": "Engage thrusters.",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "down_at_floor",
+      "interactive_change": "Captain looks confidently down at the console panel.",
+      "mute_test_5w": "Captain looks down at control buttons.",
+      "archetype": "tight_dof_portrait",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Eye-line setup for the wrong-button insert.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "point", "action": "Looks down decisively" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "smile", "hand": "point", "action": "Moves finger downward" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean dialogue"
+    },
+    {
+      "id": "S12",
+      "chapter": "B-Scene Cutaway",
+      "est_start": 23.0,
+      "est_end": 24.8,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Finger hovers past blue THRUSTERS button and firmly mashes giant red EJECT CARGO button.",
+      "mute_test_5w": "Finger presses red EJECT CARGO button.",
+      "diegetic_text": "THRUSTERS / EJECT CARGO",
+      "archetype": "prop_slam",
+      "set": "command_bridge",
+      "lighting": "bridge_alarm_red",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Instant-read wrong-button gag.",
+      "interactive_prop": {
+        "type": "console_buttons",
+        "detail": "Red EJECT CARGO button depresses with alarm flash",
+        "persistent_state": "cargo_ejected"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "button_click + low_boom"
+    },
+    {
+      "id": "S13",
+      "chapter": "B-Scene Cutaway",
+      "est_start": 24.8,
+      "est_end": 28.6,
+      "line_id": "L09",
+      "speaker": "NARRATOR",
+      "clause": "He believed the launch had gone exceptionally well.",
+      "is_silent_beat": false,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "none",
+      "interactive_change": "Exterior wide: ship's entire cargo bay and supply crates tumble silently out into deep space past the hull.",
+      "mute_test_5w": "Ship dumps all cargo into space.",
+      "archetype": "contrast_cut",
+      "set": "space_exterior",
+      "lighting": "deep_space",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dramatic irony narrator over silent space catastrophe.",
+      "interactive_prop": null,
+      "actors": [],
+      "callout": null,
+      "audio_cue": "whoosh + distant metal_clank"
+    },
+    {
+      "id": "S14",
+      "chapter": "Loop 2 Close",
+      "est_start": 28.6,
+      "est_end": 30.8,
+      "line_id": "L10",
+      "speaker": "FOIL",
+      "clause": "Sir, my arms are shaking!",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_actor_left",
+      "interactive_change": "Hard cut back to Officer STILL trembling violently while clinging to the spring lever!",
+      "mute_test_5w": "Officer still shaking on wall lever.",
+      "archetype": "contrast_cut",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "tight_closeup_dof",
+      "camera_move": "impact_shake",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Slams back to close Suspended Loop 2.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "officer",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "grip", "action": "Shaking uncontrollably on lever" },
+            { "at_pct": 0.6, "expression": "scared", "mouth": "gritted", "hand": "grip", "action": "Sweating profusely" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "lever_clunk rattle"
+    },
+    {
+      "id": "S15",
+      "chapter": "Loop 2 Close",
+      "est_start": 30.8,
+      "est_end": 33.2,
+      "line_id": "L11",
+      "speaker": "HERO",
+      "clause": "Why are you still holding that?",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_actor_right",
+      "interactive_change": "Captain casually strolls back sipping water, completely confused by Officer.",
+      "mute_test_5w": "Captain stares confused at straining Officer.",
+      "archetype": "ots_reverse",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Deadpan payoff to Loop 2.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "captain",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "o_small", "hand": "open", "action": "Head tilt in total confusion" },
+            { "at_pct": 0.6, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Slow stoner blink" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean dialogue"
+    },
+    {
+      "id": "S16",
+      "chapter": "Loop 3 Finale",
+      "est_start": 33.2,
+      "est_end": 38.0,
+      "line_id": "L12",
+      "speaker": "NARRATOR",
+      "clause": "Meanwhile, the Captain returned to inspect the confiscated device. Wait. Where did it go?",
+      "is_silent_beat": false,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Captain opens the exact metal crate from S02 — completely empty; Captain pats pockets.",
+      "mute_test_5w": "Captain opens empty crate in confusion.",
+      "archetype": "prop_slam",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "insert_prop",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Sets up full-circle reveal.",
+      "interactive_prop": {
+        "type": "metal_crate",
+        "detail": "Crate lid flips open revealing empty foam cutout",
+        "persistent_state": "yart_missing"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "metal_clank + whoosh"
+    },
+    {
+      "id": "S17",
+      "chapter": "Loop 3 Finale",
+      "est_start": 38.0,
+      "est_end": 41.2,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Hard cut to Officer sitting cross-legged on the floor beside the lever, eyes blazing red, blowing a huge smoke ring.",
+      "mute_test_5w": "Red-eyed Officer blows smoke ring on floor.",
+      "archetype": "contrast_cut",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "wide_establishing",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Silent visual twist before 3-word callback button.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "officer",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "o_small", "hand": "hold", "action": "Exhales huge smoke ring" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smile", "hand": "hold", "action": "Lazily raises yart" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "yart_exhale"
+    },
+    {
+      "id": "S18",
+      "chapter": "Loop 3 Finale",
+      "est_start": 41.2,
+      "est_end": 44.0,
+      "line_id": "L14",
+      "speaker": "FOIL",
+      "clause": "Standard issue stimulant.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Tight deadpan close-up on red-eyed Officer repeating S03's exact line before hard loop cutoff.",
+      "mute_test_5w": "Red-eyed Officer nods holding glowing yart.",
+      "archetype": "tight_dof_portrait",
+      "set": "command_bridge",
+      "lighting": "bridge_cool",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-circle callback closing Loop 3.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "officer",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smile", "hand": "hold", "action": "Deadpan approving nod" },
+            { "at_pct": 0.6, "expression": "bored", "mouth": "neutral", "hand": "hold", "action": "Slow glassy blink into loop cut" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean dialogue -> crisp loop cutoff"
+    }
+  ]
+}

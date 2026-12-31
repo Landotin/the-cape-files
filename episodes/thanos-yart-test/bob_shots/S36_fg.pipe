@@ -1,0 +1,71 @@
+# Auto-generated Pure Bob v1.3.3 script for S36 (FG) — set=wakanda_snap_clearing
+
+# --- Mouthwatering 3D Path-Traced Wakanda Feast Mound (Matches 9.4/10 Thumbnail!) ---
+_fx = 0.000
+_fy = -2.200
+_fz = 0.476
+_fs = (0.500 * clamp(t / 0.35, 0.02, 1.0))
+_spr = 0.88
+
+plinth_top = box(5.40 * _fs, 0.90 * _fs, 0.14 * _fs, z0=0.0) | bevel(all, 0.020 * _fs, segs=2) | move(_fx, _fy, _fz - 0.14 * _fs) | mat("w_ptop", color="#1e242c", color2="#141820", shader="noise", scale=1.1, roughness=0.60, wear=0.35, dirt=0.35)
+plinth_gold = box(5.44 * _fs, 0.92 * _fs, 0.024 * _fs, z0=0.0) | bevel(vertical, 0.010 * _fs, segs=2) | move(_fx, _fy, _fz - 0.04 * _fs) | mat("gold", color="#d8a838", roughness=0.26, aniso=0.5)
+plinth_body = box(5.30 * _fs, 0.84 * _fs, 1.10 * _fs, z0=0.0) | move(_fx, _fy, _fz - 1.20 * _fs) | mat("w_pbod", color="#141820", roughness=0.80, dirt=0.45)
+
+# Triple Sesame Cheeseburger
+_bx = _fx - 0.62 * _fs * _spr
+_by = _fy - 0.03 * _fs
+_bz = _fz
+bun_bot = cyl(0.245 * _fs, 0.068 * _fs, z0=0.0, segs=28) | bevel(all, 0.020 * _fs, segs=2) | smooth() | move(_bx, _by, _bz) | mat("clay", color="#ba6c26", roughness=0.44, subsurface=0.18)
+patty_1 = cyl(0.252 * _fs, 0.058 * _fs, z0=0.0, segs=24) | smooth() | move(_bx, _by, _bz + 0.066 * _fs) | mat("leather", color="#3f1e10", roughness=0.58)
+cheese_1 = box(0.44 * _fs, 0.44 * _fs, 0.018 * _fs, z0=0.0) | rot(3, -3, 24) | move(_bx, _by, _bz + 0.122 * _fs) | mat("plastic", color="#f2a214", roughness=0.22, clearcoat=0.48)
+patty_2 = cyl(0.248 * _fs, 0.056 * _fs, z0=0.0, segs=24) | smooth() | move(_bx, _by, _bz + 0.138 * _fs) | mat("leather", color="#442112", roughness=0.55)
+cheese_2 = box(0.43 * _fs, 0.43 * _fs, 0.018 * _fs, z0=0.0) | rot(-3, 3, -18) | move(_bx, _by, _bz + 0.192 * _fs) | mat("plastic", color="#f8b21c", roughness=0.20, clearcoat=0.48)
+lettuce = join([
+    icosphere(1.0, 1) | scale(0.145 * _fs, 0.105 * _fs, 0.022 * _fs) | rot(10 * sin(i * 1.7), 12 * cos(i * 1.3), i * 51) | smooth() | move(_bx + cos(radians(i * 51)) * 0.155 * _fs, _by + sin(radians(i * 51)) * 0.145 * _fs, _bz + (0.214 + (i % 2) * 0.010) * _fs)
+    for i in range(7)
+]) | mat("leaf", color="#348e28", color2="#60b83a", shader="noise", scale=0.14, roughness=0.42)
+tomato = cyl(0.215 * _fs, 0.032 * _fs, z0=0.0, segs=24) | smooth() | move(_bx, _by, _bz + 0.228 * _fs) | mat("plastic", color="#c61c1c", roughness=0.16, clearcoat=0.68)
+bun_top = revolve([(0.0, 0.140 * _fs), (0.095 * _fs, 0.134 * _fs), (0.180 * _fs, 0.106 * _fs), (0.236 * _fs, 0.058 * _fs), (0.250 * _fs, 0.016 * _fs), (0.235 * _fs, 0.0), (0.0, 0.0)], segs=32) | smooth() | move(_bx, _by, _bz + 0.256 * _fs) | mat("clay", color="#c87022", roughness=0.30, clearcoat=0.46)
+
+# Forward-Tilted Pepperoni Pizza (+36 deg toward camera!)
+_px = _fx + 0.00 * _fs * _spr
+_py = _fy + 0.02 * _fs
+_pz = _fz
+pbox_base = box(0.56 * _fs, 0.52 * _fs, 0.056 * _fs, z0=0.0) | rot(0, 0, -3) | move(_px, _py, _pz) | mat("clay", color="#c6a374", roughness=0.82)
+pbox_stripe = box(0.566 * _fs, 0.526 * _fs, 0.018 * _fs, z0=0.0) | rot(0, 0, -3) | move(_px, _py, _pz + 0.019 * _fs) | mat("clay", color="#b82020", roughness=0.64)
+pizza_tray = box(0.49 * _fs, 0.49 * _fs, 0.018 * _fs, z0=0.0) | move(0, 0, -0.024 * _fs) | rot(36, 0, 0) | move(_px, _py + 0.01 * _fs, _pz + 0.185 * _fs) | mat("clay", color="#b89262", roughness=0.84)
+pizza_crust = torus(0.228 * _fs, 0.032 * _fs, segs=28) | scale(1.0, 1.0, 0.72) | smooth() | move(0, 0, 0.012 * _fs) | rot(36, 0, 0) | move(_px, _py + 0.01 * _fs, _pz + 0.185 * _fs) | mat("clay", color="#b8641c", roughness=0.44, clearcoat=0.22)
+pizza_cheese = cyl(0.222 * _fs, 0.022 * _fs, z0=0.0, segs=28) | smooth() | rot(36, 0, 0) | move(_px, _py + 0.01 * _fs, _pz + 0.185 * _fs) | mat("plastic", color="#f8b622", color2="#dc7210", shader="noise", scale=0.08, roughness=0.20, clearcoat=0.56)
+_pep_pts = [(0.0, 0.0), (-0.095, -0.055), (0.095, -0.065), (-0.078, 0.088), (0.088, 0.078), (0.0, -0.132), (-0.138, 0.020), (0.138, 0.012), (-0.018, 0.138)]
+pizza_peps = join([
+    cyl(0.036 * _fs, 0.013 * _fs, z0=0.0, segs=14) | move(_pep_pts[i][0] * _fs, _pep_pts[i][1] * _fs, 0.022 * _fs) | rot(36, 0, 0) | move(_px, _py + 0.01 * _fs, _pz + 0.185 * _fs)
+    for i in range(len(_pep_pts))
+]) | mat("plastic", color="#a61412", roughness=0.20, clearcoat=0.62)
+
+# Translucent 3D Gold-Embossed "GARLIC" Squeeze Bottle
+_gx = _fx + 0.64 * _fs * _spr
+_gy = _fy - 0.05 * _fs
+_gz = _fz
+garlic_bottle = revolve([(0.0, 0.0), (0.112 * _fs, 0.0), (0.120 * _fs, 0.275 * _fs), (0.072 * _fs, 0.338 * _fs), (0.068 * _fs, 0.362 * _fs), (0.0, 0.362 * _fs)], segs=32) | smooth() | move(_gx, _gy, _gz) | mat("plastic", color="#fff3cc", roughness=0.14, clearcoat=0.72, subsurface=0.60, emissive="#ffdf94", emission=0.22)
+garlic_band = pipe(0.124 * _fs, 0.117 * _fs, 0.142 * _fs, z0=0.0, segs=32) | move(_gx, _gy, _gz + 0.095 * _fs) | mat("plastic", color="#b81818", roughness=0.28, clearcoat=0.42)
+garlic_label = text3d("GARLIC", size=0.026 * _fs, depth=0.015 * _fs) | rot(90, 0, 0) | move(_gx - 0.008 * _fs, _gy - 0.124 * _fs, _gz + 0.165 * _fs) | mat("gold", color="#ffe890", roughness=0.16, emissive="#ffd458", emission=0.68)
+garlic_cap = revolve([(0.0, 0.0), (0.078 * _fs, 0.0), (0.078 * _fs, 0.036 * _fs), (0.019 * _fs, 0.125 * _fs), (0.010 * _fs, 0.140 * _fs), (0.0, 0.140 * _fs)], segs=28) | smooth() | move(_gx, _gy, _gz + 0.354 * _fs) | mat("plastic", color="#f4cd56", roughness=0.18, clearcoat=0.62)
+
+# Conical Crinkled-Foil Open-Top Shawarma Wraps
+_sh_cfg = [(_fx - 1.18 * _fs * _spr, _fy + 0.01 * _fs, _fz + 0.005 * _fs, 12, 18, -14), (_fx + 1.08 * _fs * _spr, _fy + 0.01 * _fs, _fz + 0.005 * _fs, 12, -16, 12)]
+shawarma_foils = join([cone(0.056 * _fs, 0.090 * _fs, 0.20 * _fs, z0=0.0, segs=9) | flat() | rot(s[3], s[4], s[5]) | move(s[0], s[1], s[2]) for s in _sh_cfg]) | mat("aluminum", color="#cdd6e0", roughness=0.28, metallic=0.90)
+shawarma_pitas = join([cone(0.080 * _fs, 0.098 * _fs, 0.12 * _fs, z0=0.0, segs=16) | smooth() | move(0, 0, 0.16 * _fs) | rot(s[3], s[4], s[5]) | move(s[0], s[1], s[2]) for s in _sh_cfg]) | mat("clay", color="#d0944a", roughness=0.58)
+shawarma_sauce = join([sphere(0.042 * _fs) | scale(1.1, 1.0, 0.55) | move(0, 0, 0.29 * _fs) | rot(s[3], s[4], s[5]) | move(s[0], s[1], s[2]) for s in _sh_cfg]) | mat("plastic", color="#fff6d8", roughness=0.12, clearcoat=0.72)
+
+world(top="#0d1428", horizon="#4c2844", bottom="#141020", strength=0.95)
+light("area", at=(3.6, -0.4, 3.0), look=(0.0, -2.20, 0.66), color="#ffc26e", power=920, size=(2.0, 1.8))
+light("area", at=(-3.4, -1.6, 2.4), look=(0.0, -2.20, 0.66), color="#6ae6ff", power=620, size=(1.6, 1.6))
+light("area", at=(0.2, -4.0, 2.2), look=(0.0, -2.20, 0.66), color="#ffe8d0", power=210, size=(2.0, 1.4))
+
+_cam_at = keys(t, [(0.0000, (0.0000, -4.9800, 1.5600)), (0.3800, (0.0000, -5.3800, 1.5600), "out"), (1.7917, (0.0000, -5.5000, 1.5600))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.2000, 1.4600)), (0.3800, (0.0000, 0.2000, 1.4600), "out"), (1.7917, (0.0000, 0.2000, 1.4600))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 44.5000), (0.3800, 47.4000, "out"), (1.7917, 48.0000)], ease="smooth")
+_hh_x = (0.0240 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0204 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (0), _cam_at[1] + (0), _cam_at[2] + _hh_z + (0)), (_cam_lk[0] + _hh_x * 0.45 + (0) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (0) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=43, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.00, transparent=true, ground=false)

@@ -1,0 +1,39 @@
+# Auto-generated Pure Bob v1.3.3 script for S22 (BG) — set=sanctuary_training_pit
+
+# --- Grimy Industrial Sanctuary II Steel Gladiator Ring ---
+pit_sub = box(14.0, 14.0, 0.14, z0=-0.16) | mat("p_sub", color="#101318", roughness=0.90)
+pit_floor = cyl(4.8, 0.02, z0=-0.02, segs=32, at=(0, 0.4, 0)) | mat("p_flr", color="#2c323c", color2="#1c2128", shader="noise", scale=1.2, metallic=0.62, roughness=0.52, wear=0.45, dirt=0.38)
+pit_ring = pipe(3.6, 3.2, 0.016, z0=0.0, segs=32, at=(0, 0.4, 0)) | mat("p_haz", color="#d49c28", roughness=0.45, wear=0.40)
+
+# Riveted dark bulkhead back wall + industrial steel columns
+pit_wall = box(11.0, 0.4, 6.5, z0=0.0) | move(0, 4.4, 0) | mat("p_wall", color="#1c222c", color2="#141820", shader="noise", scale=1.6, metallic=0.50, roughness=0.58, dirt=0.42)
+pit_cols = join([
+    box(0.55, 0.55, 6.2, z0=0.0) | bevel(vertical, 0.06, segs=2) | move(-2.8 + i * 2.8, 4.1, 0)
+    for i in range(3)
+]) | mat("p_col", color="#262e3c", metallic=0.65, roughness=0.44, wear=0.35)
+
+# Upper steel catwalk railing (where Thanos watches in S22!)
+catwalk_deck = box(8.0, 1.1, 0.14, z0=2.35) | move(0, 3.55, 0) | mat("p_cat", color="#242a34", metallic=0.72, roughness=0.40)
+catwalk_rail = join([
+    box(8.0, 0.06, 0.06, z0=3.15) | move(0, 3.04, 0),
+    box(8.0, 0.05, 0.05, z0=2.76) | move(0, 3.04, 0),
+] + [
+    cyl(0.03, 0.80, z0=2.36, segs=8) | move(-3.2 + i * 1.6, 3.04, 0) for i in range(5)
+]) | mat("p_rail", color="#505c6e", metallic=0.78, roughness=0.35)
+
+# Combat sparks showering across gladiator ring!
+spark_pts = [(-0.4 + sin(t * 12 + i) * 0.6, 0.0, 1.1 + cos(t * 10 + i * 1.7) * 0.5) for i in range(8)]
+combat_sparks = sphere(0.025, at=spark_pts) | mat("p_spk", color="#fff0a8", emissive="#ff9428", emission=9.5)
+
+world(top="#0c1018", horizon="#1c2230", bottom="#0a0c12", strength=0.85)
+light("area", at=(0.0, -1.8, 3.2), look=(0.0, 0.3, 1.0), color="#ffc074", power=1250, size=(2.0, 1.8))
+light("area", at=(-3.0, -1.2, 2.2), look=(0.0, 0.3, 1.0), color="#ff7028", power=680, size=(1.6, 1.6))
+light("area", at=(2.8, -1.5, 2.0), look=(0.0, 0.3, 1.0), color="#d4e6ff", power=420, size=(1.6, 1.6))
+
+_cam_at = keys(t, [(0.0000, (0.0000, -4.7000, 1.6200)), (1.7625, (0.0000, -4.2200, 1.6400), "out"), (3.9167, (0.0000, -4.1800, 1.6400))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.4000, 1.4800)), (1.7625, (0.0000, 0.4000, 1.5000), "out"), (3.9167, (0.0000, 0.4000, 1.5000))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 44.5000), (1.7625, 41.2000, "out"), (3.9167, 41.0000)], ease="smooth")
+_hh_x = (0.0280 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0238 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (((0.1100 * (1.0 - clamp((t - 1.7233) / 0.3000, 0, 1)) * sin((t - 1.7233) * 37.0 + 0.0)) if (t >= 1.7233 and t <= 2.0233) else 0)), _cam_at[1] + (((0.0495 * (1.0 - clamp((t - 1.7233) / 0.3000, 0, 1)) * sin((t - 1.7233) * 29.0 + 1.3)) if (t >= 1.7233 and t <= 2.0233) else 0)), _cam_at[2] + _hh_z + (((0.1100 * (1.0 - clamp((t - 1.7233) / 0.3000, 0, 1)) * sin((t - 1.7233) * 43.0 + 2.7)) if (t >= 1.7233 and t <= 2.0233) else 0))), (_cam_lk[0] + _hh_x * 0.45 + (((0.1100 * (1.0 - clamp((t - 1.7233) / 0.3000, 0, 1)) * sin((t - 1.7233) * 37.0 + 0.0)) if (t >= 1.7233 and t <= 2.0233) else 0)) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (((0.1100 * (1.0 - clamp((t - 1.7233) / 0.3000, 0, 1)) * sin((t - 1.7233) * 43.0 + 2.7)) if (t >= 1.7233 and t <= 2.0233) else 0)) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=94, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.22)

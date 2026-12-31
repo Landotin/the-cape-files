@@ -1,0 +1,9 @@
+# Bob v1.3.3 — DOOMSTADT RESERVE Latverian Yart Pen (Hero Interactive Prop!)
+# Sleek brushed gunmetal barrel + emerald resin oil window + gold band + glowing emerald LED tip!
+# Oriented upright along +Z (origin at grip center), watertight WT=ok!
+
+yart_body = cyl(0.011, 0.115, z0=-0.055, segs=24) | bevel(all, 0.002, segs=2) | mat("yart_metal", color="#2d343b", roughness=0.86)
+yart_band = cyl(0.0118, 0.012, z0=-0.006, segs=24) | mat("yart_gold", color="#b89038", roughness=0.82)
+yart_oil  = cyl(0.0102, 0.042, z0=0.058, segs=24) | mat("yart_emerald_oil", color="#1ea85a", emissive="#25e076", emission=0.65, roughness=0.45)
+yart_tip  = cyl(0.0085, 0.022, z0=0.098, segs=24) | bevel(all, 0.0025, segs=2) | mat("yart_mouth", color="#1a1f24", roughness=0.88)
+yart_led  = cyl(0.0108, 0.010, z0=-0.064, segs=24) | mat("yart_led_glow", color="#1ef078", emissive="#34ff8a", emission=1.20, roughness=0.40)

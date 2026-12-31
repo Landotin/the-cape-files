@@ -1,0 +1,2 @@
+# Bob v1.3.3 — Movable Giant Red INTERCOM Button Cap (origin at center bottom so Blender animates Z-press cleanly!)
+red_cap = box(0.24, 0.18, 0.075, z0=0.0) | bevel(all, 0.018, segs=3) | mat("btn_red", color="#ef2b2d", emissive="#ff2428", emission=1.6, roughness=0.22)

@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "title": "What If Doctor Doom Hit the Latverian Yart Before Doomsday?",
+    "slug": "doom-latverian-yart",
+    "script_mode": "C",
+    "target_duration_sec": 83.5,
+    "renderer_target": "rover-blender-bob",
+    "audio_direction": "Zero BGM. Deadpan documentary Narrator (Charon/Orus, calm dry poise) paired with brisk sitcom-paced cast lines (Doom metallic helmet reverb, Doombot light robotic filter, Reed Baxter comms bandpass). Preserve every pause_after gap for silent physical-comedy shots and diegetic foley."
+  },
+  "speakers": {
+    "NARRATOR": {
+      "voice_hint": "Charon",
+      "style": "Dry National Geographic deadpan documentary poise; never laughs at or spoils the visual gag.",
+      "fx": "clean_dry_center"
+    },
+    "DOOM": {
+      "voice_hint": "Fenrir",
+      "style": "Grand, pompous Eastern-European-tinged supervillain baritone that gradually gets slower, huskier, and deeply confused.",
+      "fx": "helmet_metallic_reverb"
+    },
+    "DOOMBOT_01": {
+      "voice_hint": "Orus",
+      "style": "Indignant metallic mirror of Doom; crisp staccato delivery turning blissfully confused.",
+      "fx": "robotic_vocoder_light"
+    },
+    "REED": {
+      "voice_hint": "Puck",
+      "style": "Exhausted smartest-man-alive deadpan; crisp incredulous sitcom timing.",
+      "fx": "comms_radio_bandpass"
+    }
+  },
+  "lines": [
+    {
+      "id": "L01",
+      "shot_id": "S01",
+      "speaker": "NARRATOR",
+      "text": "What if Doctor Doom hit the Latverian yart before Doomsday?",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L02",
+      "shot_id": "S02",
+      "speaker": "NARRATOR",
+      "text": "Five minutes earlier, Victor found a confiscated Latverian reserve pen.",
+      "pause_after": 1.5
+    },
+    {
+      "id": "L03",
+      "shot_id": "S04",
+      "speaker": "NARRATOR",
+      "text": "One problem. Doom welded an iron mask to his face.",
+      "pause_after": 5.9
+    },
+    {
+      "id": "L04",
+      "shot_id": "S08",
+      "speaker": "DOOM",
+      "text": "Richards could never build this.",
+      "pause_after": 0.3
+    },
+    {
+      "id": "L05",
+      "shot_id": "S09",
+      "speaker": "DOOM",
+      "text": "People of Earth, kneel before—",
+      "pause_after": 0.2
+    },
+    {
+      "id": "L06",
+      "shot_id": "S10",
+      "speaker": "DOOM",
+      "text": "Wait. Did I misspell Richards?",
+      "pause_after": 1.5
+    },
+    {
+      "id": "L07",
+      "shot_id": "S12",
+      "speaker": "NARRATOR",
+      "text": "Leaning in, his iron elbow crushed the Doombot neural link.",
+      "pause_after": 6.8
+    },
+    {
+      "id": "L08",
+      "shot_id": "S17",
+      "speaker": "DOOMBOT_01",
+      "text": "Hey! Why are you wearing my cloak?",
+      "pause_after": 0.2
+    },
+    {
+      "id": "L09",
+      "shot_id": "S18",
+      "speaker": "DOOM",
+      "text": "Silence, metal fool. I am Doom.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "L10",
+      "shot_id": "S19",
+      "speaker": "DOOMBOT_01",
+      "text": "Wait. Then who am I?",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L11",
+      "shot_id": "S20",
+      "speaker": "NARRATOR",
+      "text": "Because Doombots mirror Victor's brainwaves, the whole army got fried.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L12",
+      "shot_id": "S21",
+      "speaker": "DOOM",
+      "text": "Stop staring at my shoes.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L13",
+      "shot_id": "S22",
+      "speaker": "DOOM",
+      "text": "Enough. Doom erases Richards from history.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "L14",
+      "shot_id": "S23",
+      "speaker": "NARRATOR",
+      "text": "So Victor shoved his top bot onto the Time Platform.",
+      "pause_after": 3.2
+    },
+    {
+      "id": "L15",
+      "shot_id": "S26",
+      "speaker": "DOOMBOT_01",
+      "text": "FOOL— Wait, what?",
+      "pause_after": 0.15
+    },
+    {
+      "id": "L16",
+      "shot_id": "S27",
+      "speaker": "DOOMBOT_01",
+      "text": "FOOL— Stop looping me!",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L17",
+      "shot_id": "S28",
+      "speaker": "NARRATOR",
+      "text": "Leaving him looping, Victor dialed the Baxter Building.",
+      "pause_after": 1.4
+    },
+    {
+      "id": "L18",
+      "shot_id": "S30",
+      "speaker": "REED",
+      "text": "Victor, whatever you're planning, stop right now.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "L19",
+      "shot_id": "S31",
+      "speaker": "DOOM",
+      "text": "Behold your true destroyer, Richards.",
+      "pause_after": 1.9
+    },
+    {
+      "id": "L20",
+      "shot_id": "S33",
+      "speaker": "REED",
+      "text": "Wait... Tony? Is that you?",
+      "pause_after": 2.0
+    },
+    {
+      "id": "L21",
+      "shot_id": "S35",
+      "speaker": "DOOM",
+      "text": "Wrong universe. Hang up.",
+      "pause_after": 2.2
+    },
+    {
+      "id": "L22",
+      "shot_id": "S37",
+      "speaker": "DOOMBOT_01",
+      "text": "No, I am Doom! Pass the pen!",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L23",
+      "shot_id": "S38",
+      "speaker": "NARRATOR",
+      "text": "With three seconds left, Victor could cancel Doomsday.",
+      "pause_after": 7.6
+    },
+    {
+      "id": "L24",
+      "shot_id": "S43",
+      "speaker": "NARRATOR",
+      "text": "Victor had accidentally built Battleworld.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "L25",
+      "shot_id": "S44",
+      "speaker": "DOOM",
+      "text": "Doom meant to do that.",
+      "pause_after": 0.4
+    }
+  ]
+}

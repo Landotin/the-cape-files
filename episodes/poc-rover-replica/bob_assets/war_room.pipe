@@ -1,0 +1,103 @@
+# Bob v1.3.3 — Museum-Grade Rover Explains Mid-Century Office / War Room (Loop 4 Master!)
+# Spatial Breakthrough for PURE PLANAR 2.5D Puppet Rigging:
+#   - Agent stands RIGHT behind the desk at Y = +0.20 (close natural executive stance — NOT 34cm back!)
+#   - Intercom sits cleanly on desk at Y = +0.11 -> ONLY 9cm in front of torso -> ZERO 72-deg arm foreshortening!
+#   - Framed Walnut Map sits cleanly at Y = +0.78 (58cm behind Agent -> exact Rover diorama cast-shadow gap!)
+#   - Smooth 32-segment circular C-loop hollow ceramic mug handle (ZERO blocky 90-deg Minecraft handle!)
+#   - Richer deep dark-walnut map frame (#7a4622) + inner mitered dark fillet lip (#522d14) matching study_4!
+#   - Luminous vintage emerald banker's lamp with glowing warm underside diffuser + brass pull-chain!
+
+# 1. Warm hardwood floor, taupe-cream plaster back wall (Y = +0.90) & stepped dark-walnut upper crown molding!
+floor_wood = box(6.0, 5.0, 0.14, z0=-0.14) | mat("floor_wood", color="#805639", roughness=0.95)
+back_wall = box(6.0, 0.20, 3.6, z0=0.0) | move(0, 1.00, 0) | mat("wall_plaster", color="#c4af94", roughness=0.98)
+
+crown_upper = box(5.4, 0.14, 0.085, z0=2.34) | bevel(all, 0.012, segs=2) | move(0, 0.84, 0) | mat("crown_wood1", color="#5c3318", roughness=0.90)
+crown_lower = box(5.4, 0.10, 0.045, z0=2.295) | bevel(all, 0.008, segs=2) | move(0, 0.86, 0) | mat("crown_wood2", color="#704020", roughness=0.90)
+
+# 2. Classic 3D Recessed Dark-Walnut Wainscoting Panels + Molded Chair Rail (closes light-leak cleanly under map frame!)
+wain_back = box(5.4, 0.06, 1.08, z0=0.0) | move(0, 0.87, 0) | mat("wain_dark", color="#4a2814", roughness=0.92)
+wain_rail_top = box(5.4, 0.11, 0.055, z0=1.045) | bevel(all, 0.010, segs=2) | move(0, 0.83, 0) | mat("wain_trim", color="#704020", roughness=0.90)
+wain_rail_mid = box(5.4, 0.08, 0.055, z0=0.990) | move(0, 0.84, 0) | mat("wain_trim2", color="#5c3318", roughness=0.90)
+
+stile_0 = box(0.08, 0.07, 0.96, z0=0.0) | move(-1.05, 0.84, 0) | mat("wain_stile", color="#61371c", roughness=0.90)
+stile_1 = box(0.08, 0.07, 0.96, z0=0.0) | move(-0.63, 0.84, 0) | mat("wain_stile1", color="#61371c", roughness=0.90)
+stile_2 = box(0.08, 0.07, 0.96, z0=0.0) | move(-0.21, 0.84, 0) | mat("wain_stile2", color="#61371c", roughness=0.90)
+stile_3 = box(0.08, 0.07, 0.96, z0=0.0) | move( 0.21, 0.84, 0) | mat("wain_stile3", color="#61371c", roughness=0.90)
+stile_4 = box(0.08, 0.07, 0.96, z0=0.0) | move( 0.63, 0.84, 0) | mat("wain_stile4", color="#61371c", roughness=0.90)
+stile_5 = box(0.08, 0.07, 0.96, z0=0.0) | move( 1.05, 0.84, 0) | mat("wain_stile5", color="#61371c", roughness=0.90)
+
+wp_1 = box(0.28, 0.035, 0.64, z0=0.18) | bevel(all, 0.012, segs=2) | move(-0.84, 0.845, 0) | mat("wain_in1", color="#562f17", roughness=0.92)
+wp_2 = box(0.28, 0.035, 0.64, z0=0.18) | bevel(all, 0.012, segs=2) | move(-0.42, 0.845, 0) | mat("wain_in2", color="#562f17", roughness=0.92)
+wp_3 = box(0.28, 0.035, 0.64, z0=0.18) | bevel(all, 0.012, segs=2) | move( 0.00, 0.845, 0) | mat("wain_in3", color="#562f17", roughness=0.92)
+wp_4 = box(0.28, 0.035, 0.64, z0=0.18) | bevel(all, 0.012, segs=2) | move( 0.42, 0.845, 0) | mat("wain_in4", color="#562f17", roughness=0.92)
+wp_5 = box(0.28, 0.035, 0.64, z0=0.18) | bevel(all, 0.012, segs=2) | move( 0.84, 0.845, 0) | mat("wain_in5", color="#562f17", roughness=0.92)
+
+# 3. Right-Edge Molded Dark-Walnut Office Doorway (study_4!)
+door_jamb = box(0.11, 0.14, 2.75, z0=0.0) | bevel(all, 0.012, segs=2) | move(0.64, 0.83, 0) | mat("door_jamb", color="#6d3e1f", roughness=0.90)
+door_slab = box(0.85, 0.08, 2.70, z0=0.0) | move(1.08, 0.86, 0) | mat("door_slab", color="#5c3318", roughness=0.92)
+door_mold_u = box(0.56, 0.04, 0.82, z0=1.35) | bevel(all, 0.012, segs=2) | move(1.02, 0.81, 0) | mat("door_mold", color="#4d2912", roughness=0.92)
+
+# 4. HERO RICH DARK-WALNUT BEVELED FRAMED MAP BOARD + INNER FILLET LIP (Y = +0.81, map canvas at Y = +0.812!)
+map_back = box(1.08, 0.055, 1.12, z0=1.10) | move(-0.02, 0.86, 0) | mat("map_backing", color="#4a2a14", roughness=0.92)
+map_frame_t = box(1.12, 0.095, 0.068, z0=2.17) | bevel(all, 0.010, segs=2) | move(-0.02, 0.815, 0) | mat("map_wood_t", color="#7d4822", roughness=0.88)
+map_frame_b = box(1.12, 0.095, 0.068, z0=1.08) | bevel(all, 0.010, segs=2) | move(-0.02, 0.815, 0) | mat("map_wood_b", color="#7d4822", roughness=0.88)
+map_frame_l = box(0.068, 0.095, 1.16, z0=1.08) | bevel(all, 0.010, segs=2) | move(-0.55, 0.815, 0) | mat("map_wood_l", color="#7d4822", roughness=0.88)
+map_frame_r = box(0.068, 0.095, 1.16, z0=1.08) | bevel(all, 0.010, segs=2) | move( 0.51, 0.815, 0) | mat("map_wood_r", color="#7d4822", roughness=0.88)
+# Recessed dark-walnut inner molding fillet framing the vintage chart!
+fillet_t = box(1.00, 0.030, 0.016, z0=2.156) | move(-0.02, 0.806, 0) | mat("map_fil_t", color="#522d14", roughness=0.90)
+fillet_b = box(1.00, 0.030, 0.016, z0=1.146) | move(-0.02, 0.806, 0) | mat("map_fil_b", color="#522d14", roughness=0.90)
+fillet_l = box(0.016, 0.030, 1.026, z0=1.146) | move(-0.512, 0.806, 0) | mat("map_fil_l", color="#522d14", roughness=0.90)
+fillet_r = box(0.016, 0.030, 1.026, z0=1.146) | move( 0.472, 0.806, 0) | mat("map_fil_r", color="#522d14", roughness=0.90)
+
+pin_tack_1 = cyl(0.012, 0.018, segs=18) | rot(90, 0, 0) | move( 0.30, 0.798, 1.98) | mat("red_pin_1", color="#c93030", roughness=0.70)
+pin_tack_2 = cyl(0.011, 0.016, segs=18) | rot(90, 0, 0) | move(-0.34, 0.798, 1.88) | mat("red_pin_2", color="#cfa03c", roughness=0.70)
+
+# 5. EXECUTIVE WALNUT DESK (Drawer tucked cleanly lower -> ZERO brass handle tangent at bottom of 9:16 frame!)
+desk_body = box(1.80, 0.56, 0.80, z0=0.0) | move(0.0, -0.12, 0) | mat("desk_walnut", color="#613820", roughness=0.90)
+desk_drawer = box(0.76, 0.03, 0.16, z0=0.44) | bevel(all, 0.008, segs=2) | move(0.0, -0.40, 0) | mat("desk_drw", color="#522d18", roughness=0.90)
+drawer_pull = box(0.16, 0.028, 0.024, z0=0.51) | bevel(all, 0.006, segs=2) | move(0.0, -0.42, 0) | mat("brass_pull", color="#c4963c", roughness=0.50)
+desk_top = box(1.94, 0.64, 0.062, z0=0.80) | bevel(all, 0.014, segs=2) | move(0.0, -0.12, 0) | mat("desk_top_w", color="#7d4a2b", roughness=0.88)
+
+desk_blotter = box(0.86, 0.44, 0.010, z0=0.862) | bevel(all, 0.004, segs=2) | move(0.0, -0.12, 0) | mat("blotter_grn", color="#2c4b3c", roughness=0.95)
+blotter_trim_l = box(0.042, 0.445, 0.013, z0=0.862) | move(-0.415, -0.12, 0) | mat("blotter_br_l", color="#7e5c24", roughness=0.92)
+blotter_trim_r = box(0.042, 0.445, 0.013, z0=0.862) | move( 0.415, -0.12, 0) | mat("blotter_br_r", color="#8c6729", roughness=0.92)
+
+# 6. LUMINOUS VINTAGE EMERALD BANKER'S LAMP ON DESK FAR-LEFT (True Rover matte satin brass -> ZERO neon white stem blowout or fireflies!)
+lamp_base = cyl(0.080, 0.026, z0=0.862, segs=24) | move(-0.45, 0.02, 0) | mat("lamp_brass_b", color="#9c752b", roughness=0.92)
+lamp_ring = cyl(0.058, 0.016, z0=0.885, segs=24) | move(-0.45, 0.02, 0) | mat("lamp_brass_r", color="#ad8436", roughness=0.90)
+lamp_stem = cyl(0.013, 0.27, z0=0.895, segs=16) | move(-0.45, 0.02, 0) | mat("lamp_brass_s", color="#9c752b", roughness=0.92)
+lamp_arm = box(0.065, 0.022, 0.022, z0=1.14) | move(-0.42, 0.02, 0) | mat("lamp_brass_a", color="#9c752b", roughness=0.92)
+lamp_shade = box(0.24, 0.125, 0.082) | bevel(all, 0.024, segs=3) | rot(0, -14, -18) | move(-0.40, 0.01, 1.158) | mat("lamp_emerald_glass", color="#186036", emissive="#258a4b", emission=0.46, roughness=0.60)
+lamp_chain = cyl(0.003, 0.085, z0=0.0, segs=10) | move(-0.38, 0.01, 1.032) | mat("lamp_ch", color="#b8903e", roughness=0.86)
+lamp_acorn = cyl(0.008, 0.016, z0=0.0, segs=14) | bevel(all, 0.004, segs=2) | move(-0.38, 0.01, 1.020) | mat("lamp_ac", color="#b8903e", roughness=0.86)
+
+# 7. RETRO MID-CENTURY BAKELITE & BRASS INTERCOM CONSOLE (X = -0.195, Y = +0.065 -> balanced clear of lamp & ideal arm reach!)
+ic_base = box(0.22, 0.175, 0.052, z0=0.872) | bevel(all, 0.010, segs=3) | move(-0.195, 0.065, 0) | mat("ic_bakelite", color="#272d36", roughness=0.78)
+ic_top_wedge = box(0.20, 0.135, 0.024, z0=0.918) | bevel(all, 0.008, segs=2) | move(-0.195, 0.075, 0) | mat("ic_bakelite2", color="#323945", roughness=0.78)
+sp_1 = box(0.058, 0.008, 0.007, z0=0.938) | move(-0.258, 0.042, 0) | mat("ic_grille1", color="#c49a47", roughness=0.55)
+sp_2 = box(0.058, 0.008, 0.007, z0=0.938) | move(-0.258, 0.064, 0) | mat("ic_grille2", color="#c49a47", roughness=0.55)
+sp_3 = box(0.058, 0.008, 0.007, z0=0.938) | move(-0.258, 0.086, 0) | mat("ic_grille3", color="#c49a47", roughness=0.55)
+sp_4 = box(0.058, 0.008, 0.007, z0=0.938) | move(-0.258, 0.108, 0) | mat("ic_grille4", color="#c49a47", roughness=0.55)
+# Recessed brass circular bezel around crimson dome button (center at X = -0.155, Y = +0.068!)
+ic_bezel = cyl(0.055, 0.018, z0=0.932, segs=28) | move(-0.155, 0.068, 0) | mat("ic_brass_bez", color="#c4963f", roughness=0.50)
+ic_toggle = cyl(0.0055, 0.022, z0=0.0, segs=12) | rot(18, 0, 0) | move(-0.258, 0.125, 0.938) | mat("ic_tog", color="#d4ae5c", roughness=0.45)
+ic_jewel_rim = cyl(0.013, 0.012, z0=0.936, segs=16) | move(-0.265, 0.016, 0) | mat("ic_jrim", color="#c4963f", roughness=0.50)
+
+# 8. STACKED TOP-SECRET DOSSIERS + FOUNTAIN PEN + SMOOTH CURVED C-HANDLE CERAMIC COFFEE MUG!
+folder_1 = box(0.24, 0.19, 0.016, z0=0.865) | rot(0, 0, -10) | move(0.29, -0.02, 0) | mat("manila_1", color="#e0be76", roughness=0.95)
+folder_tab1 = box(0.075, 0.030, 0.015, z0=0.865) | rot(0, 0, -10) | move(0.20, 0.075, 0) | mat("manila_tab1", color="#d4ae62", roughness=0.95)
+folder_page = box(0.21, 0.16, 0.008, z0=0.880) | rot(0, 0, -3) | move(0.285, -0.015, 0) | mat("manila_pg", color="#f5f0e2", roughness=0.95)
+folder_2 = box(0.24, 0.19, 0.016, z0=0.888) | rot(0, 0,  6) | move(0.305, 0.00, 0) | mat("manila_2", color="#ebd08e", roughness=0.95)
+folder_tab2 = box(0.075, 0.030, 0.015, z0=0.888) | rot(0, 0,  6) | move(0.365, 0.095, 0) | mat("manila_tab2", color="#dec07a", roughness=0.95)
+folder_seal = box(0.095, 0.032, 0.003, z0=0.904) | rot(0, 0,  6) | move(0.285, -0.035, 0) | mat("manila_red", color="#a83232", roughness=0.92)
+pen_barrel = cyl(0.0055, 0.135, segs=14) | rot(90, 0, 32) | move(0.28, -0.05, 0.910) | mat("pen_blk", color="#1c2026", roughness=0.65)
+pen_band   = cyl(0.0063, 0.016, segs=14) | rot(90, 0, 32) | move(0.28, -0.05, 0.910) | mat("pen_gold", color="#cca048", roughness=0.45)
+
+# REAL SMOOTH 32-SEG CURVED CIRCULAR C-LOOP HANDLE CERAMIC COFFEE MUG (ZERO blocky 90-deg handle!)
+mug_body = (cyl(0.041, 0.092, z0=0.865, segs=32) | cut(cyl(0.035, 0.078, z0=0.882, segs=28))) | move(0.255, -0.22, 0) | mat("mug_cream", color="#ebe1cb", roughness=0.85)
+mug_coffee = cyl(0.0345, 0.012, z0=0.934, segs=28) | move(0.255, -0.22, 0) | mat("mug_coffee", color="#382114", roughness=0.42)
+# Silky smooth circular hollow C-ring handle (cut concentric inner cylinder from outer cylinder -> smooth curves!)
+mug_hdl = ((cyl(0.028, 0.013, segs=32) | bevel(all, 0.0025, segs=2)) | cut(cyl(0.017, 0.026, segs=28))) | rot(90, 0, 0) | move(0.296, -0.22, 0.912) | mat("mug_hdl", color="#ebe1cb", roughness=0.85)
+
+# Sleek walnut desk nameplate block centered on front blotter lip (X = +0.02, Y = -0.275)
+np_block = box(0.24, 0.054, 0.052, z0=0.872) | bevel(all, 0.008, segs=2) | move(0.02, -0.275, 0) | mat("np_walnut", color="#5e361c", roughness=0.88)

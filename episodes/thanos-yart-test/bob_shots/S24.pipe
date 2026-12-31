@@ -1,0 +1,37 @@
+# Auto-generated Pure Bob v1.3.3 script for S24 (BG) — set=vormir_cliff
+
+# --- Jagged Obsidian Vormir Cliff Ledge Overlooking Glowing Violet Eclipse Chasm ---
+cliff_ledge = box(3.6, 3.2, 1.6, z0=-1.6) | bevel(all, 0.14, segs=2) | move(-1.1, 0.6, 0.0) | mat("v_cliff", color="#222530", color2="#151722", shader="noise", scale=1.4, roughness=0.82, dirt=0.45)
+cliff_jags = join([
+    icosphere(1.0, 1) | scale(0.95, 0.72, 0.55) | flat() | move(-1.9, -0.5, -0.15),
+    icosphere(1.0, 1) | scale(0.82, 0.65, 0.45) | flat() | move(0.35, 1.2, -0.20),
+    icosphere(1.0, 1) | scale(0.65, 0.55, 0.35) | flat() | move(-0.2, -0.4, -0.18),
+]) | mat("v_jag", color="#2a2d3a", roughness=0.88)
+
+# Twin iconic weathered Vormir stone altar monolith pillars
+vormir_pillars = join([
+    box(0.62, 0.62, 4.8, z0=0.0) | bevel(vertical, 0.10, segs=2) | rot(0, -10, 12) | move(-2.05, 1.85, -0.1),
+    box(0.58, 0.58, 4.4, z0=0.0) | bevel(vertical, 0.10, segs=2) | rot(0, 8, -14) | move(0.35, 2.35, -0.1),
+]) | mat("v_pil", color="#252836", color2="#191b26", shader="noise", scale=1.3, roughness=0.78, wear=0.35)
+
+# Glowing violet chasm mist floor far below + cosmic ringed eclipse overhead!
+chasm_glow = box(28.0, 26.0, 0.2, z0=-4.6) | move(0, 6.0, 0) | mat("v_mist", color="#682eb0", emissive="#5822a4", emission=2.2)
+eclipse_core = sphere(1.45, segs=32) | move(0.8, 16.5, 4.4) | mat("v_ec", color="#0c0814", roughness=0.95)
+eclipse_ring = torus(1.56, 0.08, segs=48) | rot(86, 8, 0) | move(0.8, 16.2, 4.4) | mat("v_er", color="#f2c4ff", emissive="#d068ff", emission=5.8)
+
+# Falling pale cosmic ash flakes
+ash_pts = [(-1.2 + sin(t * 2 + i) * 0.4, 1.2 + i * 0.4, 3.2 - ((t * 0.6 + i * 0.45) % 3.4)) for i in range(7)]
+ash_flakes = sphere(0.022, at=ash_pts) | mat("v_ash", color="#e8dcff", emissive="#c4a6ff", emission=4.2)
+
+world(top="#0d0820", horizon="#3c1b5c", bottom="#220e3c", strength=1.12, glow="#8638d8", glow_height=0.22)
+light("area", at=(-3.2, -1.8, 3.8), look=(-0.6, 0.4, 1.0), color="#c89eff", power=1200, size=(2.2, 2.0))
+light("area", at=(3.0, 0.6, 2.4), look=(0.4, 0.4, 0.6), color="#ff9e68", power=720, size=(2.0, 1.8))
+light("area", at=(0.0, -4.2, 2.8), look=(-0.2, 0.4, 1.0), color="#e8dcff", power=340, size=(2.4, 1.6))
+
+_cam_at = keys(t, [(0.0000, (0.1200, -4.4500, 2.2500)), (2.0417, (0.1800, -4.8500, 1.8500))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.3000, 1.2500)), (2.0417, (0.1000, 0.3000, 0.8500))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 44.0000), (2.0417, 46.0000)], ease="smooth")
+_hh_x = (0.0240 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0204 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (0), _cam_at[1] + (0), _cam_at[2] + _hh_z + (0)), (_cam_lk[0] + _hh_x * 0.45 + (0) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (0) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=49, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.22)

@@ -18,6 +18,13 @@ export const VALID_MOUTHS = new Set([
   "shout",
   "wavy_nervous",
   "baby_sleep",
+  "viseme_ah",
+  "viseme_oh",
+  "viseme_ee",
+  "viseme_fv",
+  "viseme_mbp",
+  "viseme_mid",
+  "viseme_shout",
 ]);
 
 export function drawMouth(ctx, opts) {
@@ -227,6 +234,137 @@ export function drawMouth(ctx, opts) {
       ctx.fillStyle = "#D44864";
       ctx.beginPath();
       ctx.ellipse(cx, cy + ry * 0.85, rx * 0.72, ry * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      break;
+    }
+
+    case "viseme_ah": {
+      // Wide expressive open vowel ("A / I / stretched vowels") — lineless South Park cavity + teeth + tongue
+      const h = headW * 0.175;
+      const w = mw * 0.94;
+      ctx.beginPath();
+      ctx.moveTo(cx - w * 0.5, cy - h * 0.28);
+      ctx.quadraticCurveTo(cx, cy - h * 0.12, cx + w * 0.5, cy - h * 0.28);
+      ctx.quadraticCurveTo(cx + w * 0.46, cy + h * 0.86, cx, cy + h * 0.92);
+      ctx.quadraticCurveTo(cx - w * 0.46, cy + h * 0.86, cx - w * 0.5, cy - h * 0.28);
+      ctx.closePath();
+      ctx.fillStyle = "#43141E";
+      ctx.fill();
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = "#F7F5F0";
+      ctx.fillRect(cx - w * 0.52, cy - h * 0.36, w * 1.04, h * 0.44);
+      ctx.fillStyle = "#DF4A68";
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + h * 0.82, w * 0.38, h * 0.38, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      break;
+    }
+
+    case "viseme_oh": {
+      // Rounded tall open vowel ("O / U / Brooo / moooon / fooood")
+      const rx = mw * 0.30;
+      const ry = headW * 0.088;
+      ctx.fillStyle = "#361119";
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + ry * 0.22, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = "#DF4A68";
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + ry * 0.92, rx * 0.72, ry * 0.48, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      break;
+    }
+
+    case "viseme_ee": {
+      // Wide crisp horizontal teeth vowel ("E / S / CH / T / teeen / liiiege")
+      const w = mw * 1.02;
+      const h = headW * 0.095;
+      ctx.fillStyle = "#3E141E";
+      roundRectPath(ctx, cx - w * 0.5, cy - h * 0.36, w, h, h * 0.46);
+      ctx.fill();
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = "#F8F6F1";
+      ctx.fillRect(cx - w * 0.46, cy - h * 0.42, w * 0.92, h * 0.56);
+      ctx.fillStyle = "#E6E2D8";
+      ctx.fillRect(cx - w * 0.42, cy + h * 0.26, w * 0.84, h * 0.34);
+      ctx.restore();
+      break;
+    }
+
+    case "viseme_fv": {
+      // Upper teeth biting lower lip ("F / V / TH / fooood / faaair")
+      const w = mw * 0.84;
+      const h = headW * 0.072;
+      ctx.fillStyle = "#2A1516";
+      roundRectPath(ctx, cx - w * 0.5, cy - h * 0.28, w, h, h * 0.48);
+      ctx.fill();
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = "#F7F5F0";
+      ctx.fillRect(cx - w * 0.42, cy - h * 0.34, w * 0.84, h * 0.64);
+      ctx.restore();
+      break;
+    }
+
+    case "viseme_mbp": {
+      // Pressed closed bilabial ("M / B / P / Maw / Bro")
+      ctx.strokeStyle = "#1E1413";
+      ctx.lineWidth = Math.max(5.5, strokeW * 0.85);
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(cx - mw * 0.42, cy + 2);
+      ctx.quadraticCurveTo(cx, cy - headW * 0.014, cx + mw * 0.42, cy + 2);
+      ctx.stroke();
+      break;
+    }
+
+    case "viseme_mid": {
+      // Transitional medium-open speech oval for unstressed syllables
+      const rx = mw * 0.34;
+      const ry = headW * 0.064;
+      ctx.fillStyle = "#3E131C";
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + ry * 0.16, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = "#F7F5F0";
+      ctx.fillRect(cx - rx, cy - ry * 0.95, rx * 2, ry * 0.68);
+      ctx.fillStyle = "#DF4A68";
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + ry * 0.88, rx * 0.65, ry * 0.48, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      break;
+    }
+
+    case "viseme_shout": {
+      // High-energy shouting / dramatic elongated-vowel mouth
+      const h = headW * 0.21;
+      const w = mw * 1.02;
+      ctx.beginPath();
+      ctx.moveTo(cx - w * 0.50, cy + h * 0.16);
+      ctx.quadraticCurveTo(cx, cy - h * 0.62, cx + w * 0.50, cy + h * 0.16);
+      ctx.quadraticCurveTo(cx + w * 0.44, cy + h * 0.84, cx, cy + h * 0.80);
+      ctx.quadraticCurveTo(cx - w * 0.44, cy + h * 0.84, cx - w * 0.50, cy + h * 0.16);
+      ctx.closePath();
+      ctx.fillStyle = "#380E17";
+      ctx.fill();
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = "#F7F5EE";
+      ctx.fillRect(cx - w * 0.52, cy - h * 0.48, w * 1.04, h * 0.36);
+      ctx.fillRect(cx - w * 0.52, cy + h * 0.52, w * 1.04, h * 0.30);
+      ctx.fillStyle = "#DE4866";
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + h * 0.50, w * 0.36, h * 0.30, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.restore();
       break;

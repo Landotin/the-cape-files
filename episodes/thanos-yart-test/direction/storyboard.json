@@ -1,0 +1,1345 @@
+{
+  "meta": {
+    "title": "What If Thanos Found a Yart?",
+    "slug": "thanos-yart-test",
+    "format": "vertical_slice",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 24,
+    "total_frames": 2064,
+    "target_duration_sec": 86.0,
+    "target_wpm": 160,
+    "audio_master": "assets/audio/thanos_yart_rvc_story.wav",
+    "audio_timeline": "assets/audio/thanos_yart_rvc_story_timeline.json",
+    "central_paradox": "After a thousand years plotting to erase half the universe, one hit of a yart makes Thanos realize he could just double the food instead.",
+    "renderer_target": "southpark-3d-diorama",
+    "caption_safe_zone": "y=72%-88% reserved clear for 1-3 word ALL-CAPS captions (white setup -> gold-yellow punchline)"
+  },
+  "cast": [
+    {
+      "id": "thanos",
+      "display_name": "Thanos",
+      "callout_label": "thanos",
+      "role": "lead",
+      "visual_design": {
+        "height": 2.45,
+        "skinColor": "#8C6AA8",
+        "eyeColor": "#D92626",
+        "hair": { "style": "bald", "color": "#8C6AA8" },
+        "palette_notes": "Towering purple ribbed-chin Titan in gold-trimmed dark navy armor vest, 6-stone golden Infinity Gauntlet on left hand, 2-state eyes (normal blue -> bloodshot red-veined after S01), black cyan-LED yart in right hand, giant Extra Garlic Sauce bottle in S37."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "ebony_maw",
+      "display_name": "Ebony Maw",
+      "callout_label": "ebony maw",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.95,
+        "skinColor": "#A5AAB0",
+        "eyeColor": "#404852",
+        "hair": { "style": "swept_back", "color": "#D4D8DF" },
+        "palette_notes": "Gaunt slate-grey herald with swept silver-white hair streaks, high-collared midnight-navy robe with subtle gold trim, expressive narrow hands."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "tony_stark",
+      "display_name": "Iron Man",
+      "callout_label": "iron man",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.85,
+        "skinColor": "#E3A782",
+        "eyeColor": "#4A3123",
+        "hair": { "style": "short_styled", "color": "#261B16" },
+        "palette_notes": "Mark 50 crimson-and-gold nanotech armor with glowing cyan triangular arc reactor and palm repulsors; helmet retracted to show sharp goatee and deadpan eyebrows."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "thor",
+      "display_name": "Thor",
+      "callout_label": "thor",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.92,
+        "skinColor": "#ECC09E",
+        "eyeColor": "#4CD3FF",
+        "hair": { "style": "short_cropped", "color": "#9E7848" },
+        "palette_notes": "Broad Asgardian warrior with short sandy hair and beard, dark charcoal armor tunic with silver chest discs, flowing crimson cape, crackling Stormbreaker axe in right hand."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "gamora",
+      "display_name": "Gamora",
+      "callout_label": "gamora",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.72,
+        "skinColor": "#4B9B59",
+        "eyeColor": "#3C281E",
+        "hair": { "style": "long_wavy", "color": "#241926" },
+        "palette_notes": "Emerald-green skin, dark hair with magenta tips, silver cheek markings, dark charcoal tactical vest, metallic blade."
+      },
+      "reaction_voice": "Aoede"
+    },
+    {
+      "id": "nebula",
+      "display_name": "Nebula",
+      "callout_label": "nebula",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.74,
+        "skinColor": "#4676B8",
+        "eyeColor": "#1A1E24",
+        "hair": { "style": "bald", "color": "#4676B8" },
+        "palette_notes": "Bald cobalt-blue skin with mechanical panel seams, silver cybernetic left face plate, clunky bolted robot arm, burgundy combat suit."
+      },
+      "reaction_voice": "Aoede"
+    },
+    {
+      "id": "chitauri_minion",
+      "display_name": "Unlucky Minion",
+      "callout_label": "minion",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.65,
+        "skinColor": "#7B826E",
+        "eyeColor": "#E5B84B",
+        "hair": { "style": "bald", "color": "#7B826E" },
+        "palette_notes": "Hunched bronze-plated alien foot soldier wearing thick nerdy glasses and holding a wooden clipboard labeled '2x FOOD?'."
+      },
+      "reaction_voice": "Puck"
+    }
+  ],
+  "sets": [
+    {
+      "id": "sanctuary_ii_bridge",
+      "reuse_builtin": false,
+      "lighting_variants": ["bridge_haze_purple", "bridge_rage_amber"],
+      "architectural_notes": "Multiplane ribbed obsidian warship bridge with baked corner AO, panoramic arched viewport looking out on a layered purple-indigo nebula and drifting asteroids, raised carved stone throne, glowing holographic war-table console, overhead metal cable micro-clutter, practical purple console light pools, and translucent drifting yart smoke haze."
+    },
+    {
+      "id": "titan_ruins",
+      "reuse_builtin": false,
+      "lighting_variants": ["titan_twilight", "titan_confession_warm", "titan_moon_flashback"],
+      "architectural_notes": "Shattered amber-ochre alien surface of Titan under a multi-stop burnt-orange and violet twilight sky, tilted gravity-warped monolith ring arches, distant crashed Q-Ship wreck silhouette, foreground jagged boulders for depth parallax, practical cyan repulsor spill, and drifting warm dust motes."
+    },
+    {
+      "id": "sanctuary_training_pit",
+      "reuse_builtin": false,
+      "lighting_variants": ["pit_sparks", "pit_surgery_cold"],
+      "architectural_notes": "Grimy steel gladiator pit inside Sanctuary II with riveted bulkhead walls and baked AO, foreground iron catwalk railings, hanging chain/cable micro-clutter, combat spark showers, and a swinging practical overhead surgery spotlight."
+    },
+    {
+      "id": "vormir_cliff",
+      "reuse_builtin": false,
+      "lighting_variants": ["vormir_eclipse"],
+      "architectural_notes": "Jagged dark-slate cliff altar overlooking a glowing violet chasm mist (edge-faded), twin weathered stone monolith pillars, cosmic ringed eclipse in the upper twilight sky, and falling pale ash flakes."
+    },
+    {
+      "id": "wakanda_snap_clearing",
+      "reuse_builtin": false,
+      "lighting_variants": ["wakanda_storm_tension", "snap_whiteout_flash", "wakanda_garlic_feast"],
+      "architectural_notes": "Sun-dappled Wakandan forest clearing framed by towering acacia and baobab tree silhouettes, foreground tropical fern parallax, mossy rock outcrop, distant golden Wakandan dome spires on the misty horizon, volumetric sun-shafts; post-Snap variant erupts with layered mountains of shawarma wraps, burgers, pizza boxes, and a glowing giant Extra Garlic Sauce bottle."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "Cold Open",
+      "line_ref": "L01",
+      "est_start": 0.0,
+      "est_end": 2.32,
+      "clause": "What if Thanos found a yart?",
+      "archetype": "character_callout",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Cold-open visual proof on Frame 1: tight vertical portrait of purple Thanos against the glowing nebula bridge window pinching a tiny sleek black yart with a glowing cyan LED tip (propHand: right). At 0.9s he takes a huge rip; at 1.6s (during the 0.75s pause) his eyes snap bloodshot red-veined and a thick smoke cloud plumes past his brow.",
+      "interactive_prop": { "type": "yart_cyan_led", "detail": "Cyan tip flares bright on inhale at 0.9s; thick translucent smoke rings expand upward at 1.6s." },
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "o_small", "hand": "grip", "action": "Raises tiny glowing cyan-tip yart to lips with right hand" },
+            { "at_pct": 0.68, "expression": "happy_closed", "mouth": "smug", "hand": "hold", "action": "Eyes snap bloodshot red-veined as huge smoke plume billows out" }
+          ]
+        }
+      ],
+      "callout": { "text": "thanos", "trigger_word": "Thanos", "placement": "upper_left", "arrow_target": "thanos" },
+      "audio_cue": "whoosh inhale + soft crackle at 0.90s, low_boom red-eye snap at 1.60s"
+    },
+    {
+      "id": "S02",
+      "chapter": "Cold Open",
+      "line_ref": "L02",
+      "est_start": 2.32,
+      "est_end": 4.35,
+      "clause": "Within seconds, the Mad Titan",
+      "archetype": "establishing_diorama",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Pull back to wide 9:16 establishing diorama of Sanctuary II's vaulted obsidian bridge: swirling violet nebula through the tall window behind, foreground holographic war-table railing for parallax, and Thanos slouched completely sideways over his stone throne with one booted leg draped over the armrest blowing lazy smoke rings.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "o_small", "hand": "hold", "action": "Slouches sideways on throne exhaling a lazy smoke ring" },
+            { "at_pct": 0.6, "expression": "happy", "mouth": "smile", "hand": "open", "action": "Watches smoke ring float toward the arched ceiling" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "subtle room tone + faint smoke whoosh"
+    },
+    {
+      "id": "S03",
+      "chapter": "Cold Open",
+      "line_ref": "L02",
+      "est_start": 4.35,
+      "est_end": 6.75,
+      "clause": "had completely lost interest in balancing the universe.",
+      "archetype": "diegetic_explainer",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "insert_prop",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Crisp angled insert over the glowing magenta holographic war-table: a holographic '50% WIPE' balance scale tilts and flickers out as Thanos's golden Gauntlet finger lazily flicks it away, replacing it with a glowing holographic burger icon.",
+      "interactive_prop": { "type": "holo_balance_scale", "detail": "Scale tips and shatters into cyan pixels at 55% as a glowing burger hologram pops in." },
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "point", "action": "Reaches golden Gauntlet finger lazily toward the glowing balance scale" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "smug", "hand": "wave", "action": "Swats the balance hologram away without looking" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "pop + shimmer as balance scale flips into burger icon"
+    },
+    {
+      "id": "S04",
+      "chapter": "Cold Open",
+      "line_ref": "L03",
+      "est_start": 6.75,
+      "est_end": 8.85,
+      "clause": "For the first time in a thousand years,",
+      "archetype": "contrast_cut",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Mock-heroic low-angle silhouette of Thanos leaning forward on his throne against the cosmic viewport, resting his ribbed purple chin on his golden Infinity Gauntlet in an overly dramatic 'The Thinker' pose while yart smoke curls past his cheek.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "beard_pinch", "action": "Leans forward into dramatic 'Thinker' pose with Gauntlet under chin" },
+            { "at_pct": 0.6, "expression": "curious", "mouth": "o_small", "hand": "beard_pinch", "action": "Squints red eyes slowly as a stoner epiphany loads" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "subtle low_boom mock-epic swell"
+    },
+    {
+      "id": "S05",
+      "chapter": "Cold Open",
+      "line_ref": "L03",
+      "est_start": 8.85,
+      "est_end": 11.09,
+      "clause": "Thanos actually thought about his own plan.",
+      "archetype": "tight_dof_portrait",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Snap tight portrait on Thanos's bloodshot eyes staring at the glowing reflection of a '50% GONE' pie-chart; one massive purple eyebrow shoots up and a tiny glowing cyan lightbulb icon pops beside his ear as the realization hits.",
+      "interactive_prop": { "type": "epiphany_bulb", "detail": "Glowing cyan lightbulb pops beside Thanos's ear at 65% of shot." },
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "beard_pinch", "action": "Squints hard at the glowing plan reflection" },
+            { "at_pct": 0.65, "expression": "shock", "mouth": "o_small", "hand": "point", "action": "Eyes widen and eyebrow climbs as the realization clicks" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "checkmark_ding lightbulb click at 10.20s"
+    },
+    {
+      "id": "S06",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L04",
+      "est_start": 11.09,
+      "est_end": 12.93,
+      "clause": "Maw... quick question.",
+      "archetype": "ots_reverse",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "over_the_shoulder",
+      "camera_move": "gentle_pan",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder reverse past Thanos's broad purple-armored left shoulder and smoking cyan-tip yart in the foreground, framing gaunt grey Ebony Maw standing stiffly beside the midground console railing; Maw snaps to attention.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "hold", "action": "Turns head slightly toward Maw with smoking yart raised" },
+            { "at_pct": 0.55, "expression": "curious", "mouth": "o_small", "hand": "point", "action": "Gestures casually at Maw with two fingers" }
+          ]
+        },
+        {
+          "id": "ebony_maw",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "neutral", "mouth": "neutral", "hand": "hip", "action": "Stands formally by bridge railing staring at data console" },
+            { "at_pct": 0.5, "expression": "curious", "mouth": "o_small", "hand": "open", "action": "Snaps head toward Thanos in polite readiness" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean dialogue, subtle console hum"
+    },
+    {
+      "id": "S07",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L05",
+      "est_start": 12.93,
+      "est_end": 14.3,
+      "clause": "Anything, my liege.",
+      "archetype": "character_callout",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Crisp medium shot of Ebony Maw bowing formally with steepled long fingers against the ribbed obsidian wall and backlit violet nebula glass. Lowercase 'ebony maw' callout with curved pointer arrow pops cleanly on screen.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "ebony_maw",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smile", "hand": "cup_palm", "action": "Performs a deep, ultra-formal herald bow" },
+            { "at_pct": 0.55, "expression": "neutral", "mouth": "smile", "hand": "open", "action": "Rises gracefully with polite expectant gaze" }
+          ]
+        }
+      ],
+      "callout": { "text": "ebony maw", "trigger_word": "Anything", "placement": "upper_right", "arrow_target": "ebony_maw" },
+      "audio_cue": "pop on callout reveal"
+    },
+    {
+      "id": "S08",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L06",
+      "est_start": 14.3,
+      "est_end": 16.4,
+      "clause": "If the stones can do anything...",
+      "archetype": "establishing_diorama",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Low-angle shot of Thanos holding up his left hand so all six Infinity Stones pulse brightly in the golden Gauntlet, while his right hand casually waves the tiny glowing cyan yart for emphasis.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "open", "action": "Raises six-stone Gauntlet up toward camera light" },
+            { "at_pct": 0.55, "expression": "curious", "mouth": "o_small", "hand": "point", "action": "Wiggles Gauntlet fingers casually while gesturing with yart" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "shimmer as all six gems pulse"
+    },
+    {
+      "id": "S09",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L06",
+      "est_start": 16.4,
+      "est_end": 18.45,
+      "clause": "why am I deleting half the universe",
+      "archetype": "diegetic_explainer",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "insert_prop",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Diegetic holographic war-table explainer: a crisp glowing diagram shows a row of cute mini-planets where half instantly crumble into ash under a flashing red 'X' and animated red error circle labeled '50% GONE?!'.",
+      "interactive_prop": { "type": "formula_sheet", "detail": "Half of holographic mini-planets crumble into ash puffs; animated red error circle draws around '50% GONE?!'." },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "scribble red-circle sound + soft whoosh"
+    },
+    {
+      "id": "S10",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L06",
+      "est_start": 18.45,
+      "est_end": 20.6,
+      "clause": "instead of just doubling the food?",
+      "archetype": "diegetic_explainer",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hologram snaps to a bright emerald-green '2X FOOD' diagram: a single glowing burger, pizza slice, and shawarma wrap pop-multiply x2 -> x4 -> x8 into a joyful glowing pyramid crowned with a big green checkmark.",
+      "interactive_prop": { "type": "formula_sheet", "detail": "Holographic burger/pizza/shawarma pop-duplicate into glowing pyramid with green checkmark at 60%." },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "triple pop cascade + checkmark_ding"
+    },
+    {
+      "id": "S11",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L07",
+      "est_start": 20.6,
+      "est_end": 22.65,
+      "clause": "Honestly, sire,",
+      "archetype": "tight_dof_portrait",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight DOF on Ebony Maw completely dropping his formal herald act on his audible [sigh]: shoulders slump three inches, eyes half-close in exhausted corporate-assistant relief as he pinches the bridge of his nose.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "ebony_maw",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "frown", "hand": "beard_pinch", "action": "Exhales long defeated sigh and pinches nose bridge" },
+            { "at_pct": 0.6, "expression": "annoyed", "mouth": "neutral", "hand": "open", "action": "Looks straight at Thanos with raw deadpan honesty" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "baked RVC [sigh] leads shot — zero competing SFX"
+    },
+    {
+      "id": "S12",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L07",
+      "est_start": 22.65,
+      "est_end": 24.68,
+      "clause": "I've been wondering that for ten years.",
+      "archetype": "ots_reverse",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Medium two-shot across the glowing '2X FOOD' hologram table: Maw gestures exasperatedly with both open palms at the food pyramid while Thanos freezes mid-exhale on the left, smoke curling out of his open mouth as betrayal dawns on his face.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "ebony_maw",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "frown", "hand": "open", "action": "Gestures exasperatedly at the glowing 2x food hologram" },
+            { "at_pct": 0.6, "expression": "bored", "mouth": "neutral", "hand": "hip", "action": "Drops arms flat to sides in ten-year exhaustion" }
+          ]
+        },
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "o_small", "hand": "hold", "action": "Freezes mid-exhale staring wide-eyed at Maw" },
+            { "at_pct": 0.65, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Brows slam downward into comic disbelief" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "subtle tension silence before shout"
+    },
+    {
+      "id": "S13",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L08",
+      "est_start": 24.68,
+      "est_end": 26.53,
+      "clause": "And you didn't say anything?!",
+      "archetype": "contrast_cut",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_rage_amber",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Sudden fiery amber-red lighting snap + camera impact shake! Thanos lunges toweringly forward over the holographic table, bloodshot eyes blazing, roaring down at Maw while still hilariously clutching the tiny cyan-LED yart in his clenched fist.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Slams Gauntlet onto console railing shouting at Maw" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "shout", "hand": "point", "action": "Jabs finger accusingly while tiny yart glows in other hand" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "door_slam console pound + low_boom on RAGE line"
+    },
+    {
+      "id": "S14",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L09",
+      "est_start": 26.53,
+      "est_end": 28.1,
+      "clause": "You threw a moon",
+      "archetype": "contrast_cut",
+      "set": "titan_ruins",
+      "lighting": "titan_moon_flashback",
+      "framing": "wide_establishing",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Instant visual flashback cutaway! On dusty rocky ground, a tiny bespectacled Chitauri minion politely raises one finger holding a wooden clipboard ('2X FOOD?') — and a colossal craggy moon drops straight from the top of the 9:16 frame, flattening him in a huge comic dust plume!",
+      "interactive_prop": { "type": "sign_slam", "detail": "Colossal craggy moon drops from y=+120% onto minion at 45%, exploding into stylized comic dust rings." },
+      "actors": [
+        {
+          "id": "chitauri_minion",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "smile", "hand": "point", "action": "Raises polite finger while holding '2X FOOD?' clipboard" },
+            { "at_pct": 0.4, "expression": "scared", "mouth": "shock_o", "hand": "panic", "action": "Looks straight up in terror as giant moon shadow swallows him" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh drop + explosion impact + faint minion yelp reaction"
+    },
+    {
+      "id": "S15",
+      "chapter": "Scene 1 — Sanctuary II",
+      "line_ref": "L09",
+      "est_start": 28.1,
+      "est_end": 29.65,
+      "clause": "at the last guy who asked.",
+      "archetype": "tight_dof_portrait",
+      "set": "sanctuary_ii_bridge",
+      "lighting": "bridge_haze_purple",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hard cut back to Sanctuary II: completely deadpan close-up on Ebony Maw blinking once with flat half-lidded eyes and a subtle eyebrow lift through the 0.65s comedic pause — zero fear, pure vindication.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "ebony_maw",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "neutral", "hand": "hip", "action": "Stares flatly at Thanos without flinching" },
+            { "at_pct": 0.65, "expression": "bored", "mouth": "smug", "hand": "hip", "action": "Slow deadpan blink holding the 0.65s punchline silence" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "intentional 0.65s deadpan silence hold"
+    },
+    {
+      "id": "S16",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L10",
+      "est_start": 29.65,
+      "est_end": 32.55,
+      "clause": "By the time he reached Titan, the Avengers were ready for a war.",
+      "archetype": "establishing_diorama",
+      "set": "titan_ruins",
+      "lighting": "titan_twilight",
+      "framing": "wide_establishing",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Warm amber-orange color snap to Titan! Vertical crane rise past foreground jagged rubble silhouettes, revealing tilted stone monolith arches and a crashed Q-Ship hulk under a bruised twilight sky as Iron Man drops into a heroic armored combat stance, cyan repulsors blazing.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "tony_stark",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "gritted", "hand": "fist", "action": "Lands in heavy armored three-point stance kicking up ochre dust" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "frown", "hand": "open", "action": "Raises both glowing cyan repulsor palms locked onto target" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "low_boom armored landing + shimmer repulsor charge"
+    },
+    {
+      "id": "S17",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L10",
+      "est_start": 32.55,
+      "est_end": 35.68,
+      "clause": "Unfortunately, Thanos was having an existential crisis.",
+      "archetype": "contrast_cut",
+      "set": "titan_ruins",
+      "lighting": "titan_confession_warm",
+      "framing": "high_angle_dread",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hilarious visual contrast! High angle looking down at giant Thanos hunched miserably on a flat Titan boulder like an oversized guy on a therapy couch, chin propped on his Gauntlet hand, bloodshot eyes staring vacantly at the dirt while a thin smoke trail rises from his dangling yart.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "frown", "hand": "beard_pinch", "action": "Sits hunched over on boulder staring blankly at the dust" },
+            { "at_pct": 0.6, "expression": "worried", "mouth": "sad_deep", "hand": "hold", "action": "Drops shoulders further with tiny wisp of smoke curling from yart" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "subtle desert wind (campfire_wind low gain)"
+    },
+    {
+      "id": "S18",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L11",
+      "est_start": 35.68,
+      "est_end": 37.6,
+      "clause": "Alright, Grimace,",
+      "archetype": "character_callout",
+      "set": "titan_ruins",
+      "lighting": "titan_twilight",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Heroic low angle on Tony Stark in gleaming crimson-and-gold Mark 50 armor (faceplate retracted for full eyebrow/goatee comedy), aiming one glowing cyan repulsor palm directly at Thanos. Lowercase 'iron man' callout pops cleanly above his left shoulder.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "tony_stark",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smug", "hand": "point", "action": "Aims bright cyan repulsor palm with cocky eyebrow smirk" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "grin_teeth", "hand": "open", "action": "Tilts chin sarcastically delivering the 'Grimace' jab" }
+          ]
+        }
+      ],
+      "callout": { "text": "iron man", "trigger_word": "Alright", "placement": "upper_left", "arrow_target": "tony_stark" },
+      "audio_cue": "pop on callout + subtle Puck scoff reaction"
+    },
+    {
+      "id": "S19",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L11",
+      "est_start": 37.6,
+      "est_end": 39.54,
+      "clause": "hand over the stones before this gets ugly.",
+      "archetype": "ots_reverse",
+      "set": "titan_ruins",
+      "lighting": "titan_twilight",
+      "framing": "over_the_shoulder",
+      "camera_move": "gentle_pan",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder past Tony's gleaming red-gold shoulder and glowing cyan repulsor beam in foreground looking toward slouched Thanos sitting quietly on his rock, blinking his watery red eyes with zero combat readiness.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "tony_stark",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "gritted", "hand": "open", "action": "Holds glowing repulsor locked forward in foreground" },
+            { "at_pct": 0.6, "expression": "stern", "mouth": "frown", "hand": "open", "action": "Steps half-inch forward expecting a fight" }
+          ]
+        },
+        {
+          "id": "thanos",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "neutral", "hand": "hold", "action": "Slumps unbothered on boulder with glowing yart" },
+            { "at_pct": 0.6, "expression": "worried", "mouth": "o_small", "hand": "open", "action": "Slowly lifts bloodshot gaze up at Tony" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "steady repulsor hum fading slightly"
+    },
+    {
+      "id": "S20",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L12",
+      "est_start": 39.54,
+      "est_end": 42.55,
+      "clause": "Wait, hold on. Do you think I'm a bad dad?",
+      "archetype": "tight_dof_portrait",
+      "set": "titan_ruins",
+      "lighting": "titan_confession_warm",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Intimate warm-lit close-up on Thanos raising one polite 'pause' palm, exhaling a heavy sad [sigh] of yart smoke, then looking up with genuinely vulnerable, watery bloodshot puppy eyes as he asks the bad-dad question.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "o_small", "hand": "open", "action": "Holds up Gauntlet palm in a gentle 'timeout' gesture" },
+            { "at_pct": 0.55, "expression": "sad", "mouth": "sad_deep", "hand": "cup_palm", "action": "Brows tilt upward into heartbreaking bloodshot puppy eyes" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean RVC [sigh] — zero SFX to let vulnerability land"
+    },
+    {
+      "id": "S21",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L13",
+      "est_start": 42.55,
+      "est_end": 43.9,
+      "clause": "What?",
+      "archetype": "contrast_cut",
+      "set": "titan_ruins",
+      "lighting": "titan_twilight",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Sitcom L-cut snap onto Tony right as 'bad dad?' lands! His cyan repulsor glow flickers out, his fighting arm slowly droops out of frame, and he blinks twice in total stunned confusion before deadpanning 'What?'.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "tony_stark",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "o_small", "hand": "open", "action": "Repulsor light shuts off as jaw drops in baffled silence" },
+            { "at_pct": 0.5, "expression": "curious", "mouth": "wavy_nervous", "hand": "hip", "action": "Squints one eyebrow delivering flat 'What?'" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "lever_clunk power-down click as repulsor shuts off"
+    },
+    {
+      "id": "S22",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L14",
+      "est_start": 43.9,
+      "est_end": 45.75,
+      "clause": "I mean, I made my daughters fight each other,",
+      "archetype": "triptych",
+      "set": "sanctuary_training_pit",
+      "lighting": "pit_sparks",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Bad-Dad Flashback Triptych (1/3)! Inside the grimy metallic gladiator ring, emerald-green Gamora and cobalt-blue Nebula clash blades mid-air throwing orange sparks while giant Thanos watches from the upper iron catwalk holding a clipboard like a toxic sports dad.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "gamora",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "gritted", "hand": "grip", "action": "Lunges forward swinging blade toward Nebula" },
+            { "at_pct": 0.55, "expression": "stern", "mouth": "gritted", "hand": "grip", "action": "Locks blades as bright sparks burst between them" }
+          ]
+        },
+        {
+          "id": "nebula",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "grip", "action": "Parries Gamora's blade furiously" },
+            { "at_pct": 0.55, "expression": "annoyed", "mouth": "gritted", "hand": "fist", "action": "Skids backward across grated floor sparks" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh + metallic blade spark clank"
+    },
+    {
+      "id": "S23",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L14",
+      "est_start": 45.75,
+      "est_end": 48.05,
+      "clause": "replaced one's parts with metal,",
+      "archetype": "triptych",
+      "set": "sanctuary_training_pit",
+      "lighting": "pit_surgery_cold",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Bad-Dad Flashback Triptych (2/3)! Under a stark swinging overhead spotlight, Nebula sits furious with arms crossed as a giant cartoon wrench ratchets a clunky silver robot arm and glowing blue cybernetic eye-plate onto her head.",
+      "interactive_prop": { "type": "wrench_upgrade", "detail": "Giant chrome wrench ratchets silver metal plate onto Nebula's cheek with metallic clunk + sparks at 50%." },
+      "actors": [
+        {
+          "id": "nebula",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "frown", "hand": "hip", "action": "Glares sideways under cold surgical spotlight" },
+            { "at_pct": 0.5, "expression": "angry", "mouth": "gritted", "hand": "fist", "action": "Winces furiously as silver cybernetic arm bolts on" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "lever_clunk wrench ratchet at 46.85s"
+    },
+    {
+      "id": "S24",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L14",
+      "est_start": 48.05,
+      "est_end": 51.36,
+      "clause": "and threw the favorite one off a cliff.",
+      "archetype": "triptych",
+      "set": "vormir_cliff",
+      "lighting": "vormir_eclipse",
+      "framing": "high_angle_dread",
+      "camera_move": "crane_drop",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Bad-Dad Flashback Triptych (3/3)! High-angle crane drop over Vormir's jagged twilight cliff edge beneath a violet ringed eclipse: Thanos awkwardly tosses green-skinned Gamora over the ledge into the glowing mist valley below (she tumbles waving indignantly) as he dabs one dramatic single tear.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "frown", "hand": "open", "action": "Awkwardly yeets Gamora over cliff edge" },
+            { "at_pct": 0.6, "expression": "sad", "mouth": "sad_deep", "hand": "beard_pinch", "action": "Dabs a single oversized cartoon tear off his purple cheek" }
+          ]
+        },
+        {
+          "id": "gamora",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "shout", "hand": "panic", "action": "Flails arms dropping past the cliff rock edge" },
+            { "at_pct": 0.65, "expression": "angry", "mouth": "shout", "hand": "panic", "action": "Shrinks downward into the glowing violet chasm mist" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "whoosh cliff fall + faint Aoede startled gasp reaction"
+    },
+    {
+      "id": "S25",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L15",
+      "est_start": 51.36,
+      "est_end": 53.55,
+      "clause": "Yeah, buddy, that's...",
+      "archetype": "ots_reverse",
+      "set": "titan_ruins",
+      "lighting": "titan_twilight",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Snap back to Titan ruins! Tony has completely abandoned battle stance, leaning back with crossed armored arms, cracking an incredulous [chuckle] like he can't believe he's doing free therapy mid-apocalypse.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "tony_stark",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "open_happy", "hand": "hip", "action": "Cracks incredulous laugh leaning back in his armor" },
+            { "at_pct": 0.55, "expression": "smug", "mouth": "smug", "hand": "wave", "action": "Waves hand dismissively as if summarizing a slam-dunk trial" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "baked RVC [chuckle] carries beat"
+    },
+    {
+      "id": "S26",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L15",
+      "est_start": 53.55,
+      "est_end": 55.8,
+      "clause": "that's pretty open and shut.",
+      "archetype": "ots_reverse",
+      "set": "titan_ruins",
+      "lighting": "titan_twilight",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder past Thanos's slumped purple shoulder in foreground onto Tony counting the three felonies on his red-gold fingers and clapping both hands shut with a crisp courtroom-verdict motion.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "frown", "hand": "hold", "action": "Hunches lower listening to Tony's verdict" },
+            { "at_pct": 0.6, "expression": "sad", "mouth": "sad_deep", "hand": "hold", "action": "Slight defeated head droop in foreground" }
+          ]
+        },
+        {
+          "id": "tony_stark",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smile", "hand": "point", "action": "Ticks off three charges on armored fingers" },
+            { "at_pct": 0.6, "expression": "bored", "mouth": "smug", "hand": "fist", "action": "Snaps hand shut in 'case closed' gesture" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean crisp dialogue"
+    },
+    {
+      "id": "S27",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L16",
+      "est_start": 55.8,
+      "est_end": 58.18,
+      "clause": "Man... I need a therapist.",
+      "archetype": "tight_dof_portrait",
+      "set": "titan_ruins",
+      "lighting": "titan_confession_warm",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_pull_out",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight warm close-up on Thanos letting out his deep [groan] and burying his massive purple forehead into both hands, tiny glowing cyan yart dangling pitifully from two fingers in total defeated stoner remorse.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "sad_deep", "hand": "panic", "action": "Buries huge purple forehead in palms on heavy groan" },
+            { "at_pct": 0.6, "expression": "worried", "mouth": "frown", "hand": "hold", "action": "Peeks miserably through fingers with glowing yart dangling" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "baked RVC [groan] carries beat"
+    },
+    {
+      "id": "S28",
+      "chapter": "Scene 2 — Titan",
+      "line_ref": "L17",
+      "est_start": 58.18,
+      "est_end": 61.23,
+      "clause": "You need a lawyer and a time machine.",
+      "archetype": "contrast_cut",
+      "set": "titan_ruins",
+      "lighting": "titan_twilight",
+      "framing": "medium_two_shot",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Crisp punch-in two-shot: Tony fires two deadpan armored finger-guns at Thanos and holds a completely stone-faced stare through the 0.60s silence beat while Thanos quietly sneaks one tiny coping puff off his yart in the left corner.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "tony_stark",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "cold", "mouth": "smug", "hand": "point", "action": "Fires deadpan double finger-guns at Thanos" },
+            { "at_pct": 0.65, "expression": "bored", "mouth": "neutral", "hand": "hip", "action": "Holds stone-cold unimpressed stare through 0.60s pause" }
+          ]
+        },
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "sad", "mouth": "frown", "hand": "hold", "action": "Winces quietly at the roast" },
+            { "at_pct": 0.7, "expression": "sad", "mouth": "o_small", "hand": "grip", "action": "Takes one tiny miserable coping puff off the yart" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "intentional 0.60s deadpan punchline hold + tiny yart puff"
+    },
+    {
+      "id": "S29",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L18",
+      "est_start": 61.23,
+      "est_end": 63.65,
+      "clause": "With all six Infinity Stones finally in place,",
+      "archetype": "establishing_diorama",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_storm_tension",
+      "framing": "wide_establishing",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Lush emerald-and-gold color snap to Wakanda! Vertical crane rise through foreground tropical fern parallax and towering acacia silhouettes: Thanos stands center-clearing as rainbow cosmic energy ribbons surge up his Gauntlet arm — while his right hand still casually holds the glowing cyan yart.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "smile", "hand": "open", "action": "Absorbs rainbow stone surge calmly while holding yart in right hand" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "open", "action": "Rolls shoulders casually as six gems ignite bright" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "shimmer six-stone power surge + subtle low_boom"
+    },
+    {
+      "id": "S30",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L18",
+      "est_start": 63.65,
+      "est_end": 66.27,
+      "clause": "Thanos raised his hand to snap.",
+      "archetype": "prop_slam",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_storm_tension",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Iconic vertical close-up insert of the massive golden Infinity Gauntlet lifting into sun-shafts above the Wakandan canopy, all six gems flaring like stars as golden thumb and middle finger lock into the classic Snap pinch.",
+      "interactive_prop": { "type": "infinity_gauntlet_snap", "detail": "All six colored gems pulse radially; thumb and middle finger pinch together at 70%." },
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "open", "action": "Lifts golden Infinity Gauntlet high into sunbeam" },
+            { "at_pct": 0.65, "expression": "smug", "mouth": "smug", "hand": "grip", "action": "Pinches thumb and middle finger in iconic Snap pose" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "rising shimmer hum building tension"
+    },
+    {
+      "id": "S31",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L19",
+      "est_start": 66.27,
+      "est_end": 69.16,
+      "clause": "I told you, you would die for that!",
+      "archetype": "character_callout",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_storm_tension",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Explosive hero entrance! Electric cyan lightning arcs crash down through the trees as Thor drops into frame in swirling crimson cape, glowing thunder eyes blazing, swinging crackling Stormbreaker overhead with camera trauma shake! Lowercase 'thor' callout pops above the axe.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thor",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "grip", "action": "Crashes down into clearing roaring with Stormbreaker raised high" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "shout", "hand": "grip", "action": "Lunges forward through crackling blue lightning arcs" }
+          ]
+        }
+      ],
+      "callout": { "text": "thor", "trigger_word": "told", "placement": "upper_right", "arrow_target": "thor" },
+      "audio_cue": "explosion thunderclap + pop on callout"
+    },
+    {
+      "id": "S32",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L20",
+      "est_start": 69.16,
+      "est_end": 71.15,
+      "clause": "Bro, relax.",
+      "archetype": "ots_reverse",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_storm_tension",
+      "framing": "over_the_shoulder",
+      "camera_move": "gentle_pan",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder past Thor's crackling Stormbreaker blade in the foreground onto completely chill, bloodshot-eyed Thanos waving one lazy 'easy bro' hand while coughing out a puff of smoke on his [cough].",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thor",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "gritted", "hand": "grip", "action": "Holds glowing Stormbreaker poised to strike in foreground" },
+            { "at_pct": 0.65, "expression": "curious", "mouth": "frown", "hand": "grip", "action": "Hesitates half-beat at Thanos's totally non-hostile vibe" }
+          ]
+        },
+        {
+          "id": "thanos",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "o_small", "hand": "wave", "action": "Waves casual 'chill bro' hand while coughing out smoke puff" },
+            { "at_pct": 0.6, "expression": "happy", "mouth": "smile", "hand": "open", "action": "Shrugs calmly with relaxed bloodshot eyes" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "baked RVC [cough] + subtle lightning fizzle"
+    },
+    {
+      "id": "S33",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L20",
+      "est_start": 71.15,
+      "est_end": 72.55,
+      "clause": "I'm literally fixing",
+      "archetype": "tight_dof_portrait",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_storm_tension",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight DOF portrait of Thanos flashing a friendly, spaced-out stoner grin as he lifts the golden Gauntlet casually beside his ear like he's pressing 'Order Now' on a delivery app.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy", "mouth": "smile", "hand": "open", "action": "Flashes chill reassuring grin at Thor" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "grip", "action": "Brings golden Gauntlet fingers smoothly up beside cheek" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "clean dialogue, ambient wind drops to zero"
+    },
+    {
+      "id": "S34",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L20",
+      "est_start": 72.55,
+      "est_end": 74.77,
+      "clause": "the food thing right now.",
+      "archetype": "prop_slam",
+      "set": "wakanda_snap_clearing",
+      "lighting": "snap_whiteout_flash",
+      "framing": "insert_prop",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "THE SNAP! Close insert on the golden Gauntlet snapping cleanly right at 73.12s ('right now.') — blinding white cosmic flash fills the frame, followed by 1.65 SECONDS OF COMPLETE DEAD SILENCE as golden sparkle motes slowly rain across the clearing.",
+      "interactive_prop": { "type": "infinity_snap_flash", "detail": "Gauntlet snaps at 73.12s -> blinding whiteout flash -> 1.65s silent golden sparkle fallout until 74.77s." },
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smile", "hand": "grip", "action": "Aligns Gauntlet fingers cleanly" },
+            { "at_pct": 0.26, "expression": "happy_closed", "mouth": "smug", "hand": "open", "action": "SNAPS fingers cleanly triggering full-frame white cosmic flash" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "crisp metallic Snap (lever_clunk + shimmer) at 73.12s -> 1.65s DEAD SILENCE HOLD (73.12-74.77s)"
+    },
+    {
+      "id": "S35",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L21",
+      "est_start": 74.77,
+      "est_end": 76.35,
+      "clause": "Wait... did you just",
+      "archetype": "contrast_cut",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_garlic_feast",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Thor's fierce blue lightning eyes instantly switch off into wide amazed pupils! Warm golden light washes across his face as Stormbreaker lowers slowly and his jaw drops open on his audible [gasp].",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thor",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "o_small", "hand": "grip", "action": "Thunder glow shuts off instantly as eyes widen" },
+            { "at_pct": 0.55, "expression": "shocked", "mouth": "shock_o", "hand": "open", "action": "Gasps aloud staring off-screen in pure awe" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "baked RVC [gasp] breaks the 1.65s silence!"
+    },
+    {
+      "id": "S36",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L21",
+      "est_start": 76.35,
+      "est_end": 78.15,
+      "clause": "double all the food in the universe?",
+      "archetype": "prop_slam",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_garlic_feast",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Glorious wide payoff reveal! The entire sunlit Wakandan clearing is now stacked with towering, steaming mountains of shawarma wraps, double cheeseburgers, pepperoni pizza boxes, and golden roast drumsticks popping into place with tiny sparkle dust clouds around Thanos and Thor!",
+      "interactive_prop": { "type": "food_feast_mountain", "detail": "Layered mounds of shawarma, burgers, pizza boxes, and drumsticks pop-bounce across the clearing." },
+      "actors": [
+        {
+          "id": "thor",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shocked", "mouth": "shock_o", "hand": "open", "action": "Spins gaze across towering mountains of steaming food" },
+            { "at_pct": 0.6, "expression": "happy", "mouth": "open_happy", "hand": "wave", "action": "Drops Stormbreaker beside a pizza stack in pure joy" }
+          ]
+        },
+        {
+          "id": "thanos",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "smile", "hand": "hip", "action": "Stands proudly beside shawarma mountain" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "open", "action": "Gestures proudly at the cosmic buffet" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "rapid pop cascade + joyous shimmer + faint background cheer"
+    },
+    {
+      "id": "S37",
+      "chapter": "Scene 3 — Wakanda Climax",
+      "line_ref": "L22",
+      "est_start": 78.15,
+      "est_end": 81.6,
+      "clause": "Yeah. Extra garlic sauce too.",
+      "archetype": "prop_slam",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_garlic_feast",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Thanos exhales a blissful [sigh] of yart smoke and proudly hoists a giant glowing squeeze-bottle labeled 'EXTRA GARLIC SAUCE' (propHand: right) with heavenly golden sunbeams bursting behind it, giving one triumphant squeeze onto a huge shawarma wrap at 65%!",
+      "interactive_prop": { "type": "garlic_sauce_bottle", "detail": "Glowing giant 'EXTRA GARLIC SAUCE' squeeze bottle lifts with sunbeams; generous white sauce drizzle arcs onto shawarma at 65%." },
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "smile", "hand": "grip", "action": "Exhales blissful sigh and hoists glowing giant Extra Garlic Sauce bottle" },
+            { "at_pct": 0.65, "expression": "smug", "mouth": "grin_teeth", "hand": "grip", "action": "Gives proud celebratory squirt of garlic sauce onto giant shawarma" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "angelic shimmer on bottle raise + squishy pop on garlic sauce squirt"
+    },
+    {
+      "id": "S38",
+      "chapter": "Outro",
+      "line_ref": "L23",
+      "est_start": 81.6,
+      "est_end": 84.6,
+      "clause": "Turns out, being way too high actually saved half the universe.",
+      "archetype": "establishing_diorama",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_garlic_feast",
+      "framing": "wide_establishing",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Wholesome golden-hour diorama crane-up: bloodshot-eyed Thanos and Thor sit shoulder-to-shoulder on a mossy log amid the cosmic feast (Stormbreaker leaned harmlessly against an acacia tree), happily munching massive garlic-sauce shawarmas as Wakanda's distant golden spires glow on the horizon.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thanos",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy_closed", "mouth": "smile", "hand": "grip", "action": "Munching giant shawarma peacefully on mossy log" },
+            { "at_pct": 0.6, "expression": "happy", "mouth": "open_happy", "hand": "wave", "action": "Clinks shawarma casually toward Thor" }
+          ]
+        },
+        {
+          "id": "thor",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "happy", "mouth": "open_happy", "hand": "grip", "action": "Takes gigantic heroic bite out of shawarma wrap" },
+            { "at_pct": 0.6, "expression": "happy_closed", "mouth": "smile", "hand": "grip", "action": "Nods in deep culinary appreciation" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "warm golden ambient shimmer + checkmark_ding"
+    },
+    {
+      "id": "S39",
+      "chapter": "Outro",
+      "line_ref": "L24",
+      "est_start": 84.6,
+      "est_end": 86.0,
+      "clause": "Honestly? Fair enough.",
+      "archetype": "tight_dof_portrait",
+      "set": "wakanda_snap_clearing",
+      "lighting": "wakanda_garlic_feast",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hard-cut button punch-in on Thor mid-chew with a tiny dab of white garlic sauce on his beard — he raises his half-eaten shawarma in a respectful approving nod right into the crisp Frame-2064 ending cutoff!",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "thor",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "smug", "hand": "grip", "action": "Raises eyebrow mid-chew with garlic sauce dab on beard" },
+            { "at_pct": 0.55, "expression": "happy", "mouth": "smile", "hand": "grip", "action": "Gives approving nod and raises shawarma in toast" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "crisp hard cutoff at 86.00s (Frame 2064) for seamless loop replay"
+    }
+  ]
+}

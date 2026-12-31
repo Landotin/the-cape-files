@@ -1,0 +1,31 @@
+# Bob v1.3.3 — Interactive Command Bridge Console Desk (watertight GLB for Blender)
+# Placed in front of character (center at 0, -0.52, 0.0; waist-height tabletop at Z = 0.88).
+
+# Main armored pedestal base
+pedestal = box(1.86, 0.72, 0.82, z0=0.0) | bevel(vertical, 0.10, segs=3) | mat("desk_base", color="#222836", roughness=0.45, metallic=0.40)
+
+# Overhanging beveled desktop slab (Z = 0.82 .. 0.90)
+top_slab = box(2.04, 0.86, 0.08, z0=0.82) | bevel(all, 0.02, segs=2) | mat("desk_top", color="#2c3445", roughness=0.38, metallic=0.45)
+
+# Metallic front bumper trim
+front_trim = box(1.94, 0.06, 0.06, z0=0.83) | bevel(all, 0.012, segs=2) | move(0, -0.43, 0) | mat("desk_trim", color="#4f5c74", roughness=0.30, metallic=0.65)
+
+# Recessed cyan telemetry screen strip on left-back edge of console
+screen_frame = box(0.68, 0.24, 0.04, z0=0.89) | bevel(all, 0.008, segs=2) | move(-0.52, 0.14, 0) | mat("scr_frame", color="#141821", roughness=0.4, metallic=0.5)
+screen_glow = box(0.60, 0.17, 0.015, z0=0.922) | move(-0.52, 0.14, 0) | mat("scr_cyan", color="#42e8ff", emissive="#22d3ee", emission=2.2)
+
+# Blue THRUSTERS button housing + static cap (on left-center, X = -0.52, Y = -0.14)
+blue_bezel = box(0.28, 0.22, 0.045, z0=0.89) | bevel(all, 0.012, segs=2) | move(-0.52, -0.14, 0) | mat("b_bezel", color="#151a24", roughness=0.4, metallic=0.55)
+blue_cap = box(0.21, 0.15, 0.055, z0=0.925) | bevel(all, 0.015, segs=2) | move(-0.52, -0.14, 0) | mat("b_blue", color="#2580f0", emissive="#1d6fe0", emission=1.1, roughness=0.25)
+
+# Giant RED button housing bezel (on right-center, X = -0.12, Y = -0.14 — movable cap exported separately!)
+red_bezel = box(0.32, 0.26, 0.05, z0=0.89) | bevel(all, 0.014, segs=2) | move(-0.12, -0.14, 0) | mat("r_bezel", color="#151a24", roughness=0.4, metallic=0.55)
+hazard_l = box(0.035, 0.24, 0.018, z0=0.935) | move(-0.29, -0.14, 0) | mat("haz_y1", color="#f5b82e", roughness=0.35)
+hazard_r = box(0.035, 0.24, 0.018, z0=0.935) | move(0.05, -0.14, 0) | mat("haz_y2", color="#f5b82e", roughness=0.35)
+
+# Small decorative dial knobs on far right (X = +0.62)
+knob_1 = cyl(0.045, 0.05, z0=0.90, segs=20) | bevel(top, 0.008, segs=2) | move(0.68, 0.16, 0) | mat("knob_m1", color="#68768f", roughness=0.3, metallic=0.7)
+knob_2 = cyl(0.045, 0.05, z0=0.90, segs=20) | bevel(top, 0.008, segs=2) | move(0.80, 0.16, 0) | mat("knob_m2", color="#68768f", roughness=0.3, metallic=0.7)
+
+# Subtle circular landing tray on right-front (X = +0.36, Y = -0.10) where the Yart rests before pickup!
+yart_tray = cyl(0.14, 0.016, z0=0.90, segs=32) | bevel(top, 0.005, segs=2) | move(0.36, -0.10, 0) | mat("tray_m", color="#394356", roughness=0.35, metallic=0.55)

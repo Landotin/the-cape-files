@@ -1,0 +1,158 @@
+# Pure Bob v1.3.3 Path-Traced Wakanda Twilight Cosmic Clearing (BG Plate — Loop 4)
+# - Lowered sun cleanly below distant horizon treeline (KILLS upper-right [255,255,255] glare orb!)
+# - Replaced pointed rocket cones with chamfered/slanted futuristic Wakandan obsidian monolith crowns
+# - Softened vertical amber energy slits (~30% calmer) pushed clear of Thanos's crown & arrow!
+
+w = 1920
+h = 1080
+spp = 64
+bounces = 6
+cam_x = 0.0
+cam_y = -3.95
+cam_z = 1.54
+look_x = 0.0
+look_y = 0.20
+look_z = 1.48
+fov = 36.0
+ap = 0.011
+foc = 4.20
+
+# --- 1. Physical Z-Separated Wakandan Clearing Ground ---
+earth_base = box(40.0, 44.0, 0.26, at=(0, 8.0, -0.17)) | mat("concrete", color="#141e18", color2="#1d2b20", shader="noise", scale=2.2, roughness=0.96, dirt=0.45)
+
+clearing_slab = cyl(5.6, 0.04, z0=-0.04, segs=48, at=(0, 0.6, 0)) | bevel(top_rim, 0.015, segs=2) | mat("concrete", color="#222830", color2="#161b22", shader="noise", scale=1.5, roughness=0.70, wear=0.35, dirt=0.30)
+
+outer_ring = pipe(4.65, 4.30, 0.016, z0=0.0, segs=48, at=(0, 0.6, 0)) | mat("concrete", color="#2b323b", roughness=0.64, wear=0.28)
+inner_ring = pipe(2.45, 2.22, 0.014, z0=0.0, segs=48, at=(0, 0.6, 0)) | mat("concrete", color="#28303a", roughness=0.62, wear=0.25)
+
+vib_ring_cyan = pipe(4.52, 4.45, 0.012, z0=0.016, segs=48, at=(0, 0.6, 0)) | mat("neon", color="#6cf4ff", emissive="#40e0ff", emission=3.2)
+vib_ring_gold = pipe(2.36, 2.31, 0.012, z0=0.014, segs=48, at=(0, 0.6, 0)) | mat("neon", color="#ffe27a", emissive="#ffba3c", emission=2.6)
+
+# --- 2. Undulating Dark Emerald Forest Treeline Hills ---
+def hill(sx, sy, sz, px, py, pz) = icosphere(1.0, 2) | scale(sx, sy, sz) | smooth() | move(px, py, pz)
+
+forest_ridge_near = join([
+    hill(3.2, 2.6, 0.95, -5.0, 2.2, 0.05),
+    hill(3.4, 2.8, 1.05, 5.2, 2.4, 0.08),
+    hill(4.2, 2.5, 1.85, -5.8, 8.2, 0.45),
+    hill(3.8, 2.4, 1.65, -2.6, 9.2, 0.38),
+    hill(4.4, 2.6, 1.55, 0.8, 9.6, 0.30),
+    hill(4.0, 2.5, 1.78, 3.8, 9.0, 0.42),
+    hill(4.5, 2.8, 2.05, 6.8, 8.4, 0.55),
+]) | mat("leaf", color="#173424", color2="#0f221a", shader="noise", scale=1.8, roughness=0.94)
+
+forest_ridge_far = join([
+    hill(5.5, 2.4, 2.60, -8.5, 13.0, 0.65),
+    hill(4.8, 2.2, 2.25, -4.4, 13.5, 0.55),
+    hill(5.2, 2.2, 2.10, -0.4, 13.8, 0.45),
+    hill(4.8, 2.2, 2.35, 3.6, 13.4, 0.55),
+    hill(5.8, 2.4, 2.75, 8.2, 12.8, 0.70),
+]) | mat("leaf", color="#13252a", color2="#1a2436", shader="noise", scale=2.2, roughness=0.95)
+
+def rock_p(sx, sy, sz, rz, px, py, pz) = icosphere(1.0, 1) | scale(sx, sy, sz) | rot(0, 0, rz) | flat() | move(px, py, pz)
+
+rocks = join([
+    rock_p(0.65, 0.48, 0.34, 24, -2.55, 1.45, 0.14),
+    rock_p(0.52, 0.40, 0.28, -32, -2.15, 2.65, 0.10),
+    rock_p(0.70, 0.50, 0.36, 18, 2.65, 1.65, 0.15),
+    rock_p(0.55, 0.42, 0.30, -45, 2.20, 2.85, 0.12),
+]) | mat("concrete", color="#2a3138", color2="#1d2229", shader="noise", scale=1.2, roughness=0.88, dirt=0.4)
+
+# --- 3. Sculpted Wakandan Basalt Monolith Pillars Framing Sides ---
+pillars_cfg = [(-3.05, 3.20, 0.0, 3.95, 18), (3.15, 3.25, 0.0, 4.10, -20), (-5.20, 6.20, 0.1, 4.80, 12), (5.30, 6.40, 0.1, 4.95, -14)]
+
+pillar_shafts = join([
+    box(0.72, 0.72, p[3], z0=0) | bevel(vertical, 0.10, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2])
+    for p in pillars_cfg
+]) | mat("concrete", color="#1e242e", color2="#2b3442", shader="noise", scale=1.4, roughness=0.50, wear=0.35, dirt=0.30)
+
+pillar_bases = join([
+    box(1.04, 1.04, 0.38, z0=0) | bevel(all, 0.05, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2])
+    for p in pillars_cfg
+]) | mat("concrete", color="#262e3a", roughness=0.56, wear=0.28)
+
+pillar_gold = join(
+    [box(0.92, 0.92, 0.22, z0=p[3]) | bevel(all, 0.04, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2]) for p in pillars_cfg] +
+    [box(0.79, 0.79, 0.13, z0=p[3] * 0.32) | bevel(vertical, 0.08, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2]) for p in pillars_cfg] +
+    [box(0.79, 0.79, 0.13, z0=p[3] * 0.72) | bevel(vertical, 0.08, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2]) for p in pillars_cfg]
+) | mat("gold", color="#deb042", roughness=0.24, aniso=0.5, wear=0.22)
+
+pillar_runes = join([
+    box(0.76, 0.76, 0.08, z0=p[3] * 0.52) | bevel(vertical, 0.07, segs=2) | rot(0, 0, p[4]) | move(p[0], p[1], p[2])
+    for p in pillars_cfg
+]) | mat("neon", color="#68f0ff", emissive="#42e4ff", emission=4.0)
+
+# --- 4. Stylized Acacia / Baobab Trees Framing Outer Left & Right ---
+def tree_wood(px, py, pz, s, mx) = join([
+    tube([(0, 0, 0), (mx * 0.18 * s, 0.08 * s, 1.35 * s), (mx * 0.08 * s, -0.05 * s, 2.75 * s), (mx * -0.15 * s, 0.10 * s, 3.65 * s)], [0.28 * s, 0.20 * s, 0.14 * s, 0.09 * s], segs=10),
+    tube([(mx * 0.10 * s, 0.0, 2.45 * s), (mx * -0.95 * s, -0.15 * s, 3.25 * s), (mx * -1.75 * s, -0.10 * s, 3.55 * s)], [0.13 * s, 0.08 * s, 0.05 * s], segs=8),
+    tube([(mx * 0.12 * s, 0.02 * s, 2.55 * s), (mx * 0.90 * s, 0.25 * s, 3.30 * s), (mx * 1.45 * s, 0.20 * s, 3.65 * s)], [0.12 * s, 0.07 * s, 0.04 * s], segs=8),
+]) | smooth() | move(px, py, pz)
+
+def canopy_blob(sx, sy, sz, px, py, pz) = icosphere(1.0, 2) | scale(sx, sy, sz) | smooth() | move(px, py, pz)
+
+trees_wood = join([
+    tree_wood(-4.20, 4.20, 0.0, 1.08, 1.0),
+    tree_wood(4.35, 4.40, 0.0, 1.14, -1.0),
+]) | mat("wood", color="#3a291f", color2="#261a14", shader="noise", scale=2.0, roughness=0.88)
+
+trees_canopy = join([
+    canopy_blob(1.75, 1.22, 0.44, -5.42, 4.12, 3.92),
+    canopy_blob(1.88, 1.30, 0.48, 5.65, 4.30, 4.18),
+    canopy_blob(1.58, 1.16, 0.42, -3.22, 4.36, 4.06),
+    canopy_blob(1.68, 1.24, 0.45, 3.30, 4.58, 4.32),
+    canopy_blob(1.38, 1.00, 0.38, -4.32, 4.25, 4.24),
+    canopy_blob(1.48, 1.08, 0.40, 4.45, 4.46, 4.50),
+]) | mat("leaf", color="#1b3f2b", color2="#295936", shader="noise", scale=1.5, roughness=0.88)
+
+# --- 5. Authentic Stepped Flat-Crown Wakandan Monolith Towers (NO Rocket Cones!) ---
+# Offset cleanly away from Thanos's dome & arrow so the twilight sky stays crisp & calm!
+pylons_cfg = [
+    (-3.35, 19.2, 0.0, 0.88, 5.2, 14),
+    (-1.65, 21.0, 0.0, 1.02, 6.4, -8),
+    (4.15, 19.8, 0.0, 0.90, 4.9, -14),
+    (5.55, 18.6, 0.0, 0.78, 4.4, 12),
+]
+
+# Chamfered hexagonal stepped Wakandan architectural slabs (flat/beveled monolithic crowns!)
+pylon_bodies = join(
+    [box(p[3] * 1.45, p[3] * 1.10, p[4] * 0.56, z0=0) | bevel(vertical, p[3] * 0.24, segs=2) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg] +
+    [box(p[3] * 1.08, p[3] * 0.86, p[4] * 0.34, z0=p[4] * 0.54) | bevel(all, p[3] * 0.14, segs=2) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg] +
+    [box(p[3] * 0.64, p[3] * 0.58, p[4] * 0.14, z0=p[4] * 0.86) | bevel(all, p[3] * 0.08, segs=2) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg]
+) | mat("brushed_steel", color="#222a40", roughness=0.40, aniso=0.45)
+
+pylon_bronze = join(
+    [box(p[3] * 1.52, p[3] * 1.16, p[4] * 0.032, z0=p[4] * 0.53) | bevel(vertical, p[3] * 0.22, segs=2) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg] +
+    [box(p[3] * 1.14, p[3] * 0.92, p[4] * 0.028, z0=p[4] * 0.85) | bevel(vertical, p[3] * 0.14, segs=2) | rot(0, 0, p[5]) | move(p[0], p[1], p[2]) for p in pylons_cfg]
+) | mat("gold", color="#c69838", roughness=0.28, aniso=0.5)
+
+# Calm subtle vertical amber architectural window slits (~30% softer so sky stays atmospheric)
+pylon_slits = join(
+    [box(p[3] * 0.045, p[3] * 1.18, p[4] * 0.24, z0=p[4] * 0.58) | rot(0, 0, p[5]) | move(p[0] - p[3] * 0.16, p[1], p[2]) for p in pylons_cfg] +
+    [box(p[3] * 0.045, p[3] * 1.18, p[4] * 0.24, z0=p[4] * 0.58) | rot(0, 0, p[5]) | move(p[0] + p[3] * 0.16, p[1], p[2]) for p in pylons_cfg]
+) | mat("neon", color="#ffcf6e", emissive="#e89428", emission=1.7)
+
+spark_pts_gold = [(-2.8, 7.6, 2.7), (-1.2, 8.4, 3.1), (0.8, 8.2, 2.9), (2.2, 7.8, 2.5), (-0.4, 8.8, 2.3)]
+sparks_gold = sphere(0.017, at=spark_pts_gold) | mat("neon", color="#ffe89c", emissive="#ffb838", emission=4.8)
+
+# --- 6. Dramatic Wakanda Twilight Sky (Sun Tucked Below Horizon — ZERO Glare Orb!) ---
+world(
+    top="#090e24",
+    horizon="#4a2048",
+    bottom="#121422",
+    strength=1.16,
+    sun=(0.28, 0.96, 0.03),
+    sun_strength=2.2,
+    sun_color="#ff9848",
+    sun_size=2.0,
+    glow="#dc6034",
+    glow_height=0.14,
+)
+
+light("area", at=(4.4, 2.6, 4.2), look=(0.0, 0.4, 1.0), color="#ffc06e", power=1600, size=(2.6, 2.0))
+light("area", at=(-4.4, -1.0, 2.8), look=(-0.6, 0.6, 1.0), color="#68e2ff", power=920, size=(1.8, 1.8))
+light("area", at=(2.4, -2.6, 1.8), look=(0.4, 0.4, 1.1), color="#c878ff", power=380, size=(1.5, 1.5))
+light("area", at=(0.0, -5.0, 3.4), look=(0.0, 0.5, 0.4), color="#ffe0be", power=280, size=(3.0, 1.6))
+
+camera((cam_x, cam_y, cam_z), (look_x, look_y, look_z), fov=fov, aperture=ap, focus=foc)
+render(size=(w, h), spp=spp, bounces=bounces, denoise=true, tonemap="agx", bloom=0.26, round=0.008, exposure=0.10)

@@ -1,0 +1,1821 @@
+{
+  "meta": {
+    "title": "What If Doctor Doom Hit the Latverian Yart Before Doomsday?",
+    "slug": "doom-latverian-yart",
+    "script_mode": "C",
+    "format": "vertical_slice",
+    "target_duration_sec": 83.5,
+    "target_wpm": 118,
+    "central_paradox": "Five minutes before launching Doomsday, Doctor Doom bypasses his airtight iron mask to hit a confiscated Latverian yart—frying his entire neural-linked Doombot army, getting mistaken for Tony Stark by Reed Richards, and accidentally launching Battleworld.",
+    "renderer_target": "rover-blender-bob"
+  },
+  "cast": [
+    {
+      "id": "doom",
+      "display_name": "Doctor Doom",
+      "callout_label": "doctor doom",
+      "role": "lead",
+      "visual_design": {
+        "height": 1.84,
+        "skinColor": "#90969E",
+        "eyeColor": "#F4F8FF",
+        "hair": { "style": "hooded_cloak", "color": "#2B5B34" },
+        "palette_notes": "Forest-green hooded cloak (#2B5B34), gold round shoulder clasps (#D4A63B), brushed gunmetal iron faceplate (#90969E) with horizontal mouth grille and brass chin VENT flap, dark steel tunic and gauntlets. Eye slits switch from sharp white to bloodshot crimson (#E03A3A) after S07."
+      },
+      "reaction_voice": "Fenrir"
+    },
+    {
+      "id": "doombot_01",
+      "display_name": "Doombot-01",
+      "callout_label": "doombot-01",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.80,
+        "skinColor": "#878D96",
+        "eyeColor": "#F7D358",
+        "hair": { "style": "hooded_cloak", "color": "#4A6B46" },
+        "palette_notes": "Oxidized olive-green hooded cloak (#4A6B46), matte iron mask with DB-01 stencil on left pauldron and chest status LED (amber standby -> red synced). Eye slits snap bloodshot crimson after S15."
+      },
+      "reaction_voice": "Orus"
+    },
+    {
+      "id": "reed",
+      "display_name": "Reed Richards",
+      "callout_label": "reed richards",
+      "role": "foil",
+      "visual_design": {
+        "height": 1.82,
+        "skinColor": "#E2AE8A",
+        "eyeColor": "#3D5570",
+        "hair": { "style": "short_temples", "color": "#47352B" },
+        "palette_notes": "Classic blue Fantastic Four suit (#2864B8) with black collar, crisp white chest 4 emblem, warm chestnut hair with iconic silver-white temple streaks."
+      },
+      "reaction_voice": "Puck"
+    },
+    {
+      "id": "doombot_crowd",
+      "display_name": "Doombot Squad",
+      "callout_label": "doombot squad",
+      "role": "crowd",
+      "visual_design": {
+        "height": 1.80,
+        "skinColor": "#828891",
+        "eyeColor": "#E03A3A",
+        "hair": { "style": "hooded_cloak", "color": "#4A6B46" },
+        "palette_notes": "Five matched olive-cloaked Doombots (DB-02 to DB-06) with flickering chest LEDs and iron faceplates."
+      },
+      "reaction_voice": "Orus"
+    }
+  ],
+  "sets": [
+    {
+      "id": "doom_war_room",
+      "reuse_builtin": false,
+      "lighting_variants": ["latveria_warm_map", "war_room_green_haze", "war_room_red_alarm"],
+      "architectural_notes": "Matte Rover-style Castle Doom War Room: dark oak/stone command desk, illuminated Baxter map with yellow crayon sticky note, brass DOOMBOT NEURAL SYNC toggle switch, crimson CALL REED Intercom console, and dual CANCEL DOOMSDAY / LAUNCH BATTLEWORLD switches."
+    },
+    {
+      "id": "doombot_assembly",
+      "reuse_builtin": false,
+      "lighting_variants": ["assembly_amber_standby", "assembly_crimson_synced"],
+      "architectural_notes": "Underground Castle Doom robotics bay with stone arches, conveyor rack holding 5 armed Doombots, and overhead light marquee switching NEURAL LINK: STANDBY -> SYNCED."
+    },
+    {
+      "id": "time_platform_chamber",
+      "reuse_builtin": false,
+      "lighting_variants": ["time_emerald_idle", "time_emerald_surge"],
+      "architectural_notes": "Doctor Doom's canon hexagonal steel Time Platform inlaid with glowing brass rings, analog coordinate dial (1961 / LOOP: 3 SEC), and big emerald ENGAGE dome button."
+    },
+    {
+      "id": "baxter_comms_bridge",
+      "reuse_builtin": false,
+      "lighting_variants": ["baxter_clean_day"],
+      "architectural_notes": "Matte cream-and-blue retro-futuristic Baxter Building comms desk with curved CRT video monitor showing Doom's live call feed and an overturned #1 SMARTEST mug."
+    },
+    {
+      "id": "castle_balcony",
+      "reuse_builtin": false,
+      "lighting_variants": ["doomstadt_twilight", "incursion_crimson_sky"],
+      "architectural_notes": "Gothic stone Castle Doom parapet overlooking miniature Doomstadt spires under twilight clouds that split open as two Earths collide into Battleworld."
+    }
+  ],
+  "loops": [
+    {
+      "id": "LOOP_1",
+      "type": "cold_open_rewind",
+      "open_shot": "S01",
+      "close_shot": "S08",
+      "premise": "Flash-forward bloodshot Doom exhaling green vapor out his iron mask -> rewind 5 minutes -> airtight iron mask obstacle -> brass chin VENT workaround -> first blinker hit."
+    },
+    {
+      "id": "LOOP_2",
+      "type": "canon_power_misuse",
+      "open_shot": "S12",
+      "close_shot": "S21",
+      "premise": "Leaning over misspelled Reed sticky note accidentally crushes DOOMBOT NEURAL SYNC lever -> entire Doombot army gets fried instantly -> Doombot-01 invades War Room insisting he is Doom."
+    },
+    {
+      "id": "LOOP_3",
+      "type": "suspended_callback",
+      "open_shot": "S22",
+      "close_shot": "S37",
+      "premise": "Fried Doom traps Doombot-01 on a misdialed LOOP: 3 SEC Time Platform -> 8-shot B-scene cutaway calling Reed Richards (RDJ Tony face-reveal gag) -> slams back to 6 duplicated fried Doombots fighting over the pen."
+    },
+    {
+      "id": "LOOP_4",
+      "type": "finale_callback",
+      "open_shot": "S02",
+      "close_shot": "S44",
+      "premise": "Opening confiscated DOOMSTADT RESERVE pen and Doomsday countdown return full-circle: squinting Doom hits LAUNCH BATTLEWORLD instead of CANCEL DOOMSDAY, watches two Earths crunch, and claims Doom meant to do that."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "Cold Open Hook",
+      "est_start": 0.0,
+      "est_end": 2.3,
+      "line_id": "L01",
+      "speaker": "NARRATOR",
+      "clause": "What if Doctor Doom hit the Latverian yart before Doomsday?",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Green-tinted cutout vapor billows out of Doom's iron mouth grille as his eye slits pulse bright bloodshot crimson.",
+      "mute_test_5w": "Red-eyed Doom exhales green smoke.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Immediate Scroll-Stopper: 9:16 portrait of Doctor Doom staring deadpan through crimson-veined eye slits while thick emerald cutout smoke curls from his iron grille.",
+      "interactive_prop": {
+        "type": "yart_vapor_mask",
+        "detail": "Layered cutout green-white vapor puffs drift from mask grille",
+        "persistent_state": "doom_fried_flashforward"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "hold", "action": "Holds glowing emerald pen near mask grille" },
+            { "at_pct": 0.55, "expression": "bored", "mouth": "neutral", "hand": "hold", "action": "Slow head tilt as vapor pours out of iron vents" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "pressurized yart_exhale + low_boom cold-open hit"
+    },
+    {
+      "id": "S02",
+      "chapter": "Cold Open Rewind",
+      "est_start": 2.3,
+      "est_end": 4.4,
+      "line_id": "L02",
+      "speaker": "NARRATOR",
+      "clause": "Five minutes earlier, Victor found a confiscated Latverian reserve pen.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Camera whips back in time to sober Doom standing over his War Room desk staring down at a glowing green pen.",
+      "mute_test_5w": "Sober Doom spots glowing green pen.",
+      "diegetic_text": "T-MINUS 05:00",
+      "archetype": "establishing_diorama",
+      "set": "doom_war_room",
+      "lighting": "latveria_warm_map",
+      "framing": "wide_establishing",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "whip_pan",
+      "visual_concept": "Clean warm War Room diorama: wall clock reads T-MINUS 05:00; crisp-eyed Doctor Doom leans over his map table spotting a confiscated emerald pen.",
+      "interactive_prop": {
+        "type": "latverian_yart",
+        "detail": "Emerald vape pen glowing softly atop Doomsday war map",
+        "persistent_state": "pen_discovered_on_desk"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "hip", "action": "Stands regal behind war desk" },
+            { "at_pct": 0.6, "expression": "curious", "mouth": "neutral", "hand": "open", "action": "Reaches gloved hand toward glowing green pen" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "rewind whoosh + subtle War Room clock tick"
+    },
+    {
+      "id": "S03",
+      "chapter": "Cold Open Rewind",
+      "est_start": 4.4,
+      "est_end": 5.9,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Iron gauntlet picks up the metallic emerald pen, tilting its stamped label squarely toward camera.",
+      "mute_test_5w": "Gauntlet lifts DOOMSTADT RESERVE pen.",
+      "diegetic_text": "DOOMSTADT RESERVE",
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "latveria_warm_map",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-screen tactile prop insert: brushed steel fingers turn the sleek emerald pen displaying bold gold diegetic lettering DOOMSTADT RESERVE.",
+      "interactive_prop": {
+        "type": "latverian_yart",
+        "detail": "Gauntlet rotates pen showing gold DOOMSTADT RESERVE engraving",
+        "persistent_state": "pen_in_doom_hand"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "crisp metal_clank grip (zero speech)"
+    },
+    {
+      "id": "S04",
+      "chapter": "Cold Open Rewind",
+      "est_start": 5.9,
+      "est_end": 8.0,
+      "line_id": "L03",
+      "speaker": "NARRATOR",
+      "clause": "One problem. Doom welded an iron mask to his face.",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Doom taps the pen awkwardly against his solid sealed iron mouthplate; it clinks uselessly off steel.",
+      "mute_test_5w": "Pen clinks off sealed iron mask.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "doom_war_room",
+      "lighting": "latveria_warm_map",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Deadpan physical obstacle: Doom raises the green pen to his face, bonks it twice against solid iron, and stares down at it annoyed.",
+      "interactive_prop": {
+        "type": "latverian_yart",
+        "detail": "Pen taps sealed iron faceplate twice with sparkless clink",
+        "persistent_state": "mask_blocks_pen"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "hold", "action": "Brings pen up to iron mouthplate" },
+            { "at_pct": 0.5, "expression": "annoyed", "mouth": "neutral", "hand": "hold", "action": "Bonks pen twice against solid steel mask" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "double metallic tap (metal_clank)"
+    },
+    {
+      "id": "S05",
+      "chapter": "Cold Open Rewind",
+      "est_start": 8.0,
+      "est_end": 9.6,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Gloved thumb flips open a tiny brass latch stamped VENT beneath the iron mouth grille.",
+      "mute_test_5w": "Thumb opens tiny chin VENT flap.",
+      "diegetic_text": "VENT",
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "latveria_warm_map",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Macro close-up on Doom's iron chin: armored thumb pops open a microscopic hinged brass intake flap labeled VENT.",
+      "interactive_prop": {
+        "type": "mask_chin_vent",
+        "detail": "Brass hinge clicks open revealing dark intake slot",
+        "persistent_state": "chin_vent_open"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "tiny mechanical latch click (button_click + metal_clank)"
+    },
+    {
+      "id": "S06",
+      "chapter": "Cold Open Rewind",
+      "est_start": 9.6,
+      "est_end": 11.6,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Doom jams the pen straight into the chin vent and pulls a massive blinker; the emerald indicator LED glows nuclear bright.",
+      "mute_test_5w": "Pen jammed in vent; LED blazes.",
+      "diegetic_text": null,
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight silhouette shot: emerald pen sticking awkwardly out of Doom's iron chin vent while the tip LED swells bright green.",
+      "interactive_prop": {
+        "type": "latverian_yart",
+        "detail": "Pen LED glows bright green during long mechanical pull",
+        "persistent_state": "blinker_inhale_active"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "hold", "action": "Shoves pen into chin slot" },
+            { "at_pct": 0.65, "expression": "shock", "mouth": "neutral", "hand": "grip", "action": "Shoulders rise high on massive blinker inhale" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "long crackling yart_inhale (zero speech)"
+    },
+    {
+      "id": "S07",
+      "chapter": "Cold Open Rewind",
+      "est_start": 11.6,
+      "est_end": 13.9,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Pressurized green vapor blasts sideways out of both iron ear vents and eye slits; Doom's eyes snap glowing bloodshot crimson.",
+      "mute_test_5w": "Smoke blasts ears; eyes turn red.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Hero low-angle payoff: Doom doubles over coughing inside iron helmet as twin jets of cutout smoke shoot from his mask vents and eyes go crimson.",
+      "interactive_prop": {
+        "type": "yart_vapor_mask",
+        "detail": "Twin pressurized smoke jets burst from mask vents",
+        "persistent_state": "doom_permanently_bloodshot"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "neutral", "hand": "panic", "action": "Lurches forward as smoke jets from mask vents" },
+            { "at_pct": 0.65, "expression": "bored", "mouth": "neutral", "hand": "hold", "action": "Straightens slowly with heavy bloodshot eyes" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "hydraulic_hiss + yart_exhale + muffled metallic cough"
+    },
+    {
+      "id": "S08",
+      "chapter": "Cold Open Rewind",
+      "est_start": 13.9,
+      "est_end": 15.7,
+      "line_id": "L04",
+      "speaker": "DOOM",
+      "clause": "Richards could never build this.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Fried Doom admires the glowing green pen with solemn reverence, closing Loop 1.",
+      "mute_test_5w": "Red-eyed Doom admires glowing pen.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_pull_out",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Loop 1 Close: Bloodshot Doom holds the green pen aloft like an infinity artifact, nodding in slow awe.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "hold", "action": "Stares warmly at emerald pen" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "hold", "action": "Slow satisfied royal nod" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "metallic helmet reverb voice + subtle War Room hum"
+    },
+    {
+      "id": "S09",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 15.7,
+      "est_end": 17.5,
+      "line_id": "L05",
+      "speaker": "DOOM",
+      "clause": "People of Earth, kneel before—",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "down_at_floor",
+      "interactive_change": "Doom puffs out his cloak over the Doomsday tactical table to rehearse his invasion speech, then abruptly stops mid-sentence.",
+      "mute_test_5w": "Doom rehearses speech, suddenly stops.",
+      "diegetic_text": null,
+      "archetype": "establishing_diorama",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "wide_establishing",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Wide War Room shot: Doom spreads both gauntlets dramatically over the map table, then freezes mid-gesture noticing something tiny.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Throws arms wide rehearsing Doomsday speech" },
+            { "at_pct": 0.7, "expression": "curious", "mouth": "neutral", "hand": "open", "action": "Freezes mid-pose staring down at desk" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "Doom speech trails off sharply"
+    },
+    {
+      "id": "S10",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 17.5,
+      "est_end": 19.3,
+      "line_id": "L06",
+      "speaker": "DOOM",
+      "clause": "Wait. Did I misspell Richards?",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Doom hunches over his desk squinting intensely through bloodshot eye slits at a bright yellow sticky note.",
+      "mute_test_5w": "Doom squints at yellow desk note.",
+      "diegetic_text": null,
+      "archetype": "ots_reverse",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Over-the-shoulder behind Doom's green hood looking down at the glowing tactical table where a crooked yellow Post-it sits on Manhattan.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "point", "action": "Points down at sticky note on map" },
+            { "at_pct": 0.55, "expression": "worried", "mouth": "neutral", "hand": "beard_pinch", "action": "Taps iron chin perplexed" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "dry metallic mutter"
+    },
+    {
+      "id": "S11",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 19.3,
+      "est_end": 20.8,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Camera punches straight onto the crooked yellow sticky note reading REED RIKARDS = SMELLY in chunky crayon.",
+      "mute_test_5w": "Sticky note: REED RIKARDS = SMELLY.",
+      "diegetic_text": "REED RIKARDS = SMELLY",
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Deadpan visual gag insert: on a multi-billion-dollar invasion console sits one handwritten note reading REED RIKARDS = SMELLY.",
+      "interactive_prop": {
+        "type": "sticky_note_map",
+        "detail": "Yellow Post-it stuck directly over Baxter Building pin",
+        "persistent_state": "misspelled_note_revealed"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "paper rustle pop (zero speech)"
+    },
+    {
+      "id": "S12",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 20.8,
+      "est_end": 23.0,
+      "line_id": "L07",
+      "speaker": "NARRATOR",
+      "clause": "Leaning in, his iron elbow crushed the Doombot neural link.",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Loop 2 Open: Reaching to straighten the note, Doom braces his heavy armored elbow right over the brass neural-sync toggle.",
+      "mute_test_5w": "Doom's elbow leans onto brass switch.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Doom stretches awkwardly across the desk with a tiny pencil while his armored left elbow lands squarely on the console's main switch.",
+      "interactive_prop": {
+        "type": "neural_sync_lever",
+        "detail": "Armored elbow presses down on unprotected brass lever",
+        "persistent_state": "elbow_pressing_switch"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "hold", "action": "Leans far over desk holding pencil" },
+            { "at_pct": 0.65, "expression": "neutral", "mouth": "neutral", "hand": "grip", "action": "Left elbow drops heavily onto brass switch" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "heavy armor scrape against console"
+    },
+    {
+      "id": "S13",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 23.0,
+      "est_end": 24.5,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "The brass DOOMBOT NEURAL SYNC lever slams from OFF to ON; status bulb flashes bright crimson.",
+      "mute_test_5w": "Switch slams ON: DOOMBOT NEURAL SYNC.",
+      "diegetic_text": "DOOMBOT NEURAL SYNC: ON",
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "insert_prop",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-screen tactile insert: heavy iron elbow slams chunky brass switch labeled DOOMBOT NEURAL SYNC into the glowing red ON slot.",
+      "interactive_prop": {
+        "type": "neural_sync_lever",
+        "detail": "Brass lever snaps down; crimson indicator lights up",
+        "persistent_state": "doombot_neural_sync_on"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "chunky lever_clunk + rising laser_whir"
+    },
+    {
+      "id": "S14",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 24.5,
+      "est_end": 26.2,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Overhead marquee in the underground Doombot bay flips from STANDBY to SYNCED as an electric pulse washes over 5 armed Doombots.",
+      "mute_test_5w": "Bay sign flips SYNCED over Doombots.",
+      "diegetic_text": "NEURAL LINK: SYNCED",
+      "archetype": "establishing_diorama",
+      "set": "doombot_assembly",
+      "lighting": "assembly_amber_standby",
+      "framing": "wide_establishing",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Symmetrical wide shot of the matte underground robotics bay: 5 identical Doombots stand military-straight gripping plasma rifles beneath a marquee snapping red.",
+      "interactive_prop": {
+        "type": "bay_marquee",
+        "detail": "Overhead light board flashes NEURAL LINK: SYNCED",
+        "persistent_state": "bay_synced_red"
+      },
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "grip", "action": "Stands at rigid military attention" },
+            { "at_pct": 0.65, "expression": "shock", "mouth": "neutral", "hand": "grip", "action": "Chest LED flashes crimson on neural pulse" }
+          ]
+        },
+        {
+          "id": "doombot_crowd",
+          "position_hint": "background_crowd",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "grip", "action": "Row of 4 Doombots locked at attention" },
+            { "at_pct": 0.65, "expression": "shock", "mouth": "neutral", "hand": "grip", "action": "Entire row jolts in unison" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "comms_beep pulse + hydraulic bay hum"
+    },
+    {
+      "id": "S15",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 26.2,
+      "est_end": 28.2,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "All five Doombots' eyes instantly snap bloodshot red; their fingers go limp and every plasma rifle clatters loudly onto the stone floor.",
+      "mute_test_5w": "Five Doombots go red-eyed, drop guns.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "doombot_assembly",
+      "lighting": "assembly_crimson_synced",
+      "framing": "low_angle_hero",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Pure wordless slapstick: menacing row of Doombots simultaneously blink bloodshot crimson, slump shoulders, and drop all five rifles in a chaotic clatter.",
+      "interactive_prop": {
+        "type": "dropped_rifles",
+        "detail": "Five plasma rifles tumble simultaneously to stone floor",
+        "persistent_state": "rifles_on_floor"
+      },
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "neutral", "hand": "grip", "action": "Eyes snap bright bloodshot red" },
+            { "at_pct": 0.45, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Slumps shoulders and drops rifle flat" }
+          ]
+        },
+        {
+          "id": "doombot_crowd",
+          "position_hint": "background_crowd",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "neutral", "hand": "grip", "action": "Squad eye slits turn bloodshot" },
+            { "at_pct": 0.5, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Squad goes limp dropping all weapons" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "cascading metal_clank + heavy body_thud (zero speech)"
+    },
+    {
+      "id": "S16",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 28.2,
+      "est_end": 29.8,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_actor_right",
+      "interactive_change": "War Room oak doors burst open; fried Doombot-01 marches in aggressively pointing straight at the real Doctor Doom.",
+      "mute_test_5w": "Red-eyed Doombot barges in pointing.",
+      "diegetic_text": null,
+      "archetype": "establishing_diorama",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "wide_establishing",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Door slams open on left third: olive-cloaked Doombot-01 stomps inside wagging an accusatory metal finger at bewildered Doom behind the desk.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "neutral", "hand": "open", "action": "Kicks War Room door open" },
+            { "at_pct": 0.55, "expression": "annoyed", "mouth": "neutral", "hand": "point", "action": "Points accusingly at real Doom" }
+          ]
+        },
+        {
+          "id": "doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "hold", "action": "Turns head lazily toward door" },
+            { "at_pct": 0.65, "expression": "annoyed", "mouth": "neutral", "hand": "hip", "action": "Squints back in disbelief" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "loud door_slam + heavy footsteps"
+    },
+    {
+      "id": "S17",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 29.8,
+      "est_end": 31.7,
+      "line_id": "L08",
+      "speaker": "DOOMBOT_01",
+      "clause": "Hey! Why are you wearing my cloak?",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_actor_right",
+      "interactive_change": "Doombot-01 jabs his armored finger toward Doom's emerald hood with genuine indignation.",
+      "mute_test_5w": "Doombot accuses Doom of stealing cloak.",
+      "diegetic_text": null,
+      "archetype": "ots_reverse",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "over_the_shoulder",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Classic Spider-Man-pointing energy: OTS past Doom's shoulder onto indignant bloodshot Doombot-01 jabbing his finger at Doom's cape.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "shout", "hand": "point", "action": "Jabs finger toward Doom's hood" },
+            { "at_pct": 0.6, "expression": "angry", "mouth": "gritted", "hand": "hip", "action": "Tilts chin defensively" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "robotic_vocoder_light indignant line"
+    },
+    {
+      "id": "S18",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 31.7,
+      "est_end": 33.5,
+      "line_id": "L09",
+      "speaker": "DOOM",
+      "clause": "Silence, metal fool. I am Doom.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_actor_left",
+      "interactive_change": "Doom points right back with theatrical fury while puffing up his chest clasps.",
+      "mute_test_5w": "Doom points back claiming identity.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "tight_closeup_dof",
+      "camera_move": "dramatic_zoom_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Reverse tight portrait on bloodshot Doom jabbing his own armored finger straight back across frame.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "point", "action": "Points fiercely back at Doombot-01" },
+            { "at_pct": 0.55, "expression": "stern", "mouth": "gritted", "hand": "fist", "action": "Thumps armored chest proudly" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "helmet_metallic_reverb boom"
+    },
+    {
+      "id": "S19",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 33.5,
+      "est_end": 35.3,
+      "line_id": "L10",
+      "speaker": "DOOMBOT_01",
+      "clause": "Wait. Then who am I?",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "down_at_floor",
+      "interactive_change": "Doombot-01 lowers his pointing arm, flips both metal palms open, and stares at his own hands in deep existential crisis.",
+      "mute_test_5w": "Doombot stares at own hands confused.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Medium two-shot: Doombot-01 flips both armored hands palm-up staring at them in utter existential dread while Doom stares exhausted.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "o_small", "hand": "open", "action": "Drops finger and stares at own metal hands" },
+            { "at_pct": 0.6, "expression": "worried", "mouth": "wavy_nervous", "hand": "cup_palm", "action": "Slowly turns palms side to side" }
+          ]
+        },
+        {
+          "id": "doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "neutral", "hand": "hip", "action": "Stands frozen staring at his own robot" },
+            { "at_pct": 0.65, "expression": "bored", "mouth": "neutral", "hand": "hip", "action": "Slow exasperated head shake" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "soft confused robotic voice"
+    },
+    {
+      "id": "S20",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 35.3,
+      "est_end": 37.5,
+      "line_id": "L11",
+      "speaker": "NARRATOR",
+      "clause": "Because Doombots mirror Victor's brainwaves, the whole army got fried.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "up_at_sky",
+      "interactive_change": "Cut back to underground bay: four fried Doombots lie sprawled on the slow conveyor belt staring blissfully at ceiling pipes.",
+      "mute_test_5w": "Fried Doombots sprawl on conveyor belt.",
+      "diegetic_text": null,
+      "archetype": "establishing_diorama",
+      "set": "doombot_assembly",
+      "lighting": "assembly_crimson_synced",
+      "framing": "high_angle_dread",
+      "camera_move": "crane_drop",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "High-angle cutaway: four bloodshot Doombots lounge awkwardly across the robotics conveyor staring up at glowing red lamps.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doombot_crowd",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Sprawled lazily across conveyor rollers" },
+            { "at_pct": 0.6, "expression": "happy_closed", "mouth": "smile", "hand": "wave", "action": "One bot slowly waves at a ceiling pipe" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "low conveyor motor hum + dry narrator"
+    },
+    {
+      "id": "S21",
+      "chapter": "Doombot Neural Sync",
+      "est_start": 37.5,
+      "est_end": 39.3,
+      "line_id": "L12",
+      "speaker": "DOOM",
+      "clause": "Stop staring at my shoes.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "down_at_floor",
+      "interactive_change": "Doombot-01 crouches right beside Doom's metal boots admiring their shine until Doom yanks him upward by the hood, closing Loop 2.",
+      "mute_test_5w": "Doombot stares at Doom's boots.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Loop 2 Close: Doombot-01 kneels mesmerized by Doom's shiny steel boots; exasperated Doom grabs his olive cloak to haul him away.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "o_small", "hand": "open", "action": "Crouches closely inspecting Doom's boots" },
+            { "at_pct": 0.65, "expression": "shock", "mouth": "o_small", "hand": "panic", "action": "Gets hoisted up by collar" }
+          ]
+        },
+        {
+          "id": "doom",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "frown", "hand": "point", "action": "Points sternly at kneeling robot" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "gritted", "hand": "grip", "action": "Grabs Doombot-01 by cloak shoulder" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "armor scrape + dry impatient Doom voice"
+    },
+    {
+      "id": "S22",
+      "chapter": "Time Platform Loop",
+      "est_start": 39.3,
+      "est_end": 41.1,
+      "line_id": "L13",
+      "speaker": "DOOM",
+      "clause": "Enough. Doom erases Richards from history.",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_actor_right",
+      "interactive_change": "Loop 3 Open: Determined fried Doom strides into his glowing emerald Time Platform chamber dragging Doombot-01 behind him.",
+      "mute_test_5w": "Doom marches bot into Time Platform.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_idle",
+      "framing": "low_angle_hero",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dramatic low-angle entrance into Doom's glowing emerald Time Platform room as Doom points grandly toward the hexagonal pad.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "shout", "hand": "point", "action": "Points dramatically at hexagonal Time Platform" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "fist", "action": "Clenches gauntlet in misplaced genius pride" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "echoing steel footsteps + emerald coil hum"
+    },
+    {
+      "id": "S23",
+      "chapter": "Time Platform Loop",
+      "est_start": 41.1,
+      "est_end": 43.3,
+      "line_id": "L14",
+      "speaker": "NARRATOR",
+      "clause": "So Victor shoved his top bot onto the Time Platform.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Doom nudges bewildered Doombot-01 onto the glowing hexagonal rings and steps back to the brass control pedestal.",
+      "mute_test_5w": "Doom shoves bot onto Time Platform.",
+      "diegetic_text": "TIME PLATFORM",
+      "archetype": "establishing_diorama",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_idle",
+      "framing": "wide_establishing",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Wide establishing shot of the hexagonal brass-and-steel Time Platform; Doombot-01 wobbles into center ring while Doom walks to dial console.",
+      "interactive_prop": {
+        "type": "time_platform_pad",
+        "detail": "Hexagonal emerald pad lights up beneath Doombot-01's boots",
+        "persistent_state": "doombot_on_platform"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "open", "action": "Shoves Doombot-01 onto platform ring" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "neutral", "hand": "hold", "action": "Turns toward brass coordinate console" }
+          ]
+        },
+        {
+          "id": "doombot_01",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "o_small", "hand": "panic", "action": "Stumbles onto glowing green hexagon" },
+            { "at_pct": 0.65, "expression": "curious", "mouth": "neutral", "hand": "open", "action": "Looks down at glowing floor coils" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "metallic shove + platform power shimmer"
+    },
+    {
+      "id": "S24",
+      "chapter": "Time Platform Loop",
+      "est_start": 43.3,
+      "est_end": 44.9,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Shaky iron gauntlet twists the brass dial right past 1961 and clicks squarely onto LOOP: 3 SEC.",
+      "mute_test_5w": "Hand misses 1961, dials LOOP: 3 SEC.",
+      "diegetic_text": "LOOP: 3 SEC",
+      "archetype": "prop_slam",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_idle",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Full-screen brass coordinate dial: needle hovers briefly over 1961 then overshoots cleanly onto red notch labeled LOOP: 3 SEC.",
+      "interactive_prop": {
+        "type": "time_dial",
+        "detail": "Brass needle clicks past 1961 onto LOOP: 3 SEC",
+        "persistent_state": "dial_set_3sec_loop"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "mechanical dial ticks + crisp button_click"
+    },
+    {
+      "id": "S25",
+      "chapter": "Time Platform Loop",
+      "est_start": 44.9,
+      "est_end": 46.5,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Doom's steel fist slams the chunky glowing ENGAGE dome button; emerald energy arcs upward across the chamber.",
+      "mute_test_5w": "Fist slams glowing ENGAGE button.",
+      "diegetic_text": "ENGAGE",
+      "archetype": "prop_slam",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_surge",
+      "framing": "tight_closeup_dof",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight impact insert: armored gauntlet crushes big translucent emerald ENGAGE button as bright green energy floods the frame.",
+      "interactive_prop": {
+        "type": "engage_dome_button",
+        "detail": "Emerald dome button depresses with bright discharge flare",
+        "persistent_state": "time_platform_running"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "button_click + rising laser_whir + portal_whoosh"
+    },
+    {
+      "id": "S26",
+      "chapter": "Time Platform Loop",
+      "est_start": 46.5,
+      "est_end": 48.0,
+      "line_id": "L15",
+      "speaker": "DOOMBOT_01",
+      "clause": "FOOL— Wait, what?",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_actor_left",
+      "interactive_change": "Doombot-01 raises an indignant fist mid-rant and instantly blinks out of existence in a sharp emerald cutout flash.",
+      "mute_test_5w": "Doombot vanishes in green flash.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_surge",
+      "framing": "medium_two_shot",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Medium shot on the hexagonal pad: Doombot-01 starts yelling FOOL, freezes wide-eyed, and pops straight into a bright green starburst.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Shakes fist angrily at Doom" },
+            { "at_pct": 0.65, "expression": "shock", "mouth": "shock_o", "hand": "panic", "action": "Dissolves instantly in emerald burst" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "sharp portal_whoosh mid-word"
+    },
+    {
+      "id": "S27",
+      "chapter": "Time Platform Loop",
+      "est_start": 48.0,
+      "est_end": 49.9,
+      "line_id": "L16",
+      "speaker": "DOOMBOT_01",
+      "clause": "FOOL— Stop looping me!",
+      "is_silent_beat": false,
+      "shot_role": "TRIGGER",
+      "eyeline_target": "at_actor_left",
+      "interactive_change": "Doombot-01 drops two feet out of thin air onto the exact same spot, blinks green again, and drops a second time while Doom casually walks out the door.",
+      "mute_test_5w": "Doombot loops falling; Doom walks off.",
+      "diegetic_text": null,
+      "archetype": "aligned_dissolve",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_surge",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "aligned_dissolve",
+      "visual_concept": "Wide shot: Doombot-01 keeps blinking and dropping onto the glowing pad in the background while totally unfazed Doom strolls calmly toward the exit.",
+      "interactive_prop": {
+        "type": "time_platform_pad",
+        "detail": "Infinite 3-second green flash loop traps Doombot-01",
+        "persistent_state": "doombot_trapped_looping"
+      },
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "shout", "hand": "panic", "action": "Drops 2 feet from emerald portal flash" },
+            { "at_pct": 0.55, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Flails arms before blinking again" }
+          ]
+        },
+        {
+          "id": "doom",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "neutral", "hand": "hold", "action": "Turns back casually holding green pen" },
+            { "at_pct": 0.7, "expression": "bored", "mouth": "neutral", "hand": "hip", "action": "Strolls unbothered toward chamber door" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "portal_whoosh + body_thud loop + casual footsteps"
+    },
+    {
+      "id": "S28",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 49.9,
+      "est_end": 51.9,
+      "line_id": "L17",
+      "speaker": "NARRATOR",
+      "clause": "Leaving him looping, Victor dialed the Baxter Building.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "at_prop",
+      "interactive_change": "B-Scene Cutaway: Back in the hazy War Room, fried Doom leans over his retro crimson Intercom box ready to gloat.",
+      "mute_test_5w": "Doom approaches War Room intercom box.",
+      "diegetic_text": null,
+      "archetype": "establishing_diorama",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "wide_establishing",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Clean War Room cut (identical visual language to our 9.7/10 Rover War Room): Doom reaches across desk toward glowing red Intercom panel.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "neutral", "hand": "open", "action": "Approaches Intercom console on desk" },
+            { "at_pct": 0.65, "expression": "smug", "mouth": "smug", "hand": "point", "action": "Hovers armored finger over crimson key" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "War Room room tone + crisp Narrator"
+    },
+    {
+      "id": "S29",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 51.9,
+      "est_end": 53.3,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Iron fingertip depresses the illuminated red CALL REED Intercom button; green LED blinks connecting.",
+      "mute_test_5w": "Finger presses red CALL REED button.",
+      "diegetic_text": "CALL REED",
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "insert_prop",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Signature Rover Explains tactile insert: armored finger taps glowing crimson desk button stenciled CALL REED.",
+      "interactive_prop": {
+        "type": "intercom_button",
+        "detail": "Red CALL REED dome depresses and pings live line",
+        "persistent_state": "baxter_call_connected"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "button_click + two-tone comms_beep"
+    },
+    {
+      "id": "S30",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 53.3,
+      "est_end": 55.3,
+      "line_id": "L18",
+      "speaker": "REED",
+      "clause": "Victor, whatever you're planning, stop right now.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_prop",
+      "interactive_change": "At the Baxter Building lab desk, exhausted Reed Richards slaps his comms mic knocking over his #1 SMARTEST coffee mug.",
+      "mute_test_5w": "Exhausted Reed answers Baxter comms.",
+      "diegetic_text": "#1 SMARTEST",
+      "archetype": "contrast_cut",
+      "set": "baxter_comms_bridge",
+      "lighting": "baxter_clean_day",
+      "framing": "medium_two_shot",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Crisp bright blue/cream Baxter Building contrast cut: Reed rubs his silver-streaked temple while leaning into desk microphone.",
+      "interactive_prop": {
+        "type": "reed_coffee_mug",
+        "detail": "Mug stamped #1 SMARTEST wobbles beside comms mic",
+        "persistent_state": "reed_on_call"
+      },
+      "actors": [
+        {
+          "id": "reed",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "frown", "hand": "open", "action": "Slaps desk comms switch tiredly" },
+            { "at_pct": 0.55, "expression": "stern", "mouth": "gritted", "hand": "point", "action": "Points sternly at wall screen" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "comms_radio_bandpass voice + clean lab tone"
+    },
+    {
+      "id": "S31",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 55.3,
+      "est_end": 57.2,
+      "line_id": "L19",
+      "speaker": "DOOM",
+      "clause": "Behold your true destroyer, Richards.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Doom lets out a tiny smoky cough, then grips both sides of his iron faceplate to dramatically unlatch his mask.",
+      "mute_test_5w": "Smoky Doom lifts his iron mask.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Dramatic close-up on Doom's camera lens: gloved hands grip the rim of his iron mask and pop the side clasps open.",
+      "interactive_prop": {
+        "type": "doom_mask_clasp",
+        "detail": "Both gauntlets unlatch iron mask edge dramatically",
+        "persistent_state": "mask_lifted_on_call"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smug", "hand": "open", "action": "Reaches both hands to iron faceplate" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "neutral", "hand": "grip", "action": "Pops mask clasps and starts lifting upward" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "tiny cough + metallic latch release (metal_clank)"
+    },
+    {
+      "id": "S32",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 57.2,
+      "est_end": 59.1,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Over Reed's shoulder, the Baxter CRT monitor displays Doom's lifted mask revealing a suspiciously familiar manicured goatee under bloodshot eyes.",
+      "mute_test_5w": "Screen shows familiar goatee under mask.",
+      "diegetic_text": "LIVE FEED: LATVERIA",
+      "archetype": "ots_reverse",
+      "set": "baxter_comms_bridge",
+      "lighting": "baxter_clean_day",
+      "framing": "over_the_shoulder",
+      "camera_move": "dramatic_zoom_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Pure visual RDJ/Doomsday gag: OTS behind Reed onto the green-tinted Baxter screen showing a very recognizable goatee peeking below the iron mask.",
+      "interactive_prop": {
+        "type": "baxter_crt_monitor",
+        "detail": "Screen displays bloodshot Doom lifting mask showing familiar goatee",
+        "persistent_state": "goatee_revealed_on_crt"
+      },
+      "actors": [
+        {
+          "id": "reed",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "stern", "mouth": "neutral", "hand": "hip", "action": "Stares at CRT screen" },
+            { "at_pct": 0.65, "expression": "shock", "mouth": "o_small", "hand": "open", "action": "Freezes dead still leaning slightly forward" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "static hum + awkward dead silence (zero speech)"
+    },
+    {
+      "id": "S33",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 59.1,
+      "est_end": 61.0,
+      "line_id": "L20",
+      "speaker": "REED",
+      "clause": "Wait... Tony? Is that you?",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Reed blinks twice in total deadpan disbelief and leans inches from the camera lens squinting.",
+      "mute_test_5w": "Reed blinks twice squinting deadpan.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "baxter_comms_bridge",
+      "lighting": "baxter_clean_day",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Tight deadpan portrait of Reed Richards squinting furiously with one raised eyebrow.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "reed",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "o_small", "hand": "beard_pinch", "action": "Blinks twice slowly in disbelief" },
+            { "at_pct": 0.6, "expression": "worried", "mouth": "wavy_nervous", "hand": "open", "action": "Leans closer squinting at screen" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "dry incredulous Reed delivery"
+    },
+    {
+      "id": "S34",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 61.0,
+      "est_end": 63.0,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Stunned bloodshot Doom darts his eyes left, then right, then slowly slams his iron mask straight back down with a loud clang.",
+      "mute_test_5w": "Doom darts eyes, slams mask shut.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_pull_out",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Zero-dialogue comedy hold: Doom freezes for one agonizing beat, darts eyes sideways, and yanks his iron faceplate shut.",
+      "interactive_prop": {
+        "type": "doom_mask_clasp",
+        "detail": "Iron faceplate slams shut over face with metallic snap",
+        "persistent_state": "mask_slammed_shut"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "shock", "mouth": "neutral", "hand": "grip", "action": "Freezes wide-eyed darting glance left-right" },
+            { "at_pct": 0.6, "expression": "annoyed", "mouth": "neutral", "hand": "fist", "action": "Slams iron faceplate straight back down" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "dead silence -> crisp metal_clank slam"
+    },
+    {
+      "id": "S35",
+      "chapter": "Baxter Intercom Call",
+      "est_start": 63.0,
+      "est_end": 64.7,
+      "line_id": "L21",
+      "speaker": "DOOM",
+      "clause": "Wrong universe. Hang up.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Embarrassed Doom frantically smacks the Intercom off button, killing the Baxter line immediately.",
+      "mute_test_5w": "Doom slams intercom off in panic.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "doom_war_room",
+      "lighting": "war_room_green_haze",
+      "framing": "medium_two_shot",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Doom rapidly double-taps the Intercom kill switch while averting his bloodshot gaze.",
+      "interactive_prop": {
+        "type": "intercom_button",
+        "detail": "Gauntlet smacks Intercom power off",
+        "persistent_state": "baxter_call_disconnected"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "worried", "mouth": "neutral", "hand": "open", "action": "Reaches frantically for red kill switch" },
+            { "at_pct": 0.55, "expression": "annoyed", "mouth": "gritted", "hand": "fist", "action": "Smacks Intercom off twice" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "panicked button_click + comms_beep disconnect"
+    },
+    {
+      "id": "S36",
+      "chapter": "Time Platform Callback",
+      "est_start": 64.7,
+      "est_end": 66.9,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Slam back to Time Platform: the 3-second loop has duplicated Doombot-01 into SIX identical fried Doombots piled in a smoky heap.",
+      "mute_test_5w": "Six fried Doombots piled on platform.",
+      "diegetic_text": "CLONES: 06",
+      "archetype": "contrast_cut",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_surge",
+      "framing": "wide_establishing",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Loop 3 Callback slam cut: the broken Time Platform flashes and drops a 6th bloodshot Doombot straight onto a tangled pile of 5 identical Doombots.",
+      "interactive_prop": {
+        "type": "time_platform_pad",
+        "detail": "Counter clicks 05 -> 06 as sixth bot lands on heap",
+        "persistent_state": "six_fried_doombots_piled"
+      },
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "hold", "action": "Sits tangled in bottom of robot pile" },
+            { "at_pct": 0.55, "expression": "shock", "mouth": "shock_o", "hand": "panic", "action": "Gets squished by sixth bot dropping from air" }
+          ]
+        },
+        {
+          "id": "doombot_crowd",
+          "position_hint": "background_crowd",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "open", "action": "Five identical bloodshot Doombots stacked clumsily" },
+            { "at_pct": 0.6, "expression": "annoyed", "mouth": "frown", "hand": "point", "action": "All point at each other in green haze" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "portal_whoosh + loud metallic body_thud pileup (zero speech)"
+    },
+    {
+      "id": "S37",
+      "chapter": "Time Platform Callback",
+      "est_start": 66.9,
+      "est_end": 68.9,
+      "line_id": "L22",
+      "speaker": "DOOMBOT_01",
+      "clause": "No, I am Doom! Pass the pen!",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_actor_right",
+      "interactive_change": "Bottom Doombot reaches up grabbing a duplicated emerald pen from the bot on top, closing Loop 3.",
+      "mute_test_5w": "Doombots wrestle over duplicated pen.",
+      "diegetic_text": null,
+      "archetype": "contrast_cut",
+      "set": "time_platform_chamber",
+      "lighting": "time_emerald_surge",
+      "framing": "medium_two_shot",
+      "camera_move": "gentle_pan",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Loop 3 Close: Two tangled bloodshot Doombots tug-of-war over the glowing emerald pen while four clones point angrily behind them.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doombot_01",
+          "position_hint": "left_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "angry", "mouth": "shout", "hand": "grip", "action": "Yanks emerald pen toward his own chin vent" },
+            { "at_pct": 0.6, "expression": "annoyed", "mouth": "gritted", "hand": "point", "action": "Pushes clone hood out of his face" }
+          ]
+        },
+        {
+          "id": "doombot_crowd",
+          "position_hint": "right_third",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "annoyed", "mouth": "shout", "hand": "grip", "action": "Refuses to let go of glowing green pen" },
+            { "at_pct": 0.6, "expression": "angry", "mouth": "shout", "hand": "fist", "action": "Waves free gauntlet indignantly" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "overlapping robotic bickering + metal_clank"
+    },
+    {
+      "id": "S38",
+      "chapter": "Battleworld Button Finale",
+      "est_start": 68.9,
+      "est_end": 71.1,
+      "line_id": "L23",
+      "speaker": "NARRATOR",
+      "clause": "With three seconds left, Victor could cancel Doomsday.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "up_at_sky",
+      "interactive_change": "Crimson emergency beacons spin across the War Room as the main wall screen flashes INCURSION: 00:03.",
+      "mute_test_5w": "Red alarm flashes INCURSION: 00:03.",
+      "diegetic_text": "INCURSION: 00:03",
+      "archetype": "establishing_diorama",
+      "set": "doom_war_room",
+      "lighting": "war_room_red_alarm",
+      "framing": "high_angle_dread",
+      "camera_move": "crane_drop",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "High-angle War Room red alert: spinning crimson alarm glow bathes fried Doom standing calmly in front of a giant 00:03 countdown.",
+      "interactive_prop": {
+        "type": "incursion_countdown",
+        "detail": "Giant red screen ticks 00:03 -> 00:02",
+        "persistent_state": "incursion_3sec_warning"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "hold", "action": "Glances lazily up at screaming red countdown" },
+            { "at_pct": 0.65, "expression": "stern", "mouth": "neutral", "hand": "open", "action": "Steps calmly toward master switchboard" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "urgent ekg_beeps countdown + Narrator deadpan"
+    },
+    {
+      "id": "S39",
+      "chapter": "Battleworld Button Finale",
+      "est_start": 71.1,
+      "est_end": 72.8,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Full-screen master switchboard reveals two giant glowing buttons side-by-side: green CANCEL DOOMSDAY on left, crimson LAUNCH BATTLEWORLD on right.",
+      "mute_test_5w": "Two buttons: CANCEL vs LAUNCH BATTLEWORLD.",
+      "diegetic_text": "CANCEL DOOMSDAY | LAUNCH BATTLEWORLD",
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "war_room_red_alarm",
+      "framing": "insert_prop",
+      "camera_move": "slow_push_in",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Crystal-clear visual dilemma: two oversized backlit matte buttons fill the vertical frame with crisp stenciled labels.",
+      "interactive_prop": {
+        "type": "master_dual_buttons",
+        "detail": "Green CANCEL DOOMSDAY button beside red LAUNCH BATTLEWORLD button",
+        "persistent_state": "buttons_awaiting_press"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "accelerating ekg_beeps (zero speech)"
+    },
+    {
+      "id": "S40",
+      "chapter": "Battleworld Button Finale",
+      "est_start": 72.8,
+      "est_end": 74.6,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Doom squints painfully hard through his bloodshot eye slits, tilts his hooded head, and gives one supremely confident nod.",
+      "mute_test_5w": "Bloodshot Doom squints, nods confidently.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "doom_war_room",
+      "lighting": "war_room_red_alarm",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Deadpan beat: Doom narrows his crimson eyes to razor slits trying to read the labels, then nods like a certified genius.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "curious", "mouth": "neutral", "hand": "beard_pinch", "action": "Squints intensely trying to read console" },
+            { "at_pct": 0.65, "expression": "smug", "mouth": "smug", "hand": "point", "action": "Gives one supremely confident nod" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "final ekg_beeps tick (zero speech)"
+    },
+    {
+      "id": "S41",
+      "chapter": "Battleworld Button Finale",
+      "est_start": 74.6,
+      "est_end": 76.2,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "PROP_INSERT",
+      "eyeline_target": "at_prop",
+      "interactive_change": "Armored index finger hovers over green CANCEL DOOMSDAY... drifts slowly right... and decisively slams crimson LAUNCH BATTLEWORLD.",
+      "mute_test_5w": "Finger drifts right, slams LAUNCH BATTLEWORLD.",
+      "diegetic_text": "LAUNCH BATTLEWORLD",
+      "archetype": "prop_slam",
+      "set": "doom_war_room",
+      "lighting": "war_room_red_alarm",
+      "framing": "insert_prop",
+      "camera_move": "impact_shake",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Classic Chronos tactile punchline: finger pauses over green, drifts right, and crushes red LAUNCH BATTLEWORLD flush into the panel.",
+      "interactive_prop": {
+        "type": "master_dual_buttons",
+        "detail": "Crimson LAUNCH BATTLEWORLD button slams down and locks",
+        "persistent_state": "battleworld_launched"
+      },
+      "actors": [],
+      "callout": null,
+      "audio_cue": "crisp button_click + massive low_boom"
+    },
+    {
+      "id": "S42",
+      "chapter": "Battleworld Button Finale",
+      "est_start": 76.2,
+      "est_end": 79.5,
+      "line_id": null,
+      "speaker": null,
+      "clause": "",
+      "is_silent_beat": true,
+      "shot_role": "SILENT_PAYOFF",
+      "eyeline_target": "up_at_sky",
+      "interactive_change": "Out on Castle Doom's balcony, a second blue Earth drifts calmly down from the Latverian twilight sky and crunches straight into Earth-616.",
+      "mute_test_5w": "Two Earths collide above Doom's balcony.",
+      "diegetic_text": null,
+      "archetype": "establishing_diorama",
+      "set": "castle_balcony",
+      "lighting": "incursion_crimson_sky",
+      "framing": "wide_establishing",
+      "camera_move": "slow_pull_out",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "2.7s wordless cosmic punchline: calm Doom leans on stone parapet holding his green pen as a giant second Earth gently crunches overhead in crimson clouds.",
+      "interactive_prop": {
+        "type": "incursion_planets",
+        "detail": "Second Earth descends and crunches into horizon turning Castle Doom into floating rock",
+        "persistent_state": "battleworld_formed"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "bored", "mouth": "neutral", "hand": "hold", "action": "Leans casually on stone parapet holding pen" },
+            { "at_pct": 0.65, "expression": "curious", "mouth": "neutral", "hand": "hold", "action": "Tilts hood up watching two planets crunch" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "distant muffled explosion + crisp glass_shatter (zero speech)"
+    },
+    {
+      "id": "S43",
+      "chapter": "Battleworld Button Finale",
+      "est_start": 79.5,
+      "est_end": 81.5,
+      "line_id": "L24",
+      "speaker": "NARRATOR",
+      "clause": "Victor had accidentally built Battleworld.",
+      "is_silent_beat": false,
+      "shot_role": "ESTABLISH",
+      "eyeline_target": "up_at_sky",
+      "interactive_change": "Castle Doom now floats peacefully in deep space on a single jagged chunk of Latverian rock while emerald vapor drifts off the balcony.",
+      "mute_test_5w": "Castle Doom floats alone in space.",
+      "diegetic_text": "BATTLEWORLD",
+      "archetype": "establishing_diorama",
+      "set": "castle_balcony",
+      "lighting": "incursion_crimson_sky",
+      "framing": "low_angle_hero",
+      "camera_move": "crane_rise",
+      "dof": false,
+      "transition_in": "hard_cut",
+      "visual_concept": "Heroic comic irony: majestic low-angle shot of Castle Doom perched on a tiny floating Battleworld asteroid as Victor stands unfazed.",
+      "interactive_prop": null,
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "neutral", "hand": "hip", "action": "Stands majestically with cape billowing in space" },
+            { "at_pct": 0.6, "expression": "smug", "mouth": "smug", "hand": "hold", "action": "Raises glowing emerald pen slightly" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "soft cosmic wind + dry National Geographic Narrator"
+    },
+    {
+      "id": "S44",
+      "chapter": "Battleworld Button Finale",
+      "est_start": 81.5,
+      "est_end": 83.5,
+      "line_id": "L25",
+      "speaker": "DOOM",
+      "clause": "Doom meant to do that.",
+      "is_silent_beat": false,
+      "shot_role": "TALK_REACTION",
+      "eyeline_target": "at_camera_deadpan",
+      "interactive_change": "Final full-circle Loop 4 button: fried Doom turns straight to camera holding up his DOOMSTADT RESERVE pen and delivers a dry puff of green smoke.",
+      "mute_test_5w": "Red-eyed Doom shrugs holding green pen.",
+      "diegetic_text": null,
+      "archetype": "tight_dof_portrait",
+      "set": "castle_balcony",
+      "lighting": "incursion_crimson_sky",
+      "framing": "tight_closeup_dof",
+      "camera_move": "slow_push_in",
+      "dof": true,
+      "transition_in": "hard_cut",
+      "visual_concept": "Loop 4 Close & Seamless Rewatch Bridge: deadpan 9:16 portrait mirroring S01 as crimson-eyed Doom glances at the pen and puffs one last green wisp.",
+      "interactive_prop": {
+        "type": "yart_vapor_mask",
+        "detail": "Single polite green puff curls out iron grille on final line",
+        "persistent_state": "loop_seamless_to_s01"
+      },
+      "actors": [
+        {
+          "id": "doom",
+          "position_hint": "center",
+          "acting_arc": [
+            { "at_pct": 0.0, "expression": "smug", "mouth": "smug", "hand": "hold", "action": "Turns deadpan straight to camera" },
+            { "at_pct": 0.65, "expression": "bored", "mouth": "neutral", "hand": "hold", "action": "Casual shoulder shrug as tiny smoke wisp curls" }
+          ]
+        }
+      ],
+      "callout": null,
+      "audio_cue": "dry metallic Doom line + tiny yart_exhale puff"
+    }
+  ]
+}

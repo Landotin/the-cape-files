@@ -1,0 +1,247 @@
+{
+  "episode": "thanos-yart-test",
+  "total_duration": 84.222,
+  "target_lufs": -15.0,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "NARRATOR",
+      "text": "What if Thanos found a yart?",
+      "start": 0.0,
+      "end": 1.543,
+      "duration": 1.543,
+      "pause_after": 0.75,
+      "speed": 1.0
+    },
+    {
+      "id": "L02",
+      "speaker": "NARRATOR",
+      "text": "Within seconds, the Mad Titan had completely lost interest in balancing the universe.",
+      "start": 2.293,
+      "end": 6.441,
+      "duration": 4.148,
+      "pause_after": 0.25,
+      "speed": 1.08
+    },
+    {
+      "id": "L03",
+      "speaker": "NARRATOR",
+      "text": "For the first time in a thousand years, Thanos actually thought about his own plan.",
+      "start": 6.691,
+      "end": 10.664,
+      "duration": 3.973,
+      "pause_after": 0.35,
+      "speed": 1.08
+    },
+    {
+      "id": "L04",
+      "speaker": "THANOS",
+      "text": "Maw... quick question.",
+      "start": 11.014,
+      "end": 12.72,
+      "duration": 1.706,
+      "pause_after": 0.12,
+      "speed": 1.0
+    },
+    {
+      "id": "L05",
+      "speaker": "MAW",
+      "text": "Anything, my liege.",
+      "start": 12.84,
+      "end": 14.053,
+      "duration": 1.213,
+      "pause_after": 0.15,
+      "speed": 1.0
+    },
+    {
+      "id": "L06",
+      "speaker": "THANOS",
+      "text": "If the stones can do anything... why am I deleting half the universe instead of just doubling the food?",
+      "start": 14.203,
+      "end": 19.892,
+      "duration": 5.689,
+      "pause_after": 0.35,
+      "speed": 1.05
+    },
+    {
+      "id": "L07",
+      "speaker": "MAW",
+      "text": "[sigh] Honestly, sire, I've been wondering that for ten years.",
+      "start": 20.242,
+      "end": 23.958,
+      "duration": 3.715,
+      "pause_after": 0.12,
+      "speed": 1.0
+    },
+    {
+      "id": "L08",
+      "speaker": "THANOS",
+      "text": "And you didn't say anything?!",
+      "start": 24.078,
+      "end": 25.597,
+      "duration": 1.52,
+      "pause_after": 0.12,
+      "speed": 1.0
+    },
+    {
+      "id": "L09",
+      "speaker": "MAW",
+      "text": "You threw a moon at the last guy who asked.",
+      "start": 25.717,
+      "end": 28.163,
+      "duration": 2.446,
+      "pause_after": 0.65,
+      "speed": 1.0
+    },
+    {
+      "id": "L10",
+      "speaker": "NARRATOR",
+      "text": "By the time he reached Titan, the Avengers were ready for a war. Unfortunately, Thanos was having an existential crisis.",
+      "start": 28.813,
+      "end": 34.526,
+      "duration": 5.713,
+      "pause_after": 0.3,
+      "speed": 1.08
+    },
+    {
+      "id": "L11",
+      "speaker": "TONY",
+      "text": "Alright, Grimace, hand over the stones before this gets ugly.",
+      "start": 34.826,
+      "end": 38.446,
+      "duration": 3.62,
+      "pause_after": 0.2,
+      "speed": 1.0
+    },
+    {
+      "id": "L12",
+      "speaker": "THANOS",
+      "text": "Wait, hold on. [sigh] Do you think I'm a bad dad?",
+      "start": 38.646,
+      "end": 41.997,
+      "duration": 3.351,
+      "pause_after": 0.25,
+      "speed": 1.0
+    },
+    {
+      "id": "L13",
+      "speaker": "TONY",
+      "text": "What?",
+      "start": 42.247,
+      "end": 42.792,
+      "duration": 0.545,
+      "pause_after": 0.18,
+      "speed": 1.0
+    },
+    {
+      "id": "L14",
+      "speaker": "THANOS",
+      "text": "I mean, I made my daughters fight each other, replaced one's parts with metal, and threw the favorite one off a cliff.",
+      "start": 42.972,
+      "end": 50.173,
+      "duration": 7.201,
+      "pause_after": 0.2,
+      "speed": 1.08
+    },
+    {
+      "id": "L15",
+      "speaker": "TONY",
+      "text": "[chuckle] Yeah, buddy, that's... that's pretty open and shut.",
+      "start": 50.373,
+      "end": 54.626,
+      "duration": 4.253,
+      "pause_after": 0.15,
+      "speed": 1.0
+    },
+    {
+      "id": "L16",
+      "speaker": "THANOS",
+      "text": "[groan] Man... I need a therapist.",
+      "start": 54.776,
+      "end": 57.006,
+      "duration": 2.23,
+      "pause_after": 0.12,
+      "speed": 1.0
+    },
+    {
+      "id": "L17",
+      "speaker": "TONY",
+      "text": "You need a lawyer and a time machine.",
+      "start": 57.126,
+      "end": 59.401,
+      "duration": 2.274,
+      "pause_after": 0.6,
+      "speed": 1.0
+    },
+    {
+      "id": "L18",
+      "speaker": "NARRATOR",
+      "text": "With all six Infinity Stones finally in place, Thanos raised his hand to snap.",
+      "start": 60.001,
+      "end": 64.639,
+      "duration": 4.639,
+      "pause_after": 0.28,
+      "speed": 1.08
+    },
+    {
+      "id": "L19",
+      "speaker": "THOR",
+      "text": "I told you, you would die for that!",
+      "start": 64.919,
+      "end": 67.633,
+      "duration": 2.714,
+      "pause_after": 0.12,
+      "speed": 1.0
+    },
+    {
+      "id": "L20",
+      "speaker": "THANOS",
+      "text": "Bro, [cough] relax. I'm literally fixing the food thing right now.",
+      "start": 67.753,
+      "end": 71.589,
+      "duration": 3.836,
+      "pause_after": 1.65,
+      "speed": 1.0
+    },
+    {
+      "id": "L21",
+      "speaker": "THOR",
+      "text": "Wait... [gasp] did you just double all the food in the universe?",
+      "start": 73.239,
+      "end": 76.403,
+      "duration": 3.164,
+      "pause_after": 0.18,
+      "speed": 1.0
+    },
+    {
+      "id": "L22",
+      "speaker": "THANOS",
+      "text": "Yeah. [sigh] Extra garlic sauce too.",
+      "start": 76.583,
+      "end": 79.536,
+      "duration": 2.953,
+      "pause_after": 0.4,
+      "speed": 1.0
+    },
+    {
+      "id": "L23",
+      "speaker": "NARRATOR",
+      "text": "Turns out, being way too high actually saved half the universe.",
+      "start": 79.936,
+      "end": 82.644,
+      "duration": 2.708,
+      "pause_after": 0.28,
+      "speed": 1.06
+    },
+    {
+      "id": "L24",
+      "speaker": "THOR",
+      "text": "Honestly? Fair enough.",
+      "start": 82.924,
+      "end": 84.222,
+      "duration": 1.298,
+      "pause_after": 0.0,
+      "speed": 1.0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "episode": "sample-mode-c-yart",
+  "title": "What If <Character> Found a Yart?",
+  "script_mode": "C",
+  "audio_track_recommendation": "Track 1 (Google AI Studio permanent Charon/Orus Narrator + brisk Puck/Orus single-speaker Cast -> local GPU RVC v2 volume_envelope=0.92, index_rate=0.45) OR Track 2 (60s human scratch read -> local RVC v2)",
+  "voices": {
+    "NARRATOR": {
+      "provider": "google_ai_studio",
+      "voice": "Charon",
+      "rvc": null,
+      "style": "Dry, calm, composed American documentary narrator in his late 30s — National Geographic / Arrested Development deadpan poise. Crisp studio diction, brisk clean pacing, understated ironic amusement, zero hype, zero yelling."
+    },
+    "HERO": {
+      "provider": "google_ai_studio_plus_rvc",
+      "base_voice": "Puck",
+      "style": "Brisk sitcom delivery, deadpan confidence, never slow or dragging.",
+      "rvc": {
+        "model_dir": "<hero_rvc_model>",
+        "pitch": -2,
+        "index_rate": 0.45,
+        "protect": 0.35,
+        "volume_envelope": 0.92,
+        "f0_method": "rmvpe"
+      }
+    },
+    "FOIL": {
+      "provider": "google_ai_studio_plus_rvc",
+      "base_voice": "Orus",
+      "style": "Polite, slightly alarmed straight-man cadence.",
+      "rvc": {
+        "model_dir": "<foil_rvc_model>",
+        "pitch": 0,
+        "index_rate": 0.45,
+        "protect": 0.35,
+        "volume_envelope": 0.92,
+        "f0_method": "rmvpe"
+      }
+    }
+  },
+  "lines": [
+    { "id": "L01", "speaker": "NARRATOR", "text": "What if the Captain found a yart?", "pause_after": 0.25 },
+    { "id": "L02", "speaker": "FOIL", "text": "Sir, what is that?", "pause_after": 0.18 },
+    { "id": "L03", "speaker": "HERO", "text": "Standard issue stimulant.", "pause_after": 3.40 },
+    { "id": "L04", "speaker": "NARRATOR", "text": "Within seconds, the Captain was incredibly fried.", "pause_after": 0.25 },
+    { "id": "L05", "speaker": "HERO", "text": "Hold that lever.", "pause_after": 2.20 },
+    { "id": "L06", "speaker": "FOIL", "text": "Wait, how long?", "pause_after": 0.35 },
+    { "id": "L07", "speaker": "NARRATOR", "text": "Unfortunately, the Captain had already forgotten the lever existed.", "pause_after": 0.30 },
+    { "id": "L08", "speaker": "HERO", "text": "Engage thrusters.", "pause_after": 2.80 },
+    { "id": "L09", "speaker": "NARRATOR", "text": "He believed the launch had gone exceptionally well.", "pause_after": 0.30 },
+    { "id": "L10", "speaker": "FOIL", "text": "Sir, my arms are shaking!", "pause_after": 0.20 },
+    { "id": "L11", "speaker": "HERO", "text": "Why are you still holding that?", "pause_after": 0.30 },
+    { "id": "L12", "speaker": "NARRATOR", "text": "Meanwhile, the Captain returned to inspect the confiscated device.", "pause_after": 0.25 },
+    { "id": "L13", "speaker": "HERO", "text": "Wait. Where did it go?", "pause_after": 2.40 },
+    { "id": "L14", "speaker": "FOIL", "text": "Standard issue stimulant.", "pause_after": 0.0 }
+  ]
+}

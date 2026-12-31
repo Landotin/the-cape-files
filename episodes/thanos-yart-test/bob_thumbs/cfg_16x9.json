@@ -1,0 +1,71 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "tRel": 0.0,
+  "tGlobal": 0.0,
+  "topScrim": true,
+  "topScrimHeight": 0.38,
+  "topScrimAlpha": 0.88,
+  "seed": 42,
+  "emberCount": 26,
+  "emberColorA": "#FFD966",
+  "emberColorB": "#FF8C36",
+  "fire": [
+    [920, 785, 220, 0.24, "72,232,255"],
+    [1520, 770, 290, 0.22, "255,196,68"],
+    [450, 560, 240, 0.15, "72,200,255"]
+  ],
+  "shot": {
+    "camera": {
+      "at": [0.0, -3.95, 1.54],
+      "look": [0.0, 0.20, 1.48],
+      "fov": 36.0
+    },
+    "actors": [
+      {
+        "id": "thor",
+        "pos": [-1.00, 0.45, 0.04],
+        "scale": 1.06,
+        "beatKey": "thor_thumb_shock",
+        "poseOverrides": {
+          "expression": "shocked",
+          "mouth": "shock_o",
+          "gazeX": 1.0,
+          "gazeY": 0.22,
+          "headTilt": 0.04,
+          "leftArm": { "shoulder": 1.46, "elbow": -0.18, "hand": "grip" },
+          "rightArm": { "shoulder": -0.45, "elbow": -2.88, "hand": "panic" }
+        }
+      },
+      {
+        "id": "thanos_chill",
+        "pos": [0.56, -0.25, 0.04],
+        "scale": 1.02,
+        "beatKey": "thanos_thumb_chill",
+        "poseOverrides": {
+          "expression": "smug",
+          "mouth": "smug",
+          "gazeX": -0.18,
+          "gazeY": 0.10,
+          "headTilt": -0.04,
+          "leftArm": { "shoulder": 1.12, "elbow": -0.58, "hand": "grip" },
+          "rightArm": { "shoulder": -1.04, "elbow": 0.46, "hand": "open" }
+        }
+      }
+    ]
+  },
+  "text": {
+    "word": "saved us?",
+    "x": 580,
+    "y": 42,
+    "size": 198,
+    "align": "center",
+    "tracking": "-8px",
+    "color": "#FFFFFF",
+    "from": [1082, 126],
+    "ctrl": [1166, 132],
+    "to": [1184, 204],
+    "arrowWidth": 16,
+    "headLen": 48
+  }
+}

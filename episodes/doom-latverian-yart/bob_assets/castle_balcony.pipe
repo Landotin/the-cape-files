@@ -1,0 +1,40 @@
+# Bob v1.3.3 — Castle Doom Gothic Stone Balcony Overlooking Doomstadt & Battleworld Sky
+# Rich multi-tiered Gothic stonework, twin glowing castle braziers, carved battlements & floating asteroid rock!
+
+balc_floor = box(3.2, 1.5, 0.22, z0=-0.22) | bevel(all, 0.022, segs=2) | move(0.0, 0.35, 0) | mat("balc_stone", color="#5a5e66", roughness=0.96)
+# Sculptural Tapered Jagged Asteroid Crag floating cleanly in starry space (ZERO massive dark foreground slab!)
+balc_rock  = cyl(1.38, 0.52, z0=-0.74, segs=7) | bevel(all, 0.06, segs=2) | move(0.0, 0.45, 0) | mat("balc_rock", color="#444752", roughness=0.98)
+balc_rock2 = cyl(0.84, 0.52, z0=-1.24, segs=6) | bevel(all, 0.05, segs=2) | move(0.08, 0.48, 0) | mat("balc_rock2", color="#363942", roughness=0.98)
+balc_rock3 = cyl(0.38, 0.44, z0=-1.66, segs=5) | bevel(all, 0.04, segs=2) | move(0.02, 0.50, 0) | mat("balc_rock3", color="#2c2e36", roughness=0.98)
+sat_rock1  = box(0.28, 0.22, 0.22) | bevel(all, 0.04, segs=2) | rot(18, 28, 12) | move(-1.55, 0.55, -0.78) | mat("sat_r1", color="#484b56", roughness=0.96)
+sat_rock2  = box(0.22, 0.18, 0.18) | bevel(all, 0.03, segs=2) | rot(-22, 16, 24) | move( 1.48, 0.65, -0.96) | mat("sat_r2", color="#3d404a", roughness=0.96)
+
+# Carved Stone Parapet Wall + Recessed Gothic Arch Trim + Molded Cap (Y = +0.62)
+parapet = box(3.4, 0.24, 0.88, z0=0.0) | bevel(all, 0.016, segs=2) | move(0.0, 0.62, 0) | mat("parapet_wall", color="#6c7078", roughness=0.96)
+parapet_band = box(3.44, 0.26, 0.075, z0=0.42) | move(0.0, 0.62, 0) | mat("parapet_band", color="#555961", roughness=0.96)
+parapet_cap = box(3.50, 0.30, 0.085, z0=0.88) | bevel(all, 0.014, segs=2) | move(0.0, 0.62, 0) | mat("parapet_cap", color="#848891", roughness=0.94)
+
+# Gothic Battlement Merlons with beveled capstone crowns
+merl_1 = box(0.34, 0.26, 0.28, z0=0.96) | bevel(all, 0.014, segs=2) | move(-1.12, 0.62, 0) | mat("merl_1", color="#757982", roughness=0.96)
+merl_2 = box(0.34, 0.26, 0.28, z0=0.96) | bevel(all, 0.014, segs=2) | move(-0.48, 0.62, 0) | mat("merl_2", color="#757982", roughness=0.96)
+merl_3 = box(0.34, 0.26, 0.28, z0=0.96) | bevel(all, 0.014, segs=2) | move( 0.48, 0.62, 0) | mat("merl_3", color="#757982", roughness=0.96)
+merl_4 = box(0.34, 0.26, 0.28, z0=0.96) | bevel(all, 0.014, segs=2) | move( 1.12, 0.62, 0) | mat("merl_4", color="#757982", roughness=0.96)
+
+# Twin Iron Gothic Brazier Torches on Left & Right Battlements (warm amber castle glow!)
+braz_l_stem = cyl(0.028, 0.36, z0=1.24, segs=16) | move(-1.12, 0.62, 0) | mat("braz_ir1", color="#2d323a", roughness=0.90)
+braz_l_bowl = cyl(0.088, 0.09, z0=1.56, segs=20) | bevel(all, 0.012, segs=2) | move(-1.12, 0.62, 0) | mat("braz_ir2", color="#3a404a", roughness=0.88)
+braz_l_fire = cyl(0.064, 0.08, z0=1.64, segs=18) | move(-1.12, 0.62, 0) | mat("braz_glow1", color="#ff8c2e", emissive="#ff9c3b", emission=1.15, roughness=0.50)
+
+braz_r_stem = cyl(0.028, 0.36, z0=1.24, segs=16) | move( 1.12, 0.62, 0) | mat("braz_ir3", color="#2d323a", roughness=0.90)
+braz_r_bowl = cyl(0.088, 0.09, z0=1.56, segs=20) | bevel(all, 0.012, segs=2) | move( 1.12, 0.62, 0) | mat("braz_ir4", color="#3a404a", roughness=0.88)
+braz_r_fire = cyl(0.064, 0.08, z0=1.64, segs=18) | move( 1.12, 0.62, 0) | mat("braz_glow2", color="#ff8c2e", emissive="#ff9c3b", emission=1.15, roughness=0.50)
+
+# Gothic Corner Turret + Pointed Roof Spire Framing Left Edge
+turret_body = cyl(0.28, 2.8, z0=0.0, segs=20) | move(-1.46, 0.64, 0) | mat("turret_b", color="#5e626a", roughness=0.96)
+turret_ring = cyl(0.32, 0.10, z0=2.35, segs=20) | move(-1.46, 0.64, 0) | mat("turret_r", color="#494d56", roughness=0.95)
+turret_win  = box(0.08, 0.06, 0.24, z0=1.80) | move(-1.32, 0.38, 0) | mat("turret_w", color="#f5b851", emissive="#f5b851", emission=0.85, roughness=0.50)
+
+# Distant Doomstadt Gothic Cathedral Spires with Lit Amber Windows
+spire_1 = box(0.28, 0.22, 0.92, z0=-0.10) | move(-0.74, 2.40, 0) | mat("spire_1", color="#393d4a", roughness=0.96)
+spire_2 = box(0.24, 0.20, 1.24, z0=-0.10) | move( 0.62, 2.55, 0) | mat("spire_2", color="#323642", roughness=0.96)
+spire_3 = box(0.34, 0.22, 0.72, z0=-0.10) | move( 0.98, 2.35, 0) | mat("spire_3", color="#3e4250", roughness=0.96)

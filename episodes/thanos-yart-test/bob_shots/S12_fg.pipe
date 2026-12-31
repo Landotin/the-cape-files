@@ -1,0 +1,44 @@
+# Auto-generated Pure Bob v1.3.3 script for S12 (FG) — set=sanctuary_ii_bridge
+
+# --- Obsidian & Gold Holographic War-Table ---
+_ty = -1.550
+_fs_h = 0.540
+_fz_h = -0.060
+ht_base = box(1.90, 0.92, 0.56, z0=0.0) | bevel(vertical, 0.14, segs=2) | move(0, _ty, 0.0) | mat("ht_obs", color="#181c28", metallic=0.55, roughness=0.42, wear=0.25)
+ht_top = box(2.14, 1.08, 0.10, z0=0.56) | bevel(all, 0.025, segs=2) | move(0, _ty, 0.0) | mat("ht_top_m", color="#22283a", metallic=0.65, roughness=0.30)
+ht_gold = box(2.18, 1.12, 0.026, z0=0.61) | bevel(vertical, 0.02, segs=2) | move(0, _ty, 0.0) | mat("ht_gold_m", color="#deb042", roughness=0.24, aniso=0.5)
+ht_pad = box(1.72, 0.78, 0.018, z0=0.66) | move(0, _ty, 0.0) | mat("ht_glow_pad", color="#1b1438", emissive="#4c28b8", emission=0.65 + 0.15 * sin(t * 3.5))
+
+# Distinct multi-material glowing burgers + pizza + shawarma pyramid (vibrant from t=0.0, zero hockey pucks!)
+_m1 = clamp(t / 0.14, 0.50, 1.0)
+_m2 = clamp((t - 0.35) / 0.25, 0.02, 1.0)
+_m3 = clamp((t - 0.72) / 0.28, 0.02, 1.0)
+def hb_bun_s(sx, sy, sz, sc) = join([cyl(0.135, 0.042, z0=0.0, segs=18), sphere(0.135) | scale(1.0, 1.0, 0.56) | move(0, 0, 0.115)]) | scale(sc * _fs_h) | move(sx, sy, sz + _fz_h)
+def hb_pat_s(sx, sy, sz, sc) = cyl(0.142, 0.044, z0=0.040, segs=18) | scale(sc * _fs_h) | move(sx, sy, sz + _fz_h)
+def hb_chs_s(sx, sy, sz, sc) = box(0.24, 0.24, 0.018, z0=0.082) | rot(0, 0, 22) | scale(sc * _fs_h) | move(sx, sy, sz + _fz_h)
+def hb_let_s(sx, sy, sz, sc) = cyl(0.146, 0.022, z0=0.096, segs=16) | scale(sc * _fs_h) | move(sx, sy, sz + _fz_h)
+
+_pts_f = [
+    (0.0, _ty, 0.84 + 0.02 * sin(t * 4.0), 1.02 * _m1),
+    (-0.26 * _fs_h, _ty - 0.03, 0.84 + 0.02 * cos(t * 3.6), 0.92 * _m2),
+    (0.26 * _fs_h, _ty - 0.03, 0.84 + 0.02 * sin(t * 3.8 + 1.0), 0.92 * _m2),
+    (-0.14 * _fs_h, _ty + 0.05, 1.06 + 0.02 * sin(t * 4.2), 0.86 * _m3),
+    (0.14 * _fs_h, _ty + 0.05, 1.06 + 0.02 * cos(t * 4.0), 0.86 * _m3),
+    (0.0, _ty + 0.02, 1.26 + 0.02 * sin(t * 4.5), 0.84 * _m3),
+]
+hf_buns = join([hb_bun_s(p[0], p[1], p[2], p[3]) for p in _pts_f]) | mat("hf_bun", color="#df8d36", emissive="#be6c1c", emission=1.18)
+hf_pats = join([hb_pat_s(p[0], p[1], p[2], p[3]) for p in _pts_f]) | mat("hf_pat", color="#562816", emissive="#3c1a0e", emission=0.85)
+hf_chss = join([hb_chs_s(p[0], p[1], p[2], p[3]) for p in _pts_f]) | mat("hf_chs", color="#ffbe26", emissive="#e89a12", emission=1.50)
+hf_lets = join([hb_let_s(p[0], p[1], p[2], p[3]) for p in _pts_f]) | mat("hf_let", color="#40d452", emissive="#2ab83e", emission=1.35)
+
+world(top="#100a24", horizon="#2a1448", bottom="#0b0816", strength=0.75)
+light("area", at=(0.0, -3.5, 2.8), look=(0.0, -1.55, 0.8), color="#d8b8ff", power=580, size=(2.4, 1.8))
+light("area", at=(2.6, -1.8, 2.2), look=(0.0, -1.55, 0.8), color="#ffc078", power=420, size=(1.8, 1.6))
+
+_cam_at = keys(t, [(0.0000, (0.0000, -5.1200, 1.6200)), (1.1700, (0.0000, -5.2200, 1.6400)), (1.6200, (0.0000, -5.4800, 1.6600), "out"), (2.2500, (0.0000, -5.5000, 1.6600))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.2000, 1.4400)), (1.1700, (0.0000, 0.2000, 1.4300)), (1.6200, (0.0000, 0.2000, 1.4200), "out"), (2.2500, (0.0000, 0.2000, 1.4200))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 46.0000), (1.1700, 46.8000), (1.6200, 48.0000, "out"), (2.2500, 48.0000)], ease="smooth")
+_hh_x = (0.0240 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0204 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (0), _cam_at[1] + (0), _cam_at[2] + _hh_z + (0)), (_cam_lk[0] + _hh_x * 0.45 + (0) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (0) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=54, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.00, transparent=true, ground=false)

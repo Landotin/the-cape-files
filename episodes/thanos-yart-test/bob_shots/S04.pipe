@@ -1,0 +1,75 @@
+# Auto-generated Pure Bob v1.3.3 script for S04 (BG) — set=sanctuary_ii_bridge
+
+# --- Sanctuary II Bridge Deck (Strict Z separation: sub -0.14..-0.02, slabs -0.02..0, strips 0..+0.014) ---
+deck_sub = box(16.0, 16.0, 0.12, z0=-0.14) | mat("s_sub", color="#0c0e16", roughness=0.88)
+_deck_tiles = [
+    box(1.42, 1.42, 0.020, at=(-4.5 + ci * 1.5, -3.0 + ri * 1.5, -0.010))
+    for ri in range(8) for ci in range(7)
+]
+deck_slabs = join(_deck_tiles) | flat() | mat("s_deck", color="#1b202e", color2="#141824", shader="noise", scale=1.4, roughness=0.46, metallic=0.35, wear=0.30)
+deck_strips = join([
+    box(0.06, 11.0, 0.014, z0=0.0, at=(-2.25, 2.0, 0)),
+    box(0.06, 11.0, 0.014, z0=0.0, at=(2.25, 2.0, 0)),
+    box(4.60, 0.06, 0.014, z0=0.0, at=(0.0, 1.25, 0)),
+]) | mat("s_strip", color="#9a4cff", emissive="#9a4cff", emission=3.6)
+
+# --- Raised Obsidian Titan Throne Dais & Carved Monolith Backrest ---
+dais_1 = box(3.6, 2.2, 0.20, z0=0.0) | bevel(all, 0.03, segs=2) | move(0, 1.85, 0) | mat("s_dais", color="#1e2334", roughness=0.52, wear=0.3)
+dais_gold = box(3.66, 2.26, 0.024, z0=0.17) | move(0, 1.85, 0) | mat("s_dgold", color="#cfa038", roughness=0.28, aniso=0.5)
+throne_seat = box(1.85, 1.10, 0.56, z0=0.20) | bevel(all, 0.04, segs=2) | move(0, 2.15, 0) | mat("s_thr", color="#22273a", roughness=0.45, wear=0.35)
+throne_arms = join([
+    box(0.28, 1.05, 0.42, z0=0.74) | bevel(all, 0.03, segs=2) | move(-0.84, 2.12, 0),
+    box(0.28, 1.05, 0.42, z0=0.74) | bevel(all, 0.03, segs=2) | move(0.84, 2.12, 0),
+]) | mat("s_tarms", color="#293046", roughness=0.42)
+throne_back = box(1.92, 0.28, 2.75, z0=0.20) | bevel(all, 0.05, segs=2) | move(0, 2.66, 0) | mat("s_tback", color="#1a1f2e", roughness=0.46, wear=0.35)
+throne_trim = join([
+    box(0.14, 0.34, 2.65, z0=0.25) | move(-0.88, 2.64, 0),
+    box(0.14, 0.34, 2.65, z0=0.25) | move(0.88, 2.64, 0),
+    box(1.96, 0.34, 0.16, z0=2.84) | move(0, 2.64, 0),
+]) | mat("s_tgold", color="#d8a83c", roughness=0.26, aniso=0.5)
+
+# --- Vaulted Ribbed Obsidian Warship Arches Framing Panoramic Nebula Viewport ---
+ribs = join([
+    box(0.46, 0.56, 5.8, z0=0.0) | bevel(vertical, 0.08, segs=2) | rot(0, -10, 0) | move(-3.2, 1.8 + i * 2.2, 0)
+    for i in range(3)
+] + [
+    box(0.46, 0.56, 5.8, z0=0.0) | bevel(vertical, 0.08, segs=2) | rot(0, 10, 0) | move(3.2, 1.8 + i * 2.2, 0)
+    for i in range(3)
+]) | mat("s_ribs", color="#171b28", roughness=0.44, metallic=0.45, wear=0.3)
+
+rib_glows = join([
+    box(0.10, 0.10, 4.4, z0=0.5) | rot(0, -10, 0) | move(-2.96, 1.8 + i * 2.2, 0)
+    for i in range(3)
+] + [
+    box(0.10, 0.10, 4.4, z0=0.5) | rot(0, 10, 0) | move(2.96, 1.8 + i * 2.2, 0)
+    for i in range(3)
+]) | mat("s_rglow", color="#9a4cff", emissive="#9a4cff", emission=3.8)
+
+# Drifting cosmic asteroids & glowing space stars outside panoramic viewport (clear of throne corners!)
+asteroids = join([
+    icosphere(1.0, 1) | scale(0.85, 0.65, 0.55) | rot(t * 8, t * 12, 20) | flat() | move(-4.6 + t * 0.16, 12.5, 4.5),
+    icosphere(1.0, 1) | scale(0.60, 0.48, 0.45) | rot(-t * 10, t * 6, -35) | flat() | move(4.5 - t * 0.14, 14.0, 5.0),
+    icosphere(1.0, 1) | scale(1.15, 0.80, 0.70) | rot(t * 5, -t * 7, 12) | flat() | move(1.6 + t * 0.10, 16.5, 4.2),
+]) | mat("s_ast", color="#3a334a", color2="#241e30", shader="noise", scale=1.0, roughness=0.88)
+
+nebula_stars = sphere(0.032, at=[(-4.2, 15.0, 4.6), (-1.8, 16.0, 5.2), (1.4, 15.5, 4.8), (3.8, 14.8, 3.8), (-2.6, 15.8, 2.6), (2.4, 16.2, 2.2)]) | mat("s_star", color="#f8e6ff", emissive="#d296ff", emission=9.0)
+
+world(
+    top="#070516",
+    horizon="#2e124e",
+    bottom="#090714",
+    strength=1.12,
+    glow="#923eff",
+    glow_height=0.22,
+)
+light("area", at=(3.4, -2.0, 3.8), look=(0.0, 1.2, 1.2), color="#d2a8ff", power=1280, size=(2.6, 2.0))
+light("area", at=(-3.6, -1.2, 2.8), look=(0.0, 1.2, 1.2), color="#5ce4ff", power=860, size=(2.0, 1.8))
+light("area", at=(0.0, -4.4, 3.0), look=(0.0, 0.8, 1.0), color="#e8dcff", power=340, size=(2.6, 1.6))
+
+_cam_at = keys(t, [(0.0000, (-0.4200, -4.1000, 1.2800)), (0.9167, (-0.2200, -3.7200, 1.3500), "out"), (2.2917, (-0.1000, -3.5200, 1.3800))], ease="smooth")
+_cam_lk = keys(t, [(0.0000, (0.0000, 0.3500, 1.4400)), (0.9167, (0.0000, 0.3500, 1.4700), "out"), (2.2917, (0.0000, 0.3500, 1.4800))], ease="smooth")
+_cam_fv = keys(t, [(0.0000, 42.0000), (0.9167, 40.0000, "out"), (2.2917, 38.8000)], ease="smooth")
+_hh_x = (0.0200 * (0.65 * sin(t * 2.1 + 0.4) + 0.35 * sin(t * 4.7 + 1.9)))
+_hh_z = (0.0170 * (0.60 * cos(t * 1.8 + 1.1) + 0.40 * sin(t * 3.9 + 2.5)))
+camera((_cam_at[0] + _hh_x + (0), _cam_at[1] + (0), _cam_at[2] + _hh_z + (0)), (_cam_lk[0] + _hh_x * 0.45 + (0) * 0.6, _cam_lk[1], _cam_lk[2] + _hh_z * 0.45 + (0) * 0.6), fov=_cam_fv)
+render(size=(360, 640), spp=4, bounces=2, frames=55, fps=24, denoise=true, tonemap="agx", bloom=0.26, shutter=0.22)

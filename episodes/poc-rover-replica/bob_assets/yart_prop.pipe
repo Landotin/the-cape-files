@@ -1,0 +1,14 @@
+# Bob v1.3.3 — Sleek Mid-Century/Modern Matte Yart Pen (origin at grip center for tight curled-finger hand lock!)
+# Total height ~0.185m (cleanly proportioned to Rover 4-fingered hand; tapered gold mouthpiece at Z = +0.095!)
+
+# Matte dark-charcoal sleek beveled chassis
+yart_body = box(0.036, 0.020, 0.118) | bevel(all, 0.006, segs=3) | mat("yart_black", color="#1b2029", roughness=0.78)
+
+# Tapered warm-brass mouthpiece at top (+Z, tip reaches Z = +0.098!)
+yart_mouth = box(0.026, 0.016, 0.042, z0=0.056) | bevel(all, 0.005, segs=2) | mat("yart_gold", color="#d6a43e", roughness=0.65)
+
+# Warm amber viewing window band
+yart_oil = box(0.038, 0.014, 0.032, z0=0.012) | bevel(all, 0.003, segs=2) | mat("yart_amber", color="#e09422", roughness=0.65)
+
+# Crisp small cyan LED indicator endcap at bottom (-Z) — subtle localized accent, NEVER blows out face!
+yart_led = box(0.032, 0.018, 0.018, z0=-0.072) | bevel(all, 0.005, segs=2) | mat("yart_cyan_led", color="#3ee3f5", emissive="#22d8ee", emission=1.2, roughness=0.55)

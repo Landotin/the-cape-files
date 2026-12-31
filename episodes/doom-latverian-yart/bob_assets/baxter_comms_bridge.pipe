@@ -1,0 +1,30 @@
+# Bob v1.3.3 — Baxter Building Comms Desk (Mid-Century Matte Cream & F4 Cobalt Blue!)
+# Bright crisp contrast cut from Castle Doom's dark stone!
+
+floor_bx = box(6.0, 5.0, 0.14, z0=-0.14) | mat("bx_floor", color="#bfc8d1", roughness=0.95)
+back_wall = box(6.0, 0.20, 4.8, z0=0.0) | move(0, 1.00, 0) | mat("bx_wall", color="#e3dfd4", roughness=0.98)
+
+# Crisp F4 Cobalt Blue Lab Accent Stripe + Lower Paneling
+bx_dado = box(5.4, 0.05, 1.02, z0=0.0) | move(0, 0.87, 0) | mat("bx_dado", color="#d2dbe5", roughness=0.95)
+bx_stripe = box(5.4, 0.06, 0.065, z0=1.00) | move(0, 0.86, 0) | mat("bx_cobalt", color="#2864b8", roughness=0.92)
+bx_crown = box(5.4, 0.10, 0.075, z0=2.68) | move(0, 0.85, 0) | mat("bx_crown", color="#2864b8", roughness=0.92)
+
+# Retro-Futuristic Curved Baxter Wall CRT Video Monitor Frame (Y = +0.76, Z = 1.62!)
+crt_shell = box(0.98, 0.18, 0.74, z0=1.24) | bevel(all, 0.032, segs=3) | move(0.0, 0.80, 0) | mat("crt_shell", color="#d8dde4", roughness=0.90)
+crt_bezel = box(0.86, 0.06, 0.62, z0=1.30) | bevel(all, 0.018, segs=2) | move(0.0, 0.72, 0) | mat("crt_bezel", color="#2b3440", roughness=0.88)
+crt_led = cyl(0.014, 0.018, segs=16) | rot(90, 0, 0) | move(0.38, 0.70, 1.28) | mat("crt_led", color="#28c76f", emissive="#28c76f", emission=0.85, roughness=0.50)
+
+# Sleek Mid-Century Baxter Lab Desk (Z_top = 0.862!)
+desk_body = box(1.80, 0.56, 0.80, z0=0.0) | move(0.0, -0.12, 0) | mat("bx_desk_b", color="#c6d0db", roughness=0.92)
+desk_top = box(1.94, 0.64, 0.062, z0=0.80) | bevel(all, 0.014, segs=2) | move(0.0, -0.12, 0) | mat("bx_desk_t", color="#eef1f5", roughness=0.90)
+desk_pad = box(0.82, 0.40, 0.010, z0=0.862) | bevel(all, 0.004, segs=2) | move(0.0, -0.12, 0) | mat("bx_pad", color="#2864b8", roughness=0.94)
+
+# Desktop Gooseneck Comms Microphone + Switch Console (Front-Left clear of Reed's right arm!)
+mic_base = box(0.16, 0.12, 0.042, z0=0.870) | bevel(all, 0.008, segs=2) | move(-0.34, -0.18, 0) | mat("mic_base", color="#232b35", roughness=0.86)
+mic_stem = cyl(0.009, 0.13, z0=0.910, segs=14) | move(-0.34, -0.18, 0) | mat("mic_stem", color="#2b3440", roughness=0.82)
+mic_head = cyl(0.022, 0.046, segs=18) | rot(72, 0, -24) | move(-0.33, -0.16, 1.045) | mat("mic_head", color="#3a4552", roughness=0.82)
+
+# Clean Ceramic "#1 SMARTEST" Coffee Mug with Smooth 32-Seg Hollow C-Handle!
+bmug_body = (cyl(0.044, 0.098, z0=0.865, segs=32) | cut(cyl(0.037, 0.082, z0=0.884, segs=28))) | move(0.27, -0.16, 0) | mat("bmug_w", color="#f2efe8", roughness=0.86)
+bmug_cof  = cyl(0.0365, 0.012, z0=0.938, segs=28) | move(0.27, -0.16, 0) | mat("bmug_c", color="#3a2315", roughness=0.40)
+bmug_hdl  = ((cyl(0.029, 0.013, segs=32) | bevel(all, 0.0025, segs=2)) | cut(cyl(0.018, 0.026, segs=28))) | rot(90, 0, 0) | move(0.312, -0.16, 0.916) | mat("bmug_h", color="#f2efe8", roughness=0.86)

@@ -1,0 +1,48 @@
+# Bob v1.3.3 — Imperial Command Bridge Set (exports to GLB for Blender EEVEE Next)
+# Coordinates: character stands at (0, 0.30, 0.0) facing -Y (camera at -Y looking +Y).
+
+# Floor deck (clean matte dark steel tiles with bevel seams)
+floor_main = box(8.0, 8.0, 0.20, z0=-0.20) | mat("floor_steel", color="#1b202a", roughness=0.58, metallic=0.25)
+floor_walk = box(2.4, 7.6, 0.03, z0=0.0) | bevel(vertical, 0.02, segs=2) | mat("walkway", color="#242b38", roughness=0.45, metallic=0.35)
+floor_trim_l = box(0.08, 7.6, 0.035, z0=0.0) | move(-1.24, 0, 0) | mat("trim_l", color="#3a455a", roughness=0.35, metallic=0.5)
+floor_trim_r = box(0.08, 7.6, 0.035, z0=0.0) | move(1.24, 0, 0) | mat("trim_r", color="#3a455a", roughness=0.35, metallic=0.5)
+
+# Back Imperial panoramic viewport frame & angled ribs (at Y = +3.2)
+back_wall_low = box(8.0, 0.35, 1.15, z0=0.0) | move(0, 3.25, 0) | mat("wall_dark", color="#1a1f29", roughness=0.55, metallic=0.3)
+back_wall_top = box(8.0, 0.35, 1.20, z0=3.55) | move(0, 3.25, 0) | mat("wall_top", color="#161a23", roughness=0.55, metallic=0.3)
+
+# Angled trapezoidal window mullions framing deep space
+mullion_l = box(0.24, 0.38, 2.65, z0=1.05) | rot(0, 12, 0) | move(-1.45, 3.20, 0) | mat("mullion_l", color="#222836", roughness=0.42, metallic=0.45)
+mullion_r = box(0.24, 0.38, 2.65, z0=1.05) | rot(0, -12, 0) | move(1.45, 3.20, 0) | mat("mullion_r", color="#222836", roughness=0.42, metallic=0.45)
+mullion_mid = box(0.16, 0.36, 2.60, z0=1.08) | move(0.0, 3.22, 0) | mat("mullion_m", color="#222836", roughness=0.42, metallic=0.45)
+
+# Side angled structural ribs + iconic glowing white Imperial wall light slots
+rib_l1 = box(0.45, 0.55, 4.6, z0=0.0) | bevel(vertical, 0.06, segs=2) | move(-2.45, 1.60, 0) | mat("rib_l1", color="#1e2430", roughness=0.48, metallic=0.35)
+rib_r1 = box(0.45, 0.55, 4.6, z0=0.0) | bevel(vertical, 0.06, segs=2) | move(2.45, 1.60, 0) | mat("rib_r1", color="#1e2430", roughness=0.48, metallic=0.35)
+rib_l2 = box(0.50, 0.60, 4.6, z0=0.0) | bevel(vertical, 0.06, segs=2) | move(-2.55, -0.40, 0) | mat("rib_l2", color="#1c212c", roughness=0.48, metallic=0.35)
+rib_r2 = box(0.50, 0.60, 4.6, z0=0.0) | bevel(vertical, 0.06, segs=2) | move(2.55, -0.40, 0) | mat("rib_r2", color="#1c212c", roughness=0.48, metallic=0.35)
+
+# Side walls behind ribs
+side_wall_l = box(0.30, 8.0, 4.8, z0=0.0) | move(-2.90, 0.6, 0) | mat("sw_l", color="#141820", roughness=0.60, metallic=0.25)
+side_wall_r = box(0.30, 8.0, 4.8, z0=0.0) | move(2.90, 0.6, 0) | mat("sw_r", color="#141820", roughness=0.60, metallic=0.25)
+
+# Iconic Imperial glowing vertical panel slots on left & right walls
+light_slot_l = join([
+    box(0.05, 0.14, 0.65, z0=1.35) | move(-2.21, 1.60, 0),
+    box(0.05, 0.14, 0.65, z0=2.15) | move(-2.21, 1.60, 0),
+]) | mat("imp_light_l", color="#e8f3ff", emissive="#cfe7ff", emission=3.5)
+
+light_slot_r = join([
+    box(0.05, 0.14, 0.65, z0=1.35) | move(2.21, 1.60, 0),
+    box(0.05, 0.14, 0.65, z0=2.15) | move(2.21, 1.60, 0),
+]) | mat("imp_light_r", color="#e8f3ff", emissive="#cfe7ff", emission=3.5)
+
+# Overhead structural ceiling beam positioned to cast a crisp Rover-style diagonal 3D shadow across character's shoulder!
+ceil_beam_front = box(6.2, 0.42, 0.28, z0=3.15) | bevel(all, 0.03, segs=2) | move(0, -0.35, 0) | mat("ceil_f", color="#171c25", roughness=0.5, metallic=0.35)
+ceil_beam_back = box(6.2, 0.45, 0.30, z0=3.45) | bevel(all, 0.03, segs=2) | move(0, 1.65, 0) | mat("ceil_b", color="#171c25", roughness=0.5, metallic=0.35)
+# Diagonal shadow-caster strut on upper right so directional key light casts a real sharp shadow bar onto the scene!
+shadow_strut = box(0.28, 2.2, 0.32, z0=2.65) | rot(0, 0, -18) | move(1.15, -0.25, 0) | mat("strut_r", color="#1a202b", roughness=0.45, metallic=0.4)
+
+# Distant stylized planet & rings outside the panoramic viewport (Y = +12)
+planet_core = sphere(1.85) | move(-1.2, 11.5, 2.35) | mat("planet_m", color="#3a6898", roughness=0.85)
+planet_ring = torus(2.75, 0.14, segs=48) | scale(1.0, 1.0, 0.18) | rot(18, -22, 12) | move(-1.2, 11.5, 2.35) | mat("ring_m", color="#7aa4c8", roughness=0.75)

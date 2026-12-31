@@ -1,0 +1,35 @@
+# Bob v1.3.3 — Underground Castle Doom Robotics / Doombot Assembly Bay
+# Matte stone-and-iron bay with industrial conveyor belt, stone arches, and overhead marquee box!
+
+floor_bay = box(6.4, 5.0, 0.14, z0=-0.14) | mat("bay_floor", color="#494e54", roughness=0.96)
+back_wall = box(6.4, 0.22, 4.8, z0=0.0) | move(0, 1.05, 0) | mat("bay_wall", color="#6d7278", roughness=0.98)
+
+# Industrial lower hazard dado trim
+dado = box(6.0, 0.05, 0.86, z0=0.0) | move(0, 0.93, 0) | mat("bay_dado", color="#3b4046", roughness=0.94)
+dado_stripe = box(6.0, 0.06, 0.055, z0=0.84) | move(0, 0.92, 0) | mat("bay_warn", color="#b88c2e", roughness=0.92)
+
+# Three heavy matte stone-and-steel vertical pilasters framing the bay
+pil_l = box(0.24, 0.22, 3.2, z0=0.0) | bevel(all, 0.015, segs=2) | move(-1.15, 0.86, 0) | mat("bay_pil_l", color="#545960", roughness=0.95)
+pil_r = box(0.24, 0.22, 3.2, z0=0.0) | bevel(all, 0.015, segs=2) | move( 1.15, 0.86, 0) | mat("bay_pil_r", color="#545960", roughness=0.95)
+beam_top = box(3.6, 0.24, 0.18, z0=2.68) | bevel(all, 0.014, segs=2) | move(0.0, 0.84, 0) | mat("bay_beam", color="#383d44", roughness=0.92)
+
+# Overhead Steel Marquee Housing (Aligned 1:1 with Z_center=2.38 card -> ZERO duplicate empty black box!)
+marq_box = box(1.28, 0.14, 0.28, z0=2.24) | bevel(all, 0.012, segs=2) | move(0.0, 0.78, 0) | mat("marq_housing", color="#292d34", roughness=0.88)
+marq_arm_l = box(0.05, 0.05, 0.22, z0=2.48) | move(-0.46, 0.78, 0) | mat("marq_arm_l", color="#383d44", roughness=0.90)
+marq_arm_r = box(0.05, 0.05, 0.22, z0=2.48) | move( 0.46, 0.78, 0) | mat("marq_arm_r", color="#383d44", roughness=0.90)
+
+# Elevated Steel Back-Row Riser behind conveyor (Z_top=0.64 so back-row bots stand +20cm taller in S14/S15!)
+bay_riser = box(2.8, 0.34, 0.64, z0=0.0) | bevel(all, 0.010, segs=2) | move(0.0, 0.68, 0) | mat("bay_riser", color="#343940", roughness=0.94)
+
+# Heavy Robotics Assembly Conveyor Track (Y = +0.26, Z_top = 0.46)
+conv_base = box(3.2, 0.56, 0.36, z0=0.0) | move(0.0, 0.26, 0) | mat("conv_base", color="#2e333a", roughness=0.94)
+conv_rail_f = box(3.24, 0.055, 0.10, z0=0.36) | bevel(all, 0.008, segs=2) | move(0.0, -0.01, 0) | mat("conv_rail_f", color="#4d535c", roughness=0.90)
+conv_rail_b = box(3.24, 0.055, 0.10, z0=0.36) | bevel(all, 0.008, segs=2) | move(0.0,  0.53, 0) | mat("conv_rail_b", color="#4d535c", roughness=0.90)
+conv_belt = box(3.18, 0.48, 0.04, z0=0.40) | move(0.0, 0.26, 0) | mat("conv_belt", color="#23262b", roughness=0.96)
+conv_stripe_1 = box(0.06, 0.485, 0.044, z0=0.40) | move(-0.75, 0.26, 0) | mat("conv_st1", color="#9e7828", roughness=0.92)
+conv_stripe_2 = box(0.06, 0.485, 0.044, z0=0.40) | move( 0.00, 0.26, 0) | mat("conv_st2", color="#9e7828", roughness=0.92)
+conv_stripe_3 = box(0.06, 0.485, 0.044, z0=0.40) | move( 0.75, 0.26, 0) | mat("conv_st3", color="#9e7828", roughness=0.92)
+
+# Industrial Ceiling Conduit Pipes
+pipe_1 = cyl(0.032, 3.6, segs=18) | rot(0, 90, 0) | move(0.0, 0.88, 2.34) | mat("bay_pipe1", color="#4a5058", roughness=0.90)
+pipe_2 = cyl(0.024, 3.6, segs=18) | rot(0, 90, 0) | move(0.0, 0.88, 2.24) | mat("bay_pipe2", color="#6d5630", roughness=0.90)

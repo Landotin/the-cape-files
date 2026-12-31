@@ -25,6 +25,13 @@ scratch/
 # Large episode media (stored in shared Google Drive: "The Cape Files Media")
 episodes/**/*.mp4
 episodes/**/*.wav
+*.blend
+*.blend1
+
+# HyperFrames & intermediate QA caches
+.hyperframes/
+.thumbnails/
+episodes/**/qa/
 
 # Archived local-only episodes (kept on disk, excluded from cloud repo)
 episodes/doctor-doom/
